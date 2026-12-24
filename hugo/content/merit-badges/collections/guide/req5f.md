@@ -11,40 +11,45 @@ next_title: "Future Plans"
 
 {{< drg/requirement number="5f" />}}
 
-Every collectible tells a story through its markings. A coin's mint mark reveals which factory struck it. A stamp's Scott number lets collectors worldwide refer to the exact same issue. A trading card's serial number proves it is one of a limited run. Learning to read these marks is like learning to read a secret language printed right on the items you already own.
+Every collectible tells a story through its markings. A number on the back of a trading card shows its place in the set. A code pressed into a record shows which master it was made from. The lines on the back of an old postcard can tell you its age. Learning to read these marks is like learning to read a secret language printed right on the items you already own.
 
 ## Identification Numbers
 
-Many collectibles have catalog numbers assigned by reference authorities. These numbers give every item a unique, universally recognized identity.
+Many collectibles have a number from the company that made them or from a catalog. The number lets collectors everywhere name the same item.
 
-| Collection Type | Catalog System | Example |
+| Collection Type | Number to Look For | Example |
 |---|---|---|
-| Stamps | Scott Catalog numbers | US #C3a (the Inverted Jenny) |
-| Coins | Krause-Mishler (KM) numbers | KM# followed by a number, such as those listed on Numista |
 | Trading cards | Set name + card number | 2021 Topps #1 (Fernando Tatis Jr.) |
-| Minerals | Mindat ID numbers | Mindat #3337 (quartz) |
-| Comics | Issue number + publisher | Amazing Spider-Man #129 (Marvel) |
+| Comics | Title + issue number + publisher | Amazing Spider-Man #129 (Marvel) |
+| Vinyl records | Catalog number on the label or cover, plus the matrix number in the dead wax | Copy both from your own record |
+| Books | ISBN, 13 digits since 2007 and 10 digits before that | Often above the bar code on the back cover |
+| LEGO sets | Set number | Printed on the box |
+| Minerals | No number on the rock; Mindat.org gives each mineral a page number | Mindat #3337 (quartz) |
+
+### What If Your Items Have No Numbers?
+
+Rocks, shells, and fossils do not come with numbers, and the requirement says "if applicable." Tell your counselor that, then show the numbers you gave them yourself in [Req 3d](/merit-badges/collections/guide/req3d/). The "marks" on a natural item are the features that tell you what it is: a mineral's streak and crystal shape, or the ribs and spirals on a shell.
 
 ### Why Numbers Matter
 
-- **Precise communication:** When you say "Scott #C3a," every stamp collector on Earth knows exactly which stamp you mean — no ambiguity
-- **Price research:** Catalog numbers link directly to price guide listings
+- **Precise communication:** When you say "Amazing Spider-Man #129," every comic collector knows exactly which comic you mean
+- **Price research:** Numbers help you find the right listing in a price guide
 - **Inventory management:** Numbers make your catalog ([Req 3d](/merit-badges/collections/guide/req3d/)) searchable and sortable
-- **Authentication:** Knowing the correct catalog designation helps you spot counterfeits labeled with wrong numbers
+- **Authentication:** A wrong number can be a clue that an item is a fake
 
 ## Series and Sets
 
 A **series** is a group of related items issued together or over a defined period. Collectors often try to complete an entire series.
 
-- **Coins:** The 50 State Quarters Program (1999–2008) is a series of 50 coins
-- **Stamps:** A country's definitive series (everyday mail stamps) changes every few years
 - **Cards:** Each year's Topps Baseball release is a series, often split into Series 1 and Series 2
-- **Minerals:** Collectors might focus on a mineral "series" based on chemistry (the garnet group, the feldspar group)
+- **Comics:** Each title is a series, and a "complete run" means every issue of it
+- **Toys:** Model cars and LEGO sets are often sold in themes or yearly series
+- **Minerals:** Collectors might focus on a family of related minerals, such as the garnet group or the feldspar group
 
 Knowing which series an item belongs to tells you how many pieces exist in the set, what you still need, and how common or rare individual pieces are within that series.
 
 {{< drg/did-you-know >}}
-The U.S. Mint marks coins with tiny letters indicating where they were made: "P" for Philadelphia, "D" for Denver, "S" for San Francisco, and "W" for West Point. Before 1979, almost all Philadelphia coins had no mint mark (some nickels made during World War II were an exception). The absence of a mark *was* the mark.
+You can often date an old American postcard by its back. Before 1907, the back was for the address only. From 1907 on, a card could have a message on the left and the address on the right. White borders were common from about 1915 to 1930.
 {{< /drg/did-you-know >}}
 
 ## Brand Names and Manufacturers
@@ -53,8 +58,8 @@ For manufactured collectibles, the brand name or manufacturer is a critical iden
 
 - **Trading cards:** Topps, Panini, Upper Deck — each company has different licensing, print quality, and collectibility
 - **Figurines:** Hummel, Lladró, Royal Doulton — the maker's mark is on the bottom
-- **Pottery:** Look for kiln marks, maker's stamps, or impressed logos
-- **Toys:** Mattel, Hasbro, LEGO — brand and production line determine value
+- **Pottery:** Look for a maker's mark or logo painted on or pressed into the bottom
+- **Toys and model cars:** Mattel, Hasbro, LEGO — look on the box, or on the bottom of the toy
 
 ### Why Brand Matters
 
@@ -64,11 +69,10 @@ Two items that look similar can have wildly different values based on their make
 
 Beyond numbers, series, and brands, collectibles carry many other meaningful marks:
 
-- **Mint marks** on coins (as described above)
 - **Edition marks** on prints (e.g., "23/500" means the 23rd print in a run of 500)
-- **Hallmarks** on silver and gold (purity stamps like "925" for sterling silver)
-- **Date stamps** on pottery and porcelain
-- **Watermarks** on stamps and paper
+- **Hallmarks** on silver and gold (purity marks like "925" for sterling silver)
+- **Date marks** on pottery and porcelain
+- **First edition notes** on the copyright page of a book
 - **Serial numbers** on limited-edition items, sports equipment, and certified collectibles
 - **Error marks** — manufacturing mistakes that make items rarer and often more valuable
 
@@ -85,9 +89,9 @@ Pick several items from your collection and be ready to point out their identifi
 - Why the mark was put there in the first place
 
 {{< drg/external-link
-    title="Online Encyclopedia of Silver Marks, Hallmarks & Maker's Marks"
-    url="https://www.925-1000.com/"
-    description="A comprehensive database of silver hallmarks and maker's marks from around the world — useful for identifying silver collectibles." >}}
+    title="West Virginia University Libraries — A Brief History of Postcards"
+    url="https://news.lib.wvu.edu/2015/12/17/a-brief-history-of-postcards/"
+    description="A librarian uses the marks and style of an old postcard to work out its age and where the picture was taken." >}}
 
 {{< drg/next-page
     text="You can now read the identification marks that make each item unique"

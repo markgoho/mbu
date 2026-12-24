@@ -17,24 +17,24 @@ This requirement covers three essential preservation skills:
 - **Cleaning** — when and how to clean (and when *not* to)
 - **Storage** — protecting your collection from environmental threats
 
-A single careless moment — a fingerprint on a rare coin, a stamp peeled with too much force, a fossil dropped on a hard floor — can permanently reduce an item's condition and value. Preservation is the foundation of good collecting.
+A single careless moment — a thumbprint on an old photo, a card pulled too fast from its sleeve, a fossil dropped on a hard floor — can permanently reduce an item's condition and value. Preservation is the foundation of good collecting.
 
 ## Handling
 
 ### The Golden Rule: Less Contact Is Better
 
-Every time you touch a collectible, you risk transferring oils, moisture, and dirt from your skin. Over time, these tiny deposits cause tarnishing, staining, and corrosion.
+Every time you touch a collectible, you risk transferring oils, moisture, and dirt from your skin. Over time, these can stain paper and photos and tarnish metal.
 
 {{< drg/safety-first >}}
-Always wash and dry your hands thoroughly before handling collectibles. For coins, stamps, and photographs, wear clean cotton or nitrile gloves. Hold coins by their edges — never touch the face. Handle stamps with stamp tongs (not regular tweezers, which can crush or crease).
+Always wash and dry your hands before handling collectibles, and skip the hand lotion. Hold cards and records by their edges. Support comics and old books from below with your whole hand. Pick up a mineral by its base, not by its crystals. For old photographs, wear clean gloves, because fingerprints can stain them for good. For paper, the National Archives says clean bare hands are fine: gloves make thin paper hard to handle.
 {{< /drg/safety-first >}}
 
 ### Surface Protection
 
-Work over a soft, clean surface. A felt pad, a clean towel, or a padded tray prevents damage if you accidentally drop an item. This is especially important for coins, minerals, and figurines.
+Work over a soft, clean surface. A felt pad, a clean towel, or a padded tray prevents damage if you accidentally drop an item. This is especially important for minerals, model cars, and figurines.
 
 {{< drg/tip >}}
-Keep a pair of cotton gloves and a soft pad in your collection storage area so they are always within reach. If handling items is part of your routine, making it easy to do the right thing means you will actually do it.
+Keep a soft pad, and gloves if you collect photos, in your collection storage area so they are always within reach. If handling items is part of your routine, making it easy to do the right thing means you will actually do it.
 {{< /drg/tip >}}
 
 ## Cleaning
@@ -45,14 +45,15 @@ Keep a pair of cotton gloves and a soft pad in your collection storage area so t
 
 | Collection Type | Safe Cleaning Method | Never Do This |
 |---|---|---|
-| Coins | Gentle rinse in distilled water, pat dry | Polish, scrub, use chemical cleaners |
-| Stamps | Light dusting with soft brush | Soak in water unless you know the ink is waterproof |
-| Rocks & minerals | Soft brush, distilled water | Use acids without expert guidance |
-| Trading cards | Soft microfiber cloth (dry) | Use water or cleaning sprays |
+| Rocks & minerals | Soft dry brush first; water only if you know the mineral is safe in it | Soak halite (rock salt), which dissolves in water; use acids without expert guidance |
+| Trading cards & postcards | Soft microfiber cloth (dry) | Use water, erasers, or cleaning sprays |
+| Comics & books | Soft dry brush, very gently | Tape a tear, or trim an edge |
+| Vinyl records | Carbon-fiber record brush, following the grooves | Wipe across the grooves, or use household cleaners |
+| Metal and plastic toys | Soft dry brush or cloth | Repaint, polish, or scrub off old paint |
 | Fossils | Soft brush, dental pick for matrix | Scrub with hard brushes |
 
 {{< drg/did-you-know >}}
-Cleaning a rare coin can reduce its value by 50% or more. Professional grading services like PCGS and NGC will mark a coin as "cleaned" on its certification — and collectors pay significantly less for cleaned coins than for originals in the same condition.
+"Fixing" a card can ruin it. If a card has been trimmed to sharpen its corners or recolored to hide wear, the grading company CGC Cards can label it "Authentic Altered" instead of giving it a number grade.
 {{< /drg/did-you-know >}}
 
 {{< drg/safety-first >}}
@@ -75,11 +76,13 @@ Good storage protects against five enemies of collectibles:
 
 ### Storage Solutions by Collection Type
 
-- **Coins:** Acid-free flips, capsules, or slabs (hard plastic holders used by grading services)
-- **Stamps:** Stamp mounts (hingeless) in acid-free albums
 - **Cards:** Penny sleeves inside top-loaders or magnetic holders, stored upright in boxes
 - **Rocks & minerals:** Padded compartment boxes or display cases with individual wells
-- **Paper items:** Acid-free sleeves, flat storage in archival boxes, away from light
+- **Comics:** A clear sleeve with an acid-free backing board, stored upright in a box
+- **Vinyl records:** Clean inner sleeves, stored standing straight up, never in a flat stack or near heat
+- **Shells & fossils:** Padded boxes, each with its label, away from damp
+- **Toys & model cars:** Original box if you have it, out of the sun
+- **Postcards & other paper:** Acid-free sleeves, flat storage in archival boxes, away from light
 
 {{< drg/checklist title="Storage Environment Checklist" subtitle="Keep your collection safe from environmental damage" >}}
 - Stable temperature: Aim for 65–72°F with minimal fluctuation.
@@ -90,11 +93,11 @@ Good storage protects against five enemies of collectibles:
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="American Institute for Conservation — Caring for Your Treasures"
-    url="https://www.culturalheritage.org/resources/caring-for-your-treasures"
-    description="Expert preservation advice from professional conservators, organized by material type." >}}
+    title="National Archives — How to Preserve Family Archives"
+    url="https://www.archives.gov/preservation/family-archives"
+    description="How the experts handle and store paper and photographs. Useful for postcards, comics, cards, and books." >}}
 
-{{< drg/image src="images/storage-environment-comparison.avif" alt="Split comparison: left side shows a humid attic with fluctuating temperatures and sunlight damage on stored items; right side shows a climate-controlled room with archival boxes on shelves and a hygrometer showing ideal humidity" >}}
+{{< drg/image src="images/attic-and-shelf-storage.avif" alt="Left, a hot attic: curled, yellowed comics, faded cards and a warped record in an open box in the sun. Right, an indoor shelf: records and sleeved comics upright, cards and minerals in boxes, and a humidity gauge" >}}
 
 {{< drg/next-page
     text="Now that you know how to protect your collection from damage"

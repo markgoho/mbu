@@ -44,12 +44,14 @@ Many hobbies have specialized cataloging tools:
 
 | Collection Type | Popular Cataloging Tools |
 |---|---|
-| Coins | PCGS CoinFacts, NGC Registry, Numista |
-| Stamps | StampWorld, Colnect |
-| Cards | Beckett, TCDB (Trading Card Database) |
-| Rocks & minerals | Mindat.org, Rock Collector app |
-| Comics | CLZ Comics, CovrPrice |
+| Cards | TCDB (Trading Card Database), Beckett |
+| Rocks & minerals | Mindat.org to look up names; a spreadsheet for your list |
+| Comics | CLZ Comics, ComicBase |
+| Vinyl records | Discogs |
+| LEGO sets | Brickset |
 | General | Google Sheets, Airtable, Notion |
+
+Ask your parent or guardian before you make an account or pay for an app.
 
 ### Photographic Catalog
 
@@ -67,7 +69,11 @@ Do not over-engineer your catalog. Begin with the basics for each item and add d
 
 ### Be Consistent
 
-Pick a format and stick with it. If you abbreviate "Mint State" as "MS," do it every time. If you record dates as "2024-03-15," always use that format. Consistency makes searching and sorting reliable.
+Pick a format and stick with it. If you abbreviate "Near Mint" as "NM," do it every time. If you record dates as "2024-03-15," always use that format. Consistency makes searching and sorting reliable.
+
+### Number Natural Items Yourself
+
+A rock, shell, or fossil has no number printed on it, so give it one. Write R-001 on a small label, keep the label with the piece, and use the same number in your catalog. Always record where you found it and the date. A rock with no location is much less useful to other collectors and to scientists.
 
 ### Update Regularly
 
@@ -84,9 +90,9 @@ Set a routine — maybe every time you acquire a new item, or once a month for a
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Numista — Free Online Coin Catalog"
-    url="https://en.numista.com/"
-    description="A free, community-driven platform for cataloging coins with detailed specifications and collector tools." >}}
+    title="Brickset"
+    url="https://brickset.com/"
+    description="A database of LEGO sets. Even if you collect something else, look at how each entry lists the number, year, theme, and pieces." >}}
 
 {{< drg/next-page
     text="Your collection is now preserved, displayed, and cataloged"

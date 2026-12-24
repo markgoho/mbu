@@ -11,7 +11,7 @@ next_title: "Organizing & Showing Groups"
 
 {{< drg/requirement number="5a" />}}
 
-Every hobby has its own language. When stamp collectors say "FDC," coin collectors say "toning," and card collectors say "centering," they are using vocabulary that would confuse an outsider. Learning these terms is like getting a key to a locked room — suddenly conversations, listings, and reference guides make sense.
+Every hobby has its own language. When rock collectors say "cleavage," record collectors say "dead wax," and card collectors say "centering," they are using vocabulary that would confuse an outsider. Learning these terms is like getting a key to a locked room — suddenly conversations, listings, and reference guides make sense.
 
 ## Building Your Vocabulary
 
@@ -20,7 +20,7 @@ Your 10 terms should come from *your* specific collecting area. The requirement 
 ### Where to Find Terms
 
 - **Price guides and catalogs** for your hobby
-- **Grading company glossaries** (PSA, NGC, PCGS, BGS)
+- **Grading company glossaries** (PSA, CGC, BGS)
 - **Hobby association websites** and educational materials
 - **Collector forums and communities** — pay attention to terms that appear frequently
 - **Books and magazines** about your specific collecting area
@@ -29,33 +29,47 @@ Your 10 terms should come from *your* specific collecting area. The requirement 
 
 Here are examples to give you an idea of the depth expected. Your own list should reflect your specific collection.
 
-**Coin collecting:**
+**Trading cards:**
 
 | Term | Definition |
 |---|---|
-| Mint State (MS) | A coin that has never been circulated |
-| Obverse | The front (heads) side of a coin |
-| Reverse | The back (tails) side of a coin |
-| Toning | Natural color change on a coin's surface from chemical reactions over time |
-| Mint mark | A small letter indicating which mint facility produced the coin |
+| Centering | How evenly the picture sits inside the card's borders |
+| Rookie card (RC) | A player's first officially licensed card after making a major league team |
+| Base card | One of the main cards that make up a set |
+| Insert | A special card with its own design or theme, not part of the main set |
+| Short print (SP) | A card printed in smaller numbers than the others in its set |
+| Slab | The sealed plastic holder around a graded card |
 
-**Stamp collecting:**
-
-| Term | Definition |
-|---|---|
-| Philately | The study and collection of postage stamps |
-| First Day Cover (FDC) | An envelope bearing a stamp canceled on its first day of issue |
-| Perforation gauge | A tool to measure the number of holes per 2 centimeters on a stamp's edge |
-| Hinged / Hingeless | Whether a stamp mount is attached with a hinge (less desirable) or held in place by friction |
-
-**Card collecting:**
+**Rocks and minerals:**
 
 | Term | Definition |
 |---|---|
-| Centering | How evenly the card image is positioned within its borders |
-| Rookie card (RC) | The first licensed trading card of a player |
-| Wax (as in "ripping wax") | Slang for sealed packs, from the wax-paper packaging used in older packs |
-| Short print (SP) | A card produced in smaller quantities than others in the same set |
+| Hardness | How well a mineral resists scratching, on a scale from 1 (talc) to 10 (diamond) |
+| Streak | The color of the powder a mineral leaves on an unglazed porcelain plate |
+| Luster | How the surface reflects light, such as metallic or glassy |
+| Cleavage | The way some minerals break along flat surfaces |
+| Crystal form | The shape a mineral's crystals grow in |
+| Matrix | The rock that a crystal or fossil is still attached to |
+
+**Comic books:**
+
+| Term | Definition |
+|---|---|
+| Key issue | An important issue, such as one where a famous character first appears |
+| Spine | The folded or glued edge that holds the comic together |
+| Foxing | Small orange-brown spots on paper, caused by mold |
+| Indicia | The small print inside that gives the publisher, title, issue number, and date |
+
+**Vinyl records:**
+
+| Term | Definition |
+|---|---|
+| Sleeve | The cover or paper envelope that protects a record |
+| Dead wax | The smooth space between the end of the groove and the label |
+| Matrix number | A code in the dead wax that shows which master recording the record was made from |
+| Ring wear | A circle rubbed into the cover by the edge of the record inside |
+
+Do you collect something else? Look for the glossary or "getting started" page of a club for your hobby. The [Utah Geological Survey](https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/how-do-geologists-identify-minerals/) explains more mineral terms, and CGC has a [trading card glossary](https://www.cgccards.com/glossary/).
 
 {{< drg/tip >}}
 Do not just memorize definitions — understand *why* each term matters. "Centering" is important because a perfectly centered card grades higher than an off-center one, which directly affects value. Context turns vocabulary from trivia into real knowledge.
@@ -71,7 +85,7 @@ Your counselor will want you to define each term and explain how it relates to y
 4. **Be ready for follow-up questions** — your counselor may ask how a term affects value, condition, or your collecting strategy
 
 {{< drg/did-you-know >}}
-The most expensive typo in philately history is the "Inverted Jenny" — a 1918 U.S. airmail stamp where the airplane was accidentally printed upside down. A sheet of 100 was sold at a post office before anyone noticed the error. Today, the best single examples have sold for more than $1 million.
+A mineral's color can fool you, but its streak is harder to fake. Hematite can look black or red. Rub it on an unglazed porcelain plate, and it always leaves a red streak.
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="Vocabulary Preparation" subtitle="Steps to get your 10 terms ready" >}}
@@ -83,9 +97,9 @@ The most expensive typo in philately history is the "Inverted Jenny" — a 1918 
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="PCGS — Coin Glossary"
-    url="https://www.pcgs.com/glossary"
-    description="A comprehensive glossary of coin collecting terms from one of the world's leading grading services." >}}
+    title="CGC — Comic Book Glossary"
+    url="https://www.cgccomics.com/resources/glossary/"
+    description="Comic book terms from A to Z, from a company that grades comics." >}}
 
 {{< drg/next-page
     text="With your vocabulary in place"

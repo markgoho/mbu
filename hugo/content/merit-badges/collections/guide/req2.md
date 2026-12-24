@@ -11,7 +11,7 @@ next_title: "Handling, Cleaning & Storage"
 
 {{< drg/requirement number="2" />}}
 
-Every collection has a story arc. It starts somewhere — maybe a single coin your uncle handed you — and it evolves as your knowledge, taste, and ambitions grow. This requirement asks you to step back and look at the big picture: how did your collection get from Point A to where it is today?
+Every collection has a story arc. It starts somewhere — maybe a single pack of cards from your uncle — and it evolves as your knowledge, taste, and ambitions grow. This requirement asks you to step back and look at the big picture: how did your collection get from Point A to where it is today?
 
 ## Phases of Growth
 
@@ -23,14 +23,14 @@ In the beginning, you gather everything you can find. A rock collector picks up 
 
 ### The Focusing Phase
 
-As you learn more, you start getting selective. You realize you cannot collect *everything*, so you narrow your focus. Maybe you shift from "all coins" to "Mercury dimes" or from "all rocks" to "minerals from my home state." This is when collecting gets really interesting, because you are making deliberate choices.
+As you learn more, you start getting selective. You realize you cannot collect *everything*, so you narrow your focus. Maybe you shift from "all baseball cards" to "cards of my home team" or from "all rocks" to "minerals from my home state." This is when collecting gets really interesting, because you are making deliberate choices.
 
 ### The Refining Phase
 
 Now you are upgrading. You trade duplicates, sell lower-quality pieces, and replace them with better examples. You might start targeting specific rare items you have been researching for months. Quality overtakes quantity.
 
 {{< drg/did-you-know >}}
-Professional coin collectors call the process of upgrading a collection "cherry-picking" — searching through dealers' inventory to find undergraded or underpriced coins that others have overlooked. It is one of the most satisfying skills a collector can develop.
+Condition is why collectors upgrade. A used record graded Very Good usually sells for no more than a quarter of what a Near Mint copy of the same record brings. You can fill a gap with the cheaper copy now and trade up later.
 {{< /drg/did-you-know >}}
 
 ## How to Explain Your Growth
@@ -59,11 +59,11 @@ Keeping a simple log helps you remember and explain your collection's journey. Y
 This log becomes the raw material for your counselor discussion — and it connects directly to the cataloging skills you will learn in [Req 3d](/merit-badges/collections/guide/req3d/).
 
 {{< drg/external-link
-    title="American Numismatic Association — Building a Collection"
-    url="https://www.money.org/coin-collecting-basics"
-    description="Practical advice on growing a coin collection — many principles apply to any type of collecting." >}}
+    title="Future Rockhounds of America — Collecting"
+    url="https://www.juniors.amfed.org/fra-badge-program/the-badges/collecting"
+    description="How young rock collectors turn a box of rocks into a real collection by recording what, where, and when. The idea works for any collection." >}}
 
-{{< drg/image src="images/scout-comparing-items.avif" alt="A Scout holding two similar items side by side, comparing quality — one worn and one in excellent condition — with a magnifying glass nearby" >}}
+{{< drg/image src="images/two-cards-worn-and-crisp.avif" alt="A Scout holds two copies of the same hawk card. The left one is faded, with a creased corner and worn edges. The right one is bright, with clean edges" >}}
 
 {{< drg/next-page
     text="Now that you can tell the story of your collection's growth"

@@ -21,7 +21,7 @@ What a dealer or specialty store charges a customer for the item. This is the hi
 
 ### Wholesale Value
 
-What a dealer pays when they buy from you. Dealers need profit margin, so wholesale is significantly lower than retail — often 40–60% of retail price. This is the price you should expect if you sell to a shop.
+What a dealer pays when they buy from you. Dealers need to make a profit, so they pay well below retail. This is the kind of price to expect if you sell to a shop. Ask two or three dealers, because their offers can be very different.
 
 ### Fair Market Value
 
@@ -39,7 +39,7 @@ In February 2026, a Pikachu Illustrator Pokémon card sold at auction for about 
 
 | Source | What It Offers | Best For |
 |---|---|---|
-| **Price guides** (Red Book for coins, Scott Catalog for stamps, Beckett for cards) | Published reference values updated annually | Baseline pricing, understanding relative rarity |
+| **Price guides** (such as Beckett for cards or the Overstreet Comic Book Price Guide) | Published reference values; check the date | Baseline pricing, understanding relative rarity |
 | **Online auction results** | Real transaction prices from actual sales | Current market value — what people actually pay |
 | **Grading service databases** | Population reports and certified values | Understanding scarcity at each condition grade |
 | **Dealer websites** | Current asking prices | Retail value comparison |
@@ -49,6 +49,10 @@ In February 2026, a Pikachu Illustrator Pokémon card sold at auction for about 
 {{< drg/tip >}}
 Always check *sold* listings, not just *asking* prices. On eBay, use the "Sold Items" filter to see what buyers actually paid. An item listed at $500 means nothing if identical items consistently sell for $50.
 {{< /drg/tip >}}
+
+### What If You Collect Rocks, Shells, or Fossils?
+
+There is no official price list for minerals. Price depends on color, crystal shape, damage, size, rarity, and where the piece came from. Compare your piece with similar ones at a rock shop, at a club show, or in sold listings. If you found it yourself and it is common, "worth a dollar or two, but it is my favorite" is a fine answer.
 
 ## Calculating Your Collection's Value
 
@@ -62,7 +66,7 @@ For your counselor, you do not need a professional appraisal. A reasonable estim
 
 ### Common Items vs. Key Items
 
-In most collections, a small number of items account for the majority of the value. If you collect coins, your common-date modern quarters are worth face value — 25 cents each. But a single key-date older coin might be worth hundreds. Focus your research energy on the items that matter most.
+In most collections, a small number of items account for the majority of the value. If you collect cards, most common modern cards are worth only a few cents each. But one rare rookie card in great shape might be worth far more than the rest of the box. Focus your research energy on the items that matter most.
 
 {{< drg/be-prepared title="When Your Collection's Value Surprises You" >}}
 Sometimes research reveals that an item you thought was ordinary is actually valuable — or that something you paid a lot for is worth much less than expected. Both are normal. The collectibles market fluctuates, and prices from a decade ago may not reflect today's reality. Stay curious, keep researching, and let the data guide your expectations.

@@ -46,10 +46,11 @@ Everything you learned in Req 3a still applies. Your display should:
 
 | Collection Type | Recommended Display | Preservation Notes |
 |---|---|---|
-| Coins | Felt-lined display cases, frames with coin capsules | Never glue coins; use friction-fit holders |
-| Stamps | Stockbooks or framed pages under UV-filtering glass | Use hingeless mounts, never tape |
 | Rocks & minerals | Shadow boxes, compartmented display cases | Keep specimens separated to prevent scratching |
 | Cards | Binder pages, framed slabs, tabletop stands | UV-filtering frames prevent fading |
+| Comics & postcards | Clear sleeves in a frame or on a small stand | Never use tape or glue; swap pieces often so none stays in the light |
+| Vinyl records | Album covers in frames or on a narrow shelf | Keep the record itself in its inner sleeve, away from heat |
+| Model cars, toys & pins | Shelf with a clear cover, or a cork board for pins | Dust with a soft brush; keep out of the sun |
 | Insects | Riker mounts, Schmitt boxes with pinned specimens | Use a tight-closing case and check often for pests. Do not use mothballs: their fumes are harmful to breathe |
 | Fossils | Display stands, padded cases, museum putty | Use putty, not glue, for positioning |
 
@@ -70,9 +71,9 @@ When you meet with your counselor, you will want to show your collection (or pho
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Smithsonian — How to Create a Museum-Quality Display"
-    url="https://www.si.edu/spotlight/behind-the-scenes"
-    description="Go behind the scenes at the Smithsonian to see how professionals display and preserve collections." >}}
+    title="American Federation of Mineralogical Societies — Display Competition"
+    url="https://www.amfed.org/contests/Rules"
+    description="Tips from a longtime show judge. He says most exhibits lose points on showmanship and labels, not on the rocks." >}}
 
 {{< drg/image src="images/quartz-with-label.avif" alt="Quartz crystals on a stand beside a label: Quartz. Mount Ida, Arkansas. Found June 2025. Hard enough to scratch glass" caption="A good label has the name, the place, the date and one interesting fact." >}}
 
