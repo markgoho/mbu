@@ -80,7 +80,7 @@ Talk to your Scoutmaster about scheduling a Totin' Chip training session. Many t
 If you have already earned your Totin' Chip, check that you still have your card. Many troops clip a corner of the card for unsafe behavior, and a Scout who loses all four corners must earn it again.
 {{< /drg/tip >}}
 
-{{< drg/be-prepared title="Lost or Expired Totin' Chip" >}}
+{{< drg/be-prepared title="Lost Your Totin' Chip?" >}}
 If you have lost your Totin' Chip card or need to re-earn it:
 - **Step one**: Talk to your Scoutmaster about scheduling a review session.
 - **Step two**: Brush up on the safety rules for knives, saws, and axes.

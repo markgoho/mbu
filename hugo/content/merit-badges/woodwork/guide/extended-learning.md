@@ -112,11 +112,6 @@ Here are ways to keep building your woodworking skills beyond the merit badge:
     url="https://www.fairsandexpos.com/"
     description="Many state and county fairs have woodworking competitions. Enter a project you have built and get feedback from experienced judges." >}}
 
-{{< drg/external-link
-    title="Scout Woodworking Service Projects"
-    url="https://www.scouting.org/awards/service-project/"
-    description="Plan a woodworking-focused Eagle Scout service project — build Little Free Libraries, park benches, or storage systems for a community organization." >}}
-
 ## F. Organizations
 
 {{< drg/external-link
