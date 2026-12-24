@@ -124,7 +124,7 @@ Safety Afloat is the framework behind every safe Scout boating activity. In rowi
 
 - **Qualified supervision:** An adult age 21 or older, with Safety Afloat training from the last two years, oversees the activity and matches the outing to the group's skill.
 - **Personal health review:** Everyone turns in a health history, so leaders know who has asthma, injuries, heat concerns, or other conditions that matter on the water.
-- **Swimming ability:** Scouts complete the swimmer test before advanced on-the-water work.
+- **Swimming ability:** Every Scout passes the Scouting America swimmer test before rowing for this badge.
 - **Life jackets:** Everyone wears a properly fitted, U.S. Coast Guard-approved life jacket the whole time they are rowing.
 - **Buddy system:** Everyone has a buddy. Buddies ride in the same boat or stay near each other.
 - **Skill proficiency:** Beginners learn basics in controlled settings before harder water or more complex drills.
