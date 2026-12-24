@@ -97,7 +97,7 @@ Good storage protects against five enemies of collectibles:
     url="https://www.archives.gov/preservation/family-archives"
     description="How the experts handle and store paper and photographs. Useful for postcards, comics, cards, and books." >}}
 
-{{< drg/image src="images/attic-and-shelf-storage.avif" alt="Left, a hot attic: curled, yellowed comics, faded cards and a warped record in an open box in the sun. Right, an indoor shelf: records and sleeved comics upright, cards and minerals in boxes, and a humidity gauge" >}}
+{{< drg/image src="images/heat-damage-and-good-storage.avif" alt="Two groups on a table. Left: yellowed, torn comics in a sagging cardboard box, loose faded cards and a warped record. Right: records upright in a crate, sleeved comics upright in white boxes, cards in a clear plastic box, and a humidity gauge" >}}
 
 {{< drg/next-page
     text="Now that you know how to protect your collection from damage"
