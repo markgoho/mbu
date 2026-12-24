@@ -25,7 +25,7 @@ Here are a few strong examples:
 - **Transportation planner** — helps communities design safer systems for cars, bikes, and pedestrians
 - **Work-zone traffic control specialist** — keeps drivers and road crews safe around construction
 
-Get your parent or guardian's permission before you search online, interview someone, or visit a workplace. Bring a trusted adult to any interview or visit.
+Get your parent or guardian's permission before you search online, interview someone, or visit a workplace. Bring your parent or guardian to any interview or visit. If neither can come, two registered Scout leaders need to be there.
 
 ### What to find out about one career
 
