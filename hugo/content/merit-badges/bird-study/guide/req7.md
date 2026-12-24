@@ -19,7 +19,7 @@ This is a key distinction for your counselor conversation:
 
 ### Songs
 
-**Songs** are typically long, complex, and musical. They are produced almost exclusively by **male** songbirds (with some exceptions), primarily during the **breeding season**. Songs serve two main functions:
+**Songs** are typically long, complex, and musical. In much of North America you will mostly hear **males** singing, but females sing too: a 2014 study found female song in 71% of the songbird species it checked. Birds sing primarily during the **breeding season**. Songs serve two main functions:
 
 1. **Attracting a mate** — A male's song advertises his fitness and territory to females.
 2. **Defending territory** — A song warns other males: "This area is taken. Stay away."

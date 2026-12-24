@@ -180,7 +180,7 @@ guide_nav:
 |---------|-----|------|-------|---------------|
 | **License** | None required | FCC license required ($35, no exam) | None required | FCC license required (exam) |
 | **Frequency** | 462/467 MHz (UHF) | 462/467 MHz (UHF) | 26.965–27.405 MHz (HF) | Multiple bands (HF through microwave) |
-| **Max power** | 2 watts | 50 watts | 4 watts (AM), 12 watts (SSB) | Up to 1,500 watts |
+| **Max power** | 2 watts | 50 watts | 4 watts (AM or FM), 12 watts (SSB) | Up to 1,500 watts |
 | **Antenna** | Fixed, non-removable | Removable; external antennas allowed | Removable; external antennas allowed | Any type |
 | **Range** | 0.5–2 miles typical | 1–25+ miles (with repeaters/external antennas) | 3–10 miles typical | Local to worldwide |
 | **Repeaters** | Not allowed | Allowed | Not typically used | Widely used |
@@ -211,7 +211,7 @@ guide_nav:
 Stores, builders, and public safety agencies often use land mobile radios. The business or agency gets its own FCC license, and the license names the frequencies it may use. FRS users share their channels with everyone nearby and need no license.
 ### How They Differ from CB
 
-CB operates on completely different frequencies (HF band near 27 MHz), uses different modulation (AM or SSB), and has a distinct culture rooted in trucking and rural communication. CB has no license requirement but is limited to 4 watts AM.
+CB operates on completely different frequencies (HF band near 27 MHz), uses different modulation (AM, SSB, or, since 2021, FM), and has a distinct culture rooted in trucking and rural communication. CB has no license requirement but is limited to 4 watts on AM and FM.
 
 ### How They Differ from Amateur Radio
 

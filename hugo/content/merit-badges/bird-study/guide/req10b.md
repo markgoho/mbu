@@ -48,7 +48,7 @@ The **Red-cockaded Woodpecker** is the only North American woodpecker that excav
 - Installation of artificial nest cavities to supplement natural ones.
 - Protection of existing colonies on federal and state lands.
 
-### Piping Plover (Threatened)
+### Piping Plover (Threatened; Endangered in the Great Lakes)
 
 The **Piping Plover** is a small, sand-colored shorebird that nests on open sandy beaches — the same beaches that millions of people use for recreation.
 
