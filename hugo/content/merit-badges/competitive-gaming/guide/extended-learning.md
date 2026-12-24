@@ -56,7 +56,7 @@ Competitive gaming has become one of the most accessible competitive activities 
 {{< drg/org-card
     name="National Association of Collegiate Esports (NACE)"
     url="https://nacesports.org/"
-    description="The governing body for varsity collegiate esports programs across North America." >}}
+    description="A nonprofit association of colleges in the United States and Canada with varsity esports programs." >}}
 
 {{< drg/org-card
     name="AbleGamers"
@@ -69,6 +69,6 @@ Competitive gaming has become one of the most accessible competitive activities 
     description="The organization behind the game rating system you researched in Req 2c." >}}
 
 {{< drg/org-card
-    name="High School Esports League (HSEL)"
-    url="https://www.highschoolesportsleague.com/"
-    description="An organized scholastic esports league offering competition and scholarship opportunities for high school students." >}}
+    name="PlayVS"
+    url="https://playvs.com/"
+    description="Runs school esports leagues. The former High School Esports League is now part of it." >}}

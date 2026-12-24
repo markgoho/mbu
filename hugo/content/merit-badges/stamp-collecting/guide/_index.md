@@ -60,7 +60,7 @@ More than 135 countries have issued stamps related to Scouting. That means one t
 {{< /drg/did-you-know >}}
 
 {{< drg/safety-first >}}
-Collectors often work with sharp tongs, cutting tools, watermark fluids, or ultraviolet lights. Use tools carefully, keep liquids away from food and eyes, and ask an adult for help before using any chemical or specialty light.
+Collectors often work with cutting tools, watermark fluids, or ultraviolet lights. Use tools carefully, keep liquids away from food and eyes, and ask an adult for help before using any chemical or specialty light.
 {{< /drg/safety-first >}}
 
 Now that you know why the hobby lasts a lifetime, it is time to see how stamps can teach you about the world around you.

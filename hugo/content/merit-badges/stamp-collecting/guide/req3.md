@@ -26,7 +26,7 @@ Bring real examples whenever you can. A real stamp, envelope, booklet pane, or p
 
 A **perforated stamp** has small holes punched between stamps so they can be separated neatly. An **imperforate stamp** was issued without those holes. Early stamps were often cut apart with scissors, so seeing whether a stamp has perforations is one of the fastest ways to classify it.
 
-Look at the stamp's edges. Tiny even holes usually mean perforated. Smooth cut edges all the way around usually mean imperforate.
+Look at the stamp's edges. Tiny even holes usually mean perforated. Smooth cut edges all the way around usually mean imperforate. Watch out for modern stickers: many have wavy edges that look like perforations, but they are **die-cut**, which means a blade cut the shape and no holes were punched.
 
 {{< drg/video
     title="American Perforate and Imperforate Stamps (video)"
@@ -93,7 +93,7 @@ If you show an example, point out what was added later. The added printing is th
 
 {{< drg/requirement number="3f" />}}
 
-**Metered mail** uses a postage meter imprint instead of an adhesive stamp. Businesses, schools, and offices often use it for large amounts of outgoing mail. The printed mark shows postage paid, and it may include a town, date, slogan, or permit information.
+**Metered mail** uses a postage meter imprint instead of an adhesive stamp. Businesses, schools, and offices often use it for large amounts of outgoing mail. The printed mark shows postage paid, and it usually includes a town, date, and meter number, and sometimes a slogan. (A printed box that says "permit" is a different kind of postage, called a permit imprint.)
 
 This is a good example to collect from everyday envelopes at home because metered mail still appears regularly in business correspondence.
 

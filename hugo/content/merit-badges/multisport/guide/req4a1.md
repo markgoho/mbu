@@ -41,7 +41,7 @@ Safe Swim Defense is the system Scouting uses to reduce swimming risk. You shoul
 - **Personal health review** means swimmers are medically ready for activity.
 - **Safe area** means the swim site is appropriate for the activity.
 - **Response personnel (lifeguards)** means trained rescuers with rescue gear are watching and ready.
-- **Lookout** means one person watches the whole swim, the weather, and the rules, and does nothing else.
+- **Lookout** means one person watches the whole swim, the weather, and the rules, and does nothing that takes their attention off it. The adult supervisor may be the lookout too, but hands the job to someone else when busy with anything else.
 - **Ability groups** mean swimmers are matched to their actual skill level.
 - **Buddy system** means every swimmer has a buddy, and buddies stay together and answer buddy checks.
 - **Discipline** means everyone follows the plan and rules.

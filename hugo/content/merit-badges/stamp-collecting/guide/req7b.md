@@ -14,7 +14,7 @@ next_title: "Review a Stamp Article"
 
 This option is about learning from real people in real places. A visit helps you see how stamp collecting works outside your own album — how material is bought, sold, displayed, discussed, and cared for.
 
-The requirement says to go **with an experienced collector**. Your counselor, a stamp club, or a family friend who collects may be able to help. Bring your parent, guardian, or another adult your family approves too, so you are never alone with one adult.
+The requirement says to go **with an experienced collector**. Your counselor, a stamp club, or a family friend who collects may be able to help. Bring your parent, guardian, or another adult they choose too, so you are never alone with one adult.
 
 ### What to notice during your visit
 

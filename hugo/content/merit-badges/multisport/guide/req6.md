@@ -37,7 +37,7 @@ Your setup depends on your format, but the basic idea is the same: place items i
 - **Bike placed securely** in the assigned spot
 - **Helmet ready first** for any bike leg
 - **Shoes opened and easy to step into**
-- **Small towel or marker** to help identify your spot
+- **Small towel** under your gear, and a landmark you remember, such as the row number (USA Triathlon rules don't allow marking your spot)
 - **No extra clutter** that can catch feet or hands
 {{< /drg/checklist >}}
 
