@@ -78,8 +78,8 @@ Bring your notebook, sketches, and earlier feedback with you. That way, your cou
 This requirement pulls together almost everything from [Req 5](/merit-badges/inventing/guide/req5/) and [Req 6](/merit-badges/inventing/guide/req6/): spotting problems, planning carefully, listening to users, and improving after critique.
 
 {{< drg/external-link
-    title="National Institute of Standards and Technology — STEM Resources"
-    url="https://www.nist.gov/education/stem-resources"
+    title="National Institute of Standards and Technology — Education"
+    url="https://www.nist.gov/education"
     description="Resources about testing, measurement, and practical engineering thinking that can strengthen the way you evaluate a prototype." >}}
 
 After building and testing your own invention, you will zoom back out and look at inventing in clubs, teams, and museums.

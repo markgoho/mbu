@@ -14,7 +14,7 @@ next_title: "Pressing and Mounting Specimens"
 
 An identification key is a step-by-step tool that helps you narrow down a plant by choosing between paired statements. Instead of guessing from one picture, you work through observable features such as leaf arrangement, flower shape, stem type, or fruit structure until only one answer fits.
 
-The 10 plants you identify here must be **in addition to** the ones you identified for Requirement 5.
+The 10 plants you identify here must be **in addition to** the plants you listed for requirement 6. The official text says "requirement 5", but that looks like a slip, because the plant lists are in requirement 6.
 
 ## How a Key Works
 

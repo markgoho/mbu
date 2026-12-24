@@ -33,7 +33,7 @@ Transplanting is one of the most common operations in horticulture. Done correct
 
 5. **Firm and water in.** Gently firm the mix around the root ball to eliminate air pockets, then water thoroughly until water drains from the bottom.
 
-6. **Reduce stress.** Keep newly transplanted seedlings out of direct midday sun for 2–3 days. This "hardening off" period lets roots re-establish before the plant is asked to support full transpiration.
+6. **Reduce stress.** Keep newly transplanted seedlings out of direct midday sun for 2–3 days. This lets roots re-establish before the plant is asked to support full transpiration.
 
 ## What to Observe Over the Month
 
