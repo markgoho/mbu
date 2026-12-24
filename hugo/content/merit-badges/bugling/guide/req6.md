@@ -91,6 +91,10 @@ Three months is a real commitment. Here are some tips for staying engaged:
 If your troop has a summer camp session during your three months, this is the perfect capstone experience. Being the camp bugler for a full week is unforgettable — and your troop will remember it too.
 {{< /drg/tip >}}
 
+{{< drg/tip >}}
+Serving as bugler can count as your position of responsibility for Star and Life, but it is **not** an approved position for Eagle Scout. If you are working on Eagle, plan another position too.
+{{< /drg/tip >}}
+
 {{< drg/external-link
     title="Guide to Advancement — Positions of Responsibility (PDF)"
     url="https://filestore.scouting.org/filestore/pdf/gta-section-4.pdf"

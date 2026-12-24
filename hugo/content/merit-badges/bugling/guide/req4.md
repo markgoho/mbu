@@ -55,7 +55,7 @@ If you hear "Fire Call" at camp, treat it as real until told otherwise. Move to 
 
 ### Evening
 
-**Retreat** — The official end of the duty day. "Retreat" is sounded at sunset (or a designated evening time) and accompanies the lowering of the flag. When you hear "Retreat," stop what you are doing, face the flag, and stand at attention.
+**Retreat** — The official end of the duty day. "Retreat" is sounded at sunset (or a designated evening time) just before the flag is lowered. When you hear "Retreat," stop what you are doing, face the flag, and stand at attention.
 
 **To the Colors** — Honor the flag. This call is played immediately after "Retreat" while the flag is being lowered. During "To the Colors," everyone salutes (or places their hand over their heart if not in uniform). It is one of the most solemn moments of the daily routine.
 

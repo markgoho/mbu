@@ -104,9 +104,9 @@ Small dents in the bell or tubing can affect the bugle's tone and response. If y
     url="https://www.youtube.com/watch?v=KT3UB7BUCNg" >}}
 
 {{< drg/external-link
-    title="Brass Instrument Care Guide — Conn-Selmer"
-    url="https://www.conn-selmer.com/resources/instrument-care"
-    description="Comprehensive care guide from a leading brass instrument manufacturer, covering cleaning, storage, and maintenance." >}}
+    title="Care and Maintenance of a Trumpet — Yamaha"
+    url="https://www.yamaha.com/en/musical_instrument_guide/trumpet/maintenance/"
+    description="An instrument maker shows how to care for a trumpet after playing. A bugle has no valves, but the rest is much the same." >}}
 
 ---
 

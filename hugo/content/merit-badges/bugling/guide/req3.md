@@ -81,7 +81,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 ### Officers Call
 
-"Officers Call" summons officers (or in a Scout troop, leaders) to a meeting. It has a dignified, measured quality that sets it apart from the more energetic calls.
+"Officers Call" summons officers (or in a Scout troop, leaders) to a meeting. The pamphlet marks it to be played quickly.
 
 {{< drg/video
     title="Officers Call"
@@ -125,7 +125,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 ### Retreat
 
-"Retreat" signals the end of the official duty day and is played during the evening flag-lowering ceremony. It is a longer call with a stately, dignified feel.
+"Retreat" signals the end of the official duty day and is usually played just before the flag is lowered to "To the Colors." It is a longer call with a stately, dignified feel.
 
 {{< drg/video
     title="Retreat"
@@ -141,7 +141,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 ### Reveille
 
-"Reveille" is the wake-up call — the signal that the day has begun. It is the longest and most complex of the standard calls, with a fast tempo and repeated phrases. Many buglers consider it the hardest call to master cleanly.
+"Reveille" is the wake-up call — the signal that the day has begun. It has a fast tempo and repeated phrases, so clean tonguing matters. Many buglers consider it the hardest call to master cleanly.
 
 {{< drg/video
     title="Reveille"
