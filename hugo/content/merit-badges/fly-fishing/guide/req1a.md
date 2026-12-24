@@ -29,7 +29,7 @@ To prevent this, check behind you before every cast, keep a safe bubble around y
 
 Many good fishing spots have wet rocks, steep banks, hidden holes, or uneven bottoms. Moving water pushes against your legs and can make even shallow streams unstable. A fall near rocks or current can cause cuts, sprains, or a dangerous sweep downstream.
 
-Anticipate this hazard by studying the area before stepping in. Move slowly, shuffle your feet, and test each foothold. If conditions look questionable, fish from shore instead of wading.
+Anticipate this hazard by studying the area before stepping in. Move slowly, shuffle your feet, and test each foothold. If conditions look questionable, fish from shore instead of wading. If the current does carry you, don't try to stand up in it, because a foot can get trapped between rocks. Float on your back with your feet downstream, and work your way toward shore.
 
 {{< drg/safety-first >}}
 Do not wade just because other anglers are doing it. Water depth, current speed, and bottom footing can change from one step to the next. If you are unsure, stay out.

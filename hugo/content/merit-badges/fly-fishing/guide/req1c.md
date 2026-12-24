@@ -22,7 +22,7 @@ Do **not** try to remove the hook yourself if:
 - It is in or near the **eye, face, neck, throat, or genitals**
 - It is buried deeply in a **joint, tendon, nerve-rich area, or blood vessel area**
 - The victim is panicking, moving suddenly, or you cannot control the situation safely
-- The hook is very large, has multiple treble points, or is deeply embedded past the barb
+- The hook is very large, has multiple treble points, or is deeply embedded, near a joint, or stuck so firmly that it won't move
 - There is severe bleeding or other major trauma
 
 {{< drg/safety-first >}}
@@ -42,7 +42,7 @@ A common field method for a barbed hook in the arm is the **string-yank techniqu
 1. **Stay calm and stop movement.** Secure the rod and line so nothing tugs on the hook.
 2. **Assess the location.** Make sure it is really an arm injury and not near a sensitive structure.
 3. **Get ready.** Cut the fishing line. Wash your hands, put on disposable gloves and eye protection, and clean the skin around the hook.
-4. **Choose the method.** If the barb is under the skin, use the string-yank method below. If the barb already shows through the skin, cut off the barbed end with wire cutters, then back the rest of the hook out the way it went in.
+4. **Choose the method.** If the barb is just under the skin of a fleshy spot, seeing a doctor is the safest choice. The string-yank method below is the one to know for when a doctor is far away. If the barb already shows through the skin, cut off the barbed end with wire cutters, then back the rest of the hook out the way it went in.
 5. **Control bleeding and clean the wound** after removal.
 6. **Bandage the area** and monitor for infection.
 7. **See a doctor as soon as you can.** The risk of infection is high with any puncture wound, and the person may need a tetanus shot.

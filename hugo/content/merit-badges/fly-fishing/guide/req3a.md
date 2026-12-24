@@ -11,11 +11,11 @@ next_title: "Backing to the Fly Line"
 
 {{< drg/requirement number="3a" />}}
 
-When a fish makes a long run, the extra line that saves the day is called **backing**. It is the thin line stored under your fly line on the reel. Before it can help, though, it has to be attached securely to the reel spool, also called the **arbor**.
+When a fish makes a long run, the extra line that saves the day is called **backing**. It is the thin line stored under your fly line on the reel. Before it can help, though, it has to be attached securely to the **arbor**, the center post of the reel spool that the line winds around.
 
 ## What the Arbor Knot Does
 
-The arbor knot attaches line to the spool itself. It is simple, compact, and strong enough for this job because the backing stays under steady tension around the arbor instead of taking shock the way some other knots do.
+The arbor knot ties the line around that center post. It is simple, compact, and strong enough for this job because the backing stays under steady tension around the arbor instead of taking shock the way some other knots do.
 
 The knot works by creating a stopper around the standing line after the first wrap around the spool. When tension comes on the backing, the knot tightens against the arbor and holds in place.
 
