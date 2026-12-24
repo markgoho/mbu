@@ -28,9 +28,9 @@ Walk around the vehicle with an adult and test:
 - front and rear turn signals
 - brake lights
 - hazard flashers
-- reverse lights if practical
+- reverse lights (an adult shifts the car, with nobody behind it)
 
-Make sure the lenses are not caked with mud, snow, or road salt. Then sit in the driver's seat and identify the switches so you know how to use them quickly.
+Make sure the lenses are not caked with mud, snow, or road salt. Then learn where the switches are, so you can use them quickly. **Before you sit in the driver's seat, have an adult with you.** The car stays in park with the parking brake on and the engine off. The adult holds the key, and you keep your feet off the pedals.
 
 {{< drg/video
     title="Different Types of Car Lights and Their Purposes — Simple Mechanic Advice"

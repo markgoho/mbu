@@ -72,5 +72,5 @@ Your counselor will ask you to define entrepreneurship without reading from a bo
 
 {{< drg/next-page
     text="Now that you understand what entrepreneurship is and why it matters"
-    teaser="Learn the ten essential skills every entrepreneur needs to succeed."
+    teaser="Learn the essential skills every entrepreneur needs to succeed."
     url="/merit-badges/entrepreneurship/guide/req2/" >}}

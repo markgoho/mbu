@@ -19,7 +19,7 @@ Every time you buy a candy bar, download an app, or order something online, the 
 
 ### The Federal Trade Commission Act (1914)
 
-This law created the **Federal Trade Commission (FTC)**, the main government agency responsible for protecting consumers. The FTC Act made "unfair or deceptive business practices" illegal. That means companies cannot lie in their advertising, hide important information, or use tricks to get your money.
+This law created the **Federal Trade Commission (FTC)**, the main government agency responsible for protecting consumers. At first the law only banned unfair competition between businesses. In 1938, Congress added a ban on "unfair or deceptive acts or practices" to protect consumers too. That means companies cannot lie in their advertising, hide important information, or use tricks to get your money.
 
 ### The Fair Credit Reporting Act (1970)
 

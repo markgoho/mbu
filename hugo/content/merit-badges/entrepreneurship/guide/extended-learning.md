@@ -56,7 +56,7 @@ A brand is more than a logo. It is the total impression your business makes — 
 
 **Brand trust** takes time to build and seconds to destroy. Every interaction is a deposit or withdrawal from your customer's trust account. Deliver on time? Deposit. Misrepresent your product? Major withdrawal. Respond quickly to a complaint? Deposit. Ignore a message for a week? Withdrawal. Over time, the businesses with the most trust deposits win — because trust converts into loyalty, referrals, and repeat sales.
 
-**Storytelling** is one of the most powerful branding tools available. People do not just buy products — they buy stories. "Custom cookies baked by a local Scout who donates 10% to the food bank" is a far more compelling story than "Cookies for sale." Your story as a young entrepreneur is inherently interesting — lean into it.
+**Storytelling** is one of the most powerful branding tools available. People do not just buy products — they buy stories. "Custom cookies baked by a local eighth grader who donates 10% to the food bank" is a far more compelling story than "Cookies for sale." Your story as a young entrepreneur is inherently interesting — lean into it. Leave Scouting out of it, though: your own business can't use Scouting's name, uniform, or logos to sell things.
 
 **Reputation management** matters even for small businesses. In the age of online reviews, one negative experience can be amplified. The best defense is consistently excellent service, but when a negative situation arises, respond publicly and graciously. Acknowledge the issue, explain what you will do to fix it, and follow through.
 

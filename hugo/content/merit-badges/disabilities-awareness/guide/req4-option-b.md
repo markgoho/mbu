@@ -4,7 +4,7 @@ layout: guide
 group_title: "4. Accessibility Audits"
 req_number: "4"
 prev: "/merit-badges/disabilities-awareness/guide/req4-option-a/"
-prev_title: "Req 4 Option A — Visible Accessibility"
+prev_title: "Req 4 Option A — Access"
 next: "/merit-badges/disabilities-awareness/guide/req5/"
 next_title: "Advocacy"
 ---

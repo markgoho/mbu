@@ -25,7 +25,7 @@ These three documents span nearly 3,500 years of history. Each one changed the w
 
 King Hammurabi ruled Babylon (in present-day Iraq) and created one of the oldest known written legal codes. He had 282 laws carved into a tall stone pillar called a **stele** and placed it in a public area so everyone could read the rules. The laws covered everything from property disputes to marriage to wages for workers.
 
-Hammurabi's Code is famous for the principle of "an eye for an eye" — the idea that punishment should match the severity of the crime. While that sounds harsh by modern standards, it was actually a step forward. Before written laws, powerful people could punish others however they wanted. Hammurabi's Code set limits on punishment and made the rules the same for everyone (though penalties did vary by social class).
+Hammurabi's Code is famous for the principle of "an eye for an eye" — the idea that punishment should match the severity of the crime. While that sounds harsh by modern standards, it was actually a step forward. Before written laws, powerful people could punish others however they wanted. Hammurabi's Code set limits on punishment and put the rules where people could see them. It did not treat everyone equally, though: the penalties depended on the social class of the people involved.
 
 ### Justinian's Code (529–534 CE)
 
@@ -62,7 +62,7 @@ The concept of having ordinary citizens decide guilt or innocence dates back to 
 
 The modern jury system traces most directly to medieval England. In 1166, King Henry II created a system where a group of local citizens — called a **jury of presentment** — would report crimes to the king's judges. Over time, this evolved into the **trial jury**, where citizens would hear evidence and decide the outcome of a case.
 
-The Magna Carta (1215) reinforced the right to trial by jury by declaring that no free person could be punished "except by the lawful judgment of his peers." This principle became a bedrock of English common law.
+The Magna Carta (1215) declared that no free person could be punished "except by the lawful judgment of his peers." Many people later pointed to those words as the start of the right to trial by jury. Historians now say that is a misunderstanding, because jury trials as we know them developed later. The idea was still powerful, and it helped shape the jury rights in the U.S. Constitution.
 
 ### The American Jury
 

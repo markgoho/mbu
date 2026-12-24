@@ -54,7 +54,7 @@ As a young person, it is important to know your constitutional rights during int
 
 **The Fifth Amendment** gives you the right to remain silent. You do not have to answer questions that might incriminate you. If you are arrested, police must read you your **Miranda rights** before questioning you.
 
-**The Sixth Amendment** guarantees your right to an attorney. If you are arrested and cannot afford a lawyer, one will be appointed for you.
+**The Sixth Amendment** guarantees your right to an attorney. If you could go to jail and cannot afford a lawyer, the court must appoint one for you.
 
 {{< drg/safety-first >}}
 If you are stopped by police, stay calm and be respectful. Keep your hands visible. Never run, argue, or reach for anything without saying so first. Ask, "Am I free to leave?" Walk away calmly **only if the officer says yes**. If the answer is no, stay where you are. Some states require you to give your name. If you are detained or arrested, say: "I want my parent and a lawyer," and "I am going to remain silent." You do not have to consent to a search, but do not physically resist, even if you think the officer is wrong. You and your parents can make a complaint later. Anything you say can be used in court. Laws vary by state, so talk about yours with your parent or guardian and your counselor.

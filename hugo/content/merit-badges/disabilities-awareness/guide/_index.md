@@ -78,7 +78,7 @@ Dyslexia, dyscalculia, and other learning disabilities affect how the brain proc
 Invisible disabilities deserve special attention because they are so often overlooked. Chronic pain, autoimmune diseases (like lupus or Crohn's disease), epilepsy, diabetes, anxiety disorders, and many other conditions have no outward signs. A person who "looks fine" may be dealing with exhaustion, pain, or cognitive challenges that you cannot see.
 
 {{< drg/did-you-know >}}
-According to the Invisible Disabilities Association, roughly 10% of Americans have a medical condition that qualifies as an invisible disability. That is over 33 million people — far more than use wheelchairs or other visible assistive devices.
+Nobody has an exact count of people with invisible disabilities, partly because many people never mention theirs. You almost certainly know someone who has one.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/disability-types-overview.avif" alt="An infographic showing six icons representing the main categories of disabilities: a wheelchair symbol for physical, an ear symbol for sensory, a brain symbol for intellectual, a heart symbol for mental health, a book symbol for learning, and a hidden figure symbol for invisible disabilities" >}}

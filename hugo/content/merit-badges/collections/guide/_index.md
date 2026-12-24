@@ -17,6 +17,10 @@ Collecting is one of humanity's oldest hobbies, and it is far more than just gat
 Scouting America says stamp and coin collecting are not eligible for this badge, because each has a merit badge of its own: [Stamp Collecting](/merit-badges/stamp-collecting/) and [Coin Collecting](/merit-badges/coin-collecting/). Choose a different collection for Collections. The examples in this guide, such as rocks, trading cards, comics and records, show some of your choices.
 {{< /drg/be-prepared >}}
 
+{{< drg/be-prepared title="Stamps and Coins Don't Count" >}}
+Scouting America says stamp and coin collecting are not eligible for this badge, because each has a merit badge of its own: [Stamp Collecting](/merit-badges/stamp-collecting/) and [Coin Collecting](/merit-badges/coin-collecting/). Choose a different collection for Collections. This guide sometimes uses stamps and coins as examples of how collecting works, but yours needs to be something else.
+{{< /drg/be-prepared >}}
+
 ## Then and Now
 
 ### Then

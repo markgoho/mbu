@@ -19,7 +19,7 @@ The idea that everyone deserves equal justice under the law is one of the most i
 
 ### Public Defenders (Criminal Cases)
 
-The Sixth Amendment to the U.S. Constitution guarantees that anyone accused of a crime has the right to an attorney. If you are charged with a crime and cannot afford to hire your own lawyer, the court will appoint a **public defender** to represent you at no cost. This right was established by the landmark Supreme Court case **Gideon v. Wainwright** (1963).
+The Sixth Amendment to the U.S. Constitution guarantees that anyone accused of a crime has the right to an attorney. If you are charged with a crime, could be sent to jail, and cannot afford a lawyer, the court must give you one, often a **public defender**. For minor charges with no jail time, the Constitution does not require it, though some states do more. This right was established by the landmark Supreme Court case **Gideon v. Wainwright** (1963).
 
 {{< drg/did-you-know >}}
 Clarence Earl Gideon was a poor man from Florida charged with breaking into a pool hall. He could not afford a lawyer, and the court refused to appoint one. Gideon hand-wrote a petition to the U.S. Supreme Court from his prison cell — and won. The Court ruled unanimously that states must provide free lawyers to defendants who cannot afford one. His case changed American justice forever.
