@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1).
 - **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
 - **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
 
@@ -48,7 +48,7 @@ A to-do list, a seven-day schedule, then a diary of that week. It fits anywhere 
 
 {{< mbc/timeline label="Suggested session plan" >}}
 Week 0 | First session | Ask the Scout to bring a draft 2a budget, or start it in the session. You can show the layout, but the numbers are the Scout's. Look over the 2b comparison, agree on how the Scout will track, and start any of 3–7 they're ready for.
-Weeks 1–13 | Check-ins | Discussions for 3–7, 9 and 10, and the week for 8, in any order. Short calls work, with a parent or guardian in the room or on the call. No one-on-one contact, and copy an adult on every message (7.0.3.1).
+Weeks 1–13 | Check-ins | Discussions for 3–7, 9 and 10, and the week for 8, in any order. Short calls work, with a parent or guardian in the room or on the call. No one-on-one contact, and copy a parent or guardian, or another registered leader, on every message (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
 After week 13 | Final session | The 2c records, the 2d comparison and anything still open.
 {{< /mbc/timeline >}}
 
@@ -67,7 +67,7 @@ Group instruction for 3–7 | Teaching the group is fine: start from the group's
 The Scout is close to 18 | Requirement 2 can't be shortened, and partials end at 18 (7.0.3.3). If fewer than 13 weeks remain before the 18th birthday, requirement 2 can't be finished: tell the Scout and the unit leader now. If there's more time, start requirement 2 first. Every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0).
 The Scout has little or no income | The requirement sets no minimum. Allowance and gifts count. Don't require a job.
 The family won't share its finances | Requirement 1 asks how the family **would** save, not what it earns. Estimates are fine. Don't ask about family income. Where money is tight or painful to talk about, remember "major" is relative to the family: an item that looks modest to you can be a major expense for them.
-A conversation turns to a worry at home | Don't probe; it isn't part of the badge. If what the Scout says suggests abuse or that they aren't safe, don't promise to keep it secret, and follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
+A conversation turns to a worry at home | Don't probe; it isn't part of the badge. If what the Scout says suggests abuse or that they aren't safe, don't promise to keep it secret, and follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive.
 Big words, thin understanding (4–7) | Ask for an example: "Say you put $100 in. What happens after a year?" A plain answer in their own words meets it.
 {{< /mbc/qa >}}
 

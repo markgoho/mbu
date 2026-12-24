@@ -14,7 +14,7 @@ Beyond the basic combustion cycle, modern diesel engines are engineered with rem
 
 **Fuel injection systems:** Modern diesels use high-pressure common rail fuel injection (often 20,000 PSI or more) that allows precise control of injection timing and quantity. The system can adjust injection in milliseconds to optimize power, efficiency, and emissions. Study how fuel injectors work, how common rail pressure is maintained, and how fuel quality affects engine performance.
 
-**Turbochargers and superchargers:** These force more air into the combustion chamber, increasing power without increasing engine size. A turbo uses exhaust gas pressure to spin a turbine that forces air into the intake. Understanding boost pressure, intercoolers, and lag helps you appreciate why engine breathing matters. Test driving a turbocharged tractor versus a naturally-aspirated one reveals the dramatic difference.
+**Turbochargers and superchargers:** These force more air into the combustion chamber, increasing power without increasing engine size. A turbo uses exhaust gas pressure to spin a turbine that forces air into the intake. Understanding boost pressure, intercoolers, and lag helps you appreciate why engine breathing matters. Watch an adult operate a turbocharged tractor and a naturally aspirated one, and compare how they pull. Scouting's tool rules say only adults may drive a tractor.
 
 **Emission control systems:** Modern farm equipment meets strict EPA standards for nitrogen oxides (NOx) and particulate matter. Diesel Exhaust Fluid (DEF), selective catalytic reduction (SCR), and exhaust gas recirculation (EGR) systems are complex but critical. Learning about these systems prepares you for equipment you will encounter in modern agriculture.
 

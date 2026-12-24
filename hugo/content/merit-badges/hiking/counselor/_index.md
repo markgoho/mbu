@@ -30,16 +30,16 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
-- **Calls and messages.** On video, cameras are on (7.0.4.12). Copy an adult on every message, including the ones that carry a hike plan (7.0.3.1).
+- **Calls and messages.** On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message, including the ones that carry a hike plan (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
 - **Your approval is a safety check.** You're the last person to look at a 20-mile day before it starts. Use the [checklist before you approve a plan](/merit-badges/hiking/counselor/req4/#before-you-approve-a-plan).
 - **Bodies and health are private.** Don't ask about weight, body measurements, fitness scores or medical conditions. If a parent tells you about one, talk with the parent about what the trip leader needs to know.
-- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council.
 
 ## Settle these before the first hike
 
 {{< mbc/qa >}}
 Who approves the plans | You, or a designee. Name yours now: the Scoutmaster, the trip leader or a parent, for times when you can't be reached. The text doesn't say who picks the designee. This guide reads it as an adult the counselor names. If someone you haven't named gives the OK, whether to accept that hike is [your call](/merit-badges/hiking/counselor/req4/#plans-and-approval).
-How a plan reaches you | A photo or an email is fine, with an adult copied. Agree how many days ahead you need it, and send your answer in writing so nobody has to remember it.
+How a plan reaches you | A photo or an email is fine, with a parent or another registered leader copied. Agree how many days ahead you need it, and send your answer in writing so nobody has to remember it.
 Who goes along | The hikes can be with the troop, the patrol, the family or friends. On a Scouting hike, two registered leaders 21 or older go too, even if it's only a patrol. Seeing to that is the trip leader's job ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). You don't have to go.
 What to do if a hike is cut short | Turning back is the right call when the weather or a body says so. Tell the Scout now: that hike doesn't count, nobody will think less of them, and the same plan can be used another day.
 {{< /mbc/qa >}}

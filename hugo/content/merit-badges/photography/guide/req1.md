@@ -99,7 +99,7 @@ Check the background before you post. House numbers, license plates, computer sc
 
 Ask before posting photos of friends, younger Scouts, or family members. A funny picture to you might feel embarrassing to someone else. That is part of being trustworthy and kind with a camera.
 
-Never use a phone or camera in a restroom, shower, changing area, or anywhere else people expect privacy. Scouting's youth protection rules forbid it. Never take, ask for, or share nude or sexual pictures of anyone. If someone asks you for one, tell a parent, guardian, or another trusted adult.
+Never use a phone or camera in a restroom, shower, changing area, or anywhere else people expect privacy. Scouting's safeguarding rules forbid it. Never take, ask for, or share nude or sexual pictures of anyone. If someone asks you for one, tell a parent, guardian, or another trusted adult.
 
 ### Think long-term
 

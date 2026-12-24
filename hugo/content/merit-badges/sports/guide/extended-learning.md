@@ -44,7 +44,7 @@ If you keep going in sports, you may eventually become the older player who enco
 
 {{< drg/experience-card
   title="Try a New Sport Clinic or Intro Session"
-  details="A beginner clinic in tennis, rowing, martial arts, climbing, fencing, pickleball, or another sport can stretch your confidence and help you compare movement skills across activities."
+  details="A beginner clinic in tennis, rowing, climbing, golf, pickleball, or another sport can stretch your confidence and help you compare movement skills across activities."
 >}}
 
 {{< drg/experience-card

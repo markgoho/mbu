@@ -121,7 +121,7 @@ An **aeronautical chart** (also called a sectional chart) is a pilot's map. It s
 
 A **discovery flight** is an introductory flight lesson with a certified flight instructor. You will sit in the pilot's seat, and after the instructor handles the takeoff, you will actually take the controls and fly the airplane. This is not a passenger ride — you are the pilot (with the instructor right beside you).
 
-**Before you book:** Talk to your counselor and your unit leader. Scouting America has rules for flights, with a **Flying Plan Checklist** (form 680-672) for the pilot and airplane, and a consent form for your parent or guardian to sign.
+**Before you book:** Talk to your counselor and your unit leader. Scouting America has rules for flights, with a **Flying Plan Checklist** (form 680-672) for the pilot and airplane, and a consent form for your parent or guardian to sign. Ask what kind of airplane you'll fly in. Scouting doesn't allow flights in experimental aircraft, which include most home-built airplanes, or in ultralights.
 
 **How to book a discovery flight:**
 - Call a local flight school and ask for an "introductory" or "discovery" flight. Most cost between $100 and $250 for 30–60 minutes of flight time.

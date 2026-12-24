@@ -23,7 +23,7 @@ Each sport must have:
 - enough time for you to train and keep records
 - a sport from the list in the requirement, or another recognized sport your counselor approves in advance
 
-A sport that Scouting America prohibits can't count, even with approval. Boxing and martial arts where people strike each other are examples.
+A sport that Scouting America prohibits can't count, even with approval. Boxing and martial arts are examples. Tai chi is the only martial art Scouting allows.
 
 That means a few casual games in the backyard would not qualify. A school team season, community league, club season, swim schedule, track season, wrestling club, or other organized competitive setup usually makes more sense.
 

@@ -27,7 +27,7 @@ Titles vary a lot by state, so aim for any of these:
 Start by searching for your state forestry agency plus your county name, or call the nearest ranger district and ask who handles fire. Reach out by email first, explain the merit badge, and propose a specific 30-minute window.
 
 {{< drg/safety-first >}}
-Scouting America's Youth Protection policies apply to this meeting. Two-deep leadership and no one-on-one contact between a Scout and an adult are required, so bring a parent, guardian, or another registered adult. Set up the meeting with your parent or guardian's knowledge and permission, meet in a public or professional setting such as the agency office or station, and let your counselor know the plan before you go.
+Never meet the official alone, in person or online. Bring your parent or guardian. If you go as a troop or patrol, two registered adult leaders have to be there. Set up the meeting with your parent or guardian's knowledge and permission, meet in a public or professional setting such as the agency office or station, and let your counselor know the plan before you go.
 {{< /drg/safety-first >}}
 
 ## What the Requirement Asks You to Cover

@@ -88,7 +88,7 @@ In Req 1c, you learned that coaching and communication are part of what makes a 
 Pay attention to *how* communication changes the game, not just whether you win. A callout that helps a teammate dodge an attack, or a quick "good move" after a clutch play, are exactly the kind of moments worth bringing up with your counselor afterward.
 {{< /drg/tip >}}
 
-Pick someone you or your family already know in real life. If a community member is an adult, have your parent or guardian there and keep the chat where they can see or hear it. Scouting's youth protection rules do not allow one-on-one contact between an adult and a youth, and that includes online games and chat.
+Pick someone you or your family already know in real life. If a community member is an adult, have your parent or guardian there and keep the chat where they can see or hear it. Scouting's safeguarding rules do not allow one-on-one contact between an adult and a youth, and that includes online games and chat.
 
 Before your session, agree with your teammate on how you'll communicate — voice chat, text chat, or simply talking in the same room if you're playing locally. Afterward, be ready to describe a specific moment where teamwork made a real difference.
 

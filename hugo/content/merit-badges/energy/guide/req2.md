@@ -58,7 +58,7 @@ Good project ideas include:
 - a **small water wheel model**: gravitational potential energy of water becomes motion, then maybe electricity if attached to a generator kit
 
 {{< drg/safety-first >}}
-Build only simple, age-appropriate systems with your counselor's and parent or guardian's guidance. Do not work with household wiring, open flames, pressurized fuels, or large power tools for this requirement unless a qualified adult has set up a safe environment for you.
+Build only simple, age-appropriate systems with your counselor's and parent or guardian's guidance. Do not work with household wiring, open flames, or pressurized fuels for this requirement unless a qualified adult has set up a safe environment for you. Leave large power tools, such as table saws and band saws, to an adult.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/led-buzzer-energy-chain.avif" alt="A circuit over its energy chain. Current flows from the battery's plus side through a closed switch, then splits: one path goes through a resistor and an LED, the other through a buzzer. The paths join and return to the battery's minus side. The chain reads: chemical energy in the battery, electrical energy in the wires, then light from the LED plus sound from the buzzer." caption="The parts also get a little warm. That heat is the loss to point out." >}}

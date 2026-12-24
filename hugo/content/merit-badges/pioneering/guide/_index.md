@@ -44,7 +44,7 @@ Camp gadgets are the entry point for most Scouts. Tripod wash stations, dish rac
 Bridges and towers bring bigger loads, bigger forces, and bigger consequences. They teach you how weight travels through a structure, why anchors matter, and why a good bracing system can keep a build from racking sideways. They also demand stronger teamwork because one person cannot safely do every step alone.
 
 {{< drg/safety-first >}}
-Full-size pioneering projects must follow the Guide to Safe Scouting and your counselor's instructions. Height, load, anchoring, supervision, and user traffic all matter. Never climb or cross a structure until a qualified adult has inspected it and approved it.
+Full-size pioneering projects must follow the *Pioneering* pamphlet, the Guide to Safe Scouting, and your counselor's instructions. Height, load, anchoring, supervision, and user traffic all matter. Never climb or cross a structure until a qualified adult has inspected it and approved it.
 {{< /drg/safety-first >}}
 
 ### Service Structures

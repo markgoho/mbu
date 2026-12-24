@@ -72,6 +72,10 @@ Snow sport areas concentrate many people of varying skill levels on the same ter
 
 **SMART Style** is the safety program specifically developed for terrain parks, halfpipes, and freestyle features. Standard Your Responsibility Code rules apply everywhere on the mountain, but terrain parks add additional risks — people launching into the air, features that can cause head and neck injuries, and traffic coming from multiple directions. SMART Style addresses those specific risks.
 
+{{< drg/safety-first >}}
+Scouting doesn't allow aerobatics on skis or a snowboard, so don't try flips or other acrobatic jumps. This requirement asks you to explain the rules. You don't have to ride a terrain park to do it.
+{{< /drg/safety-first >}}
+
 ### The SMART Style Points
 
 **Look before you leap.**

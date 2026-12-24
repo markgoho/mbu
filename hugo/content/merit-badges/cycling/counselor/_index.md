@@ -38,12 +38,12 @@ Tell every Scout at the first session. Someone who finds out after 100 miles on 
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). This holds out on the road and trail too, so the parent comes along for the safety test: riding with you, or standing where they can see you both.
-- **Calls and messages.** Copy an adult on every message (7.0.3.1). On video, cameras are on (7.0.4.12).
+- **Calls and messages.** Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12).
 - **Helmets on, every time.** Yours too. No helmet, no riding, even across a parking lot.
 - **Check the bike before anyone rides it.** Tires, brakes, and wheels held tight. If the brakes are bad, nobody rides it that day.
 - **Parking lot before street.** See the Scout stop, scan and signal (5) before you take them into traffic. If they aren't ready, stop the test and come back another day.
 - **Health is private.** Before the long rides, ask the parent: "Is there anything about hard exercise we should plan around?" They don't have to tell you what it is.
-- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council.
 
 ## Road or trail
 

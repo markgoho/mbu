@@ -26,7 +26,7 @@ Who to look for:
 - The **county fire warden**, who typically issues burn permits and knows exactly which behaviors cause fires locally.
 
 {{< drg/safety-first >}}
-Set this meeting up with your parent or guardian's permission and your counselor's knowledge, and follow Scouting America's Youth Protection policies — two-deep leadership and no one-on-one contact with an adult outside Scouting. Meet at the station or agency office with another adult present.
+Set this meeting up with your parent or guardian's permission and your counselor's knowledge. Never meet the specialist alone, in person or online. Meet at the station or agency office with your parent or guardian there. If you go as a troop or patrol, two registered adult leaders have to be there.
 {{< /drg/safety-first >}}
 
 What to ask, aimed squarely at building a message afterward:

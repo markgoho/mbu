@@ -34,13 +34,13 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Check that you qualify.** The Guide asks Swimming counselors for current or past certification as an aquatics instructor from Scouting America, or as an instructor from the American Red Cross or YMCA. Your council can approve similar experience (7.0.1.1).
-- **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1).
 - **No swim without Safe Swim Defense.** It applies in a backyard pool as much as at a lake. See [Before anyone gets in](#before-anyone-gets-in).
 - **Changing rooms.** Stay out unless there's a safety reason to go in, and change separately. Scouts go with a buddy. No phones or cameras there ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
 - **Ask before you touch.** Show the movement on your own arms first. If guiding a hand or a foot would help, ask the Scout, and do it in plain view.
 - **Talk about strokes, never bodies.** The requirements don't name any swimwear. A swim shirt, leggings or a full-cover suit is fine if the pool allows it.
 - **Nobody is pushed or hurried in.** A frightened Scout can stop at any time and come back another day.
-- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says, or a mark you see, suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says, or a mark you see, suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council.
 
 ## Before anyone gets in
 

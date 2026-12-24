@@ -24,7 +24,7 @@ In a weak safety culture, people say things like "We've always done it this way"
 - Who has not been briefed yet?
 - Are we relying on luck instead of a plan?
 
-Troops can build safety culture too. Good examples include checking weather before departure, reviewing buddy assignments, inspecting gear before use, and treating youth protection rules as non-negotiable.
+Troops can build safety culture too. Good examples include checking weather before departure, reviewing buddy assignments, inspecting gear before use, and treating safeguarding rules as non-negotiable.
 
 ## Near Misses: Learning Before Someone Gets Hurt
 

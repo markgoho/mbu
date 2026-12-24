@@ -46,7 +46,7 @@ If you are unsure, here is a practical recommendation. Scouts who want the badge
 {{< drg/be-prepared title="Setting Up a Meeting With a Professional" >}}
 Options 9b, 9d, and 9e all require contacting an adult you do not know. Do it well and you will get a much better experience.
 
-- **Get your parent or guardian and counselor involved first.** Scouting America's youth protection rules require that meetings with adults outside Scouting include another adult, and your parent or counselor should help arrange the contact.
+- **Get your parent or guardian and counselor involved first.** Your parent, guardian, or counselor should help arrange the contact. Never meet the professional alone, in person or online: bring your parent or guardian. On a troop or patrol visit, two registered adult leaders have to be there.
 - **Start local.** Your county fire warden, the nearest ranger district or state forestry field office, a local fire department, or the nearest National Weather Service forecast office are all reachable and used to public inquiries.
 - **Ask in writing first.** A short email explaining who you are, which merit badge you are working on, exactly what you need to discuss, and how much of their time you are asking for (30 minutes is plenty) gets a much better response than a cold call.
 - **Send your questions ahead.** Professionals give far better answers when they have had a day to think.

@@ -30,8 +30,8 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
-- **Calls and messages.** On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
-- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
+- **Calls and messages.** On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council.
 - **Practice is pretend.** No live wires, flames, open water or real ice. Never fire a flare or switch on a rescue beacon to practice. [Requirement 4](req4/) and [requirement 5](req5/) say what to use instead.
 - **The family's home is private.** Floor plans, home hazards, medicines and phone lists pass through this badge. Look at them, hand them back, and don't keep copies.
 - **Some Scouts have lived through one of these.** A house fire, a storm or a school lockdown can be close to home. The Scout picks the ten emergencies in 1b, so none of them has to be discussed. Let them skip or stop.

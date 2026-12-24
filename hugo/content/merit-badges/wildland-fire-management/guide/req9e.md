@@ -25,7 +25,7 @@ This option puts you in a room with the person who makes that call.
 - **A university atmospheric science department**, if there is one near you.
 
 {{< drg/safety-first >}}
-Arrange this meeting through your parent or guardian and let your counselor know the plan. Scouting America's Youth Protection policies require two-deep leadership and prohibit one-on-one contact with adults outside Scouting, so bring an adult with you — including for a video call.
+Arrange this meeting through your parent or guardian and let your counselor know the plan. Never meet the professional alone, in person or on a video call: have your parent or guardian with you. If you go as a troop or patrol, two registered adult leaders have to be there.
 {{< /drg/safety-first >}}
 
 ## Fire Weather Concerns in Your Area
