@@ -16,7 +16,7 @@
 # (scripts/guides-dir.sh).
 # Headless Chrome can't scroll, so each page is captured in one tall window
 # and cut into tiles; blank tiles past the end of the page are dropped. A page
-# taller than the window is captured again in a window twice as tall. A page
+# taller than the window is captured again in a taller window. A page
 # that can't be captured is named at the end, and the script exits 1.
 set -euo pipefail
 
@@ -118,7 +118,9 @@ shoot() {
       failed+=("$name-$label")
       return 0
     fi
-    height=$((height * 2))
+    # Try 16000 before going past it: beyond about 16384px, Chrome often
+    # returns a blank picture at desktop width.
+    height=$((height < 16000 && height * 2 > 16000 ? 16000 : height * 2))
   done
 }
 

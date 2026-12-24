@@ -40,7 +40,7 @@ A control description sheet is a grid with one row per control point and up to e
 
 **Column G — Position:** Where on the feature the flag is placed — north side, foot, upper part, between.
 
-**Column H — Other information:** Special notes like "manned control" (a volunteer is stationed there), first aid station, water/refreshment available, or "follow taped route from here."
+**Column H — Other information:** Special notes like "manned control" (a volunteer is stationed there), first aid station, or water/refreshment available. "Follow taped route" is not in this column. It gets a line of its own between two controls.
 
 ## The Header and Footer
 
