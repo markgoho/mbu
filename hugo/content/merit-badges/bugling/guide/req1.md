@@ -53,16 +53,16 @@ When your counselor asks you to give a "brief history," focus on the big picture
 
 ## The Bugle Today
 
-The bugle is no longer needed for battlefield communication, but its ceremonial role is stronger than ever. "Taps" is played at every military funeral. "Reveille" still sounds at installations worldwide. And at Scout camps across the country, a bugler marks the rhythm of each day — the same way buglers have done for centuries.
+The bugle is no longer needed for battlefield communication, but its ceremonial role is stronger than ever. "Taps" is sounded at military funerals, where families of eligible veterans can ask for it. "Reveille" still sounds at installations worldwide. And at Scout camps across the country, a bugler marks the rhythm of each day — the same way buglers have done for centuries.
 
 {{< drg/video
     title="The Bugler's Cry — A History of Taps"
     url="https://www.youtube.com/watch?v=Z13dtuMMFps" >}}
 
 {{< drg/external-link
-    title="Taps — Arlington National Cemetery"
-    url="https://www.arlingtoncemetery.mil/Funerals/About-Funerals/Taps"
-    description="The official Arlington National Cemetery page on the history and significance of Taps." >}}
+    title="The Story of Taps — Department of Veterans Affairs (PDF)"
+    url="https://www.va.gov/opa/publications/celebrate/taps.pdf"
+    description="Two pages on where Taps came from and how it became part of military funerals." >}}
 
 ---
 

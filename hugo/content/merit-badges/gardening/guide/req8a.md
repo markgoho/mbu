@@ -30,7 +30,7 @@ If the balance is right, the pile warms up and breaks down faster. If it is too 
 
 ## Building a Bin That Works
 
-A compost bin does not have to be fancy. It can be made from wire mesh, pallets, wood, or a purchased container. What matters is that it can hold material, allow some airflow, and be placed where you can manage it.
+A compost bin does not have to be fancy. The requirement says to **build** it, so make it yourself from wire mesh, pallets, wood, or a plain storage tub or trash can that you drill for airflow. What matters is that it can hold material, allow some airflow, and be placed where you can manage it.
 
 {{< drg/image src="images/compost-layers.avif" alt="Compost bin cut open to show browns and greens in turn, with browns on top and finished compost at the bottom. Air comes in through gaps in the sides." >}}
 
