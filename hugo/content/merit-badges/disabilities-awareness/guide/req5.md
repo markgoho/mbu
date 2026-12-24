@@ -55,7 +55,7 @@ Judy Heumann, often called the "mother of the disability rights movement," was d
 ### Presentation Ideas
 
 - **Language activity:** Show two versions of the same sentence (one with person-first language, one without) and ask the audience which sounds better and why
-- **Empathy station:** Set up stations where participants try writing with their non-dominant hand, walking a short, clear path in a blindfold with a sighted partner, or reading with simulation goggles — then discuss how adaptations help
+- **Adaptation station:** Set up stations where participants try the tools people use: captions on a video, a screen reader, a jar opener, or large-print and braille cards. Then discuss how each one helps
 - **Meet the technology:** Bring examples of assistive technology (a screen reader demo on a laptop, a braille card, a hearing aid) and explain how they work
 - **Story sharing:** If someone with a disability is willing to co-present, their personal story will have more impact than any slide deck
 

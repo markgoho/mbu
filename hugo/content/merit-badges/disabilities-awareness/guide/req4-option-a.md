@@ -1,5 +1,5 @@
 ---
-title: "Req 4 Option A — Visible Accessibility"
+title: "Req 4 Option A — Access"
 layout: guide
 group_title: "4. Accessibility Audits"
 req_number: "4"
@@ -82,7 +82,7 @@ Some accessibility issues are obvious — no ramp, no elevator, no accessible re
 - A building that is technically accessible but forces wheelchair users to use a different entrance than everyone else — a "separate but equal" problem
 
 {{< drg/did-you-know >}}
-The ADA was signed into law in 1990, but many buildings predate it. Older buildings are required to remove architectural barriers when it is "readily achievable" — meaning easy to do without much expense. But "readily achievable" is a judgment call, and many older buildings still have significant accessibility gaps.
+The ADA was signed into law in 1990, but many buildings predate it. Older businesses that serve the public must remove barriers when it is "readily achievable," meaning easy to do without much expense. Public schools and parks follow a different rule: people with disabilities must be able to use their programs, even if that means moving a class to the first floor. Religious organizations are exempt from the rules for businesses, though many make their buildings accessible anyway.
 {{< /drg/did-you-know >}}
 
 ## Preparing for Your Discussion
