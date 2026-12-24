@@ -11,7 +11,7 @@ next_title: "Interview an Implement Dealer"
 
 {{< drg/requirement number="4" children="true" />}}
 
-This requirement asks you to perform ONE of three maintenance tasks on an engine-powered machine. Choose the task that matches your access to equipment and your comfort level.
+This requirement asks you to perform ONE of three maintenance tasks. Options 4a and 4b need an engine-powered machine. For 4c, any farm machine will do. Choose the task that matches your access to equipment and your comfort level.
 
 {{< drg/video
     title="Routine Tractor Service — Tractor Mike"
@@ -190,7 +190,7 @@ Design a checklist form that includes these mandatory items:
 2. At the start of each work day, go through the entire checklist.
 3. Mark items as "OK" or note any problems.
 4. If you find a problem, fix it before operating the equipment (change a belt, add fluid, etc.).
-5. After 2–3 uses, show your counselor the completed checklists and explain what you look for and why each item matters.
+5. Show your counselor your completed checklist and explain what you look for and why each item matters.
 
 **Benefits of this approach:**
 - Catches small problems before they become big failures.
