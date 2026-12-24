@@ -55,7 +55,7 @@ Your pace count on flat ground will not match your pace count on a hillside. Ter
 | Terrain | Effect on Pace Count |
 |---|---|
 | Uphill | More paces (shorter strides) — add ~10% |
-| Downhill | Slightly more paces (cautious steps) — add ~5% |
+| Downhill | Usually fewer paces on a gentle slope, because your steps get longer. On steep or loose ground, short careful steps can mean more. Measure both |
 | Thick brush | More paces (restricted movement) — add ~15% |
 | Soft sand or mud | More paces (less traction) — add ~10% |
 | Snow | More paces — add 10–25% depending on depth |

@@ -72,7 +72,7 @@ Keep it organized. A good format:
 One to two pages per event is plenty. Quality analysis beats quantity.
 
 {{< drg/did-you-know >}}
-Elite orienteers use GPS watches during training (not competition — GPS is banned in races) to record their exact route. Afterward, they upload the data and compare their route to other competitors on platforms like Livelox and 2DRerun. This "route gadget" analysis is the modern version of what you are doing with your paper report.
+Elite orienteers use GPS watches to record their exact route. In a U.S. race you may carry one to record your track, but you may not use it to find your way. Afterward, they upload the data and compare their route to other competitors on platforms like Livelox and 2DRerun. This "route gadget" analysis is the modern version of what you are doing with your paper report.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

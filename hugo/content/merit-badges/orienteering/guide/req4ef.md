@@ -55,7 +55,7 @@ An oriented map is one that has been rotated so that north on the map matches no
 ### Step-by-Step: Orienting with a Compass
 
 1. **Set the bezel to 0° (north).** Rotate the bezel so the N mark aligns with the index line.
-2. **Place the compass on the map.** Align the baseplate edge along a north-south line — either the map's grid line or your magnetic north lines from [Req 4d](/merit-badges/orienteering/guide/req4d/).
+2. **Place the compass on the map.** Align the baseplate edge along one of your magnetic north lines from [Req 4d](/merit-badges/orienteering/guide/req4d/). If you use the map's own north-south line instead, set your local declination on the compass first, or the whole map will be turned by that many degrees.
 3. **Rotate the map and compass together** (do not move the compass on the map) until the magnetic needle aligns inside the orienting arrow — red in the shed.
 4. The map is now oriented. Every feature on the map should correspond to the real terrain around you.
 
