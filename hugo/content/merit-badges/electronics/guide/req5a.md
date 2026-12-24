@@ -65,7 +65,7 @@ Find: V
 V = I x R = 0.005 x 1,000 = **5 volts**
 
 {{< drg/did-you-know >}}
-Georg Simon Ohm published his law in 1827, but the scientific community initially rejected it. His work was criticized, and he lost his teaching position. It took over a decade before other scientists confirmed his findings and recognized the importance of his discovery. Today, the unit of electrical resistance — the ohm — bears his name.
+Georg Simon Ohm published his law in 1827, but the scientific community initially rejected it. His work was criticized, and he resigned from his teaching position. It took over a decade before other scientists confirmed his findings and recognized the importance of his discovery. Today, the unit of electrical resistance — the ohm — bears his name.
 {{< /drg/did-you-know >}}
 
 ## Why It Matters

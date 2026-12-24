@@ -25,7 +25,7 @@ Electrical engineers design the circuits, systems, and devices that power the mo
 
 **Certifications:** A Professional Engineer (PE) license is optional but prestigious. It requires passing the Fundamentals of Engineering (FE) exam, gaining 4 years of supervised experience, and passing the PE exam. Some specializations (like power systems) strongly encourage PE licensure.
 
-**Salary range:** Starting salaries for new graduates typically range from $70,000 to $90,000. Experienced engineers earn $100,000 to $150,000+, with senior and management roles exceeding $180,000 in some industries.
+**Pay:** The median was $125,040 a year in May 2025, says the Bureau of Labor Statistics. Half earned more than that and half earned less. New graduates usually start lower.
 
 **Job outlook:** The Bureau of Labor Statistics projects steady demand for electrical engineers, with strong growth in areas like renewable energy, electric vehicles, semiconductor manufacturing, and defense systems.
 
@@ -39,7 +39,7 @@ Electronics technicians install, test, maintain, and repair electronic equipment
 
 **Certifications:** The Electronics Technicians Association (ETA) and ISCET (International Society of Certified Electronics Technicians) offer certifications that demonstrate competence and can increase earning potential. CompTIA A+ certification is valuable for technicians working with computers.
 
-**Salary range:** Starting salaries range from $35,000 to $50,000. Experienced technicians earn $50,000 to $75,000+. Specialized technicians (avionics, biomedical equipment) often earn more.
+**Pay:** The median for electrical and electronics technicians was $77,180 a year in May 2024, says the Bureau of Labor Statistics. Look up the newest figure when you do your research.
 
 **Job outlook:** Strong demand exists in healthcare (biomedical equipment technicians), telecommunications, and industrial automation. As technology becomes more complex, qualified technicians who can maintain and repair it remain essential.
 
@@ -53,14 +53,14 @@ Robotics engineers and embedded systems developers design the electronic brains 
 
 **Certifications:** While no single certification is required, skills in specific platforms (ARM microcontrollers, FPGA design, ROS for robotics) are highly valued. Demonstrating projects and open-source contributions often matters more than formal certifications in this field.
 
-**Salary range:** Starting salaries range from $75,000 to $100,000. Senior embedded systems engineers and robotics specialists can earn $120,000 to $170,000+. Roles in autonomous vehicles and AI-powered robotics command premium salaries.
+**Pay:** The Bureau of Labor Statistics has no separate figure for robotics engineers. Look up electrical, computer hardware, or mechanical engineers, whichever is closest to the job you are researching.
 
 **Job outlook:** One of the fastest-growing areas in engineering. Demand is strong across manufacturing automation, autonomous vehicles, consumer electronics, medical devices, and agricultural technology.
 
 {{< drg/image src="images/electronics-career-paths.avif" alt="A teenager in a Scout uniform having a conversation with a professional electronics engineer at a workstation with circuit boards and test equipment" >}}
 
 {{< drg/did-you-know >}}
-According to the Bureau of Labor Statistics, the median annual salary for electrical and electronics engineers was over $104,000 in 2023 — more than double the median salary for all occupations in the United States. And the field is projected to add thousands of new jobs each year as demand for electronic devices, renewable energy systems, and autonomous technology continues to grow.
+According to the Bureau of Labor Statistics, the median annual salary for electrical and electronics engineers was $125,040 in May 2025, more than double the median for all occupations in the United States. And the field is projected to add thousands of new jobs each year as demand for electronic devices, renewable energy systems, and autonomous technology continues to grow.
 {{< /drg/did-you-know >}}
 
 ## Researching Your Chosen Career
