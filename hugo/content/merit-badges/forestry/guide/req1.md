@@ -42,6 +42,14 @@ For each of your 15 entries, include:
 Do not try to identify all 15 species in one rushed outing. Two or three shorter trips to different habitats usually produce better notes and more variety than one long march through the same trail.
 {{< /drg/tip >}}
 
+## Make Your Collection
+
+The requirement asks for a collection as well as a notebook. Keep something from each species where you can, such as a pressed leaf, a dry twig, a cone, or a seed pod. Mount each one on a page and label it to match your notebook entry.
+
+{{< drg/safety-first >}}
+Get permission from the landowner or land manager before you take anything, even a leaf. Most national and state parks do not allow it. The note at the top of the requirements says pictures or sketches may be enough for your collection, so check with your counselor. Learn what poison ivy, poison oak, and poison sumac look like first, and never pick a plant you cannot identify.
+{{< /drg/safety-first >}}
+
 ## Requirement 1a — Identification Clues
 
 Tree identification is like detective work. You start with what you can see clearly, then narrow the possibilities. Leaves are often the first clue, but they are not the only one. In winter, twigs and buds may matter more than leaves. On conifers, cones and needles can be the most useful feature. On shrubs and vines, fruit clusters, stem color, growth pattern, and bark texture may help a lot.

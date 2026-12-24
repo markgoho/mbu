@@ -77,11 +77,6 @@ Your sketch does not need to be artistic. It just needs to communicate what you 
 
 This requirement also builds directly toward Req 4 on forest management. When foresters thin a stand or change how trees are spaced, they are partly trying to influence future growth patterns like the ones you are studying here.
 
-{{< drg/external-link
-    title="USDA Forest Service — From Forests to Faucets"
-    url="https://www.fs.usda.gov/about-agency/features/forests-faucets-where-does-your-drinking-water-come"
-    description="How forests and watersheds supply drinking water." >}}
-
 {{< drg/next-page
     text="You can now read ring patterns as clues about competition, moisture, and disturbance."
     teaser="Next, investigate what insects, animals, and diseases can do to tree health."
