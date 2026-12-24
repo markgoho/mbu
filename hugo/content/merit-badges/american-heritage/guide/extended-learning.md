@@ -67,7 +67,7 @@ The National Park Service manages more than 400 sites across the country, includ
 
 ### Attend a Living History Event
 
-Living history events and reenactments bring the past to life. Participants dress in period clothing, demonstrate historical skills, and recreate scenes from history. These events happen year-round at battlefields, historic sites, and community festivals across the country.
+Living history events and reenactments bring the past to life. Participants dress in period clothing, demonstrate historical skills, and recreate scenes from history. These events happen year-round at battlefields, historic sites, and community festivals across the country. Go to watch a mock battle, but don't fight in one: Scouting America does not allow activities where people strike at each other.
 
 ### Volunteer at a Local Museum or Historical Society
 

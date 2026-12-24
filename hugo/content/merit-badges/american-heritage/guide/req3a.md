@@ -82,7 +82,7 @@ When you discuss your topic, be prepared to:
 - Clearly describe the current event
 - Name specific historical events, laws, or values that connect to it
 - Explain *how* the past influenced what is happening today
-- Share your own opinion about whether America has made progress on this issue
+- Connect the event to the values of America's past, such as liberty, equality, or fairness
 
 {{< drg/image src="images/scout-reading-news-plain.avif" alt="A Scout sitting in a library reading a newspaper, with historical books and a laptop on the table nearby" >}}
 

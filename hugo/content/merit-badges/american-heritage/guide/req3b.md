@@ -64,6 +64,10 @@ Congress appointed a committee to design the Great Seal on July 4, 1776 — the 
 - **Front (obverse):** A bald eagle holding an olive branch (peace) in one talon and thirteen arrows (defense) in the other. A ribbon in its beak reads *E Pluribus Unum* ("Out of Many, One"). A shield with thirteen red and white stripes covers the eagle's chest.
 - **Back (reverse):** An unfinished pyramid with thirteen steps, topped by the Eye of Providence. Two Latin phrases appear: *Annuit Coeptis* ("He has favored our undertakings") and *Novus Ordo Seclorum* ("A New Order of the Ages").
 
+### Changes Since Adoption
+
+The design Congress approved in 1782 is still the law, but the metal die that stamps it wears out, and each new one has looked a little different. The die cut in 1841 had a mistake: the eagle held six arrows instead of thirteen. The die made in 1885 put that right, and the seal used today is almost a copy of it.
+
 ### Influence Today
 
 The Great Seal appears on every dollar bill, on U.S. passports, and on official government documents. The bald eagle from the seal became the official national bird by law in December 2024 and is one of the most recognized symbols of the United States worldwide.

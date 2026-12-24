@@ -99,7 +99,7 @@ Veterans carry firsthand knowledge of American history that you will not find in
 - Veterans' service organizations
 
 {{< drg/safety-first >}}
-Always get your counselor's approval and your parent or guardian's permission before conducting interviews. Bring your parent, guardian, or another trusted adult, and never meet anyone alone. Be respectful of the veteran's time and boundaries. Some experiences may be difficult to talk about — let the veteran share what they are comfortable sharing.
+Always get your counselor's approval and your parent or guardian's permission before conducting interviews. Bring your parent or guardian, and never meet anyone alone. Be respectful of the veteran's time and boundaries. Some experiences may be difficult to talk about — let the veteran share what they are comfortable sharing.
 {{< /drg/safety-first >}}
 
 ### Interview Tips
@@ -127,7 +127,7 @@ Always get your counselor's approval and your parent or guardian's permission be
 
 This option helps you discover that American heritage is not just one story — it is millions of stories. Different people experience America differently depending on their age, background, and life experiences.
 
-Get your counselor's approval and your parent or guardian's permission first. Bring your parent, guardian, or another trusted adult to each interview, and never meet anyone alone.
+Get your counselor's approval and your parent or guardian's permission first. Bring your parent or guardian to each interview, and never meet anyone alone.
 
 ### Choosing Your Three People
 

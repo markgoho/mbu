@@ -23,7 +23,7 @@ next_title: "Heritage Through Media"
 
 The National Register of Historic Places is the official list of properties in the United States that are worthy of preservation because of their historical, architectural, or cultural significance. It is maintained by the National Park Service and includes more than 95,000 listings — buildings, sites, structures, objects, and districts.
 
-Being listed on the National Register does *not* prevent a property owner from doing what they want with their property. It is an honorary designation that recognizes the property's importance and may make it eligible for preservation grants or tax benefits.
+Being listed on the National Register does *not*, by itself, stop private owners from doing what they want with their own property. State or local laws may still set limits, and so may a project that uses federal money or needs a federal permit. It is an honorary designation that recognizes the property's importance and may make it eligible for preservation grants or tax benefits.
 
 ### How Does a Property Get Listed?
 
@@ -108,7 +108,7 @@ This option gets you involved — not just reading about history, but actively p
 
 ### What Counts as a "Program"?
 
-- A reenactment or living history event
+- A living history event, such as showing a craft or telling a person's story in period clothing. Scouting America does not allow reenactments where people strike at each other, so stay out of mock battles
 - A community theater production about a historical event or figure
 - A school or library history presentation
 - A memorial ceremony (Veterans Day, Memorial Day, Independence Day)
