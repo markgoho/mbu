@@ -17,6 +17,12 @@ A fence has one job: hold its line while facing weather, ground movement, and re
     title="How to Repair a Fence (video)"
     url="https://www.youtube.com/watch?v=y1ZIZhl-Cik" >}}
 
+{{< drg/safety-first >}}
+**Ask how old the fence is.** Outdoor wood from before 2004 was often [treated with arsenic](https://www.cpsc.gov/s3fs-public/270_0.pdf). Don't sand, saw or drill it, and pick another project. Paint from before 1978 may contain lead.
+
+**Before anyone digs,** an adult contacts [811](https://call811.com/Before-You-Dig) a few days ahead, so buried pipes and wires get marked.
+{{< /drg/safety-first >}}
+
 ## Think in Parts
 
 A fence usually depends on posts, rails, fasteners, and panels or pickets. Damage may come from rot, impact, loose hardware, or shifting soil.

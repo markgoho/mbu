@@ -26,7 +26,7 @@ Electricity is the part of home repair where confidence must stay matched to cau
 - **Best starting point:** Req 4a. Everyone should know where the main switch box is and how to respond to a tripped breaker.
 - **Best small-device repair:** Req 4b. Good for learning wiring concepts on something portable and familiar.
 - **Best wall-switch project:** Req 4c. Useful if your home has a simple switch needing replacement.
-- **Best outlet project:** Req 4d. Good if a worn outlet cover or receptacle needs supervised replacement.
+- **Best outlet project:** Req 4d. Good if an outlet is worn or loose and needs supervised replacement. Changing only the cover plate doesn't count.
 - **What you will gain:** These projects build respect for shutdown procedures, wire organization, and why correct connections matter.
 {{< /drg/checklist >}}
 

@@ -34,7 +34,7 @@ Choose a tool with one or two clear problems, not a tool that is badly cracked, 
 
 ### 1. Clean the Tool First
 
-If the tool has a motor, unplug it or take out the battery. For a gas engine, have an adult disconnect the spark plug wire.
+If the tool has a motor, check who may use it first. Scouting America's tool chart keeps lawn mowers, line trimmers, edgers and hedge trimmers for older Scouts, and riding mowers for adults. Then unplug it or take out the battery. For a gas engine, have an adult disconnect the spark plug wire.
 
 Brush off dirt, grass, and dried mud. A putty knife or stiff brush works well for packed-on debris. If needed, wash the tool and dry it completely so new rust does not form.
 

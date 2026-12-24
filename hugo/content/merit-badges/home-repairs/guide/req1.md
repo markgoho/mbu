@@ -216,7 +216,7 @@ Good safety gear does not make you invincible, but it gives you a margin of prot
 
 Ladder safety deserves special attention because ladders show up in many home repair tasks. Notice how proper angle, level footing, and not overreaching matter more than speed. Set the base of a leaning ladder one foot out from the wall for every four feet of height. Face the ladder and keep both hands free to climb. Never use a metal ladder for electrical work.
 
-Scouting America also sets a height limit. All work at 4 feet or higher is for adults only. Use a ladder or step stool only below that height, with an adult watching, and leave higher jobs to the adult.
+Scouting America also sets a height limit. All work at 4 feet or higher is for adults only. Below that height, the first three steps of a ladder or step stool may be all right for older Scouts, with an adult watching. Leave higher jobs to the adult.
 
 {{< drg/tip >}}
 Lay out your safety gear before you bring out the main tools. If your glasses, gloves, or mask are already in place, you are far less likely to “just start for a minute” without them.
@@ -263,7 +263,7 @@ You are replacing an outlet cover and notice the outlet itself wiggles inside th
 {{< /drg/be-prepared >}}
 
 {{< drg/did-you-know >}}
-Emergency rooms see hundreds of thousands of ladder-related injuries in the United States each year. Many happen during short tasks people thought would take “just a minute.”
+[A study of 1990 to 2005](https://www.nationwidechildrens.org/newsroom/news-releases/2007/05/ladder-related-injuries-increasing-in-the-us) found that emergency rooms in the United States treated more than 136,000 ladder injuries a year on average.
 {{< /drg/did-you-know >}}
 
 ### Building a Safety Routine You Can Explain
