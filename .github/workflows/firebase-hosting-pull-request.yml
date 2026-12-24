@@ -15,6 +15,11 @@ on:
       - "!terraform/**"
       - "!.github/workflows/**"
       - ".github/workflows/firebase-hosting-pull-request.yml"
+# firebase-preview-cleanup.yml waits on this group, so that it deletes the
+# channel after a deploy that is still running when the PR merges.
+concurrency:
+  group: main-site-preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 permissions:
   checks: write
   contents: read
@@ -47,5 +52,6 @@ jobs:
           projectId: merit-badge-university
           target: main-site
           # firebase-preview-cleanup.yml deletes the channel when the PR
-          # closes. This is the fallback if that fails.
+          # closes. This is the fallback if that fails, and a slow one:
+          # Firebase can keep an expired channel, and count it, for another day.
           expires: 1d

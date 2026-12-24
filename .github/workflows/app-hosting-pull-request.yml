@@ -1,7 +1,9 @@
 name: Deploy App site to Firebase Hosting on PR
 
+# firebase-preview-cleanup.yml waits on this group, so that it deletes the
+# channel after a deploy that is still running when the PR merges.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: app-site-preview-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 on:
