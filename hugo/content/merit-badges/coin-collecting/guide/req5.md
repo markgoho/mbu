@@ -27,7 +27,7 @@ Because the Mint began striking Bicentennial coins in 1975 for release in 1976, 
 
 ### Bicentennial Quarter — Colonial Drummer
 
-The reverse features a Colonial drummer — a young soldier marching with a drum, accompanied by a victory torch surrounded by 13 stars (representing the original colonies). Designed by **Jack L. Ahr**, whose initials "JLA" appear near the drummer's boot.
+The reverse features a Colonial drummer — a young soldier marching with a drum, accompanied by a victory torch surrounded by 13 stars (representing the original colonies). Designed by **Jack L. Ahr**, whose initials "JLA" are on the right, below the drummer's elbow.
 
 The obverse retains John Flanagan's familiar Washington portrait but replaces the single date with "1776–1976."
 
@@ -35,7 +35,7 @@ This is probably the most commonly encountered Bicentennial coin. Hundreds of mi
 
 ### Bicentennial Half Dollar — Independence Hall
 
-The reverse depicts **Independence Hall** in Philadelphia — the building where the Declaration of Independence was signed and the Constitution was drafted. The view shows the south facade of the building, with "200 YEARS OF FREEDOM" inscribed below. Designed by **Seth G. Huntington**, with initials "SGH" to the right of the building.
+The reverse depicts **Independence Hall** in Philadelphia — the building where the Declaration of Independence was signed and the Constitution was drafted. The view shows the south facade of the building, with "200 YEARS OF FREEDOM" to its left. Designed by **Seth G. Huntington**, with initials "SGH" to the right of the building.
 
 The obverse retains Gilroy Roberts' Kennedy portrait with the dual date. As you learned in [Req 4e](/merit-badges/coin-collecting/guide/req4e/), the half dollar was already becoming scarce in circulation by this time, so many Bicentennial halves were saved by collectors rather than spent.
 

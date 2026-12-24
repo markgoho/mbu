@@ -24,7 +24,7 @@ Check that the ladder is in good condition. Look for cracked rails, bent parts, 
 
 ### How high you may go
 
-Scouting America limits ladders on service projects. Scouts who are 14, or 13 and finished with eighth grade, may use only the first three steps. Working 4 feet up or higher is for adults only. Younger Scouts should paint from the ground, with a roller on an extension pole.
+Scouting America limits who may use ladders, on merit badge work as well as service projects. Scouts who are 14, or 13 and finished with eighth grade, may use only the first three steps. Working 4 feet up or higher is for adults only. Younger Scouts should paint from the ground, with a roller on an extension pole.
 
 ### While working
 

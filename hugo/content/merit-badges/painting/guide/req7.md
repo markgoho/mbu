@@ -63,7 +63,7 @@ Paint or solvent poured on the ground, into a storm drain, or down a sink can co
 - **Keep products in labeled containers** so no one has to guess what they are.
 - **Store leftovers safely** until you know the correct disposal or recycling option.
 - **Never pour paint into storm drains or onto soil.**
-- **Let a small amount of leftover water-based paint dry hard** with the lid off, away from children and pets. Then many places let you put it in the trash.
+- **Let a small amount of leftover water-based paint dry hard** with the lid off, away from children and pets. Then many places let you put it in the trash. Some don't: California bans drying paint for the trash, so take it to a paint drop-off there.
 - **Take oil-based paint and solvents to a hazardous waste drop-off.**
 - **Ask about local recycling or take-back programs** for paint and related materials.
   {{< /drg/checklist >}}
