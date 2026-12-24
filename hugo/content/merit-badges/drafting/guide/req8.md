@@ -97,11 +97,6 @@ Pick the career that interests you most and dig into the details. Your counselor
     description="Official government data on drafter careers including job outlook, median pay, education requirements, and what drafters do day to day." >}}
 
 {{< drg/external-link
-    title="American Design Drafting Association (ADDA)"
-    url="https://www.adda.org/"
-    description="Professional organization for drafters and designers. Offers certification programs, educational resources, and industry standards." >}}
-
-{{< drg/external-link
     title="U.S. Bureau of Labor Statistics — Architects"
     url="https://www.bls.gov/ooh/architecture-and-engineering/architects.htm"
     description="Career information for architecture, including education requirements, licensing, salary data, and job outlook." >}}

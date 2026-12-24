@@ -105,7 +105,7 @@ When discussing alternatives, organize them by category:
 
 {{< drg/checklist title="Discussion Prep Checklist" subtitle="Points to cover with your counselor" >}}
 - How your manual and CAD drawings differed in process and result.
-- At least three specific benefits of CAD that you experienced firsthand.
+- Specific benefits of CAD that you experienced firsthand. (The requirement sets no number; two or three is a good start.)
 - How the revision process (Requirement 4) was easier or harder in each method.
 - The name of the software you used and why you chose it.
 - At least two or three alternative software options you are aware of.

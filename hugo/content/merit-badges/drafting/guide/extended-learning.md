@@ -82,11 +82,6 @@ If you want to practice, search for "engineering drawing reading exercises" or l
 ## F. Organizations
 
 {{< drg/external-link
-    title="American Design Drafting Association (ADDA)"
-    url="https://www.adda.org/"
-    description="Professional organization for drafters and designers. Offers the Certified Drafter credential, educational resources, and connections to the drafting community." >}}
-
-{{< drg/external-link
     title="American Society of Mechanical Engineers (ASME)"
     url="https://www.asme.org/"
     description="Publisher of the Y14 series of engineering drawing standards that govern how technical drawings are created worldwide. Offers student memberships and competitions." >}}

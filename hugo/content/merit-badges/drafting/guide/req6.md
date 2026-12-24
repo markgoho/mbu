@@ -87,7 +87,7 @@ Here is how you might structure your explanation — but use your own words and 
 **Body (standard lettering):** State which CAD benefit you consider most important for this industry. Explain why it matters in that specific industry. Reference something from your own manual vs. CAD experience that illustrates the benefit. Conclude with a sentence about why this benefit matters for the future.
 
 {{< drg/safety-first >}}
-This requirement specifies "without the aid of a template or lettering guide." That means no Ames lettering guide, no lettering stencils, and no pre-printed guide sheets underneath your paper. You may use a straightedge to draw your own guidelines, but the letter forms must come from your hand alone.
+This requirement specifies "without the aid of a template or lettering guide." That means no Ames lettering guide and no lettering stencils. You may use a straightedge to draw your own guidelines, but the letter forms must come from your hand alone.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
