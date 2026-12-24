@@ -118,7 +118,7 @@ Demolishing a building sends tons of material to landfills and wastes all the en
 
 ### Famous Examples of Adaptive Reuse
 
-- **The High Line, New York City** — An abandoned elevated railroad track was transformed into a 1.45-mile-long public park and walkway, attracting millions of visitors each year.
+- **The High Line, New York City** — An abandoned elevated railroad track was transformed into a 1.45-mile-long public park and walkway, attracting millions of visitors each year. (It is a structure, not a building, so pick a building for your main example.)
 - **Tate Modern, London** — A decommissioned power station on the banks of the Thames became one of the world's most visited modern art museums.
 - **Union Station, Denver** — A historic train station was renovated into a mixed-use hub with restaurants, shops, a hotel, and a transit center — all while preserving its 1914 Beaux-Arts exterior.
 - **Local examples** — Look around your own community. Old factories become loft apartments. Churches become community centers. Schools become office buildings. Fire stations become restaurants.

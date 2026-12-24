@@ -34,7 +34,7 @@ Whichever option you choose, you must work under the supervision of a qualified 
 - Accessibility — text should be readable, displays should be at a reasonable height, and information should be understandable by a general audience.
 {{< /drg/checklist >}}
 
-Your exhibit does not have to be in a major museum. It could be a display case at your school, a table at a Scout event, a poster presentation at a library, or a small exhibit at a local visitor center. What matters is the thought and planning behind it.
+Your exhibit does not have to be in a major museum. It could be a display case at your school, a table at a Scout event that is open to the public, a poster presentation at a library, or a small exhibit at a local visitor center. What matters is the thought and planning behind it.
 
 {{< drg/tip >}}
 When writing exhibit labels, think about the "10-second rule." Most museum visitors spend about 10 seconds reading a label. Keep text short, use plain language, and lead with the most interesting fact. If you can capture someone's attention in 10 seconds, they will keep reading.
@@ -44,7 +44,7 @@ When writing exhibit labels, think about the "10-second rule." Most museum visit
 
 - **Local museums** — Many small museums welcome volunteer help with exhibit design, artifact labeling, and display setup.
 - **Your school** — Create a display for a hallway case or classroom.
-- **Scout events** — Set up an exhibit at a camporee, troop meeting, or merit badge fair.
+- **Scout events** — Set up an exhibit at a camporee or merit badge fair that the public can visit. The requirement asks for a public area, so a troop meeting on its own may not count. Ask your counselor first.
 - **Libraries and community centers** — These often have display spaces available for educational exhibits.
 
 ### Option B: Experimental Archaeology
