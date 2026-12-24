@@ -144,7 +144,7 @@ The most effective and fastest method in modern railroading is to **call the ENS
 
 A **fusee** is a red burning flare used by railroad crews. When placed on the track or waved by a person standing trackside, it is a recognized emergency stop signal.
 
-- **Signal:** A fusee placed burning on the track means "stop immediately." A person waving a red light or flare in circular motion from a position ahead of the train also signals stop.
+- **Signal:** A fusee placed burning on the track means "stop immediately." So does a person beside the track swinging a red light or flare back and forth, from side to side. Do not swing it in a circle: to a train crew, a light swung in a circle means "back up."
 - **Why it works:** Engineers are trained to stop for any fire or unexplained light on the track.
 - **Practical note:** Fusees are carried by train crews, not the general public. The principle is important to understand even if you are unlikely to use one.
 
@@ -199,7 +199,7 @@ The EOTD continuously monitors air pressure in the train line (the brake pipe) a
 On modern two-way units, the engineer can command the EOTD to **open the rear brake valve** from the locomotive cab. This vents air from the rear of the train simultaneously with braking from the front, reducing the stopping distance of a long train significantly.
 
 - **Why this matters:** A 10,000-foot freight train can take more than a mile to stop from highway speed. Applying emergency brakes from both ends simultaneously can cut that distance meaningfully.
-- **This function is required** in the United States on trains exceeding a certain length or speed, per FRA regulations.
+- **This function is required** in the United States on most freight trains. The FRA rule goes by speed, steep grades, and the type of train, with exceptions for some slow and local trains.
 
 **4. Motion detection (two-way EOTD)**
 

@@ -40,9 +40,9 @@ You must choose exactly **two** of these site types. The best choices are the on
 | 7a8 | reuse systems, cooling, process water | industrial efficiency and treatment |
 | 7a9 | intake, membranes, brine management | water supply in dry coastal regions |
 
-{{< drg/checklist title="What to Record on Any Visit" subtitle="These notes will make writing your 500+ word report much easier" >}}
+{{< drg/checklist title="What to Record on Any Visit" subtitle="These notes will make writing your report, which must be more than 500 words, much easier" >}}
 - **Where the site gets its water or what land it manages**
-- **At least three conservation practices you actually saw**
+- **At least three conservation practices you actually saw,** for soil, water, and energy. If you saw nothing about energy, ask how the site saves it
 - **Why each practice is used**
 - **What might happen without those practices**
 - **One question you asked and the answer you got**

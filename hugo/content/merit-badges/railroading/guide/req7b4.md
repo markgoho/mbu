@@ -41,7 +41,7 @@ Write these down. You will explain these times to your counselor before you take
 
 ## Purchasing the Tickets
 
-Purchase the tickets yourself — this is part of the requirement. Options:
+Choose the train and the fare yourself, then have your parent or guardian make the purchase with you. The merit badge pamphlet says an adult must do that part. Options:
 - **Online:** Amtrak.com or your commuter rail's website
 - **App:** The Amtrak app offers the same fares and a mobile ticket you can show on a phone
 - **At the station:** Ticket window or self-service kiosk

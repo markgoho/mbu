@@ -7,7 +7,7 @@ req_path: "7.e"
 prev: "/merit-badges/soil-and-water-conservation/guide/req7d/"
 prev_title: "Map Soils with a Survey Report"
 next: "/merit-badges/soil-and-water-conservation/guide/req7f/"
-next_title: "Design Your Own Conservation Project"
+next_title: "Another Conservation Project"
 ---
 
 {{< drg/requirement number="7e" />}}

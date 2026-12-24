@@ -29,7 +29,7 @@ Many soil surveys include:
 ### How to do the tracing part well
 
 1. Choose a mapped area that clearly shows at least three soil types.
-2. Trace the boundary of the area you want to study.
+2. Lay **tracing paper** over the map. With a **pen**, trace the boundary of the area you want to study. If you use an online survey, print the map first.
 3. Trace each soil unit inside that area.
 4. Label each one with its **full name** and **map symbol**.
 5. Be ready to explain what the survey says about each soil.

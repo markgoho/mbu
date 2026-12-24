@@ -14,7 +14,7 @@ next_title: "Plant for a Purpose"
 
 {{< drg/requirement number="7a9" />}}
 
-A desalination plant is a good choice if you live near the coast or can access a tour online or in person. These facilities remove salt from seawater or brackish water to create fresh water for communities with limited natural supply.
+A desalination plant is a good choice if you live near the coast or can visit one. The requirement says to make a trip, so an online tour does not count. These facilities remove salt from seawater or brackish water to create fresh water for communities with limited natural supply.
 
 The big conservation question here is not just whether the plant makes freshwater. It is how the plant manages energy use, intake impacts, and concentrated brine left behind after treatment.
 

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/soil-and-water-conservation/guide/req7f/"
-prev_title: "Design Your Own Conservation Project"
+prev_title: "Another Conservation Project"
 next: "/merit-badges/soil-and-water-conservation/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
