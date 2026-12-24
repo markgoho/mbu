@@ -40,7 +40,7 @@ Does the job usually require a college degree, certifications, a technical progr
 
 ### Costs
 
-Training is never free. Think about tuition, tools, certification fees, travel, or the cost of building experience through classes and projects.
+Training costs time, and often money. Some programmers teach themselves, while others go to college or a boot camp. Think about tuition, tools, certification fees, travel, or the cost of building experience through classes and projects.
 
 ### Job prospects
 

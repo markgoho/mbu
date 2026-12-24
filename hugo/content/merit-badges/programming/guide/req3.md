@@ -33,7 +33,7 @@ Here is a useful way to think about five common languages.
 You do not have to use these exact five, but your list should show range. Try to include languages used in different settings instead of five that all do almost the same job.
 
 {{< drg/external-link
-    title="Eight Popular Programming Languages, Their Industries and Coding Examples (PDF)"
+    title="Eight Popular Programming Languages, Their Industries and Coding Examples (Word document)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Programming/Req3-General.docx"
     description="This official overview gives examples of common languages, sample code, and the kinds of industries that rely on each one." >}}
 

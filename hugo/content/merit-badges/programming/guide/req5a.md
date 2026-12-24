@@ -26,7 +26,7 @@ The requirement gives you a clear target. Your program must:
 That means a program that only prints "Hello, world" is too simple. A stronger first project might:
 
 - ask for a user's age and decide which ticket price applies
-- ask for test scores and calculate an average
+- ask for test scores, calculate the average, and decide which letter grade it earns
 - ask for camping gear counts and warn if a required item is missing
 - ask for weather conditions and suggest an activity based on rules you choose
 
@@ -88,5 +88,5 @@ Once you finish this first project, you will have a model to reuse. The next two
 
 {{< drg/next-page
     text="You have a roadmap for building and explaining your first program."
-    teaser="Next, create a second project in a different language or environment and compare the experience."
+    teaser="Next, create a second project in a different language and environment and compare the experience."
     url="/merit-badges/programming/guide/req5b/" >}}
