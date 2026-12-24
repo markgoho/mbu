@@ -54,7 +54,7 @@ If you hear thunder, you are within striking range. Do not wait and count the se
 - Avoid metal objects — drop trekking poles and remove your metal-frame pack
 - Spread your crew out at least 100 feet apart, so one strike does not hurt everyone
 - Never lie flat on the ground
-- As a last resort, if your hair stands on end or your skin tingles, squat on the balls of your feet with your head down and your ears covered
+- Keep moving toward a building or vehicle. Do not stop to crouch. The National Weather Service says crouching does not make you safer
 - If someone is struck, call 911 and be ready to give CPR. The person is safe to touch
 
 **Where NOT to shelter:**
