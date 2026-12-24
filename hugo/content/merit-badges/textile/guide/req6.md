@@ -50,8 +50,8 @@ Pick the two that genuinely interest you. Then explain three things for each one
 
 ### Example: Quality Control Specialist
 
-- **Education:** May range from technical training or a two-year degree to a four-year degree, depending on the employer and the kind of testing involved.
-- **Cost of training:** Usually lower than a full engineering degree, but it depends on the program and certifications.
+- **Education:** Most inspectors need a high school diploma and then train on the job, from about a month to a year. Lab testing jobs may ask for a two-year or four-year degree.
+- **Cost of training:** Often little or nothing if you train on the job. Certifications and degrees cost more.
 - **Specific duties:** Running tests, recording data, inspecting samples, checking standards, and reporting whether materials pass or fail.
 
 {{< drg/video

@@ -65,7 +65,7 @@ Manufacturing fibers, running mills, transporting materials, and caring for clot
 
 ### 4. Microfiber Pollution
 
-Synthetic textiles can release tiny fibers during washing. Those microfibers can move into waterways and the environment.
+All textiles can release tiny fibers during washing, and those microfibers can move into waterways. Synthetic ones are a special concern because they are plastic and last a very long time. Natural and cellulosic fibers turn up in the ocean too. In a 2020 study, most of the fibers in seawater samples were not synthetic.
 
 ### 5. Waste and Fast Fashion
 

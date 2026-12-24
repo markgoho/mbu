@@ -50,13 +50,13 @@ Take notes during the visit if permission is given. Small details are easy to fo
 {{< /drg/tip >}}
 
 {{< drg/be-prepared title="If You Cannot Tour a Large Plant" >}}
-Look for a smaller but still valid option:
+The requirement names a textile plant, a textile products manufacturer, or a textile school or college. A small shop that **makes** textile products may count, but one that only alters or repairs them may not. Ask your counselor before you go. Ideas:
 
-- a local sewing or alteration business
+- a local business that sews products, such as flags, bags, or uniforms
 - a screen-printing shop
 - a college theater costume shop
 - a weaving studio or fiber arts center
-- an outdoor gear repair business
+- a small company that makes outdoor gear
 
 The key is seeing textiles being studied, made, modified, or evaluated in a real setting.
 {{< /drg/be-prepared >}}

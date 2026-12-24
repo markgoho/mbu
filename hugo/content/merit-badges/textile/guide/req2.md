@@ -111,7 +111,8 @@ Yarn can become fabric in several ways:
 
 - **Weaving** interlaces lengthwise **warp** yarns with crosswise **weft** or filling yarns.
 - **Knitting** forms loops that interlock with other loops.
-- **Bonding or felting** joins fibers without weaving or knitting.
+
+Some fabrics skip the yarn step. **Felting** and **bonding** lock loose fibers together directly, which makes a nonwoven fabric.
 
 ### Step 5: Finish the Fabric
 
