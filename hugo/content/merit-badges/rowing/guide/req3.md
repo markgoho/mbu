@@ -44,7 +44,7 @@ Then think about the activity. A bulky offshore jacket may float well but make r
 2. Zip and buckle every closure.
 3. Tighten from the bottom up until the fit is snug.
 4. Raise your arms and mimic rowing strokes to check freedom of movement.
-5. Do the **lift test**: have a buddy pull up at the shoulders. If the jacket rides up past your chin or ears, it is too loose.
+5. Do the **lift test**: have a buddy pull up at the shoulders. If the jacket rides up to your chin or ears, it is too loose.
 
 A properly fitted life jacket should feel secure, allow deep breathing, and stay put when lifted.
 

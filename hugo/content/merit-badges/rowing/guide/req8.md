@@ -73,7 +73,9 @@ High-performance shells often use carbon fiber or related composites because the
 
 ### Recreational oarlocks
 
-Recreational rowboats often use simple metal oarlocks with a U-shaped cradle or pin arrangement. They are built for durability and easy use, especially on wider, sturdier boats.
+Recreational rowboats often use simple metal oarlocks with a U-shaped cradle. They are built for durability and easy use, especially on wider, sturdier boats.
+
+Some rowboats have the oars fixed to a pin instead. The oars can't turn, so you can't feather them. Know that type for your discussion, but don't row it for this badge: the merit badge pamphlet says those boats are not appropriate for Rowing.
 
 ### Competitive oarlocks
 
