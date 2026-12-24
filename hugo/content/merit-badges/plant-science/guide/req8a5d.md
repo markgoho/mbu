@@ -61,7 +61,7 @@ Never climb into a grain bin, wagon, or truck full of grain. Moving grain acts l
 
 This requirement is about following the crop after harvest. A grain elevator stores and moves grain. A mill grinds it. A cereal plant processes it into food. A seed company cleans, sorts, and packages seed for planting.
 
-Go with a parent or another adult, stay with your guide, and wear the safety gear they give you. Grain dust in the air can explode, so no flames or sparks are allowed near it. Take notes, because you must also tell your patrol, troop, or class about your visit.
+Go with a parent or another adult they choose stay with your guide, and wear the safety gear they give you. Grain dust in the air can explode, so no flames or sparks are allowed near it. Take notes, because you must also tell your patrol, troop, or class about your visit.
 
 When you visit, ask about:
 

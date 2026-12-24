@@ -34,16 +34,16 @@ Your sketch should show a side view of a hog with the primal cuts marked:
 
 Unlike beef, pork grading is less commonly used at retail. The USDA grades for pork are:
 
-- **U.S. No. 1** — Highest quality. The most muscular carcass with the least backfat. The loin eye is large, and the carcass has a high percentage of lean cuts.
-- **U.S. No. 2** — Slightly less muscling and slightly more backfat than No. 1.
-- **U.S. No. 3** — Average muscling and moderate backfat.
-- **U.S. No. 4** — Below-average muscling and excessive backfat.
+- **U.S. No. 1** — The most lean meat. With average muscling, backfat is less than 1.00 inch.
+- **U.S. No. 2** — A little more fat. With average muscling, backfat is 1.00 to 1.24 inches.
+- **U.S. No. 3** — More fat. With average muscling, backfat is 1.25 to 1.49 inches.
+- **U.S. No. 4** — The most fat. With average muscling, backfat is 1.50 inches or more.
 - **U.S. Utility** — Lowest grade. The meat is soft or oily, or the belly is too thin.
 
 **Basis for grading:** Graders first check the quality of the lean and fat, such as firmness, color, and belly thickness. Carcasses that fail are graded U.S. Utility. The No. 1 to No. 4 grades then depend on how much lean meat the carcass will give, which is judged from two things:
 
 1. **Backfat thickness** — Measured at the last rib. Less backfat means a leaner, higher-graded carcass.
-2. **Muscling** — Evaluated by the size of the loin eye (the cross-section of the longissimus muscle at the last rib). Larger loin eyes indicate more lean meat.
+2. **Muscling** — Judged by eye as thick, average, or thin for the size of the carcass, mostly by looking at the ham. Thick muscling usually raises the grade by one, and thin muscling lowers it.
 
 {{< drg/did-you-know >}}
 Pork is called "the other white meat," but it is actually classified as red meat by the USDA. The "other white meat" slogan was a marketing campaign from the 1980s designed to position pork as a lean, healthy protein comparable to chicken.

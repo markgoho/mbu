@@ -101,7 +101,7 @@ The USDA uses **two separate grading systems** for beef:
 **Quality Grades** — Based on marbling (intramuscular fat) and maturity (age of the animal). More marbling generally means more tender, juicy, flavorful beef. From highest to lowest:
 
 - **Prime** — Abundant marbling. Often sold to restaurants. Only a small share of graded beef is Prime.
-- **Choice** — Moderate marbling. The most common grade in grocery stores.
+- **Choice** — Small to moderate marbling. The most common grade in grocery stores.
 - **Select** — Slight marbling. Leaner and less tender, but more affordable.
 - Below these are Standard, Commercial, Utility, Cutter, and Canner — rarely sold at retail.
 

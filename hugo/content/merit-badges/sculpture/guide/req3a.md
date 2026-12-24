@@ -51,7 +51,7 @@ The official career website is a good starting point for seeing how broad sculpt
     url="https://www.indeed.com/career-advice/finding-a-job/careers-for-sculptors"
     description="A useful overview of sculpture-related roles that can help you narrow your research to one realistic career path." >}}
 
-Get your parent or guardian's permission before you search the internet, interview someone, or visit a workplace. Have a parent or another adult you trust with you for an interview or visit.
+Get your parent or guardian's permission before you search the internet, interview someone, or visit a workplace. Have a parent or another adult they choose with you for an interview or visit.
 
 ## Pay, Prospects, and Advancement
 

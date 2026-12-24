@@ -18,7 +18,7 @@ A textile visit turns this badge from theory into reality. You stop thinking onl
 
 You do not have to find a giant mill. A small upholstery shop, screen-printing company, quilt shop with long-arm machines, fiber arts studio, fashion program, college textile lab, costume department, or manufacturer that cuts and sews products can all teach you something useful.
 
-Bring a parent or another adult you trust, so you are never alone with one adult. Stay behind any safety lines, and keep hair, sleeves, and strings away from moving machines.
+Bring a parent or another adult they choose, so you are never alone with one adult. Stay behind any safety lines, and keep hair, sleeves, and strings away from moving machines.
 
 ## What to Watch For
 

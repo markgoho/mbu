@@ -22,7 +22,7 @@ The Sculpture pamphlet suggests approaching your visit from several points of vi
 
 ## Before You Go
 
-Get your parent or guardian's permission and your counselor's approval before the visit. Bring a parent or another adult you trust, so you are never alone with an artist or staff member.
+Get your parent or guardian's permission and your counselor's approval before the visit. Bring a parent or another adult they choose, so you are never alone with an artist or staff member.
 
 A strong visit starts with a plan. Find out what kind of place you are visiting and what artwork is there. A museum may focus on preserving and interpreting important works for the public. A commercial gallery is usually trying to sell art. An artists' co-op gives artists shared space to show work. A studio lets you see art where it is made.
 

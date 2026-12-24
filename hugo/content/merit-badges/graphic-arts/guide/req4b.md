@@ -25,7 +25,7 @@ This process works best with strong shapes, limited colors, and designs that do 
 
 - **Finalize the artwork**: Simplify shapes and make sure the design suits the surface.
 - **Create the stencil**: Use a hand-cut or photographic method approved by your counselor.
-- **Prepare the screen**: Stretch and clean the mesh yourself, with your counselor's help.
+- **Prepare the screen**: Get the screen ready yourself, with your counselor's help. That may mean cleaning and coating a screen you bought, or stretching your own mesh on a frame.
 - **Attach the stencil and mask the screen**: Block any areas where stray ink could leak.
 - **Register the material**: Keep each shirt, page, or surface in the same position.
 - **Print the run**: Apply ink consistently and produce at least 20 copies.

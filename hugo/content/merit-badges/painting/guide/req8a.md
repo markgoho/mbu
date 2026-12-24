@@ -52,7 +52,7 @@ This is often the best method because it gives you real answers instead of gener
 
 ### Visit a work site or shop
 
-If your parent or guardian approves and the visit is allowed, seeing the environment can teach you a lot. Bring a parent or another adult you trust to a visit or interview. Notice whether the work is indoors or outdoors, how much prep is involved, what safety gear people use, and how organized the crew is.
+If your parent or guardian approves and the visit is allowed, seeing the environment can teach you a lot. Bring a parent or another adult they choose to a visit or interview. Notice whether the work is indoors or outdoors, how much prep is involved, what safety gear people use, and how organized the crew is.
 
 ### Use reliable career sources
 
