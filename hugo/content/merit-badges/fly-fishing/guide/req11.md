@@ -77,7 +77,7 @@ If you think you may keep a fish, bring what you need before the trip: a cooler 
 You have now worked through safety, gear, observation, ethics, and practical fishing skill. The merit badge requirements end here, but the subject keeps going.
 
 {{< drg/external-link
-    title="FDA — Safe Minimum Internal Temperatures"
+    title="FoodSafety.gov — Safe Minimum Internal Temperatures"
     url="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
     description="Food safety guidance for cooking fish and other foods to safe temperatures." >}}
 

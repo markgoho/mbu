@@ -87,7 +87,7 @@ Heat exhaustion is more serious. Signs can include heavy sweating, weakness, nau
 Heatstroke is a medical emergency. The body can no longer control its temperature. Signs may include confusion, altered behavior, collapse, seizure, or very high body temperature. The skin may be hot and dry or still sweaty.
 
 {{< drg/safety-first >}}
-Heatstroke is life-threatening. Call emergency help immediately. Begin rapid cooling with cold wet cloths, shade, fans, or cool water while waiting for professional care.
+Heatstroke is life-threatening. Call emergency help immediately. While you wait, move the person to shade and cool them fast. Cold water is best: pour it over them or soak their clothes, then fan the wet skin. Do not give them anything to drink.
 {{< /drg/safety-first >}}
 
 ## Sunburn
