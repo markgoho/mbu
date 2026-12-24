@@ -1,5 +1,5 @@
 ---
 title: "Health Care Professions Merit Badge Requirements"
 layout: "requirements"
-description: "Explore nine different health care careers across medical, therapy, and diagnostic professions. Research education requirements, interview professionals to earn this merit badge."
+description: "Explore twelve health care careers, three from each of four groups. Learn about education and licensing, visit a professional, and volunteer at a health event."
 ---
