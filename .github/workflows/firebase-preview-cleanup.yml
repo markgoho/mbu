@@ -1,22 +1,40 @@
 name: Delete Firebase previews of a closed PR
 
-# Firebase limits the number of preview channels per site. Without this, each
+# Firebase allows 50 channels per site, `live` included. Without this, each
 # merged PR keeps its channel until it expires, and on a busy day new previews
 # fail with "channel quota reached".
 on:
   pull_request:
     types: [closed]
+  # A manual run deletes the previews of every PR that isn't open.
+  workflow_dispatch:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   delete_previews:
-    if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository }}
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: main-site
+            site: merit-badge-university
+          - target: app-site
+            site: mbu-platform
+    # The PR's deploy workflow for this site uses the same group. A PR can merge
+    # while its preview is still deploying, and that deploy would create the
+    # channel again after the cleanup, so the cleanup waits for it to finish.
+    concurrency:
+      group: ${{ matrix.target }}-preview-${{ github.event.pull_request.number || 'all' }}
+      cancel-in-progress: false
     env:
       PROJECT: merit-badge-university
+      SITE: ${{ matrix.site }}
       PR: ${{ github.event.pull_request.number }}
     steps:
       # The channel commands refuse to run without firebase.json.
@@ -24,19 +42,26 @@ jobs:
         with:
           sparse-checkout: firebase.json
           sparse-checkout-cone-mode: false
-      - name: Delete the PR's channels on both sites
+      - name: Delete the channels
         shell: bash # Sets pipefail, so that a failed list fails the job.
         env:
+          GH_TOKEN: ${{ github.token }}
           SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MERIT_BADGE_UNIVERSITY }}
         run: |
           export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/service-account.json"
           printf '%s' "$SERVICE_ACCOUNT" > "$GOOGLE_APPLICATION_CREDENTIALS"
           npm install --silent --global firebase-tools@16.0.1
-          for site in merit-badge-university mbu-platform; do
-            # action-hosting-deploy names a channel pr<number>-<branch>.
-            channels=$(firebase hosting:channel:list --project "$PROJECT" --site "$site" --json |
-              jq -r --arg prefix "pr$PR-" 'if .status == "error" then error(.error) else .result.channels[].name end | split("/") | last | select(startswith($prefix))')
-            for channel in $channels; do
-              firebase hosting:channel:delete "$channel" --project "$PROJECT" --site "$site" --force
-            done
+          # action-hosting-deploy names a channel pr<number>-<branch>, so `live`
+          # and any channel made by hand never match.
+          channels=$(firebase hosting:channel:list --project "$PROJECT" --site "$SITE" --json |
+            jq -r 'if .status == "error" then error(.error) else .result.channels[].name end | split("/") | last | select(test("^pr[0-9]+-"))')
+          # Read after the channels, so that a PR opened in between counts as open.
+          open_prs=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq '.[].number')
+          for channel in $channels; do
+            number=${channel#pr}
+            number=${number%%-*}
+            if [ -n "$PR" ] && [ "$number" != "$PR" ]; then continue; fi
+            # Also covers a PR that was reopened while this job waited.
+            if grep -qx "$number" <<< "$open_prs"; then continue; fi
+            firebase hosting:channel:delete "$channel" --project "$PROJECT" --site "$SITE" --force
           done
