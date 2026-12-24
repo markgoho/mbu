@@ -19,6 +19,10 @@ This requirement is where the traditional golf path becomes real. The round is n
 
 Watch the video with a beginner's question in mind: "What habits make someone pleasant and safe to play with?" That is just as important here as hitting clean shots.
 
+{{< drg/be-prepared title="Plan to Walk" >}}
+The Guide to Safe Scouting does not allow golf carts in Scouting activities, except at places such as high-adventure bases. Pick a course that lets you walk, and carry your clubs or use a pull cart. If a disability makes walking the course hard, talk with your counselor and council before the round.
+{{< /drg/be-prepared >}}
+
 ## Requirement 2a6a
 
 {{< drg/requirement number="2a6a" />}}

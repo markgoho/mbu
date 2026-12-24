@@ -33,14 +33,16 @@ Knowing your clubs supports the rules because many golf terms are tied to how an
 
 {{< drg/requirement number="2a1a" />}}
 
-Golf etiquette is usually grouped into three big ideas: **safety**, **consideration for others**, and **care of the course**. Safety means you never hit until the players ahead are clearly out of range, you stay clear of another player's swing, and you warn others if a ball is heading toward them. Consideration means keeping noise down, being ready when it is your turn, and not distracting another player. Care of the course means repairing ball marks, replacing divots when required, raking bunkers, and leaving the course better than you found it.
+Scouting's own handout, linked below, names three categories: **consideration for other players**, **pace of play**, and **care of the course**. Consideration means keeping quiet and still while others hit, and staying off their putting line. Pace of play means being ready when it is your turn and not spending too long looking for a ball. Care of the course means repairing ball marks, replacing divots when required, raking bunkers, and leaving the course better than you found it.
+
+Safety comes before all three. Never hit until the players ahead are clearly out of range, stay clear of another player's swing, and shout "Fore!" if a ball is heading toward someone. Some lists of golf etiquette count safety as a category of its own.
 
 {{< drg/external-link
     title="Three Categories of Golf Etiquette (PDF)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Golf/three_categories_of_golf_etiquette.pdf"
     description="A short official reference that organizes golf etiquette into the main categories Scouts should know." >}}
 
-A good way to explain these categories to your counselor is to connect each one to a real moment in play. For example, waiting until the group ahead is clear is safety, standing still while someone putts is consideration, and fixing a pitch mark on the green is care of the course.
+A good way to explain these categories to your counselor is to connect each one to a real moment in play. For example, standing still while someone putts is consideration, picking your next club while others play is pace of play, and fixing a pitch mark on the green is care of the course.
 
 ## Requirement 2a1b
 
