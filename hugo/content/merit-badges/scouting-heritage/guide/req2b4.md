@@ -27,7 +27,7 @@ next_title: "How Scouting Grew for Every Age"
 - **Famous contributors.** Over the years, *Boys' Life* / *Scout Life* has featured work by notable authors, illustrators, and cartoonists. The "Think and Grin" joke page and "Scouts in Action" feature have been reader favorites for decades.
 
 {{< drg/did-you-know >}}
-*Boys' Life* was not originally a BSA publication. It was created by a 19-year-old named Joseph Lane in 1911 as an independent magazine for boys. The BSA purchased it the following year and has published it ever since.
+*Boys' Life* was not originally a BSA publication. George S. Barton, of Somerville, Massachusetts, started it in 1911 as an independent magazine for boys. (Some accounts credit Joseph Lane, a teenage Scout from Rhode Island, but *Scouting* magazine's history says that is a mistake.) The BSA purchased it the following year and has published it ever since.
 {{< /drg/did-you-know >}}
 
 ## Discussing Scout Life with Your Counselor

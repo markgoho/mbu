@@ -21,7 +21,7 @@ William Dickson Boyce (1858-1929) was an American newspaper publisher, entrepren
 **Key facts for your biographical summary:**
 
 - **Business career:** Boyce built a media empire based in Chicago, publishing several newspapers and a weekly magazine. He was a successful businessman and an adventurous traveler who led expeditions to remote parts of the world.
-- **The Good Turn in the fog:** The most famous story in Scouting history involves Boyce getting lost in heavy London fog in 1909. An unknown boy — a Scout — guided him to his destination and refused a tip, explaining that Scouts do not accept payment for doing a Good Turn. Inspired, Boyce sought out the Scouting movement's headquarters to learn more.
+- **The Good Turn in the fog:** The most famous story in Scouting history is the legend of Boyce getting lost in heavy London fog in 1909. In the story, an unknown boy — a Scout — guided him to his destination and refused a tip, explaining that Scouts do not accept payment for doing a Good Turn. Inspired, Boyce sought out the Scouting movement's headquarters to learn more. Historians accept that a Scout helped Boyce, but not every detail: Boyce's first account does not mention fog, and weather records show none that day.
 - **Incorporating the BSA:** On February 8, 1910, Boyce filed incorporation papers for the Boy Scouts of America in Washington, D.C. This date is celebrated as the founding of the BSA.
 - **His role after founding:** Unlike Beard or Seton, Boyce did not stay deeply involved in the day-to-day operations of Scouting. He promised $1,000 a month to help pay its costs, as long as boys of all races and religions could join. Then he handed the leadership to Edgar Robinson of the YMCA and moved on to other ventures. But without his action, the BSA might not have been founded when it was.
 
@@ -34,7 +34,7 @@ The identity of the "Unknown Scout" who helped Boyce in London has never been co
 When you discuss Boyce with your counselor, cover:
 
 1. His background as a newspaper publisher and entrepreneur
-2. The story of the Good Turn in the London fog
+2. The story of the Good Turn in the London fog, and which parts historians doubt
 3. His role in incorporating the BSA on February 8, 1910
 4. How his single act of incorporation launched the organization, even though he was not involved in its long-term management
 

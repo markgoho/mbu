@@ -43,7 +43,7 @@ Every troop meeting, campout, court of honor, and summer camp program depends on
 
 Most volunteer positions require some form of training:
 
-- **Safeguarding Youth Training** (it used to be called Youth Protection Training): Required for all volunteers. It is taken online and must be kept up to date. Ask your council how often it must be renewed.
+- **Safeguarding Youth Training** (it used to be called Youth Protection Training): Required for all volunteers. It is taken online and must be renewed every year.
 - **Position-Specific Training:** Each role (Scoutmaster, Committee Chair, etc.) has its own training course, usually available online and in person.
 - **Wood Badge:** An advanced leadership course for experienced volunteers. Considered the "gold standard" of Scouting leadership training.
 - **National Camping School:** Specialized training for camp staff and program directors.

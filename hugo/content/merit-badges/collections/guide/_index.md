@@ -9,9 +9,13 @@ next_title: "Writing Your Collection Report"
 
 A single stamp purchased for a few cents in 1856 sold for nearly $10 million more than a century later. A shoebox of baseball cards forgotten in a grandparent's attic turned out to hold a rookie card worth thousands. Behind every great collection is a story — of curiosity, patience, and the thrill of finding that next perfect piece.
 
-Collecting is one of humanity's oldest hobbies, and it is far more than just gathering stuff. A good collector learns research skills, develops an eye for quality, understands history, and practices careful organization. Whether you collect coins, rocks, trading cards, vinyl records, or anything else that fascinates you, this merit badge will teach you how to do it well.
+Collecting is one of humanity's oldest hobbies, and it is far more than just gathering stuff. A good collector learns research skills, develops an eye for quality, understands history, and practices careful organization. Whether you collect rocks, trading cards, vinyl records, or anything else that fascinates you, this merit badge will teach you how to do it well.
 
 {{< drg/image src="images/scout-examining-collection.avif" alt="A Scout sitting at a table examining items from a diverse collection with a magnifying glass, surrounded by organized display cases and albums" >}}
+
+{{< drg/be-prepared title="Stamps and Coins Don't Count" >}}
+Scouting America says stamp and coin collecting are not eligible for this badge, because each has a merit badge of its own: [Stamp Collecting](/merit-badges/stamp-collecting/) and [Coin Collecting](/merit-badges/coin-collecting/). Choose a different collection for Collections. This guide sometimes uses stamps and coins as examples of how collecting works, but yours needs to be something else.
+{{< /drg/be-prepared >}}
 
 ## Then and Now
 
