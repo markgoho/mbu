@@ -77,7 +77,7 @@ Grade A milk is produced under strict sanitation standards. The U.S. Food and Dr
 
 - **Somatic cell count (SCC)** must be below 750,000 cells per mL — high SCC indicates udder infection (mastitis)
 - **Bacteria count** must be below 100,000 colony-forming units per mL before pasteurization
-- **Temperature** — milk must be cooled to 45°F (7°C) or below within 2 hours of milking
+- **Temperature** — milk must be cooled to 50°F (10°C) or below within four hours after milking starts, and then to 45°F (7°C) or below within two more hours
 - **Facility standards** — milking parlors must meet cleanliness requirements for walls, floors, ventilation, and lighting
 - **Equipment** — all surfaces that contact milk must be smooth, non-absorbent, and easily cleaned
 - **Regular inspections** — farms are inspected at least twice per year

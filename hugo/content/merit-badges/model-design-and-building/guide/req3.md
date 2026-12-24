@@ -82,7 +82,7 @@ If the third group is long, simplify the project.
 
 {{< drg/requirement number="3d" />}}
 
-Your counselor wants to hear your reason, not the "right" answer. Maybe you chose a house model because you like architecture. Maybe you chose a structural corner because you want to understand how buildings really stand up. Maybe a fantasy spacecraft gives you room to be inventive.
+Your counselor wants to hear your reason, not the "right" answer. Maybe you chose a house model because you like architecture. Maybe you chose a structural corner because you want to understand how buildings really stand up. Maybe you chose the plumbing model because you have always wondered where the water goes.
 
 A strong explanation connects your choice to one or more of these ideas:
 

@@ -14,7 +14,7 @@ next_title: "Visit a Kiln Yard"
 
 You must choose exactly **one** option for this requirement. The best choice is the one you can actually complete well, with good notes and a thoughtful conversation afterward.
 
-Before you start any of them, get your parent or guardian's permission **and** your counselor's approval. Bring a parent or another adult you trust on a visit, so you are never alone with one adult.
+Before you start any of them, get your parent or guardian's permission **and** your counselor's approval. Bring a parent or another adult they choose on a visit, so you are never alone with one adult.
 
 ## Your options
 

@@ -66,7 +66,7 @@ Places to look for a visit: architecture firms, engineering consulting companies
 
 {{< drg/checklist title="Workplace Visit Prep" subtitle="Be ready before you arrive" >}}
 - Arrange the visit through your counselor or a parent/guardian — do not just show up.
-- Bring your parent or another adult with you. Never meet someone from the business alone, in person or on a call.
+- Bring your parent or another adult they choose with you. Never meet someone from the business alone, in person or on a call.
 - On a shop floor, wear safety glasses, stay with your guide, and don't touch machines.
 - Write down your questions in advance so you do not forget anything.
 - Bring a notebook to record answers and observations.

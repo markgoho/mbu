@@ -3,12 +3,13 @@
   A stem whose sub-requirements get their own blocks (children="false")
   labels its expectation "For all of requirement N"; give a
   sub-requirement its own block only when its expectation adds something
-  the official text doesn't say. */ -}}
+  the official text doesn't say. Inside a named option the box has no
+  number: the name is long, and the heading above it says which option. */ -}}
 {{- $r := partial "mbc/req-lookup.html" (dict "page" .Page "path" (.Get "path") "badge" (.Get "badge")) -}}
 {{- $stem := eq (.Get "children") "false" -}}
 <div class="mbc-pair{{ if $stem }} mbc-pair--stem{{ end }}">
-  <div class="mbc-pair__req">
-    <span class="mbc-pair__num">{{ $r.label }}.</span>
+  <div class="mbc-pair__req"{{ if and $r.option (not $stem) }} style="display: block"{{ end }}>
+    {{ if or $stem (not $r.option) }}<span class="mbc-pair__num">{{ $r.label }}.</span>{{ end }}
     <div class="mbc-pair__text">
       {{ partial "mbc/req-text.html" $r.text }}
       {{- if not $stem }}{{ partial "mbc/req-children.html" $r.children }}{{ end }}

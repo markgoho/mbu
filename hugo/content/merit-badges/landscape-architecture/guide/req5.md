@@ -82,7 +82,7 @@ Do not stop at basic facts. Try to learn what the career actually feels like.
 - What high school classes would help someone prepare?
 - What kinds of people thrive in this field?
 
-If possible, interview someone local, with your parent or another adult along or on the call. A short conversation with a practicing landscape architect, planner, arborist, or contractor can make this requirement much more real.
+If possible, interview someone local, with your parent or another adult they choose along or on the call. A short conversation with a practicing landscape architect, planner, arborist, or contractor can make this requirement much more real.
 
 {{< drg/be-prepared title="Not sure whether you would like the career?" >}}
 Ask yourself which parts of this badge you enjoyed most:
