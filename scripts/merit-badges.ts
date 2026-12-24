@@ -46,6 +46,14 @@ export const MERIT_BADGES: MeritBadge[] = [
     category: "Personal Development",
   },
   {
+    id: 70,
+    title: "American Indian Culture",
+    slug: "indian-lore",
+    url: "https://www.scouting.org/merit-badges/indian-lore/",
+    eagle_required: false,
+    category: "Hobbies",
+  },
+  {
     id: 4,
     title: "American Labor",
     slug: "american-labor",
@@ -586,14 +594,6 @@ export const MERIT_BADGES: MeritBadge[] = [
     url: "https://www.scouting.org/merit-badges/horsemanship/",
     eagle_required: false,
     category: "Sports",
-  },
-  {
-    id: 70,
-    title: "Indian Lore",
-    slug: "indian-lore",
-    url: "https://www.scouting.org/merit-badges/indian-lore/",
-    eagle_required: false,
-    category: "Hobbies",
   },
   {
     id: 71,

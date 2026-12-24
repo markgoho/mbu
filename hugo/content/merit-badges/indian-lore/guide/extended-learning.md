@@ -8,7 +8,7 @@ prev_title: "Req 5b — Contemporary Gathering"
 
 ## A. Congratulations
 
-You finished a badge that asks for more than memorization. You practiced comparison, research, observation, and respectful listening. If you keep going, Indian Lore can change the way you read maps, visit museums, and understand the people and places around you.
+You finished a badge that asks for more than memorization. You practiced comparison, research, observation, and respectful listening. If you keep going, what you learned can change the way you read maps, visit museums, and understand the people and places around you.
 
 ## B. Deep Dive: Learn Your Local Indigenous History
 

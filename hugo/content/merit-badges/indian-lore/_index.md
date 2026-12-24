@@ -1,5 +1,5 @@
 ---
-title: "Indian Lore Merit Badge"
+title: "American Indian Culture Merit Badge"
 eagle_required: false
 categories: ["Hobbies"]
 ---

@@ -15,6 +15,11 @@
     "eagleRequired": false
   },
   {
+    "slug": "indian-lore",
+    "title": "American Indian Culture",
+    "eagleRequired": false
+  },
+  {
     "slug": "american-labor",
     "title": "American Labor",
     "eagleRequired": false
@@ -342,11 +347,6 @@
   {
     "slug": "horsemanship",
     "title": "Horsemanship",
-    "eagleRequired": false
-  },
-  {
-    "slug": "indian-lore",
-    "title": "Indian Lore",
     "eagleRequired": false
   },
   {
