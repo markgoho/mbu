@@ -45,6 +45,11 @@ When you visit an organization website or location, do not just skim the homepag
     url="https://www.worldwildlife.org/"
     description="Shows how conservation organizations support fieldwork, habitat protection, and science-based understanding of ecosystems." >}}
 
+{{< drg/external-link
+    title="American Alpine Club (website)"
+    url="https://americanalpineclub.org/"
+    description="Supports climbers and mountain explorers with grants, research, and a large mountaineering library." >}}
+
 ## Ways Organizations Support Exploration
 
 Different groups help in different ways:

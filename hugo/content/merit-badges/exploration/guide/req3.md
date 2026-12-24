@@ -110,6 +110,14 @@ This may be the most important trait of all. Exploration only helps others if th
     title="Why Great Scientists Ask Great Questions? w/ Neil deGrasse Tyson (video)"
     url="https://youtu.be/1B9q2eS78Tw?si=BM2e4T2u7pBcTTXq" >}}
 
+{{< drg/video
+    title="Why Is It Important To Explore? (video)"
+    url="https://youtu.be/IpXlxS1r5NY" >}}
+
+{{< drg/video
+    title="Greatest Explorers in History (video)"
+    url="https://youtu.be/zKjbCC7rpk4" >}}
+
 A strong answer for this requirement brings all three parts together: exploration matters because it helps people learn reliably, it expands what humans understand, and it depends on character as much as equipment.
 
 The next requirement turns those big ideas into real examples by asking you to choose one path and study exploration in action.

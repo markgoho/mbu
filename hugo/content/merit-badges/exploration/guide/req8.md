@@ -101,7 +101,7 @@ Did you reach the objective fully, partly, or not yet? All three answers can be 
 - **Statement of objectives**
 - **One to three pages in all**, with no more than one page of photos, graphs, or figures
 - **Findings and observations**
-- **Photos, graphs, or figures**
+- **Photos** (required), plus graphs or figures if they help
 - **Any discoveries**
 - **Problems or adverse events**
 - **A conclusion about the objective**
