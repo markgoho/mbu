@@ -12,14 +12,14 @@ next_title: "Pick Your Practice Track"
 
 {{< drg/requirement number="3b" />}}
 
-A whitewater kayak gives you more contact with the boat than an open canoe, but that does not make the basics optional. Your counselor wants to see that you already understand forward power, turning, edging, support strokes, and safe recovery habits before you add rapids to the picture.
+A whitewater kayak gives you more contact with the boat than an open canoe, but that does not make the basics optional. Your counselor wants to see that you already understand forward power, turning, edging, and safe recovery habits before you add rapids to the picture.
 
 Because kayaks respond quickly, sloppy technique also shows up quickly. If your torso rotation is weak, your strokes will be short and ineffective. If your edging is off, the hull may skid or catch in ways you did not expect. This requirement is your chance to prove that your kayaking foundation is ready for moving water.
 
 {{< drg/checklist title="Kayak skills to review" subtitle="Prepare before your counselor watches" >}}
 - **Forward stroke efficiency**: Use torso rotation, not just your arms.
 - **Turning and steering**: Be able to place the bow and stern where you intend.
-- **Support strokes**: Braces should feel like recovery tools, not desperate reactions.
+- **Draw strokes**: Move the boat sideways, and use a stern draw to correct your course.
 - **Wet-exit confidence**: If you flip, you should know what to do without freezing.
 {{< /drg/checklist >}}
 

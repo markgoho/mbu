@@ -23,9 +23,11 @@ River left and river right are always named as if you are facing **downstream**.
 - **Stop!** Raise and lower a paddle horizontally over your head, or hold both arms out at right angles and wave them up and down.
 - **Help/emergency** Give three long whistle blasts while waving your paddle, helmet, or throw rope over your head.
 - **Are you OK?** Raise one arm over your head, bend the elbow outward, and tap your helmet with your fingertips. To answer that you are OK, return the same signal.
-- **All clear / Come ahead / Run down the center** Hold your paddle vertically above your head with the blade flat for visibility.
+- **All clear / Come ahead / Run down the center** Hold your paddle vertically above your head with the blade flat for visibility. When the group can't see you, give **one** whistle blast. That sound comes from American Whitewater's [safety code](https://site-media.americanwhitewater.org/Safety-Code-24-pg-35_River-Signals.pdf).
 - **Run river left** Face upstream after you have run the drop and point your paddle at about a 45-degree angle toward river left.
 - **Run river right** Face upstream after you have run the drop and point your paddle at about a 45-degree angle toward river right.
+
+The requirement asks for signals you can see **and** hear. Practice the whistle blasts for "help" and "all clear" along with the paddle signals. Signals vary between groups, so agree on yours before you launch, sounds included.
 
 {{< drg/image src="images/river-signals-drawn.avif" alt="Six river signals. Stop: a paddle held level overhead, moved up and down. Help: a paddle waved overhead with three long whistle blasts. Are you OK: one hand taps the helmet with the elbow out. Come ahead: a paddle held straight up. Go river left and go river right: the paddle points 45 degrees to the side to take, as you see it from upstream." caption="You are upstream, looking down the river at the person who signals. Go the way the paddle points." >}}
 

@@ -26,6 +26,8 @@ The Whitewater pamphlet calls this a float plan. It should identify the route, p
 
 A float plan forces the group to think through the day before the first paddle stroke. If weather changes, a shuttle fails, or someone gets hurt, the plan gives the group something solid to work from.
 
+Leave copies with people who aren't on the river. The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/) says who gets one: parents, the local council office if you are traveling on running water, and local authorities if appropriate.
+
 ### How to make it useful
 
 Be specific. "Meet in the morning and paddle downstream" is not a plan. Name times, landmarks, backups, and who is responsible for what.
