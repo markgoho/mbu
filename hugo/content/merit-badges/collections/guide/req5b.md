@@ -19,26 +19,26 @@ A group is any subset of your collection united by a shared characteristic. The 
 
 ### By Date or Era
 
-Arranging items chronologically — for example, coins from the 1960s vs. coins from the 2020s, or stamps from before World War II vs. modern issues. This method highlights historical changes and production evolution.
+Arranging items chronologically — for example, comics from the 1970s vs. comics from the 2020s, or toy cars from your grandparents' time vs. new ones. This method highlights historical changes and production evolution.
 
 ### By Type or Category
 
-Grouping by what the items *are* — different mineral types, different card sports, different stamp themes (animals, landmarks, space). This is the most intuitive approach for many collectors.
+Grouping by what the items *are* — different mineral types, different card sports, different postcard subjects (animals, landmarks, space). This is the most intuitive approach for many collectors.
 
 ### By Origin or Geography
 
-Sorting by where items came from — coins by country, rocks by the state or park where they were found, stamps by issuing nation. Geographic organization tells a story about your travels or interests.
+Sorting by where items came from — rocks by the state or county where they were found, shells by beach, postcards by city. Geographic organization tells a story about your travels or interests.
 
 ### By Condition or Grade
 
-Separating items by their quality — mint-condition pieces in one group, circulated or worn items in another. This method makes it easy to identify your best pieces and your upgrade candidates.
+Separating items by their quality — crisp, like-new pieces in one group, worn ones in another. This method makes it easy to identify your best pieces and your upgrade candidates.
 
 ### By Rarity or Value
 
 Placing your most valuable or hardest-to-find items together. This is practical for insurance purposes and helps you focus your preservation efforts on the pieces that matter most.
 
 {{< drg/tip >}}
-You can use multiple organization methods at the same time. Many collectors organize by type first, then by date within each type. A stamp collector might group by country, then arrange each country's stamps chronologically. Layered organization gives you flexibility.
+You can use multiple organization methods at the same time. Many collectors organize by type first, then by date within each type. A record collector might group by type of music, then put each group in order by year. Layered organization gives you flexibility.
 {{< /drg/tip >}}
 
 ## Choosing Your Two Groups
@@ -50,7 +50,7 @@ Pick two groups that show different aspects of your collection. Good combination
 - Two **different categories** — shows the breadth of your interests
 
 {{< drg/did-you-know >}}
-Judges at stamp shows do not look only at how rare the stamps are. They also score how well an exhibit is organized and how clearly it tells its story.
+A longtime judge at gem and mineral shows says most exhibits lose points for showmanship and labeling. Neat groups with clear labels can matter as much as the rocks.
 {{< /drg/did-you-know >}}
 
 ## Preparing Your Presentation
@@ -70,8 +70,8 @@ If your collection is too large to transport (or your counselor cannot visit), p
 
 {{< drg/checklist title="Photography Tips" subtitle="Create clear, useful photos of your collection" >}}
 - Use natural or bright indirect light: Avoid harsh shadows and flash glare.
-- Photograph both sides: Coins, cards, and stamps have important details on both sides.
-- Include a scale reference: A ruler or coin next to minerals and fossils shows size.
+- Photograph both sides: Cards, postcards, and comics have important details on the back, too.
+- Include a scale reference: A ruler next to minerals and fossils shows size.
 - Group shots and close-ups: Show the full group layout, then zoom in on individual items.
 - Label your photos: Include the item name, group, and any notable details in file names or captions.
 {{< /drg/checklist >}}

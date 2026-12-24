@@ -16,38 +16,39 @@ Collector associations are the backbone of the hobby world. They publish researc
 ## Why Associations Matter
 
 - **Education:** Most associations publish journals, newsletters, and educational materials
-- **Authentication:** Some associations operate grading or authentication services
 - **Networking:** Membership connects you with experienced collectors who can mentor you
 - **Events:** As you learned in [Req 3c](/merit-badges/collections/guide/req3c/), associations organize the major shows, conventions, and seminars
-- **Advocacy:** Associations lobby on behalf of collector interests (import/export laws, cultural property issues)
+- **Good practice:** Many have a code of ethics, such as asking permission before you collect fossils on someone's land
 
 ## Major National Associations by Collecting Area
 
 | Collecting Area | National Association | What They Offer |
 |---|---|---|
-| Coins | American Numismatic Association (ANA) | Museum, conventions, publications, youth programs |
-| Stamps | American Philatelic Society (APS) | Expertizing service, stamp store, library, publications |
-| Rocks & minerals | Mineralogical Society of America (MSA) | Publications, research, education programs |
-| Gems & minerals (hobby) | American Federation of Mineralogical Societies (AFMS) | Network of regional and local clubs |
-| Fossils | Paleontological Society (PS) | Publications, education, fossil collecting advocacy |
-| Trading cards | No single national association | Community organized through PSA, Beckett, and collector forums |
-| Antiques | National Association of Dealers in Antiques (NADA) | Dealer standards, member directory, education |
-| Art | American Alliance of Museums (AAM) | Museum standards, professional development, publications |
+| Rocks, minerals & gems | [American Federation of Mineralogical Societies](https://www.amfed.org/) (AFMS) | Seven regional federations, a map of local clubs, contests, youth badges |
+| Fossils | [Paleontological Society](https://www.paleosoc.org/) | Journals, fossil collecting code, "Ask a Paleontologist" page |
+| Seashells | [Conchologists of America](https://conchologistsofamerica.org/) (COA) | Magazine, yearly convention, list of shell clubs |
+| Toy trains | [Train Collectors Association](https://www.tcatrains.org/) (TCA) | Museum, train shows, clubs for kids and teens |
+| Postcards, posters & other paper | [Ephemera Society of America](https://www.ephemerasociety.org/) | Articles and events about paper items made for everyday use |
+| Campaign pins & buttons | [American Political Items Collectors](https://apic.us/) (APIC) | Regional and local shows |
+| Clothing buttons | [National Button Society](https://nationalbuttonsociety.org/) | Yearly show, online programs, beginner worksheets |
+| Antique bottles | [Federation of Historical Bottle Collectors](https://fohbc.org/) (FOHBC) | Magazine, national convention, bottle shows |
+
+Some hobbies do not have one main national group. Trading card, comic book, vinyl record, and model car collectors mostly meet through shops, shows, and local clubs. If that is your hobby, tell your counselor what you searched for, and list the shows, clubs, or shops you found.
 
 {{< drg/did-you-know >}}
-The American Numismatic Association, founded in 1891, has a special membership tier for young collectors under 18. Its "Young Numismatists" program has activities made for young collectors. Check the ANA website for what is offered now.
+The AFMS has more than 400 rock clubs. Since 1984 its youth program, Future Rockhounds of America, has given young members a national club of their own. To join, you need to belong to a local club that is part of the AFMS.
 {{< /drg/did-you-know >}}
 
 ## Finding State and Local Associations
 
-National associations are the easiest to find, but state and local clubs often provide the most hands-on value. A local coin club or gem and mineral society meets regularly, usually monthly, and members bring items to show, trade, and discuss.
+National associations are the easiest to find, but state and local clubs often provide the most hands-on value. A local gem and mineral club or shell club meets regularly, usually monthly, and members bring items to show, trade, and discuss.
 
 ### How to Find Local Clubs
 
 - **Check the national association's website** — most maintain a directory of affiliated local clubs
 - **Ask at hobby shops** — local dealers usually know about area clubs
 - **Search "[your hobby] club [your city/state]"** online
-- **Check Meetup.com and Facebook Groups** for informal collector meetups
+- **Ask a parent or guardian to check Meetup.com and Facebook Groups** for collector meetups, and go only with an adult your family approves
 - **Visit your local library or community center** — many clubs meet in public spaces
 
 {{< drg/tip >}}
@@ -71,12 +72,12 @@ Your counselor wants to know that you have done the research. Be prepared to:
 - Publications: Journals, newsletters, or magazines the association produces.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/collector-club-meeting.avif" alt="A group of collectors of various ages gathered around a table at a local club meeting, examining items together, with display boards and a club banner in the background" >}}
+{{< drg/image src="images/rock-club-meeting.avif" alt="Young people and adults at a rock club meeting pass around a geode and look at trays of minerals, polished stones and a fern fossil" >}}
 
 {{< drg/external-link
-    title="American Numismatic Association — Young Numismatists"
-    url="https://www.money.org/young-numismatists"
-    description="The ANA's youth program for collectors under 18, with learning activities and programs." >}}
+    title="Future Rockhounds of America"
+    url="https://www.juniors.amfed.org/about-fra"
+    description="How the AFMS youth program works, for rock, mineral, and fossil collectors under 18." >}}
 
 {{< drg/next-page
     text="You have identified the organizations that support your hobby"

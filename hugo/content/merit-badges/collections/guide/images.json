@@ -1,14 +1,15 @@
 {
   "badge": "collections",
-  "style_context": "Collecting as a hobby — stamps, coins, rocks, trading cards, memorabilia, natural specimens. Scouts examining, organizing, displaying, and learning about their collections. Educational settings, collector shows, museums, and home workspaces.",
+  "style_context": "Collecting as a hobby: rocks and minerals, fossils, seashells, trading cards, comic books, vinyl records, postcards, toys and model cars. Examining, organizing, storing and displaying a collection at home, at collector shows and at club meetings.",
   "images": [
     {
-      "id": "scout-examining-collection",
+      "id": "scout-examining-minerals",
       "file": "_index.md",
-      "description": "A Scout (age 14, wearing a clean tan Scout uniform shirt) sitting at a well-lit wooden table, leaning forward with interest while examining a small collectible item through a magnifying glass. On the table around them are organized display cases, a stamp album open to colorful pages, a few coins in protective flips, and a notebook. Warm natural light from a nearby window. The scene conveys curiosity and careful study.",
-      "width": 800,
-      "height": 447,
-      "v": "9f587aad"
+      "description": "A Scout (age 14, wearing a clean plain tan Scout uniform shirt) sitting at a well-lit wooden table, studying a purple amethyst crystal through a magnifying glass. On the table are two compartment boxes of mineral specimens (quartz, pyrite cubes, green malachite, banded agate) with small blank label cards, a few seashells, a fossil ammonite, and an open notebook with a pencil. Warm natural light from a window. No money of any kind and no postal items appear anywhere. No readable words, names, logos or brand names on clothing, books, signs or objects.",
+      "value": "Shows a mineral collection sorted into a compartment box with a label for each piece, and a specimen held for close study.",
+      "width": 1376,
+      "height": 768,
+      "v": "5ab6d401"
     },
     {
       "id": "cabinets-of-curiosities-to-modern",
@@ -20,29 +21,32 @@
       "v": "df23cb43"
     },
     {
-      "id": "scout-writing-report",
+      "id": "scout-writing-about-rocks",
       "file": "req1.md",
-      "description": "A Scout (age 13, wearing a clean tan Scout uniform shirt) sitting at a desk writing in a spiral notebook with a pencil. Nearby on the desk are a few collection items spread out for reference: a small coin album open to a page of quarters, a magnifying glass, and a printed reference guide. The Scout looks focused and engaged. Warm desk lamp lighting. Tidy workspace.",
-      "width": 800,
-      "height": 447,
-      "v": "0a988698"
+      "description": "A young teenager wearing a plain solid forest-green t-shirt with nothing printed on it, sitting at a desk writing in a spiral notebook with a pencil. Spread out nearby for reference: a shallow tray of rocks and minerals in small boxes with blank label cards, a trilobite fossil, a few seashells, and a magnifying glass. Desk lamp lighting, tidy workspace. No money of any kind and no postal items appear anywhere. No readable words, names, logos or brand names anywhere: clothing, books and objects are all blank.",
+      "value": "Shows a Scout working from the real items while writing, not from memory.",
+      "width": 1376,
+      "height": 768,
+      "v": "9cc9b4f2"
     },
     {
-      "id": "scout-comparing-items",
+      "id": "two-cards-worn-and-crisp",
       "file": "req2.md",
-      "description": "A Scout (age 15, wearing a clean tan Scout uniform shirt) holding two similar coins side by side, one in each hand, comparing them carefully. One coin appears worn and the other is in excellent condition, showing the difference visually. A magnifying loupe sits on the table nearby along with a reference book. The Scout has a concentrated, analytical expression. Good overhead lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "38ba11fb"
+      "description": "A close view of a Scout (age 15, long dark braid, wearing a clean plain tan Scout uniform shirt) at a table holding two copies of the same trading card side by side, facing the camera so both card fronts are clearly visible. The card art is a simple painted red-tailed hawk with a plain white border and no words. The card on the left is badly worn: soft rounded corners, a crease across one corner, and faded color. The card on the right is crisp: four sharp corners, bright color, clean white border. A binder of card pages and a small magnifier lie on the table. No money of any kind and no postal items appear anywhere. No readable words, names, logos or brand names on clothing, books, signs or objects.",
+      "value": "Puts a worn card and a crisp card side by side, so the reader sees what soft corners, a crease and fading look like.",
+      "width": 1376,
+      "height": 768,
+      "v": "da96874b"
     },
     {
-      "id": "storage-environment-comparison",
+      "id": "attic-and-shelf-storage",
       "file": "req3a.md",
       "style": "comparison",
-      "description": "Split comparison image. LEFT side labeled 'Poor Storage': A dusty attic space with fluctuating temperatures visible via a thermometer showing extreme heat, direct sunlight streaming through a window onto cardboard boxes of collectibles, visible moisture condensation, and a spider web. Items show visible damage — faded colors, warped paper, tarnished metal. RIGHT side labeled 'Proper Storage': A climate-controlled room with archival storage boxes on metal shelving, a digital hygrometer showing 45% humidity and 68°F, indirect lighting, and items in protective holders. Everything is clean and organized.",
-      "width": 800,
-      "height": 447,
-      "v": "bbd89db6"
+      "description": "Split comparison image with a clear line down the middle and no arrows. LEFT side, headed with the single word 'Attic': a hot dusty attic with strong sun from a window falling on an open cardboard box. In it are thin old picture magazines whose covers are plain faded paintings of a rocket and a dinosaur with no titles, yellowed and curled at the edges; loose bird trading cards, bent and faded; and one black vinyl record that is badly warped into a wavy, potato-chip shape. RIGHT side, headed with the two words 'Indoor shelf': a clean closet shelf with no window, holding vinyl records standing upright in a crate, the same kind of rocket and dinosaur picture magazines standing upright in clear sleeves in a white box, bird trading cards in a clear plastic box, a compartment box of minerals, and a small round dial hygrometer. The two headings are the only words in the image: no titles, publisher names or brand names on any cover, card or box. No money of any kind and no postal items appear anywhere.",
+      "value": "Shows the damage heat and sun do to paper, cards and vinyl beside the same kinds of items stored well.",
+      "width": 1376,
+      "height": 768,
+      "v": "d660f1a9"
     },
     {
       "id": "quartz-with-label",
@@ -56,20 +60,22 @@
       "v": "54c6583f"
     },
     {
-      "id": "collector-show-floor",
+      "id": "mixed-collector-show",
       "file": "req3c.md",
-      "description": "A wide-angle view of a busy indoor collector show. Rows of tables with dealers displaying items under bright lighting. Attendees of various ages browse the tables, some examining items with magnifying loupes. Signs and banners hang above sections. A Scout (age 14, clean tan uniform shirt) is visible in the crowd, looking at a display table with interest. The atmosphere is busy and energetic but organized. Convention center or hotel ballroom setting.",
-      "width": 800,
-      "height": 447,
-      "v": "1ebae2ae"
+      "description": "A wide view of a busy indoor hobby show in a hotel ballroom. Long rows of tables hold mineral specimens and geodes, trading cards in display cases, crates of vinyl records, boxes of comic books in clear sleeves, and vintage toy cars. Shoppers of many ages, including several families with children, browse the tables. In the middle, two Scouts (ages 14 and 13, wearing clean plain tan Scout uniform shirts) look at a table of minerals together while other shoppers stand nearby. No hanging signs and no banners. No money of any kind and no postal items appear anywhere. No readable words, names, logos or brand names on clothing, books, signs or objects.",
+      "value": "Shows how a show is laid out: many small tables, each with its own kind of item, that shoppers walk past and compare.",
+      "width": 1376,
+      "height": 768,
+      "v": "b53727cc"
     },
     {
-      "id": "collector-evaluating-purchase",
+      "id": "scouts-checking-a-record",
       "file": "req4.md",
-      "description": "A Scout (age 15, wearing a clean tan Scout uniform shirt) at a table carefully examining a spread of collectible items (coins or cards) with a magnifying loupe held to one eye. On the table is a price guide book open to a reference page, a small notepad with handwritten notes, and several items arranged in rows. The Scout has a thoughtful, evaluative expression — weighing a purchase decision. Indoor setting with good task lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "89a839ee"
+      "description": "Two Scouts (a 15-year-old girl with a long dark braid and a 16-year-old boy, both wearing clean plain tan Scout uniform shirts) at a table with a crate of used vinyl records. One holds a black vinyl record by its edges with both palms, tilted under a desk lamp so light scratches show on the shiny surface. The other holds the cardboard sleeve, which has a worn circle where the record pressed against it and a split along the bottom edge, and writes notes on a pad. The sleeve art is a plain abstract sunset with no words. No money of any kind and no postal items appear anywhere. No readable words, names, logos or brand names on clothing, books, signs or objects.",
+      "value": "Shows how to check a used record: hold it by the edges, tilt it under a light, and look at the sleeve as well.",
+      "width": 1376,
+      "height": 768,
+      "v": "b81639a8"
     },
     {
       "id": "organized-collection-groups",
@@ -80,20 +86,22 @@
       "v": "ade93844"
     },
     {
-      "id": "professional-grading-slab",
+      "id": "graded-trading-card",
       "file": "req5d.md",
-      "description": "A close-up photograph of a professionally graded collectible coin sealed in a clear tamper-evident plastic holder (slab). The printed label at the top of the slab shows the grade (MS-65), certification number, coin identification (year, denomination, type), and the grading service logo. The coin is visible through the clear window, showing sharp detail. The slab is resting on a dark velvet surface at a slight angle, with soft lighting that shows the holographic security feature on the label.",
-      "width": 800,
-      "height": 447,
-      "v": "b670322d"
+      "description": "A close-up photograph of a trading card sealed in a clear hard plastic holder, resting at a slight angle on dark cloth under soft light. The card shows a simple painted red-tailed hawk with an even white border and no words on it. The plain white label at the top of the holder has only three short printed lines: 'Hawk, card 12', 'MINT 9', and '00012345'. No company name, no logo, no other words.",
+      "value": "Shows the parts of a graded card: the sealed holder, and the label with the item, the grade and the certification number.",
+      "width": 1376,
+      "height": 768,
+      "v": "51156688"
     },
     {
-      "id": "collector-club-meeting",
+      "id": "rock-club-meeting",
       "file": "req5e.md",
-      "description": "A group of collectors of various ages (including teens in clean Scout uniform shirts and adults in casual clothing) gathered around a large table at a community center or library meeting room. Items are spread on the table for discussion — coins in flips, a few albums, magnifying glasses. One person is holding up an item while others lean in to look. A small banner or sign reading 'Coin Club' or similar is visible on the wall. The atmosphere is friendly, educational, and inclusive.",
-      "width": 800,
-      "height": 447,
-      "v": "17a2e698"
+      "description": "A rock and mineral club meeting around a large table in a library meeting room. Three adults of different ages and three teenagers look at specimens together. Everyone wears plain solid-color t-shirts or sweaters with nothing printed on them. On the table: geodes, quartz clusters, a fossil fern, polished agates, and egg cartons of small rocks. An older woman holds up half a geode so everyone can see the crystals inside. Friendly, relaxed mood. Bare walls with no banner or sign. No money of any kind and no postal items appear anywhere. No readable words, names, logos or brand names anywhere: clothing, books and objects are all blank.",
+      "value": "Shows what happens at a club meeting: members bring pieces, pass them around and explain them.",
+      "width": 1376,
+      "height": 768,
+      "v": "988d4b79"
     }
   ]
 }

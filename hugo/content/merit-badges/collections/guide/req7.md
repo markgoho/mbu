@@ -35,15 +35,15 @@ Appraisers determine the value of items for insurance, estate settlements, donat
 
 ### Auction House Specialist
 
-Auction houses like Sotheby's, Christie's, Heritage Auctions, and Stack's Bowers employ specialists who authenticate items, estimate values, write catalog descriptions, and manage sales.
+Auction houses like Sotheby's, Christie's, and Heritage Auctions employ specialists who authenticate items, estimate values, write catalog descriptions, and manage sales.
 
-- **Education:** Bachelor's degree; many specialists have advanced degrees in art history, numismatics, or a related field
+- **Education:** Bachelor's degree; many specialists have advanced degrees in art history, geology, or a related field
 - **Training:** Most start in entry-level cataloging or administrative roles and work their way up
 - **Experience:** Deep expertise in a specific collecting area is essential
 - **Skills from collecting:** Authentication, grading, market awareness, client relationships
 
 {{< drg/did-you-know >}}
-Heritage Auctions, based in Dallas, Texas, is the world's largest collectibles auction house. They sell over $1 billion in coins, cards, comics, art, and memorabilia every year. Many of their specialists started as teenage collectors.
+Heritage Auctions, based in Dallas, Texas, is the world's largest collectibles auction house. They sell over $1 billion in cards, comics, art, memorabilia, and other items every year. Many of their specialists started as teenage collectors.
 {{< /drg/did-you-know >}}
 
 ### Archivist

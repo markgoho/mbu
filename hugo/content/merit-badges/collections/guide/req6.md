@@ -58,15 +58,15 @@ Collecting does not have to be expensive, but it helps to think about how much y
 - **Trade value:** Items in your collection that you would be willing to trade toward an upgrade
 
 {{< drg/did-you-know >}}
-President Franklin D. Roosevelt kept collecting stamps from childhood until the end of his life. A plan that can grow with you is how a hobby lasts that long.
+The Future Rockhounds of America program lets young members of rock clubs earn badges in fossils, minerals, gold panning, and more. A program like that can give your plan its next step.
 {{< /drg/did-you-know >}}
 
 ## Expanding vs. Specializing
 
 At some point, every collector faces a fork in the road: do you go wider or deeper?
 
-- **Expanding** means adding new categories or areas to your collection. A coin collector might branch into paper currency. A rock collector might add fossils.
-- **Specializing** means narrowing your focus to become an expert in a very specific area. Instead of "all U.S. coins," you focus on "Mercury dimes from the Denver mint."
+- **Expanding** means adding new categories or areas to your collection. A comic book collector might add movie posters. A rock collector might add fossils.
+- **Specializing** means narrowing your focus to become an expert in a very specific area. Instead of "all vinyl records," you focus on "jazz records from the 1950s."
 
 Both paths are valid. Many collectors do both — maintaining a broad general collection while building a deep specialty within it.
 
@@ -75,7 +75,7 @@ Both paths are valid. Many collectors do both — maintaining a broad general co
 Be prepared to discuss:
 
 - **Your specific goals** — at least 2–3 concrete plans for your collection's future
-- **How you will acquire new items** — shows, dealers, online, trades, field collecting
+- **How you will acquire new items** — shows, dealers, online, trades, or collecting outdoors where it is allowed
 - **Your focus** — will you expand, specialize, or both?
 - **Your budget** — how you plan to fund your hobby
 - **Your knowledge plan** — how you will continue learning (books, clubs, mentors, events)
@@ -85,9 +85,9 @@ Your collection might take an unexpected turn. You might discover a sub-area you
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="American Philatelic Society — Getting Started"
-    url="https://stamps.org/learn/getting-started"
-    description="A comprehensive guide for new collectors on setting goals, building knowledge, and growing a collection thoughtfully." >}}
+    title="Future Rockhounds of America"
+    url="https://www.juniors.amfed.org/"
+    description="Youth programs run through local rock clubs. Look through the badge topics for goal ideas, even if you collect something else." >}}
 
 {{< drg/next-page
     text="You have a vision for your collection's future"

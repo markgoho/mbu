@@ -15,7 +15,7 @@ A blank page can feel intimidating, but this report is really just you telling t
 
 ## What to Include
 
-Your report should cover four main areas. Think of each one as a paragraph or short section:
+Your report should cover five main areas. Think of each one as a paragraph or short section:
 
 ### 1. Description of Your Collection
 
@@ -35,27 +35,27 @@ This is the heart of your report. What keeps you going back? Is it the thrill of
 
 ### 4. What You Have Learned
 
-Collecting teaches you things you might not expect. Maybe you have learned about geography from stamps, metallurgy from coins, geology from rocks, or graphic design from trading cards. Maybe you have learned patience, budgeting, or negotiation. Think beyond the obvious.
+Collecting teaches you things you might not expect. Maybe you have learned about geography from postcards, geology from rocks, history from old toys, or printing and design from trading cards. Maybe you have learned patience, budgeting, or negotiation. Think beyond the obvious.
 
 {{< drg/did-you-know >}}
-President Franklin D. Roosevelt was one of the most famous stamp collectors in American history. His presidential library says he collected over 1.2 million stamps during his lifetime. He even helped design several U.S. postage stamps while in office.
+Jefferson Burdick is often called the father of card collecting. He wrote the *American Card Catalog*, a book that gave each set of cards its own number. Collectors still use his numbers today: the famous T206 baseball set got its name from his book.
 {{< /drg/did-you-know >}}
 
-## Report or Outline?
-
-The requirement says "report or outline." A report is a few paragraphs of flowing prose. An outline uses bullet points and headers to organize the same information. Either format works — pick whichever feels more natural. If you are more comfortable talking than writing, try jotting an outline first and then expanding the key points into sentences.
-
-## Why This Collection?
+### 5. Why This Collection
 
 Do not forget the last sentence of the requirement: explain why you chose this *particular* type of collection or collecting method. Maybe you chose vinyl records because your grandfather played in a band. Maybe you collect rocks because you love hiking and want a souvenir from every trail. Whatever your reason, share it.
 
 **Stamps and coins don't count for this badge.** Each has its own merit badge, so choose something else.
 
+## Report or Outline?
+
+The requirement says "report or outline." A report is a few paragraphs of flowing prose. An outline uses bullet points and headers to organize the same information. Either format works — pick whichever feels more natural. If you are more comfortable talking than writing, try jotting an outline first and then expanding the key points into sentences.
+
 {{< drg/be-prepared title="What If I Don't Have a Collection Yet?" >}}
-If you are starting from scratch, that is completely fine. Pick something that genuinely interests you — not what you think sounds impressive. Start small. Visit a local rock shop, card shop, or hobby store and ask questions. Your report can describe what you plan to collect and why, along with the first few items you have acquired.
+If you are starting from scratch, that is completely fine. Pick something that genuinely interests you — not what you think sounds impressive. Start small. Visit a local rock shop, card shop, or hobby store and ask questions. Write your report once you have enough items to describe and can say what you have learned. You will also need two groups to show for [Req 5b](/merit-badges/collections/guide/req5b/).
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-writing-report.avif" alt="A Scout sitting at a desk writing in a notebook, with collection items spread out nearby for reference — coins in holders, a stamp album, and a magnifying glass" >}}
+{{< drg/image src="images/scout-writing-about-rocks.avif" alt="A Scout writes in a notebook at a desk with a tray of labeled rocks and minerals, a trilobite fossil, seashells and a magnifying glass close by" >}}
 
 {{< drg/checklist title="Report Checklist" subtitle="Make sure your report covers each of these" >}}
 - What you collect: Type, size, and scope of your collection.
@@ -66,9 +66,9 @@ If you are starting from scratch, that is completely fine. Pick something that g
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Smithsonian — Starting a Collection"
-    url="https://www.si.edu/spotlight/collecting"
-    description="Tips and inspiration from the world's largest museum and research complex." >}}
+    title="U.S. Geological Survey — Collecting Rocks"
+    url="https://pubs.usgs.gov/gip/collect1/collectgip.html"
+    description="A short booklet on starting a rock collection: where to look, what tools to use, and how to label what you find." >}}
 
 {{< drg/next-page
     text="With your report written"
