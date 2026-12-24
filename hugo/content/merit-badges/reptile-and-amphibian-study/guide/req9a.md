@@ -70,7 +70,7 @@ Your imitation does not need to sound perfect. Your counselor is looking for pro
 ## Safety and Courtesy at Night
 
 {{< drg/safety-first >}}
-Go with a buddy and a trusted adult, tell someone where you are going, and watch your footing near water. If you touch a frog or toad, use clean, wet hands, keep it short, and wash your hands with soap afterward. Watch for snakes. Move carefully so you do not trample animals or walk into deep mud, steep banks, or unexpected water.
+Go with a buddy and a trusted adult, tell someone where you are going, and watch your footing near water. Look and listen, but don't touch: Scouting America's safety rules say to avoid contact with wild animals. If one touches you, wash your hands with soap. Watch for snakes. Move carefully so you do not trample animals or walk into deep mud, steep banks, or unexpected water.
 {{< /drg/safety-first >}}
 
 {{< drg/be-prepared title="If the Chorus Suddenly Stops" >}}
