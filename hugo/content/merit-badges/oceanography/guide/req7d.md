@@ -16,7 +16,7 @@ Coastlines are always moving, even when they look still. This option helps you m
 
 ## What Your Model Should Demonstrate
 
-Your model should show that sediment is not fixed in one place. Waves move it up and down the shore. Littoral currents move it along the shore. Tides change where water reaches. Stormy conditions can tear down sandbars that calm conditions later rebuild.
+Your model should show that sediment is not fixed in one place. Waves move it up and down the shore. Littoral currents move it along the shore. Tides change where water reaches. Big storm waves pull sand off the beach and build up bars offshore. Gentle waves in calm weather slowly tear those bars down and carry the sand back to the beach.
 
 ### Key features to include
 
