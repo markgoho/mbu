@@ -23,7 +23,7 @@ General dentists are the primary care providers of oral health. They examine, di
 
 - **Education:** 4 years of college + 4 years of dental school
 - **Degree:** Doctor of Dental Surgery (DDS) or Doctor of Dental Medicine (DMD) — these are equivalent degrees
-- **Licensure:** Pass the National Board Dental Examination and a state or regional clinical exam
+- **Licensure:** Pass the Integrated National Board Dental Examination and a state or regional clinical exam
 - **Median pay:** $170,950 a year for general dentists (May 2025)
 
 ### Dental Hygienist
@@ -35,7 +35,7 @@ Hygienists are licensed professionals who specialize in preventive oral care. Th
 - **Median pay:** $98,100 a year (May 2025)
 
 {{< drg/did-you-know >}}
-Dental hygiene is consistently ranked as one of the best healthcare jobs in America for work-life balance. Many hygienists work only three or four days per week and still earn a full-time salary.
+Dental hygiene is consistently ranked as one of the best healthcare jobs in America for work-life balance. Many hygienists work part time or choose their own schedules.
 {{< /drg/did-you-know >}}
 
 ### Dental Assistant

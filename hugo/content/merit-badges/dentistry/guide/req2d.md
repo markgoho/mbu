@@ -89,9 +89,9 @@ When you discuss this topic with your counselor, be ready to explain not just *w
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="CDC — Tobacco Use and Oral Health"
-    url="https://www.cdc.gov/oral-health/about/tobacco-use.html"
-    description="The Centers for Disease Control and Prevention's overview of how tobacco use affects oral health, with current statistics." >}}
+    title="CDC — Smoking and Gum Disease"
+    url="https://www.cdc.gov/tobacco/campaign/tips/diseases/periodontal-gum-disease.html"
+    description="The Centers for Disease Control and Prevention explains how smoking leads to gum disease." >}}
 
 {{< drg/image src="images/healthy-vs-tobacco-mouth.avif" alt="A comparison showing a healthy mouth with pink gums and white teeth on the left versus a tobacco user's mouth with stained teeth, receding gums, and a white lesion on the right" >}}
 

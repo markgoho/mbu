@@ -139,7 +139,7 @@ A feature story is longer and more engaging than a news article. It tells a stor
 1. **Hook** — Open with something attention-grabbing. A surprising statistic, a real-life scenario, or a compelling question.
 2. **Context** — Why should your classmates care about oral health?
 3. **Core content** — The basics of good oral care (brushing, flossing, diet, dental visits).
-4. **Tobacco section** — Dedicate at least two paragraphs to how tobacco products damage oral health. Draw from what you learned in [Req 2d](/merit-badges/dentistry/guide/req2d/) — gum disease, oral cancer, staining, vaping risks.
+4. **Tobacco section** — Tell how tobacco products damage oral health. A paragraph or two works well. Draw from what you learned in [Req 2d](/merit-badges/dentistry/guide/req2d/) — gum disease, oral cancer, staining, vaping risks.
 5. **Closing** — End with a call to action or a thought-provoking statement.
 
 ### Writing Tips
