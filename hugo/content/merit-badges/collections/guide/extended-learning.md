@@ -28,7 +28,7 @@ The $15 million copy of Superman's first comic was once stolen. It vanished duri
 
 The internet has changed collecting in ways that would be unrecognizable to a collector from even 30 years ago. Understanding how technology shapes the hobby gives you an edge.
 
-**Online communities** have replaced local clubs as the primary gathering place for many collectors. Collectors of rocks, cards, records, and toys all have forums where members share finds, asking questions, and debating values. Instagram has become a visual showroom where collectors display their best pieces. YouTube channels offer educational content from expert collectors and dealers.
+**Online communities** have replaced local clubs as the primary gathering place for many collectors. Collectors of rocks, cards, records, and toys all have forums where members share finds, ask questions, and debate values. Instagram has become a visual showroom where collectors display their best pieces. YouTube channels offer educational content from expert collectors and dealers.
 
 **Digital tools** make cataloging and research faster than ever. Apps can scan a card or comic and pull up identification, grading information, and market values in seconds. High-resolution scanning preserves a visual record of every item. Cloud-based catalogs ensure your records survive even if your computer does not.
 

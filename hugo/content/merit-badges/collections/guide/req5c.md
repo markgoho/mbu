@@ -17,7 +17,7 @@ Knowing what your collection is worth is not about bragging — it is a practica
 
 ### Retail Value
 
-What a dealer or specialty store charges a customer for the item. This is the highest price you will typically see. Online listings, price guides, and auction results usually reflect retail values.
+What a dealer or specialty store charges a customer for the item. This is the highest price you will typically see. Store prices and many price guides show retail values. Sold prices show what buyers really paid.
 
 ### Wholesale Value
 
@@ -25,7 +25,7 @@ What a dealer pays when they buy from you. Dealers need to make a profit, so the
 
 ### Fair Market Value
 
-The price a willing buyer and a willing seller would agree on, with neither under pressure. This falls between wholesale and retail and is what insurance companies, appraisers, and the IRS use.
+The price a willing buyer and a willing seller would agree on, with neither under pressure. This falls between wholesale and retail and is the value the IRS uses. Insurance often goes by the cost to replace the item, which can be higher.
 
 ### Sentimental Value
 
@@ -41,7 +41,7 @@ In February 2026, a Pikachu Illustrator Pokémon card sold at auction for about 
 |---|---|---|
 | **Price guides** (such as Beckett for cards or the Overstreet Comic Book Price Guide) | Published reference values; check the date | Baseline pricing, understanding relative rarity |
 | **Online auction results** | Real transaction prices from actual sales | Current market value — what people actually pay |
-| **Grading service databases** | Population reports and certified values | Understanding scarcity at each condition grade |
+| **Grading service databases** | Population reports (how many copies have received each grade) and values | Understanding scarcity at each condition grade |
 | **Dealer websites** | Current asking prices | Retail value comparison |
 | **Collector forums** | Community knowledge and recent sale reports | Niche items not well-covered by mainstream guides |
 | **Appraisals** | Professional assessment of specific items | Insurance documentation, estate valuation |

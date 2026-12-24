@@ -47,7 +47,7 @@ Everything you learned in Req 3a still applies. Your display should:
 | Collection Type | Recommended Display | Preservation Notes |
 |---|---|---|
 | Rocks & minerals | Shadow boxes, compartmented display cases | Keep specimens separated to prevent scratching |
-| Cards | Binder pages, framed slabs, tabletop stands | UV-filtering frames prevent fading |
+| Cards | Binder pages, framed slabs, tabletop stands | UV-filtering frames slow fading; still keep out of the sun |
 | Comics & postcards | Clear sleeves in a frame or on a small stand | Never use tape or glue; swap pieces often so none stays in the light |
 | Vinyl records | Album covers in frames or on a narrow shelf | Keep the record itself in its inner sleeve, away from heat |
 | Model cars, toys & pins | Shelf with a clear cover, or a cork board for pins | Dust with a soft brush; keep out of the sun |

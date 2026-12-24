@@ -48,7 +48,7 @@ National associations are the easiest to find, but state and local clubs often p
 - **Check the national association's website** — most maintain a directory of affiliated local clubs
 - **Ask at hobby shops** — local dealers usually know about area clubs
 - **Search "[your hobby] club [your city/state]"** online
-- **Check Meetup.com and Facebook Groups** for informal collector meetups
+- **Ask a parent or guardian to check Meetup.com and Facebook Groups** for collector meetups, and go only with an adult your family approves
 - **Visit your local library or community center** — many clubs meet in public spaces
 
 {{< drg/tip >}}

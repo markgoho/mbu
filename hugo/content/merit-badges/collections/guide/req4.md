@@ -21,21 +21,19 @@ Collecting and investing overlap, but they are not the same thing. A collector b
 
 ## Requirement 4a: Investment vs. Speculation
 
-### Investing vs. Speculation
-
-#### What Is Investing in Collectibles?
+### What Is Investing in Collectibles?
 
 Investing means buying items you believe will increase in value over time based on research, historical trends, and market knowledge. A collector who studies years of sale prices for a comic book, then buys a copy in excellent condition at a fair price, is making an informed choice. The price can still go down.
 
-#### What Is Speculation?
+### What Is Speculation?
 
-Speculation means buying based on hype, hope, or guesswork rather than solid data. When a new trading card set launches and people rush to buy boxes hoping for a valuable chase card, that is speculation. Some speculators win big; many lose money.
+Speculation means buying based on hype, hope, or guesswork rather than solid data. When a new trading card set launches and people rush to buy boxes hoping for one rare, valuable card (a "chase card"), that is speculation. Some speculators win big; many lose money.
 
 {{< drg/did-you-know >}}
-During the 1990s baseball card boom, millions of people bought cards expecting them to become valuable. Overproduction flooded the market — a card printed in millions of copies has no scarcity value, no matter how famous the player. Most 1990s cards are worth less today than their original pack price.
+During the 1990s baseball card boom, millions of people bought cards expecting them to become valuable. Overproduction flooded the market — a card printed in millions of copies has no scarcity value, no matter how famous the player. Most of those cards sell for very little today.
 {{< /drg/did-you-know >}}
 
-#### How This Applies to Your Collection
+### How This Applies to Your Collection
 
 Think about your own collection through these lenses:
 
@@ -50,8 +48,6 @@ Never spend money on collectibles that you cannot afford to lose. The collectibl
 
 ## Requirement 4b: Buying Other Collections
 
-### Buying Other Collections
-
 Sometimes a collector has the opportunity to buy an entire collection — from an estate sale, an auction, or another collector who is downsizing. This can be a great way to acquire many items at once, but it requires careful evaluation.
 
 {{< drg/checklist title="Evaluating a Collection for Purchase" subtitle="Ask these questions before buying" >}}
@@ -60,6 +56,7 @@ Sometimes a collector has the opportunity to buy an entire collection — from a
 - Completeness: Is it a complete set or a random assortment? Complete sets are usually worth more.
 - Fair pricing: How does the asking price compare to the total retail value of individual items?
 - Storage history: How were the items stored? Poor storage can cause hidden damage.
+- Labels and origin: For rocks, minerals, and fossils, does each piece have a label saying where it was found? Was it collected legally?
 - Your interest: Do these items actually fit your collection, or are you buying just because it seems like a deal?
 {{< /drg/checklist >}}
 
@@ -69,11 +66,9 @@ When evaluating a large collection, focus on the key items first. In a box of 50
 
 ## Requirement 4c: Selling Your Collection
 
-### Selling Your Collection
-
 At some point, you may want to sell — to upgrade, to fund a new interest, or simply because your collecting goals have changed. Understanding the selling process helps you set realistic expectations.
 
-#### Where Collectors Sell
+### Where Collectors Sell
 
 - **Dealer shops:** Quick and easy, but dealers pay well below the store price because they need to make a profit. Ask two or three dealers and compare their offers
 - **Shows:** You can rent a table or sell to dealers at a show
@@ -85,11 +80,11 @@ At some point, you may want to sell — to upgrade, to fund a new interest, or s
 eBay says members must be at least 18, so a parent or guardian needs to handle online buying and selling. Never meet a buyer or seller on your own. Do not post your address or say online where you keep valuable items.
 {{< /drg/safety-first >}}
 
-#### Items You May Not Sell
+### Items You May Not Sell
 
 Rocks and common fossils you collect on Bureau of Land Management land are [for your own use](https://www.blm.gov/learn/can-i-keep-this), not to sell or trade. That is one more reason to write down where each piece came from.
 
-#### Realistic Expectations
+### Realistic Expectations
 
 The gap between what you paid and what you can sell for depends on many factors. Common items in average condition often sell for less than you paid. Rare items in excellent condition can sell for more — sometimes much more. The market sets the price, not your personal attachment.
 

@@ -58,7 +58,7 @@ Ask your parent or guardian before you make an account or pay for an app.
 Whatever other method you use, photographs are a must. Take clear, well-lit photos of both sides of each item (or all angles for 3D objects). Store them in folders that match your catalog's organizational scheme. If your collection is ever stolen, photos are the most powerful evidence you can provide to police and insurers.
 
 {{< drg/did-you-know >}}
-The Library of Congress catalogs over 175 million items — books, maps, recordings, photographs, and manuscripts. Their classification system, developed in the late 1800s, is still in use today and forms the backbone of library organization worldwide.
+The Library of Congress catalogs over 175 million items — books, maps, recordings, photographs, and manuscripts. Their classification system, developed in the late 1800s, is still used today by many college and research libraries.
 {{< /drg/did-you-know >}}
 
 ## Building Your System

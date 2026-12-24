@@ -50,7 +50,7 @@ Keep a soft pad, and gloves if you collect photos, in your collection storage ar
 | Comics & books | Soft dry brush, very gently | Tape a tear, or trim an edge |
 | Vinyl records | Carbon-fiber record brush, following the grooves | Wipe across the grooves, or use household cleaners |
 | Metal and plastic toys | Soft dry brush or cloth | Repaint, polish, or scrub off old paint |
-| Fossils | Soft brush, dental pick for matrix | Scrub with hard brushes |
+| Fossils | Soft brush, dental pick for the rock around it (the matrix) | Scrub with hard brushes |
 
 {{< drg/did-you-know >}}
 "Fixing" a card can ruin it. If a card has been trimmed to sharpen its corners or recolored to hide wear, the grading company CGC Cards can label it "Authentic Altered" instead of giving it a number grade.
@@ -70,7 +70,7 @@ Good storage protects against five enemies of collectibles:
 
 1. **Moisture** — causes rust, mold, foxing (brown spots on paper), and mineral degradation
 2. **Light** — fades colors, yellows paper, and degrades plastics
-3. **Temperature extremes** — expansion and contraction crack, warp, and delaminate
+3. **Temperature extremes** — items swell in heat and shrink in cold, so they can crack, warp, or peel apart
 4. **Dust and pollutants** — abrade surfaces and cause chemical reactions
 5. **Pests** — insects and rodents can destroy paper, fabric, and natural specimens
 
