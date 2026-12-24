@@ -18,7 +18,7 @@ You must complete **exactly 2** of the 4 activities listed below. Railfanning is
 Get your parent or guardian's **and** your counselor's approval before you start. The requirement asks for both.
 
 {{< drg/safety-first >}}
-People have been killed taking pictures on railroad tracks. Watch and photograph trains only from public property or a station platform, with an adult, at least 15 feet from the nearest rail. Never step onto the tracks, a bridge, or into a yard for a better shot. Expect a train on any track, from either direction, at any time.
+People have been killed taking pictures on railroad tracks. Watch and photograph trains only from public property or a station platform, with an adult, at least 25 feet from the nearest rail (on a platform, behind the safety line). Never step onto the tracks, a bridge, or into a yard for a better shot. Expect a train on any track, from either direction, at any time.
 {{< /drg/safety-first >}}
 
 ## Your Four Activities

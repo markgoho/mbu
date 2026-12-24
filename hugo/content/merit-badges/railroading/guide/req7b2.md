@@ -12,7 +12,7 @@ next_title: "Rail Preservation Groups"
 
 {{< drg/requirement number="7b2" />}}
 
-This requirement asks you to experience a preserved or scenic railroad as a passenger — to purchase your own ticket, ride the train, photograph the equipment, and understand why this particular operation matters historically.
+This requirement asks you to experience a preserved or scenic railroad as a passenger — to get a ticket, ride the train, photograph the equipment, and understand why this particular operation matters historically.
 
 
 ## What Qualifies as a Scenic or Historic Railroad?
@@ -29,7 +29,7 @@ The Durango & Silverton Narrow Gauge Railroad in Colorado has been in continuous
 
 ## Purchasing Tickets
 
-The requirement specifies that *you* purchase the tickets — this is intentional. Understanding how to find schedules, select a departure time, choose your fare class, and complete a purchase is part of the experience.
+The requirement asks you to purchase the tickets. The merit badge pamphlet says an adult must do the actual buying. So do the planning yourself: find the schedule, pick the departure and the fare, and sit with your parent or guardian while they pay.
 
 **How to find and book tickets:**
 - Visit the railroad's website directly — most have online ticketing

@@ -1,5 +1,5 @@
 ---
-title: "Design Your Own Conservation Project"
+title: "Another Conservation Project"
 layout: "guide"
 group_title: "7. Local Problem Solving"
 req_number: "7f"

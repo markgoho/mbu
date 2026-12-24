@@ -45,7 +45,7 @@ To complete 2a, you need to plan a specific trip between two cities at least 500
 
 {{< drg/checklist title="How to Find Amtrak Schedule Information" >}}
 - [ ] Go to **amtrak.com** and use the trip planner to search your route
-- [ ] Note the **train number and name** from the search results (e.g., Train 49/50 — Lake Shore Limited)
+- [ ] Note the **train number and name** from the search results (e.g., Train 48/49 — Lake Shore Limited)
 - [ ] Record the **departure time** listed for your origin station
 - [ ] Record the **scheduled arrival time** at your destination
 - [ ] Decide on your **service class**: Coach (seats), Roomette (private room for 1–2, includes meals), Bedroom (larger private room), Business Class (Acela/Northeast Corridor), or Sleeper

@@ -40,7 +40,7 @@ A strong drawing should include these labeled parts:
 
 {{< drg/requirement number="5b" />}}
 
-Pick two actions you can show clearly and safely. The easiest pair for many Scouts is **percolation** and **capillary action** because they are simple to demonstrate with cups, soil, water, and paper materials.
+Pick two actions you can show clearly and safely. The easiest pair for many Scouts is **percolation** and **capillary action** because they are simple to demonstrate with cups, soil, and water.
 
 ### Percolation
 
@@ -48,11 +48,11 @@ Percolation is water moving downward through soil because of gravity. Sandy soil
 
 ### Capillary action
 
-Capillary action is water moving upward or sideways through tiny spaces in soil. Plants depend on this movement. You can demonstrate it with a strip of paper towel or with dry soil touching water from below and watching the moisture rise.
+Capillary action is water moving upward or sideways through tiny spaces in soil. Plants depend on this movement. You can demonstrate it with a clear cup or tube of dry soil: stand the bottom in water and watch the moisture climb.
 
 ### Precipitation, evaporation, and transpiration
 
-These are also good choices if you can show them clearly. For example, you might collect rain in a gauge, mark water loss from a shallow pan over time, or place a plastic bag over leaves and watch moisture collect from transpiration.
+These are also good choices if you can show them clearly. The requirement asks for actions of water "in relation to soil," so soil has to be part of each one. For example, sprinkle water on a tray of bare soil and a tray of covered soil to show what falling rain does. Weigh a pan of wet soil each day to show evaporation. Or place a plastic bag over the leaves of a potted plant, watch water collect inside, and explain that it came up from the soil.
 
 {{< drg/video
     title="Capillary Rise (video)"

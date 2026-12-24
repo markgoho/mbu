@@ -21,7 +21,7 @@ This requirement is where the badge becomes hands-on. You must choose exactly **
 - **[Req 7c — Seed a Conservation Plot](/merit-badges/soil-and-water-conservation/guide/req7c/)**: Restore a larger area by seeding grasses or legumes suited to erosion control, habitat improvement, or soil building.
 - **[Req 7d — Map Soils with a Survey Report](/merit-badges/soil-and-water-conservation/guide/req7d/)**: Use a soil survey to read mapped soils, trace an area with several soil types, and connect map symbols to real land characteristics.
 - **[Req 7e — Find and Fix Local Problems](/merit-badges/soil-and-water-conservation/guide/req7e/)**: Survey your neighborhood, camp, school, or park for erosion, sedimentation, or pollution problems and propose practical fixes.
-- **[Req 7f — Design Your Own Conservation Project](/merit-badges/soil-and-water-conservation/guide/req7f/)**: Create or carry out another approved project that clearly protects soil or water.
+- **[Req 7f — Another Conservation Project](/merit-badges/soil-and-water-conservation/guide/req7f/)**: Carry out another project, approved by your counselor, that clearly protects soil or water.
 
 ## How to Choose
 

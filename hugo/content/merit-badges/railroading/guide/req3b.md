@@ -49,7 +49,7 @@ Engineers are responsible for operating the locomotive safely and efficiently. T
 
 ### Train Dispatcher
 
-Dispatchers control train movements across a territory from a centralized control center. They use computer-aided dispatch systems to route trains, issue track authorities, and coordinate maintenance windows. Dispatchers must hold an FRA certification. The job requires strong situational awareness, calm under pressure, and excellent communication skills.
+Dispatchers control train movements across a territory from a centralized control center. They use computer-aided dispatch systems to route trains, issue track authorities, and coordinate maintenance windows. Railroads train dispatchers and certify them under federal rules. The job requires strong situational awareness, calm under pressure, and excellent communication skills.
 
 ### Railroad Civil/Track Engineer
 
