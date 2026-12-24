@@ -18,6 +18,8 @@ Before you do anything else, get your counselor's approval.
 
 {{< drg/safety-first >}}
 Ask how old the building is. If it was built before 1978, or nobody knows, do not use it for this requirement. The old paint may contain lead. Also skip old painted furniture unless you know the paint is lead-free. Choose something that keeps your feet on the ground, too.
+
+Ask about outdoor wood too. A wooden fence, deck, or play set built before 2004 may have been treated with arsenic, and sanding it puts the arsenic into the air. Unless the owner knows it is cedar or redwood with no old paint, choose a different project.
 {{< /drg/safety-first >}}
 
 {{< drg/download
@@ -32,7 +34,7 @@ Try to avoid picking two projects that are almost the same. The requirement is s
 Good pairings might include:
 
 - an **interior wall** and a **piece of furniture**
-- a **door** and a **fence**
+- a **door** and a **fence** (check the fence's age first)
 - a **concrete floor** and a **wood porch rail**
 
 That way, you will have to think about differences in porosity, wear, moisture exposure, and finish choice.

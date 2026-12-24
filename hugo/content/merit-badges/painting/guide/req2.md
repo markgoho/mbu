@@ -51,7 +51,7 @@ Even a clear finish with no added color is still a coating. Its job may be prote
 
 {{< drg/requirement number="2b" />}}
 
-These names describe how the paint is made and how it behaves. They affect drying time, cleanup, smell, flexibility, and durability.
+These names describe how the paint is made and how it behaves. They affect drying time, cleanup, smell, flexibility, and durability. The groups overlap: most acrylic paints are water-based, and so are latex paints. "Acrylic" names the binder that holds the paint together, and "water-based" names the liquid that thins it.
 
 | Paint type | Main strengths | Watch-outs | Typical uses |
 |---|---|---|---|

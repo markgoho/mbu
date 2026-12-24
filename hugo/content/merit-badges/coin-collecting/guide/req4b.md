@@ -50,7 +50,7 @@ The 2005 nickels changed both sides of the coin — something rarely done:
 In 2006, Monticello returned to the reverse, but the obverse got a permanent update. The new **forward-facing portrait** of Jefferson, designed by **Jamie Franki** based on the Rembrandt Peale painting of 1800, replaced the classic left-facing profile. This was the first time a regular U.S. circulating coin depicted a president facing forward instead of in profile.
 
 **Design features:**
-- **Obverse:** Jefferson facing forward. The word "Liberty" is in Jefferson's own handwriting. Designer's initials "JNF" (Jamie N. Franki) appear below the portrait.
+- **Obverse:** Jefferson facing forward. The word "Liberty" is in Jefferson's own handwriting. Designer's initials "JNF" (Jamie N. Franki) are on the edge of Jefferson's coat, at the lower left.
 - **Reverse:** Felix Schlag's 1938 view of Monticello, restored by Mint sculptor-engraver **John Mercanti**. Schlag's initials "FS" are now on this side, to the right of Monticello.
 
 Nickels made in 2026 carry the dates "1776 ~ 2026" for the nation's 250th birthday.
@@ -66,7 +66,7 @@ Compare a 2003 nickel and a 2006 nickel side by side. Even though both show Jeff
 | Obverse (1959–1965) | Felix Schlag | None | Not on the coin |
 | Obverse (1966–2004) | Felix Schlag | FS | Under the portrait |
 | Obverse (2005) | Joe Fitzgerald | JF | Look near the rim |
-| Obverse (2006–present) | Jamie Franki | JNF | Below the portrait |
+| Obverse (2006–present) | Jamie Franki | JNF | Lower left, on the edge of his coat |
 | Reverse (1959–2003) | Felix Schlag | None | His initials are only on the front |
 | Reverse (2006–present) | Felix Schlag | FS | Right of Monticello |
 | 2004 Peace Medal reverse | Norman E. Nemeth | NEN | Look near the rim |
