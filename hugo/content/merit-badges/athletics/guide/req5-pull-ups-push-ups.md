@@ -72,9 +72,9 @@ The world record for most push-ups in one hour is over 3,300 — that is more th
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="Army PFT Pull-Up Standards"
-    url="https://www.military.com/military-fitness/army-fitness-requirements"
-    description="See how the U.S. military uses pull-ups and push-ups as measures of fitness — and how your numbers compare." >}}
+    title="Army Fitness Test"
+    url="https://www.army.mil/aft/"
+    description="See the events the U.S. Army uses to measure fitness today." >}}
 
 {{< drg/next-page
     text="You have learned how to build upper-body strength with bodyweight exercises."
