@@ -44,7 +44,7 @@ Driveways and bus lanes are the most dangerous part of this job. Measure with an
     title="Create Your Own Landscape Design | Site Survey (video)"
     url="https://youtu.be/6fLp1fWKzjQ?si=9c4WHFrHoS30ltSk" >}}
 
-{{< drg/checklist title="What Your Original Site Plan Should Show" subtitle="These are the features your counselor will expect to see" >}}
+{{< drg/checklist title="What Your Original Site Plan Should Show" subtitle="Draw the driveway and the path to the main entry, plus any of the other features your site has" >}}
 - **Arrival areas**: bus drop-off, parking edge, or driveway approach
 - **Main pedestrian route**: sidewalk or path to the front entry
 - **Structures**: building edge, walls, canopies, signs, fences, or railings
