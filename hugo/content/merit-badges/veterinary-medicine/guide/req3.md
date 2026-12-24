@@ -78,7 +78,7 @@ The pamphlet recommends planning your veterinary-school application **14 to 18 m
 {{< drg/external-link
     title="AAVMC — Veterinary Medical School Admission Requirements"
     url="https://www.aavmc.org/"
-    description="The Association of American Veterinary Medical Colleges provides admissions guidance, school listings, and prerequisite information." >}}
+    description="The American Association of Veterinary Medical Colleges provides admissions guidance, school listings, and prerequisite information." >}}
 
 {{< drg/external-link
     title="AVMA — Become a Veterinarian"

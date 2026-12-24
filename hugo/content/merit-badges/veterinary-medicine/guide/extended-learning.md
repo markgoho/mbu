@@ -62,7 +62,7 @@ If you enjoy science and problem-solving, watch how technology changes different
     description="The main professional association for veterinarians in the United States, with career information, ethics resources, and public-health topics." >}}
 
 {{< drg/org-card
-    name="Association of American Veterinary Medical Colleges"
+    name="American Association of Veterinary Medical Colleges"
     url="https://www.aavmc.org/"
     description="A key source for veterinary-school information, admissions guidance, and pre-vet career exploration." >}}
 

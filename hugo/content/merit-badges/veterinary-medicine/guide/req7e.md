@@ -16,7 +16,7 @@ Veterinary work changes constantly. New medicines appear, disease threats shift,
 
 ## Why continuing education matters
 
-Veterinarians and veterinary technicians are licensed or credentialed professionals. In many states, they must complete a certain number of **continuing education (CE)** hours during each renewal period to keep their license active. Specialty careers may also have added expectations such as board-certification maintenance, conference attendance, published research, or job-specific recertification.
+Veterinarians and veterinary technicians are licensed or credentialed professionals. Every state makes veterinarians complete a certain number of **continuing education (CE)** hours during each renewal period to keep their license active. Rules for technicians differ more from state to state. Specialty careers may also have added expectations such as board-certification maintenance, conference attendance, published research, or job-specific recertification.
 
 Because rules vary by state and specialty, the best answer for your counselor should connect to your chosen field and location. If you can, look up your state's veterinary licensing board or the main professional organization for that specialty.
 
@@ -46,9 +46,9 @@ If you cannot find the exact CE number for your chosen career quickly, bring one
     url="https://www.youtube.com/watch?v=OtNdXANrZvI" >}}
 
 {{< drg/external-link
-    title="AVMA — Continuing Education Resources"
-    url="https://www.avma.org/education/center-for-veterinary-accreditation"
-    description="AVMA resources are a useful starting point for understanding accreditation, credentials, and professional standards in veterinary careers." >}}
+    title="AAVSB — Maintaining Your License"
+    url="https://www.aavsb.org/licensure/maintaining-your-license/"
+    description="The group of state veterinary boards explains continuing education and links to a tool for checking each state's rules." >}}
 
 You have now finished the badge requirements. The next page looks beyond the badge and shows where veterinary learning can lead next.
 

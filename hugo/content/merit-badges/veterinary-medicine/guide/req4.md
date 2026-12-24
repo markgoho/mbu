@@ -18,7 +18,7 @@ The merit badge pamphlet explains that **registered veterinary technicians (R.V.
 
 ## Training required
 
-The pamphlet says most accredited veterinary-technology programs lead to an **associate's degree after about two years of study**. Some technicians complete a bachelor's degree, which can open the door to more responsibility. Programs also include hands-on clinical training, and nearly every state requires passing a state and/or national exam before a technician can practice.
+The pamphlet says most accredited veterinary-technology programs lead to an **associate's degree after about two years of study**. Some technicians complete a bachelor's degree, which can open the door to more responsibility. Programs also include hands-on clinical training, and most states require passing a state and/or national exam before someone can use the technician title. As of 2026, eight states don't regulate technicians, but technicians there can still earn a voluntary credential ([state list](https://www.aavsb.org/wp-content/uploads/2026/08/2026-Reg-Non-Reg-Jurisdictions.pdf)).
 
 {{< drg/checklist title="What Technician Training Includes" subtitle="Common parts of an R.V.T. or A.H.T. program" >}}
 - **Animal handling and restraint**: Keeping patients and staff safe.
