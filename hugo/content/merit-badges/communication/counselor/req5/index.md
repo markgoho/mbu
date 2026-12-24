@@ -40,7 +40,7 @@ Fair: keeps facts and opinions apart | "The plan costs $2 million" and "it's a w
 
 {{< mbc/qa >}}
 They went before asking you | Your call. The text says "approved by your counselor" but doesn't say "in advance". If you'd have approved it, approve it now.
-They want to watch it live online | You can approve that. The text says "attend", not "in person". They follow it as it happens and take notes. Going in person is better practice, and Citizenship in the Community requires it.
+They want to watch it live online | Only if something keeps them from going in person, and only if you approve it beforehand. The Guide to Advancement strongly recommends going in person and says online "should be extremely rare" (5.0.8.0). If you approve it, they follow the meeting as it happens and take notes. Citizenship in the Community requires in person.
 They watched a recording | Not met. Watching it later isn't attending.
 Two sides only | Enough. A debate is one of the examples, and it usually has two.
 Everyone agreed | Not met yet. The text needs several points of view on one issue. Ask first: "Did anyone from the public see it differently?" If not, they go to another one.

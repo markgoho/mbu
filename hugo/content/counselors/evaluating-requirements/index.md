@@ -18,7 +18,7 @@ You aren't grading the Scout. You're checking that they did what the requirement
 
 {{< mbc/split >}}
 {{< mbc/card title="No less" icon="list-checks" >}}
-- *Demonstrate* means you watch them do it.
+- *Demonstrate* means they physically do it, ideally in front of you (5.0.8.0).
 - *Three* means three.
 - In a group class, every Scout does the work personally (7.0.3.2).
 {{< /mbc/card >}}
@@ -36,10 +36,10 @@ You aren't grading the Scout. You're checking that they did what the requirement
 The verb decides what you need to see. "Just 'telling' isn't enough" when it says *show* (10.1.2.0).
 
 {{< mbc/verbs >}}
-chat-circle-text | Discuss | A real back-and-forth with you. | A written product. A worksheet alone doesn't meet it. | 7.0.4.8
+chat-circle-text | Discuss | A real back-and-forth with you. A video call can work. | A written product. A worksheet or a few text messages don't meet it. | 5.0.8.0, 7.0.4.8
 microphone | Tell | They say it to you, in their own words. A worksheet alone doesn't meet it. | Textbook wording or a set length. | 7.0.4.8
-lightbulb | Explain · Describe | Their own words, spoken or written. | Textbook wording or a set length. |
-hand-pointing | Show · Demonstrate | They do it while you watch, in person or on live video. | Telling you how they would do it isn't enough. | 10.1.2.0
+lightbulb | Explain · Describe | Their own words, spoken or written, and more than just a few. | Textbook wording or a set length. | 5.0.8.0
+hand-pointing | Show · Demonstrate | They do it while you watch. If that isn't possible, a recording can count for *demonstrate*. | Telling you how they would do it isn't enough. | 5.0.8.0, 10.1.2.0
 list-checks | List · Report · Present | The list, report or presentation itself. | Any particular format: typed, handwritten, spoken and photographed all count. | 10.1.2.0
 hammer | Make · Build · Collect | The thing itself, or photos or an adult's word if it can't travel. | Your idea of how good it should be. | 7.0.3.1
 binoculars | Identify | They correctly name or pick out the items. | More items than the requirement asks for. |
@@ -76,6 +76,9 @@ Nothing about how many warning signs, and nothing about vocabulary.
 Correct but short? | Yes. Short isn't the same as incomplete.
 Rough, in their own words? | Yes. Requirements ask for understanding, not polish.
 Brought a worksheet for a "discuss" requirement? | No. A worksheet can't replace discussing, telling, showing or demonstrating, and you can't require one (7.0.4.8).
+Sent a video of a *demonstrate* requirement? | Yes, when doing it in front of you isn't possible. It has to be safe to do and to film, done correctly, and you have to be able to see every essential part (5.0.8.0). The Guide doesn't say this about *show*, so there it's your call.
+Had help from AI or a grammar checker? | Fine for written work, if the Scout tells you about it and the final result is their own original work (5.0.8.0). Ask everyone: "Did you use any tools? What did they do, and what did you do?"
+Went to a meeting online? | Only if you approved it beforehand. For "attend a meeting," the Guide strongly recommends going in person and says online "should be extremely rare" (5.0.8.0).
 Did it before starting the badge? | Your call (7.0.0.3). Work done before joining Scouts BSA, or as a Cub Scout, doesn't count (7.0.0.0).
 One activity covers two requirements? | Yes, if they match exactly and have the same purpose. If they only look alike, the Scout can use the same event but has to do everything each one asks (4.2.3.6).
 Can't bring the project? | Yes. Photos or an adult's confirmation are fine (7.0.3.1).
@@ -89,4 +92,4 @@ The badge is earned (7.0.4.6). The unit leader's conversation with the Scout aft
 
 ---
 
-*Sources: Guide to Advancement (2025 edition, 2026 printing), topics 4.2.0.1, 4.2.3.6, 7.0.0.0, 7.0.0.2, 7.0.0.3, 7.0.3.1, 7.0.3.2, 7.0.3.3, 7.0.4.6, 7.0.4.8, 10.1.2.0. [Read the Guide on scouting.org](https://www.scouting.org/resources/guide-to-advancement/).*
+*Sources: Guide to Advancement (2025 edition, 2026 printing), topics 4.2.0.1, 4.2.3.6, 5.0.8.0, 7.0.0.0, 7.0.0.2, 7.0.0.3, 7.0.3.1, 7.0.3.2, 7.0.3.3, 7.0.4.6, 7.0.4.8, 10.1.2.0. [Read the Guide on scouting.org](https://www.scouting.org/resources/guide-to-advancement/).*
