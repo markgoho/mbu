@@ -33,7 +33,7 @@ For a long time, people described America as a "melting pot" — a place where a
 
 ## Kinds of Cultural Groups
 
-When this merit badge talks about "groups," it means the racial, ethnic, and religious communities that make up America. Here is a look at some of the broad categories you might explore. Remember — every group listed here contains many sub-groups, each with its own unique traditions.
+When this merit badge talks about "groups," it means communities with different racial, cultural, national, or ethnic backgrounds. You choose three, and one must come from your own background. Here is a look at some of the broad categories you might explore. Remember — every group listed here contains many sub-groups, each with its own unique traditions.
 
 ### Racial and Ethnic Groups
 
@@ -47,7 +47,7 @@ For the 2020 Census, people named 1,187 different American Indian and Alaska Nat
 
 ### Religious Groups
 
-America's commitment to religious freedom has made it one of the most religiously diverse countries on Earth. Christianity, Judaism, Islam, Hinduism, Buddhism, Sikhism, and many other faiths all have strong communities here. Each religion brings its own holidays, rituals, values, and community institutions — from churches and synagogues to mosques and temples. Understanding these traditions helps you see the world through someone else's eyes.
+America's commitment to religious freedom has made room for people of many faiths. Christianity, Judaism, Islam, Hinduism, Buddhism, Sikhism, and many other faiths all have strong communities here. Each religion brings its own holidays, rituals, values, and community institutions — from churches and synagogues to mosques and temples. Understanding these traditions helps you see the world through someone else's eyes.
 
 {{< drg/tip >}}
 If you visit a place of worship for this badge, call ahead and ask if visitors are welcome and whether there is a dress code or any customs you should know about. Most communities are happy to have respectful guests and will be glad to answer your questions.

@@ -13,10 +13,10 @@ next_title: "Imagining a Single-Culture World"
 
 This requirement is your chance to step into someone else's world. You will choose **two** of the five options below, and each one must involve a **different cultural group**. For example, you might attend a Diwali festival (Hindu tradition) for one option and visit a historically Black university for another.
 
-Before you dive in, take a moment to think about the groups you want to explore. Choose communities that are genuinely new to you — that is where the real learning happens.
+Before you dive in, take a moment to think about the groups you want to explore. You need **three groups** with different racial, cultural, national, or ethnic backgrounds, and **one of them must come from your own background**. For the other two, pick groups you are curious to know better.
 
 {{< drg/tip >}}
-Pick your three cultural groups for the entire badge early on. Requirements 2, 3, and 4 also ask you to work with specific groups. Having a plan from the start will help everything connect.
+Pick your three cultural groups for the entire badge early on. You use the same three groups for requirements 1, 2, and 3. Having a plan from the start will help everything connect.
 {{< /drg/tip >}}
 
 ---
@@ -66,7 +66,7 @@ Institutions tell you a lot about what a community values. A place of worship re
 
 **Ideas for visits:**
 
-- A mosque, synagogue, temple, gurdwara, or church serving a community different from your own
+- A mosque, synagogue, temple, gurdwara, or church that is identified with one of your groups
 - A tribal college or historically Black college or university (HBCU)
 - A cultural heritage center or community organization
 - A language school (Chinese school, Hebrew school, etc.)
