@@ -54,7 +54,7 @@ Usain Bolt's world record 100-meter dash (9.58 seconds, set in 2009) means he co
 Field events take place in designated areas on or near the track. They focus on jumping and throwing — skills that combine power, technique, and coordination.
 
 - **Jumping** — Long jump, high jump, triple jump, and pole vault. Each event rewards explosive leg power and precise form.
-- **Throwing** — Shot put, discus, javelin, and hammer throw. These events channel full-body strength into a single powerful motion.
+- **Throwing** — Shot put, discus, javelin, and hammer throw. These events channel full-body strength into a single powerful motion. They aren't part of this badge, and Scouting's safety rules prohibit shot put and hammer at Scouting activities, so learn them with a school or club coach.
 
 {{< drg/safety-first >}}
 Field events involve heavy objects moving at high speeds. Never enter a throwing area while athletes are competing, and always wait for the official's signal before retrieving equipment.

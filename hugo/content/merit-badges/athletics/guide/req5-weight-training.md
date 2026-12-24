@@ -30,7 +30,9 @@ The bench press is the standard measure of upper-body pushing strength. It prima
 5. **Rack:** When your set is complete, guide the bar back onto the rack hooks.
 
 {{< drg/safety-first >}}
-**Never bench press without a spotter.** If you fail a rep and the bar lands on your chest or neck, it can cause serious injury. A spotter stands behind the bench, ready to assist if you cannot complete a rep. No spotter? Use dumbbells instead — they can be safely dropped to the sides.
+**Never lift alone.** A qualified trainer or coach should show you the form and stay with you the whole time you lift.
+
+**Never bench press without a spotter.** If you fail a rep and the bar lands on your chest or neck, it can cause serious injury. A spotter stands behind the bench, ready to assist if you cannot complete a rep. No spotter? Wait until you have one.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/bench-press-form.avif" alt="Two views of a bench press. From the side, the lifter lies on the bench with feet flat and the bar over the chest, and a spotter stands behind with a hand close under the bar. From above, the bar crosses the middle of the chest, the upper arms are at 45 degrees to the body, and a collar holds the plate on each end" caption="Top: arms up, spotter ready. Bottom: bar down at mid-chest, seen from above. Put a collar on each end so the plates can't slide." >}}
@@ -71,6 +73,7 @@ The number on the bar does not matter as much as your form. A Scout who bench pr
 ### Gym Safety Rules
 
 {{< drg/checklist title="Weight Room Code of Conduct" subtitle="Follow these every time" >}}
+- Lift only while a qualified trainer or coach is supervising.
 - Always use a spotter for bench press and any exercise where the weight is over your body.
 - Wear closed-toe shoes with flat, stable soles. No sandals.
 - Rerack your weights when you are done. This is both courtesy and safety.

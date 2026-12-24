@@ -47,10 +47,10 @@ The high jump is about converting horizontal speed into vertical height. You run
 4. **Landing** — Land on your upper back and shoulders on the crash mat. Never land on your head or neck.
 
 **Standing High Jump:**
-Jump vertically from a standstill, using arm swing and leg drive to reach maximum height.
+Jump straight up and over a light bar from a standstill, using arm swing and leg drive. You may rock from heels to toes, but your feet leave the ground only once. Use a bar that falls off at a touch, start low, and land on both feet on level grass or a firm, non-slip mat. Never go over headfirst.
 
 {{< drg/safety-first >}}
-High jump requires a proper crash mat (landing pad) that is at least 16 feet wide, 8 feet deep, and 26 inches thick for practice. Never attempt high jump without a regulation mat — landing on hard ground or an inadequate pad can cause serious injury.
+The **running** high jump requires a proper crash mat (landing pad) that is at least 16 feet wide, 8 feet deep, and 26 inches thick for practice. Never attempt the running high jump without a regulation mat and a coach who knows the event — landing on hard ground or an inadequate pad can cause serious injury.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/long-jump-measure.avif" alt="Long jump pit from above. The distance runs straight from the takeoff line to a handprint in the sand, which is closer to the line than the footprints" caption="Measure from the takeoff line to the nearest mark in the sand. Here a hand landed behind the feet, so the hand counts." >}}
