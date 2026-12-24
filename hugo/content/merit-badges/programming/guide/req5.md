@@ -24,11 +24,15 @@ You must choose exactly **three** options here — and in this badge, that means
 
 {{< drg/checklist title="Choosing your three languages and environments" subtitle="Pick combinations that show variety without becoming overwhelming" >}}
 - **Start with confidence**: Make your first project in a language or platform where you can get a working result fairly quickly.
-- **Change something meaningful**: Your second and third choices should differ in language, development environment, or style of project.
+- **Change something meaningful**: The requirement asks for three different languages **and** three different development environments, so change both each time.
 - **Match the environment to the job**: A browser editor, desktop IDE, robotics tool, or game engine each teaches different habits.
 - **Think about what you will gain**: One project might teach clear syntax, another debugging tools, and another how software connects to real users or devices.
 - **Keep the scope reasonable**: A small program that works and that you can explain is better than a giant project you do not fully understand.
 {{< /drg/checklist >}}
+
+{{< drg/tip >}}
+Thinking of asking an AI tool for help? Talk with your counselor first, and tell them exactly how you used it. Scouting America expects the finished work to be your own, and you have to debug, demonstrate, and explain every program yourself.
+{{< /drg/tip >}}
 
 A strong set of three might look like this:
 

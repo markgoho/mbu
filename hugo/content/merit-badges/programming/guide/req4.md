@@ -44,7 +44,7 @@ A trade secret protects valuable information a company keeps private, such as an
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Four Different Types of Intellectual Property (PDF)"
+    title="Four Different Types of Intellectual Property (Word document)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Programming/Req4-IP.docx"
     description="This official resource gives a simple comparison of the main protection types and how they apply to software-related work." >}}
 
@@ -63,7 +63,7 @@ If you ever wonder whether you own software or only have permission to use it, r
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="The Difference Between Licensing and Owning Software (PDF)"
+    title="The Difference Between Licensing and Owning Software (Word document)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Programming/Req4-IP.docx"
     description="This official explanation helps you discuss why most software users receive permission to use software rather than full ownership rights." >}}
 

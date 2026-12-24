@@ -81,7 +81,7 @@ When you discuss history with your counselor, connect each milestone to a real e
     url="https://youtu.be/K5yv7dY17EA?si=yYdqNCZwa0w0SzJs" >}}
 
 {{< drg/external-link
-    title="Example With Code Examples and Pictures (PDF)"
+    title="Example With Code Examples and Pictures (Word document)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Programming/Req2-History.docx"
     description="This official resource gives short examples and visuals you can use to compare older and newer programming approaches." >}}
 
