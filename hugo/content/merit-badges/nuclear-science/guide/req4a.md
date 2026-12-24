@@ -46,5 +46,5 @@ If you want a more dramatic visual of radiation, the next classic experiment let
 
 {{< drg/next-page
     text="Want to make radiation visible?"
-    teaser="Build or observe a cloud chamber and watch particles leave tracks through supersaturated vapor."
+    teaser="Make a cloud chamber and watch particles leave tracks through supersaturated vapor."
     url="/merit-badges/nuclear-science/guide/req4b/" >}}
