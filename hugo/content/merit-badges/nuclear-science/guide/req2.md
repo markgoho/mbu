@@ -72,10 +72,10 @@ Look for an element where the **atomic number** stays the same but the **mass nu
 - **Electrons**: for a neutral atom, these match the proton count.
 - **Atomic number**: the proton count.
 - **Mass number**: protons plus neutrons.
-- **Isotope notation**: for example, carbon-12 or \(^12_6\text{C}\).
+- **Isotope notation**: for example, carbon-12 or ¹²₆C.
 {{< /drg/checklist >}}
 
-A good set of models does not need to be fancy. Colored clay, beads, paper circles, or a digital drawing can all work if the structure is clear.
+A good set of models does not need to be fancy. The requirement asks for 3-D models, so use colored clay, beads, foam balls, or something else with depth, not a flat drawing. The quark part can be a model or a diagram.
 
 ### Showing quarks
 

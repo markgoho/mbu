@@ -51,8 +51,8 @@ Afterward, be ready to summarize the experience in four parts:
 
 That structure keeps your report from turning into a random list of cool details.
 
-{{< drg/be-prepared title="If the visit is online or brief" >}}
-If you cannot tour a large facility in person, you can still succeed by arranging a virtual discussion with a scientist or professor. Ask for a short explanation of the lab's main research question, the equipment they use, and what kind of data they collect.
+{{< drg/be-prepared title="If you cannot visit in person" >}}
+This requirement says to visit, and it does not mention an online visit. The place does not have to be large. A physics lab at a nearby college counts. If nothing is close enough, talk to your counselor or choose Req 3b2, which you can do from home.
 {{< /drg/be-prepared >}}
 
 If travel is not possible, the research-based option gives you another way to explore the same field.
