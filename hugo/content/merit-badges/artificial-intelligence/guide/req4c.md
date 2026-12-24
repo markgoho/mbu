@@ -27,7 +27,7 @@ Because ethics is personal. You need to decide what YOU believe is right and wro
 
 ### Step 1: Choose Your Principles
 
-Start by choosing 5–8 principles that you believe should govern the use of AI. Here are categories to consider, but you should phrase these in your own words:
+Start by choosing a few principles (the requirement doesn't set a number; 5–8 works well) that you believe should govern the use of AI. Here are categories to consider, but you should phrase these in your own words:
 
 - **Fairness:** AI should treat all people equally, regardless of race, gender, age, or background.
 - **Transparency:** People should know when they are interacting with AI, and companies should be able to explain how their AI makes decisions.

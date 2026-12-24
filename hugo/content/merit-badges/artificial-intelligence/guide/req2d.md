@@ -19,7 +19,7 @@ This distinction matters because the term "AI" gets thrown around a lot in marke
 
 ## The Key Question: Does It Learn?
 
-Here is the simplest way to decide: **Does the system learn from data and adapt, or does it follow a fixed set of rules that never change?**
+Here is a simple way to decide: **Does the system learn from data and adapt, or does it follow a fixed set of rules that never change?** It works for most examples today, but it isn't perfect. Some early AI, such as chess programs and expert systems, ran on rules that people wrote. If a case is close, explain your reasoning.
 
 - **AI:** A photo app that gets better at recognizing your face over time → It learns from new photos.
 - **Not AI:** A motion-sensor porch light that turns on when someone walks by → It follows a single fixed rule.

@@ -44,7 +44,7 @@ AI does not have opinions or prejudices. But it learns from data created by huma
 
 ### Real-World Example
 
-In 2018, researchers discovered that some commercial facial recognition systems had error rates of up to 35% for darker-skinned women, compared to less than 1% for lighter-skinned men. The AI was not intentionally biased — it simply had far more training examples of lighter-skinned faces.
+In 2018, [researchers tested](https://proceedings.mlr.press/v81/buolamwini18a.html) three commercial programs that guess a person's gender from a photo. The error rate was up to about 35% for darker-skinned women, but under 1% for lighter-skinned men. The researchers also found that photo sets used to test such systems were mostly lighter-skinned faces, so a problem like this could go unnoticed.
 
 {{< drg/safety-first >}}
 AI bias is not just a technical problem — it can have real consequences for real people. Biased AI in hiring can deny someone a job. Biased AI in healthcare can lead to worse treatment for certain patients. Biased AI in criminal justice can result in unfair sentencing. Recognizing bias is the first step to fixing it.

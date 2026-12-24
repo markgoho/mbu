@@ -25,7 +25,7 @@ British mathematician Alan Turing published a groundbreaking paper called "Compu
 
 ### 1956 — The Birth of AI at Dartmouth
 
-A group of researchers gathered at Dartmouth College in New Hampshire for a summer workshop. They believed that "every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it." At this workshop, the term **"artificial intelligence"** was officially coined. The field had a name — and a mission.
+A group of researchers gathered at Dartmouth College in New Hampshire for a summer workshop. They believed that "every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it." John McCarthy and three others had used the term **"artificial intelligence"** in their 1955 proposal for the workshop. The field had a name — and a mission.
 
 ### 1966 — ELIZA, the First Chatbot
 
