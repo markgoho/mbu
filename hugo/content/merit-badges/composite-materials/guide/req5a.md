@@ -77,7 +77,7 @@ Take photos at every stage — unmixed materials, the lay-up process, the curing
 
 If you want to propose your own Project 2, here are ideas to get your thinking started. Always confirm with your counselor before committing.
 
-- **Fiberglass over foam** — Shape a block of rigid foam into a shape (a fin, a small boat hull, a phone stand), then lay fiberglass over it to create a strong, lightweight shell
+- **Fiberglass over foam** — Shape a block of rigid foam (a fin, a small boat hull, a phone stand), then lay fiberglass over it to create a strong, lightweight shell. Don't use polystyrene foam such as Styrofoam. Polyester resin dissolves it
 - **Composite picture frame** — Lay up fiberglass or carbon fiber fabric on a flat mold, cure, cut to shape, and finish the edges
 - **Tensile test samples** — Make several small composite strips using different fiber orientations, then test their strength with your counselor (great for demonstrating how fiber direction affects properties)
 - **Repair project** — If you have a cracked fiberglass item (canoe, kayak, bumper), repair it using proper composite repair techniques
