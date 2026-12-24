@@ -91,7 +91,7 @@ The [Leave No Trace Seven Principles](https://lnt.org/why/7-principles/) most di
 - **Minimize campfire impacts** — not directly applicable here, but the spirit of reducing impact applies
 - **Respect wildlife** — don't disturb animal habitat while placing or collecting signs
 
-The **Outdoor Code** commitment to being "considerate of others" applies too: your signs are temporary communications, not permanent alterations to shared natural spaces.
+The **Outdoor Code** promise to "be considerate in the outdoors" applies too: your signs are temporary communications, not permanent alterations to shared natural spaces.
 
 {{< drg/checklist title="Req 7 Readiness" >}}
 - [ ] Have planned a route of at least one mile

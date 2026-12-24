@@ -40,7 +40,7 @@ Humans have been developing communication systems for thousands of years. Here a
 | Era | Development |
 |-----|------------|
 | Ancient Greece | Fire beacons on hilltops warned of approaching armies across long distances |
-| ~500 BCE | Greek soldiers used the *scytale* rod to encode military messages |
+| ~400s BCE | Spartan commanders used the *scytale* rod to send military messages, according to later Greek writers |
 | 1400s | European navies developed flag codes for ship-to-ship signaling |
 | 1794 | The first official message travels along Claude Chappe's line of mechanical semaphore towers in France |
 | 1824 | Louis Braille adapts a military night-writing system into the tactile alphabet used worldwide today |

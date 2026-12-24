@@ -40,7 +40,7 @@ Outdoor warning sirens tell people who are outside to get indoors and find out m
 Smoke detectors emit a piercing beep pattern (typically three beeps, pause, three beeps) standardized nationally. Carbon monoxide alarms use a different pattern to distinguish the danger. These are one of the most common life-saving sound signals in everyday life.
 
 **6. Distress Whistle (Three Blasts)**
-Three short blasts on a whistle is the universal outdoor distress signal—recognized in wilderness search and rescue, boating, and outdoor education contexts. A rescue whistle carries farther than a shout with far less energy.
+Three short blasts on a whistle is the universal outdoor distress signal—recognized in wilderness search and rescue and outdoor education. On the water it can mean something else: three short blasts from a boat mean its engine is running in reverse. A rescue whistle carries farther than a shout with far less energy.
 
 **7. Buoy Bell / Whistle Buoy**
 Navigational buoys in harbors and shipping channels use bells, whistles, or horns powered by wave action to signal their location in fog. Mariners listen for these when visibility drops.
