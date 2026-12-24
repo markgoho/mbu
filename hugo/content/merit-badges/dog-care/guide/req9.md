@@ -48,7 +48,7 @@ That means a Scout in one town may have a different answer from a Scout a few mi
 - **Are there rules about barking, cleanup, or dogs in public spaces?**
 {{< /drg/checklist >}}
 
-The official video below is state-specific, but it can still help you understand the kinds of legal issues animal control laws often address.
+The video below covers one state, Michigan, but it can still help you understand the kinds of legal issues animal control laws often address.
 
 {{< drg/video
     title="Michigan's Animal Control Laws (video)"
