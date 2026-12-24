@@ -78,7 +78,7 @@ Scenery building is teamwork. You will be part of a crew working under the direc
 - **Volunteer for tasks.** Even if a job seems boring (like priming a wall for the third time), it all contributes to the final product.
 
 {{< drg/did-you-know >}}
-Broadway shows sometimes spend over a million dollars on scenery alone. The set for the musical *Hamilton*, with its iconic rotating turntables, weighs over 20 tons and required months of engineering and construction in a specialized scenic studio.
+The Broadway set for *Hamilton* was built twice. A scenic studio outside New York City built and painted the whole thing, then took it apart and moved it to the theater. [Putting it back together took about eight weeks](https://playbill.com/article/watch-hamiltons-iconic-set-be-built-before-your-eyes).
 {{< /drg/did-you-know >}}
 
 ### Explore More Resources

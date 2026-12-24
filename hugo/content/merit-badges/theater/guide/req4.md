@@ -13,7 +13,7 @@ next_title: "Theater Terminology"
 
 Mime and pantomime are the art of telling a story using only your body — no words, no props, no set. Everything the audience "sees" is created by your movements, gestures, facial expressions, and physical illusions. It is one of the purest forms of acting because you cannot rely on dialogue to communicate. Your body has to do all the work.
 
-Your counselor will choose one of the following six scenarios for you to perform. Since you will not know which one they will pick, you should prepare for all of them.
+Your counselor will choose one of the following six scenarios for you to perform. If you do not know which one they will pick, practice all six.
 
 ### The Six Scenarios
 

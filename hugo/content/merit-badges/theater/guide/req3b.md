@@ -98,7 +98,7 @@ What if someone shows up on performance day still shaky on their lines or blocki
 
 ### Explore More Resources
 
-{{< drg/external-link title="Stage Directions Magazine" url="https://www.stage-directions.com/" description="Practical articles on directing, stage management, and technical theater for community and school productions." >}}
+{{< drg/external-link title="An Introduction to Stage Direction (PDF)" url="https://aact.org/sites/default/files/2025-02/introduction-to-stage-direction.pdf" description="An 11-page guide to the director's job and to moving actors on stage, from the American Association of Community Theatre." >}}
 
 {{< drg/image src="images/stage-areas-and-a-cross.avif" alt="Stage seen from above, split into nine areas from upstage right to downstage left, with an arrow showing an actor crossing downstage right" caption="Left and right are the actor’s, facing the audience. In a script, this cross is written X DSR." >}}
 

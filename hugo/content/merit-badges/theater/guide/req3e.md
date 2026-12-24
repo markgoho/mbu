@@ -124,7 +124,7 @@ Hair is part of the total look. Depending on your character, you may need:
 
 ### Explore More Resources
 
-{{< drg/external-link title="Stage Makeup Online" url="https://www.stagemakeup.com/" description="Tutorials and product guides specifically designed for theater makeup applications." >}}
+{{< drg/external-link title="How to Create Old-Age Makeup for the Stage (video)" url="https://playbill.com/article/make-up-tutorial-how-to-create-old-age-make-up-for-the-stage" description="A three-minute Playbill video in which a makeup artist paints wrinkles and sun spots for an older character." >}}
 
 {{< drg/image src="images/character-makeup-comparison.avif" alt="A split image showing a teenager before and after stage makeup application as a historical figure, demonstrating the transformation" >}}
 
