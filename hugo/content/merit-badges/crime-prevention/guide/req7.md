@@ -78,7 +78,7 @@ Practice saying no before you need to. It sounds simple, but rehearsing refusal 
 
 ### What Is Bullying?
 
-Bullying is repeated aggressive behavior intended to hurt, intimidate, or control another person. It involves a real or perceived power imbalance — the target feels unable to stop it. Bullying takes several forms:
+Bullying is aggressive behavior, repeated or likely to be repeated, that is intended to hurt, intimidate, or control another person. It involves a real or perceived power imbalance — the target feels unable to stop it. Bullying takes several forms:
 
 - **Physical:** Hitting, pushing, tripping, taking or breaking someone's belongings
 - **Verbal:** Name-calling, insults, threats, taunting

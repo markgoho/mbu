@@ -74,7 +74,7 @@ Fueling and servicing are low-speed jobs, but they deserve high attention. Many 
 
 ### Fuel handling
 
-Fuel only with your adult leader or a trained instructor.
+Fuel only with your adult leader or a trained instructor. If the boat has a portable tank, take it off the boat and fill it on the dock or on shore. Gasoline vapor is heavier than air and can collect in the bottom of a boat.
 
 1. Tie up, turn off the engine, and send passengers ashore.
 2. Allow no smoking, flames, or sparks. Close the hatches and ports so vapor cannot sink into the boat.

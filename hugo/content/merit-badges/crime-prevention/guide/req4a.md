@@ -91,7 +91,7 @@ As you prepare for the security survey in Req 4b, start looking at your own neig
 | Neighborhood | Front porches, sidewalks, street-facing windows | Neighbors naturally watch the street; community presence deters crime |
 
 {{< drg/external-link
-    title="CPTED Guidelines — National Institute of Crime Prevention"
+    title="International CPTED Association"
     url="https://www.cpted.net/"
     description="Learn more about Crime Prevention Through Environmental Design principles and certification programs." >}}
 
