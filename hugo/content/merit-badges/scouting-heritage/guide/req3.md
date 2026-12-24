@@ -34,7 +34,7 @@ Today, Exploring offers career-themed experiences in fields like aviation, medic
 
 ## Venturing (1998)
 
-Venturing was created to give older youth (ages 14–20) a high-adventure, co-ed Scouting experience. It grew out of earlier programs like Explorer Scouting and the Varsity Scout program. Venturing crews are youth-led and focus on activities like backpacking, climbing, sailing, and shooting sports. Venturers can earn the Summit Award, the program's highest honor. Venturing has been co-ed from its founding.
+Venturing was created to give older youth (ages 14–20) a high-adventure, co-ed Scouting experience. It grew out of Exploring: in 1998, the outdoor and hobby posts moved into the new Venturing program, and the career posts stayed in Exploring. Venturing crews are youth-led and focus on activities like backpacking, climbing, sailing, and shooting sports. Venturers can earn the Summit Award, the program's highest honor. Venturing has been co-ed from its founding.
 
 ## Other Programs Worth Knowing
 
@@ -57,8 +57,8 @@ Think about your own path. You probably started in Cub Scouts, moved into Scouts
 ## Official Resources
 
 {{< drg/video
-    title="Legacy Video Scouting History Timeline (video)"
-    url="https://youtu.be/p8DUnLSK3Zo?si=ImcKI8FOY2CrZYue" >}}
+    title="Scouting History Timeline (video)"
+    url="https://youtu.be/33Qn5-chofk" >}}
 
 {{< drg/video
     title="Artifact of the Week - Development of Cub Scouting (video)"
@@ -69,9 +69,9 @@ Think about your own path. You probably started in Cub Scouts, moved into Scouts
     url="https://youtu.be/FxKOogN-oiU?si=dqO2hetBuV0FoTXg" >}}
 
 {{< drg/external-link
-    title="History of Exploring (website)"
-    url="https://www.scouting.org/commissioners/exploring-a-bit-of-a-background/"
-    description="A brief history of the Exploring program from Scouting America, covering its origins and evolution into a career-focused youth program." >}}
+    title="About Exploring (website)"
+    url="https://www.exploring.org/about-us/"
+    description="Exploring's own page about the program and what it offers today." >}}
 
 {{< drg/external-link
     title="20 Facts About Venturing (website)"

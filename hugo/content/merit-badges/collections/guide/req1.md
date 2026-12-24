@@ -22,7 +22,7 @@ Your report should cover four main areas. Think of each one as a paragraph or sh
 Start with the basics. What do you collect? How many items do you have? What is the range — oldest to newest, most common to most rare, least to most valuable? Give your counselor a clear picture of what they would see if they could look through your collection right now.
 
 {{< drg/tip >}}
-Be specific. Instead of "I collect coins," try "I collect U.S. quarters from the 50 State Quarters series, and I have 43 of the 50 states so far." Details make your report come alive.
+Be specific. Instead of "I collect postcards," try "I collect postcards from national parks, and I have 23 of the 63 parks so far." Details make your report come alive.
 {{< /drg/tip >}}
 
 ### 2. A Short History
@@ -47,10 +47,12 @@ The requirement says "report or outline." A report is a few paragraphs of flowin
 
 ## Why This Collection?
 
-Do not forget the last sentence of the requirement: explain why you chose this *particular* type of collection or collecting method. Maybe you chose coins because your grandfather was a numismatist. Maybe you collect rocks because you love hiking and want a souvenir from every trail. Whatever your reason, share it.
+Do not forget the last sentence of the requirement: explain why you chose this *particular* type of collection or collecting method. Maybe you chose vinyl records because your grandfather played in a band. Maybe you collect rocks because you love hiking and want a souvenir from every trail. Whatever your reason, share it.
+
+**Stamps and coins don't count for this badge.** Each has its own merit badge, so choose something else.
 
 {{< drg/be-prepared title="What If I Don't Have a Collection Yet?" >}}
-If you are starting from scratch, that is completely fine. Pick something that genuinely interests you — not what you think sounds impressive. Start small. Visit a local coin shop, rock shop, or hobby store and ask questions. Your report can describe what you plan to collect and why, along with the first few items you have acquired.
+If you are starting from scratch, that is completely fine. Pick something that genuinely interests you — not what you think sounds impressive. Start small. Visit a local rock shop, card shop, or hobby store and ask questions. Your report can describe what you plan to collect and why, along with the first few items you have acquired.
 {{< /drg/be-prepared >}}
 
 {{< drg/image src="images/scout-writing-report.avif" alt="A Scout sitting at a desk writing in a notebook, with collection items spread out nearby for reference — coins in holders, a stamp album, and a magnifying glass" >}}
