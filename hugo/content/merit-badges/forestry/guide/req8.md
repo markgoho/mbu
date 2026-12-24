@@ -11,6 +11,10 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission first, and have them with you for the visit, call, or interview. Don't meet or message someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 By this point in the badge, you have already been thinking like a forester: observing species, reading sites, noticing damage, thinking about wildfire, and asking how forests should be managed. This requirement helps you connect those skills to real people and real jobs.
 
 ## What Foresters Actually Do

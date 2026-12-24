@@ -11,6 +11,10 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="5d" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A real shop or business can teach you things a video cannot: how the work smells, sounds, and flows; how tools are organized; what problems workers solve all day; and how design, repair, and customer needs shape the craft.
 
 {{< drg/video

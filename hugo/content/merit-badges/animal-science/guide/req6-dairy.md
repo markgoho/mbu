@@ -143,6 +143,10 @@ Key equipment in any system includes:
 
 {{< drg/requirement number="6.dairy.f" req_path="6.dairy.f" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 {{< drg/checklist title="Questions to Ask During Your Visit" subtitle="Or research these topics if visiting online" >}}
 - How many cows are milked and how often?
 - What breed of cattle or goats is used?

@@ -11,6 +11,10 @@ next_title: "Dental Tools & Hands-On Skills"
 
 {{< drg/requirement number="3" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This is one of the most hands-on requirements in the badge — you are going to see a real dental professional at work and learn by watching. A little preparation will make this visit far more valuable than a routine cleaning appointment.
 
 ## Before Your Visit

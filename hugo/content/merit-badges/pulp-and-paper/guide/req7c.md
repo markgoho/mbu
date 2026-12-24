@@ -12,6 +12,10 @@ next_title: "Recycling Collection and Sorting"
 
 {{< drg/requirement number="7c" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A box plant is where paperboard becomes practical packaging. This option is a great reminder that the pulp and paper industry is not just about giant mills. Converting plants take rolls or sheets of containerboard and turn them into the boxes that protect products during shipping, storage, and display.
 
 ## What a Container Plant Usually Does

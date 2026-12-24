@@ -11,6 +11,10 @@ next_title: "Commercial Printing Visit"
 
 {{< drg/requirement number="6a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A newspaper story does not begin on the press floor. It starts with reporting, editing, layout, headlines, photo selection, and deadline decisions. By the time ink finally hits paper, many people have already shaped that story. This option is valuable because it shows how graphic arts connects writing, design, and high-speed printing in one fast-moving system.
 
 ## What to Follow

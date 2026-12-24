@@ -12,6 +12,10 @@ next_title: "Investigate an Agency Website"
 
 {{< drg/requirement number="7a1" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 If you visit an agency, pay attention to what it actually does for the community each day. Public health agencies are not just office buildings. They may manage inspections, disease reporting, maternal and child health programs, environmental testing, vaccination efforts, emergency planning, or public messaging.
 
 ## What to look for

@@ -11,6 +11,10 @@ next_title: "What Makes a Site Work"
 
 {{< drg/requirement number="1" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A finished site can look simple at first glance: a walkway, some trees, a bench, maybe a lawn or a plaza. But every one of those choices may have been made for a reason. This requirement trains you to slow down, compare the built place to the design plan, and notice how people, plants, structures, and water all fit together.
 
 ## What Counts as a Landscape Project?

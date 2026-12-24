@@ -71,6 +71,10 @@ When researching your chosen career, cover these areas:
 
 {{< drg/requirement number="9b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 If you choose this option, look for organizations in your area:
 - **Technology companies** with security teams
 - **Government agencies** (many have public outreach programs)

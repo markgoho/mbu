@@ -12,6 +12,10 @@ next_title: "Interview an EMS Professional"
 
 {{< drg/requirement number="15a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This option puts you face to face with the professionals who do emergency medicine every day — not through a screen, but in person, in the spaces where they train and respond. Most EMS stations, fire departments with EMS capability, and ambulance corps welcome Scout visits.
 
 ## Planning Your Visit

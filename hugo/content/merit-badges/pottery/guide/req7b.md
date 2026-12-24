@@ -12,6 +12,10 @@ next_title: "Pottery in History and Culture"
 
 {{< drg/requirement number="7b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 Pottery looks different when it is right in front of you. Photographs flatten scale, texture, and surface in a way real life does not. This option is about learning to observe carefully, not just strolling past display cases.
 
 ## What to notice during your visit

@@ -12,6 +12,10 @@ next_title: "Learn from Pottery in Person"
 
 {{< drg/requirement number="7a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A kiln yard is where pottery shifts from wet clay to finished ceramic. If you choose this option, your job is not just to walk around and say "that kiln looks big." Your job is to notice what kind of heat each kiln uses, how the atmosphere changes the results, and why potters choose one firing style over another.
 
 ## What to look for during the visit

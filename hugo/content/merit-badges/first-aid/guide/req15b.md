@@ -12,6 +12,10 @@ next_title: "Research an EMS Career"
 
 {{< drg/requirement number="15b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission first, and have them with you for the visit, call, or interview. Don't meet or message someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A great interview is a conversation, not a questionnaire. This option gives you the chance to understand the human story behind an EMS career — what drew someone to this work, what keeps them in it, and what the reality of the job is when the adrenaline fades.
 
 ## Who to Interview

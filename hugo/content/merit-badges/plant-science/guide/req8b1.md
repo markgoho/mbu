@@ -12,6 +12,10 @@ next_title: "Speaking the Language of Horticulture"
 
 {{< drg/requirement number="8b1" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 Any one of the six venues qualifies. Choose whichever is most accessible to you—a local nursery counts just as well as a botanical garden. The goal is to observe plants being grown or displayed professionally and connect what you see to what horticulturists actually do.
 
 ## What to Look for During Your Visit

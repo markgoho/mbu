@@ -87,6 +87,10 @@ When researching, find out:
 
 {{< drg/requirement number="8d" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 If there is an electronics recycling facility near you, arrange a visit. This is the most hands-on option and gives you a firsthand look at the recycling process.
 
 **What to observe and ask about:**

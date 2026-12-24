@@ -13,6 +13,10 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="10a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission first, and have them with you for the visit, call, or interview. Don't meet or message someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 {{< drg/requirement number="10b" />}}
 
 {{< drg/requirement number="10c" />}}

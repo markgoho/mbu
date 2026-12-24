@@ -11,6 +11,10 @@ next_title: "Fire Prevention Campaign"
 
 {{< drg/requirement number="5b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This requirement covers seven topics that help you follow the story of wood from the forest to the final product:
 
 - **species and size of trees harvested or used**
