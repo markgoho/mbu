@@ -103,7 +103,7 @@ Music captures the mood of a moment in a way that speeches and documents cannot.
 
 ### Finding Historical Songs
 
-Look for songs from at least three different periods. Here are some eras to explore:
+Look for songs from several different periods. Here are some eras to explore:
 
 | Era | Themes | Examples of Song Types |
 |---|---|---|

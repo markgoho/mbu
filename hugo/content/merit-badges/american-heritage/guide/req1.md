@@ -17,11 +17,12 @@ The Declaration of Independence was adopted on July 4, 1776, by the Second Conti
 
 The document was primarily written by Thomas Jefferson, with input from Benjamin Franklin, John Adams, and others. It was not written overnight. Jefferson spent about seventeen days drafting and revising before the committee reviewed it, and Congress debated and edited it further.
 
-The Declaration has three main parts:
+The Declaration has four main parts:
 
-1. **The Preamble** — States the purpose: to explain why the colonies are separating from Britain.
-2. **The Statement of Rights** — Lays out the philosophy of natural rights and government by consent. This is the section you will focus on for this requirement.
+1. **The Introduction** — States the purpose: to explain why the colonies are separating from Britain.
+2. **The Preamble** — Lays out the philosophy of natural rights and government by consent. This is the section you will focus on for this requirement.
 3. **The List of Grievances** — Details the specific complaints against King George III.
+4. **The Declaration of Independence itself** — The closing section, where the colonies announce that they are "Free and Independent States."
 
 ## The Key Passage — Line by Line
 
