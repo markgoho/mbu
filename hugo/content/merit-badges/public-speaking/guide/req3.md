@@ -30,7 +30,7 @@ When you have zero preparation time, you need a mental framework — a structure
 - **E — Example:** Give a specific example, story, or piece of evidence. "For instance..." or "I experienced this when..."
 - **P — Point:** Restate your main idea to close. "And that is why I believe..."
 
-That is it. Four steps. You can use this framework for almost any topic, and it naturally fills about two minutes — exactly what this requirement asks for.
+That is it. Four steps. You can use this framework for almost any topic, and it can fill two minutes. The requirement asks for at least two, so add a second example if you finish early.
 
 {{< drg/tip >}}
 Practice the PREP method at home with random topics. Have a family member name a topic — "pizza," "rain," "your favorite animal" — and give a two-minute PREP response. Do this three or four times a week, and impromptu speaking will start to feel natural.

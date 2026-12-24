@@ -59,7 +59,7 @@ Back scratch | One hand over the shoulder, the other up the back. Measure the ga
 4: How do they compare with other Scouts? | They don't have to. The official [comparison charts](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/1-Mile%20Walk-Run%20-%20Compare%20Results.pdf) can help find a strong or weak area for 5b, but no percentile is a pass mark. They come from older studies, and a few figures in the boys' mile chart are out of order.
 4a: A sprained ankle | Not a reason for a different test: the exception is for more than two years. Walk it when they're cleared, or start later.
 4a: "I hate running" | They can walk it. It still has to be as fast as they can.
-4a: A Scout who uses a wheelchair | Ask what they'd choose. A mile in the chair is one option (10.1.2.1). A shorter course that's just as hard is another.
+4a: A Scout who uses a wheelchair | Ask what they'd choose. A mile in the chair is one option (10.1.2.2). A shorter course that's just as hard is another.
 4b: They can't do one push-up | Try push-ups from the knees or with hands on a bench, as the replacement exercise. Write down which, and use the same one every time.
 4b: Zero pull-ups | Zero is a result, but it's hard to build on. Suggest push-ups instead.
 4b: A plank **and** sit-ups | Not yet. That's two from the same pair. They need a push-up or pull-up count too.

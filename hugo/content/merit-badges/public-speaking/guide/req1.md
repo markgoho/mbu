@@ -80,7 +80,7 @@ It happens to everyone. If you lose your train of thought:
 
 ### Choosing Your Audience
 
-The requirement says "an audience such as your troop, class at school, or some other group." Choose a group where you feel reasonably comfortable. Your troop is a great option because everyone there is rooting for you. A school class, a youth group, or a family gathering all work too. The key is that it is a real audience — not just your merit badge counselor one-on-one.
+The requirement says "an audience such as your troop, class at school, or some other group." Choose a group where you feel reasonably comfortable. Your troop is a great option because everyone there is rooting for you. A school class, a youth group, or a family gathering all work too. The key is that it is a real audience — not just your merit badge counselor.
 
 {{< drg/tip >}}
 Talk to your merit badge counselor before you give your introduction. They may want to watch, or they may be happy with a report from your Scoutmaster or teacher confirming you did it. Either way, plan ahead so there are no surprises.
