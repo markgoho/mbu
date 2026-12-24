@@ -24,7 +24,7 @@ An AI does not read your mind. It can only work with what you give it. A vague, 
 Think of it this way: if you asked a friend to "draw something cool," you would get a very different result than if you said "draw a red-tailed hawk perched on a pine branch in a watercolor style." Both are valid requests, but one gives the person (or the AI) far more to work with.
 
 {{< drg/did-you-know >}}
-"Prompt engineer" is now an actual job title at many technology companies. Some prompt engineering positions pay over $100,000 per year. Companies have realized that the difference between a mediocre AI output and an excellent one often comes down to how the prompt was written — not the AI model itself.
+"Prompt engineer" is now an actual job title at many technology companies. The Bureau of Labor Statistics does not track pay for it yet. Companies have realized that the difference between a mediocre AI output and an excellent one often comes down to how the prompt was written — not the AI model itself.
 {{< /drg/did-you-know >}}
 
 ---

@@ -86,7 +86,7 @@ Most professional woodworkers learn through some combination of formal education
 
 ### Pay Rates
 
-The U.S. Department of Labor's O*NET site lists a median wage of about $46,700 a year for cabinetmakers and bench carpenters, and about $60,600 a year for carpenters. (Half of workers earn more than the median and half earn less.) Pay changes a lot from place to place, so ask about your own area.
+The U.S. Bureau of Labor Statistics says the median wage in May 2025 was $46,680 a year for cabinetmakers and bench carpenters, and $60,580 a year for carpenters. (Half of workers earn more than the median and half earn less.) Pay changes a lot from place to place, so ask about your own area.
 
 ### Union Organization
 

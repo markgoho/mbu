@@ -26,7 +26,7 @@ The composites industry needs people at every level — from technicians who bui
 
 **Education:** Bachelor's degree in materials science, mechanical engineering, or chemical engineering. Graduate degrees open research and leadership roles.
 
-**Salary range:** $75,000–$130,000+ depending on industry and experience.
+**Pay:** The median for materials engineers was $112,860 a year in May 2025, says the Bureau of Labor Statistics. Half earned more than that and half earned less. New graduates usually start lower.
 
 **Where they work:** Aerospace (Boeing, Lockheed Martin, SpaceX), automotive (Ford, BMW, Tesla), sporting goods, defense, wind energy.
 
@@ -36,7 +36,7 @@ The composites industry needs people at every level — from technicians who bui
 
 **Education:** High school diploma plus on-the-job training or a composites technician certificate program (community colleges and trade schools offer these).
 
-**Salary range:** $40,000–$70,000, with experienced technicians in aerospace earning more.
+**Pay:** The Bureau of Labor Statistics has no figure for this exact job. The closest job it tracks is fiberglass laminators and fabricators, with a median of $46,880 a year in May 2025.
 
 **Where they work:** Aerospace manufacturing, boat building, wind turbine blade factories, automotive repair, custom fabrication shops.
 
@@ -46,7 +46,7 @@ The composites industry needs people at every level — from technicians who bui
 
 **Education:** FAA Airframe & Powerplant (A&P) certificate, plus specialized composite repair training. Some programs are offered through community colleges and aviation maintenance schools.
 
-**Salary range:** $55,000–$90,000+, with airline and MRO (Maintenance, Repair, and Overhaul) facilities at the higher end.
+**Pay:** The Bureau of Labor Statistics has no figure for this exact job. The closest job it tracks is aircraft mechanics, with a median of $79,870 a year in May 2025.
 
 ### Other Composites Careers
 

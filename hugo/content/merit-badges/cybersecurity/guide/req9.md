@@ -24,19 +24,19 @@ Here are cybersecurity career paths to consider. Choose three that interest you,
 **Security Analyst** — The front-line defender. Security analysts monitor networks and systems for suspicious activity, investigate alerts, and respond to incidents. This is often the entry point into cybersecurity careers.
 - **Education:** Bachelor's degree in cybersecurity, computer science, or related field (some roles accept certifications in lieu of a degree)
 - **Certifications:** CompTIA Security+, Certified Ethical Hacker (CEH)
-- **Starting salary:** $60,000–$85,000
+- **Pay:** The Bureau of Labor Statistics does not publish starting pay. As a guide, the lowest-paid 10 percent of information security analysts earned less than $75,090 a year in May 2025.
 - **Growth:** Can advance to senior analyst, security engineer, or security architect
 
 **Penetration Tester (Ethical Hacker)** — Hired to break into systems on purpose. "Pen testers" think like attackers, finding vulnerabilities before real hackers do. Companies pay them to attack their own networks, then fix what they find.
 - **Education:** Bachelor's degree or equivalent experience; strong technical skills matter most
 - **Certifications:** OSCP (Offensive Security Certified Professional), CEH, GPEN
-- **Starting salary:** $70,000–$100,000
+- **Pay:** There is no official figure for this exact job. The closest job the Bureau of Labor Statistics tracks is information security analyst.
 - **Growth:** Senior pen tester, red team lead, security consultant
 
 **Digital Forensics Investigator** — The cyber detective. Forensics investigators examine digital evidence after a breach or crime — recovering deleted files, tracing attack paths, and preserving evidence for legal proceedings.
 - **Education:** Bachelor's in cybersecurity, computer science, or criminal justice
 - **Certifications:** GCFE, EnCE, CFCE
-- **Starting salary:** $55,000–$80,000
+- **Pay:** There is no official figure for this exact job. The closest job the Bureau of Labor Statistics tracks is information security analyst.
 - **Growth:** Senior investigator, forensics manager, expert witness
 
 **Other careers to explore:**
