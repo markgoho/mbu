@@ -89,7 +89,7 @@ The Blue Card (or its digital Scoutbook record) is your official proof that you 
 
 {{< drg/safety-first >}}
 **Always Use the Buddy System**:
-Whenever meeting with a Merit Badge Counselor—in person, over Zoom, or by email—you must **always** have a buddy with you. This can be another Scout, a parent, or an adult leader. One-on-one contact with an adult is never allowed under Scouting America Youth Protection rules.
+Whenever meeting with a Merit Badge Counselor—in person, over Zoom, or by email—have your parent or guardian there or included in the messages. In a group session, two registered adult leaders have to be there. Another Scout alone isn't enough. Scouting America's safeguarding rules never allow private one-on-one contact with a counselor.
 {{< /drg/safety-first >}}
 
 ## Sample Merit Badge Tracker

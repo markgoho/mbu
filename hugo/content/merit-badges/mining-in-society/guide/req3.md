@@ -28,7 +28,7 @@ A mine is a place where several hazards may happen at once. A miner might be nea
 - **Safety glasses**: Shield the eyes from dust, flying chips, sparks, and splashes.
 - **Earplugs or hearing protection**: Reduce damage from drills, crushers, fans, and haul equipment.
 - **Dust mask or respirator**: Helps protect lungs from harmful dusts, depending on the hazard and the equipment used.
-- **Self-rescue device**: It gives the wearer breathable air to escape smoke or toxic gas. Federal rules say a mine must have a 1-hour device for everyone who goes underground, visitors included.
+- **Self-rescue device**: It gives the wearer breathable air to escape smoke or toxic gas. Federal rules say an underground mine must have a 1-hour device for everyone who works underground. Coal mines must have them for visitors too.
 - **High-visibility vest or clothing**: Makes a worker easier to see around heavy equipment, especially in dim conditions or bad weather.
 
 ### Why wearing it correctly matters

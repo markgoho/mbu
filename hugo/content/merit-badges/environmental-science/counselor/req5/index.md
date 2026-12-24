@@ -77,7 +77,7 @@ Remediation | The cleanup: digging up soil, pumping and treating groundwater, or
 Their own yard | Fine. The person who looks after it can tell them, or read the labels to them. The Scout doesn't need to handle anything.
 The place uses fertilizer and nothing else | An honest list. "No pesticides, no herbicides" is part of it. They cover the benefits and impact of what is used.
 The place uses nothing at all | Then there's nothing to list. Approve a different area: a school field, a golf course, a farm.
-The manager won't say | Try another place. Many parks and schools will answer an email, with an adult copied.
+The manager won't say | Try another place. Many parks and schools will answer an email, with a parent or guardian copied.
 "Chemicals are bad" | Ask "Then why does the farmer pay for them?" The text asks for the benefits too. If they say "all good", ask about the bees.
 {{< /mbc/qa >}}
 
