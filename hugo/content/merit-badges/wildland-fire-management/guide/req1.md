@@ -54,6 +54,7 @@ Work through this timeline before your counselor conversation. You do not need t
 | 2014 | National Cohesive Wildland Fire Management Strategy | Organized national effort around three goals: resilient landscapes, fire-adapted communities, and safe, effective response |
 | 2018 | Camp Fire, California | Destroyed the town of Paradise and killed 85 people; made the wildland-urban interface the central problem in American fire |
 | 2022 | Wildfire Crisis Strategy | Committed to treating tens of millions of acres of high-risk fuels across the West over a decade |
+| 2026 | [U.S. Wildland Fire Service](https://www.doi.gov/wildlandfireservice/history) | Brought the Interior Department's separate fire programs into one service on January 12; the Forest Service, in the Department of Agriculture, still runs its own |
 | 2023 | Lahaina Fire, Hawaii | Over 100 deaths in a wind-driven fire in non-forest fuels, showing wildfire risk is not limited to western forests |
 
 ## The Three Threads to Untangle

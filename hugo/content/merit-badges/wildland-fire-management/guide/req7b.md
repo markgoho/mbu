@@ -29,7 +29,7 @@ Before drawing anything, understand the five principles that make the boxes matt
 There is one more piece that pulls it together: the **Incident Action Plan (IAP)**, a written plan produced for each **operational period** (usually 12 or 24 hours) that states objectives, assignments, communications, medical plan, and weather. The IAP is why the night shift knows what the day shift did.
 
 {{< drg/did-you-know >}}
-Wildland fire incidents are typed from 5 to 1, and the numbers run the opposite direction from what most people guess. A **Type 5** incident is the smallest — one or two firefighters, over in a couple of hours. A **Type 1** incident is the largest and most complex, requiring a national interagency incident management team of hundreds of overhead personnel. When you hear that a "Type 1 team has been ordered," that is a signal that a fire has become a national-priority event.
+Wildland fire incidents are typed from 5 to 1, and the numbers run the opposite direction from what most people guess. A **Type 5** incident is the smallest — two to six firefighters, often over within a few hours. A **Type 1** incident is the largest and most complex, requiring a national interagency incident management team of hundreds of overhead personnel. Federal agencies now call the teams that run the biggest fires **Complex Incident Management Teams**. You may still hear the older name, "Type 1 team."
 {{< /drg/did-you-know >}}
 
 ## The Diagram You Need to Draw

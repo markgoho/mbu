@@ -12,7 +12,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="11" />}}
 
-Wildland fire is unusual among career fields in that almost everyone in it, at every level, started in the same place: on a crew, holding a tool. The fire behavior analyst who forecasts a run, the district fire management officer who signs a burn plan, the Type 1 Incident Commander running a 3,000-person incident — most of them dug line for their first several seasons. That means the entry point is unusually clear, and the ceiling is unusually high.
+Wildland fire is unusual among career fields in that almost everyone in it, at every level, started in the same place: on a crew, holding a tool. The fire behavior analyst who forecasts a run, the district fire management officer who signs a burn plan, the Incident Commander running a 3,000-person incident — most of them dug line for their first several seasons. That means the entry point is unusually clear, and the ceiling is unusually high.
 
 It is also a field with a genuine, publicly acknowledged staffing problem, which is worth knowing when you evaluate job prospects.
 

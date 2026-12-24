@@ -55,7 +55,7 @@ Both products are issued by the National Weather Service in coordination with la
 | | Fire Weather Watch | Red Flag Warning |
 | --- | --- | --- |
 | **Meaning** | Critical fire weather conditions are **possible** | Critical fire weather conditions are **occurring or imminent** |
-| **Timing** | Typically issued 24 to 72 hours ahead | Issued when conditions are ongoing or expected generally within 24 hours |
+| **Timing** | Issued 18 to 96 hours ahead | Issued when conditions are happening now or expected within about 48 hours |
 | **Confidence** | Conditions could develop | Forecaster has high confidence, or it is already happening |
 | **Message** | Be prepared — plan ahead | Take action now |
 | **Typical response** | Agencies review staffing, plan resource pre-positioning, review burn plans | Burn permits suspended, extra engines staffed and pre-positioned, prescribed burns cancelled, utilities may shut off power |

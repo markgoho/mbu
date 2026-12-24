@@ -32,8 +32,8 @@ In 1957, U.S. Forest Service Chief Richard McArdle commissioned a task force to 
 
 ### The Orders
 
-1. Keep informed of fire weather conditions and forecasts.
-2. Know what the fire is doing at all times.
+1. Keep informed on fire weather conditions and forecasts.
+2. Know what your fire is doing at all times.
 3. Base all actions on current and expected behavior of the fire.
 4. Identify escape routes and safety zones and make them known.
 5. Post lookouts when there is possible danger.
@@ -158,7 +158,7 @@ That refusal is a formal part of the culture. Wildland firefighters are trained 
 {{< drg/be-prepared title="Applying the 10 and 18 to Your Own Scouting" >}}
 You will never build fireline, but the thinking behind these documents transfers directly to Scout activities — and pointing that out is a strong move in your counselor conversation.
 
-- **Keep informed of weather (Order 1).** Check the forecast before every outing, not just the temperature.
+- **Keep informed on weather (Order 1).** Check the forecast before every outing, not just the temperature.
 - **Post a lookout (Order 5).** In swiftwater, on a climbing site, or crossing a road, someone whose only job is watching is worth more than an extra pair of hands.
 - **Identify escape routes and safety zones (Order 4).** Know your bail-out plan before a storm builds, not while it is on top of you.
 - **Give clear instructions and confirm understanding (Order 8).** Have the person repeat the plan back.
