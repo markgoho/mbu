@@ -53,7 +53,7 @@ Flow level changes everything. The Whitewater pamphlet notes that cold or high w
 Lower water creates different problems. It may expose more rocks, narrow the useful line, and turn a splashy rapid into a technical maze that demands sharper maneuvering. A section can become less pushy but more precise.
 
 {{< drg/did-you-know >}}
-The Whitewater pamphlet also notes a handy judgment rule: consider a river one class higher if the combined air and water temperature is under 120 degrees, or if the trip is on a remote river. That is a reminder that consequence matters as much as raw wave size.
+The Whitewater pamphlet says to treat a river as one class higher if the air and water temperatures add up to less than 120 degrees, or if the trip is on a remote river. Don't use the sum to decide that cold water is safe. On an 80-degree day, 45-degree water passes the rule and is still dangerously cold. Look at the water temperature by itself, and dress for the water, not the air.
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}

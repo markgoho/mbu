@@ -24,7 +24,7 @@ A high brace is a quick draw stroke on the power face of the blade. In a canoe, 
 
 In a tandem canoe, the two paddlers do different braces. If the boat tips toward the bow paddler's side, the bow paddler does a low brace and the stern paddler does a high brace. If it tips the other way, they switch.
 
- Think torso rotation and hip snap, not muscling the paddle downward with your arms.
+In any brace, think torso rotation and hip snap, not muscling the paddle downward with your arms.
 
 ### Righting pry
 
