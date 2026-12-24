@@ -22,7 +22,7 @@ Hiking boots and shoes punch through the groomed snow surface and destroy the ca
 
 ### One-Way Ski Direction
 
-Most Nordic trails are designed and groomed for one-way travel in a specific direction. Two-way traffic creates head-on collision risk and also makes trail grooming inefficient. Skiers moving at speed on a narrow trail need to know what is ahead of them — not also what might be coming from behind. If you need to turn back before completing a loop, look for a designated turnaround point rather than reversing direction on the trail.
+Most Nordic trails are designed and groomed for one-way travel in a specific direction. Two-way traffic creates head-on collision risk and also makes trail grooming inefficient. On a narrow trail with hills and bends, a skier coming the wrong way may not be seen until it is too late to stop. If you need to turn back before completing a loop, look for a designated turnaround point rather than reversing direction on the trail.
 
 ### No Pets
 
