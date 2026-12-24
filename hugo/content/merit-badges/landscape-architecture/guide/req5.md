@@ -54,7 +54,7 @@ In the United States, many landscape architects earn a professional degree in la
 
 ### Licensure and Certification
 
-Landscape architects often need to be licensed, especially when they stamp drawings or take legal responsibility for professional work. Requirements vary by state, but licensure usually involves education, supervised experience, and passing a registration exam.
+All 50 states and the District of Columbia [require a license](https://www.asla.org/become-a-la/getting-licensed) to practice landscape architecture. The details vary by state, but licensure usually involves education, supervised experience, and passing a registration exam.
 
 ### Experience
 
