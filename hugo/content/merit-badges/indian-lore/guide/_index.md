@@ -1,13 +1,13 @@
 ---
 title: "Introduction & Overview"
 layout: guide
-badge_name: "Indian Lore"
+badge_name: "American Indian Culture"
 group_title: "Getting Started"
 next: "/merit-badges/indian-lore/guide/req1/"
 next_title: "Cultural Areas"
 ---
 
-Indian Lore is really about people, place, memory, and respect. This badge asks you to learn how many Native nations developed different ways of living across North America, and how those traditions still shape communities today. If you do it well, you will come away with something more useful than a list of facts: you will learn how to ask better questions, listen carefully, and notice the connection between land and culture.
+American Indian Culture, which used to be called Indian Lore, is really about people, place, memory, and respect. This badge asks you to learn how many Native nations developed different ways of living across North America, and how those traditions still shape communities today. If you do it well, you will come away with something more useful than a list of facts: you will learn how to ask better questions, listen carefully, and notice the connection between land and culture.
 
 ## Then and Now
 
@@ -15,7 +15,7 @@ Indian Lore is really about people, place, memory, and respect. This badge asks 
 
 Long before the United States existed, Native nations across North America had well-developed governments, trade networks, farming systems, spiritual traditions, and languages. People adapted to deserts, forests, plains, mountains, rivers, coastlines, and Arctic lands in different ways. A pueblo in the Southwest, a plank house on the Northwest Coast, an earth lodge on the Plains, and a wigwam in the Northeast all reflect careful knowledge of climate, materials, food, and community life.
 
-Early European visitors often misunderstood what they saw. They sometimes treated Native peoples as if they were all the same, even though hundreds of distinct nations lived on the continent. Studying Indian Lore helps correct that mistake. It teaches you to look for what makes each nation unique rather than forcing everyone into one story.
+Early European visitors often misunderstood what they saw. They sometimes treated Native peoples as if they were all the same, even though hundreds of distinct nations lived on the continent. Studying American Indian cultures helps correct that mistake. It teaches you to look for what makes each nation unique rather than forcing everyone into one story.
 
 ### Now
 
@@ -31,9 +31,9 @@ Many common U.S. place names come from Native languages, including states such a
 
 Bring curiosity and humility to this badge. You do not need to become an expert on every nation. You do need to slow down, use good sources, and treat each community as specific, living, and deserving of respect.
 
-## Kinds of Indian Lore
+## What This Badge Covers
 
-Indian Lore covers several connected ways of learning about Native nations. You will use all of them in this guide.
+American Indian Culture covers several connected ways of learning about Native nations. You will use all of them in this guide.
 
 ### Cultural Regions
 
@@ -58,6 +58,6 @@ As you work through this badge, keep asking two questions: "Where did this happe
 Now you are ready to start with the broad picture before focusing on one nation in depth.
 
 {{< drg/next-page
-    text="You have the big idea of what Indian Lore covers and why specificity matters."
+    text="You have the big idea of what American Indian Culture covers and why specificity matters."
     teaser="Start by learning the major cultural areas and what makes each one distinct."
     url="/merit-badges/indian-lore/guide/req1/" >}}

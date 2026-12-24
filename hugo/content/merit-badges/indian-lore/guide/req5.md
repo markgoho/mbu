@@ -33,7 +33,7 @@ If you already completed [Req 2](/merit-badges/indian-lore/guide/req2/) on a spe
 {{< /drg/tip >}}
 
 {{< drg/video
-    title="How To Get The Indian Lore Merit Badge — Eagle Scout Mac Guzman"
+    title="How To Get The Indian Lore Merit Badge (this badge's old name) — Eagle Scout Mac Guzman"
     url="https://www.youtube.com/watch?v=WxUIM84_Qnc" >}}
 
 Now pick one path and get ready to observe carefully.

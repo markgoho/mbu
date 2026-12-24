@@ -91,7 +91,6 @@ const REQUIREMENTS_ENDPOINT_PREFIX =
 const TITLE_OVERRIDES: Record<string, string> = {
   [normalizeTitle({ title: "Artificial Intelligence" })]:
     "Artificial Intelligence (AI)",
-  [normalizeTitle({ title: "Indian Lore" })]: "American Indian Culture",
 };
 
 const SUBREQUIREMENT_MODE_OVERRIDES: Record<
