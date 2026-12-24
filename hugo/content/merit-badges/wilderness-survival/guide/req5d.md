@@ -123,7 +123,7 @@ Snow insulates because it holds many tiny pockets of air. Your shelter uses this
 
 ### Snow Cave
 
-A snow cave gives the best protection in a bad storm. It also takes the most time and work, and digging can soak your clothes. If you are tired or it's getting dark, build a snow trench or use a tree pit.
+A snow cave gives the best protection in a bad storm. It also takes the most time and work, and digging can soak your clothes. In an emergency, if you are tired or it's getting dark, build a snow trench or use a tree pit.
 
 **Requirements:**
 - A deep, stable snowdrift
@@ -155,6 +155,10 @@ A snow cave gives the best protection in a bad storm. It also takes the most tim
 ### Snow Trench
 
 Simpler and faster to build than a cave.
+
+{{< drg/safety-first >}}
+Learn how a snow trench works so you can describe it and use one in a real emergency. Don't dig one for practice. The Guide to Safe Scouting doesn't allow Scouts to dig or enter trenches. Snow caves and quinzhees are the only exceptions it names.
+{{< /drg/safety-first >}}
 
 **Building steps:**
 1. **Dig a trench:** Dig down into the snow 2-3 feet deep, making the trench long enough to lie down in.
