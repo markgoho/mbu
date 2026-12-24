@@ -54,7 +54,7 @@ Aluminum is the most abundant metal in Earth's crust and the go-to lightweight m
 
 **Shaping example:** Aluminum beverage cans are made by **deep drawing** — a flat disc of aluminum is punched into a die cavity, stretching it into a seamless cup shape. A single sheet of aluminum becomes a thin-walled, pressure-resistant container in a fraction of a second.
 
-**Where composites win:** Composites can be even lighter than aluminum with equal or greater strength, and they do not fatigue the same way (aluminum develops micro-cracks over repeated stress cycles). Where aluminum wins: fully recyclable, easier to join (riveting and welding are well-understood), and conducts electricity and heat — properties composites lack.
+**Where composites win:** Composites can be even lighter than aluminum with equal or greater strength, and they do not fatigue the same way (aluminum develops micro-cracks over repeated stress cycles). Where aluminum wins: fully recyclable, easier to join (riveting and welding are well-understood), and conducts electricity and heat much better than fiberglass does. (Carbon fiber composites do conduct electricity, but not as well as aluminum.)
 
 ### Copper
 
@@ -64,7 +64,7 @@ Copper has been used for over 10,000 years, making it one of the first metals hu
 
 **Shaping example:** Copper pipes for plumbing are made by **extrusion** — a heated billet of copper is forced through a die with a mandrel in the center, creating a hollow tube in a continuous process. The result is seamless, corrosion-resistant pipe that carries water through buildings worldwide.
 
-**Where composites win:** Composites are dramatically lighter and do not conduct electricity (which is an advantage in some applications, like non-magnetic MRI rooms or electrical insulation). Where copper wins: nothing matches copper's electrical conductivity, making it irreplaceable for wiring, motors, and electronics.
+**Where composites win:** Composites are dramatically lighter. Fiberglass does not conduct electricity, which makes it good for electrical insulation. Carbon fiber does conduct, so it is not an insulator. Where copper wins: nothing matches copper's electrical conductivity, making it irreplaceable for wiring, motors, and electronics.
 
 ### Steel
 

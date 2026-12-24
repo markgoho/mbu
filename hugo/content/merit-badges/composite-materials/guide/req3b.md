@@ -126,7 +126,7 @@ Just like with reinforcement materials, you need to obtain and read the SDS for 
 
 ### Safe Handling (Sections 7, 8)
 - **Epoxy:** Nitrile gloves, chemical splash goggles, organic vapor respirator. Avoid skin contact completely. Work in ventilated area.
-- **Polyester:** Nitrile gloves, chemical splash goggles, organic vapor respirator (mandatory — styrene fumes). Store MEKP separately from resin. Never mix MEKP with acetone (explosive combination).
+- **Polyester:** Gloves of the material named in the SDS (thin nitrile only stops splashes, so change it as soon as resin gets on it), chemical splash goggles, organic vapor respirator (mandatory — styrene fumes). Store MEKP separately from resin. Never mix MEKP with acetone (explosive combination).
 - **Nylon:** Heat-resistant gloves when handling at processing temperature. Eye protection. Standard industrial ventilation for thermal processing.
 
 {{< drg/video

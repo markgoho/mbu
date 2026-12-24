@@ -32,7 +32,7 @@ The word "composite" comes from the Latin *compositus*, meaning "put together." 
 
 ### Ancient Composites (3400 BCE – 1800s)
 
-The oldest known engineered composite is **mud brick reinforced with straw**, used in Mesopotamia around 3400 BCE. The dried mud handles compression (squeezing forces), while the straw fibers resist tension (pulling forces) and prevent cracking. This same principle — a matrix reinforced with fibers — is still the foundation of modern composites.
+Around 3400 BCE, Mesopotamians glued strips of wood at different angles to make an early **plywood**. By about 1500 BCE, builders in the Middle East were making **clay bricks reinforced with straw**. The dried clay handles compression (squeezing forces), while the straw fibers resist tension (pulling forces) and prevent cracking. This same principle — a matrix reinforced with fibers — is still the foundation of modern composites.
 
 Ancient Egyptians **laminated wood** by gluing thin strips with their grain directions alternated, creating panels stronger than solid wood. They also mixed animal glue with papyrus to create a crude form of fiber-reinforced material for furniture and burial artifacts.
 
@@ -40,7 +40,7 @@ Ancient Egyptians **laminated wood** by gluing thin strips with their grain dire
 
 ### The Fiberglass Revolution (1930s – 1960s)
 
-In 1932, researcher Dale Kleist accidentally discovered glass fibers when a jet of compressed air hit a stream of molten glass. By 1936, Owens Corning was producing fiberglass commercially. When combined with newly developed polyester resin in the late 1930s, **fiberglass-reinforced plastic (FRP)** was born.
+In 1932, researcher Dale Kleist accidentally discovered glass fibers when a jet of compressed air hit a stream of molten glass. In 1938, two glass companies formed Owens Corning to make fiberglass products. When combined with newly developed polyester resin in the late 1930s, **fiberglass-reinforced plastic (FRP)** was born.
 
 World War II accelerated composites development. The military needed lightweight materials to replace metals that were in short supply. Fiberglass found its way into aircraft radomes (the domes that protect radar equipment), boat hulls, and structural panels. After the war, fiberglass spread into civilian life — Corvette bodies, bathtubs, and fishing rods.
 
@@ -58,7 +58,7 @@ By the 1980s, carbon fiber composites were standard in fighter jets, tennis rack
 
 Composites have moved from specialty applications to mainstream manufacturing:
 
-- **Boeing 787 Dreamliner** (2011) — first commercial airliner with a composite fuselage (over 50% composite by weight)
+- **Boeing 787 Dreamliner** (2011) — first commercial airliner with a composite fuselage (about 50% composite by weight)
 - **Wind energy** — turbine blades over 100 meters long rely entirely on fiberglass and carbon fiber composites
 - **Automotive** — BMW's i3 electric car used a carbon fiber passenger cell, proving composites could work in mass production
 - **3D-printed composites** — continuous fiber 3D printers now lay carbon fiber directly into parts, eliminating the need for molds
