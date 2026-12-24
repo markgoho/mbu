@@ -40,7 +40,7 @@ To anticipate these hazards, inspect the area before anyone rides. Ask: How deep
 
 {{< drg/checklist title="Pre-run hazard scan" subtitle="Ask these questions before every pull" >}}
 
-- **Water depth**: Is the water at least 5 feet deep or deeper than the rider is tall?
+- **Water depth**: Is the water at least 6 feet deep, or deeper if the rider is taller than that? The pamphlet says 5 feet or your height, whichever is greater. Scouting's aquatics manual says 6, so use the safer number.
 - **Surface conditions**: Are wind, chop, or crossing wakes likely to affect control?
 - **Traffic pattern**: Where are other boats, anglers, docks, and swim areas?
 - **Weather**: Is there thunder, lightning, or rough weather building nearby?
@@ -164,7 +164,7 @@ These are the nine points you should know how to discuss:
 - **Qualified supervision**: An adult age 21 or older, with current Safety Afloat training, leads the activity. For towed sports, supervision includes both a skilled boat driver and a separate observer who is at least 18 years old.
 - **Personal health review**: Everyone turns in a health history, so leaders know about medical issues that could make participation unsafe.
 - **Swimming ability**: All waterskiers and wakeboarders must pass the Scouting America swimmer test before deep-water activity.
-- **Life jackets**: Properly fitted U.S. Coast Guard-approved life jackets are required, and towed participants need one marked for waterskiing.
+- **Life jackets**: Properly fitted U.S. Coast Guard-approved life jackets are required, and towed participants need one that is right for waterskiing. Check the label (see requirement 2).
 - **Buddy system**: Every participant has a buddy, and the group keeps track of one another.
 - **Skill proficiency**: Riders, drivers, and helpers must be trained for what they are doing.
 - **Planning**: The group uses a float plan, checks weather, and thinks through emergencies before launching.

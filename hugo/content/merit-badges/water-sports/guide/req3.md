@@ -14,7 +14,7 @@ next_title: "Hand Signals That Keep You Safe"
 
 This requirement exists because every later skill in the badge happens in deep water. If a ski comes off, the handle jerks away, or you have to wait calmly for pickup, you must already be a capable swimmer. Water sports does not treat swimming skill as a bonus. It treats it as a safety minimum.
 
-The Water Sports merit badge pamphlet explains the Scouting America swimmer test in enough detail that you should know exactly what each part proves.
+The Water Sports merit badge pamphlet explains the Scouting America swimmer test in enough detail that you should know exactly what each part proves. The test must be renewed every year, so if you passed it more than a year ago, plan to take it again.
 
 {{< drg/checklist title="What the swimmer test includes" subtitle="The sequence you must complete successfully" >}}
 
