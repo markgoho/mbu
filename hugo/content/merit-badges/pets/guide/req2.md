@@ -16,6 +16,8 @@ If a friend had to care for your pet for one week, could you hand them clear ins
 
 ## Organize Your 200+ Words Around Five Questions
 
+The requirement asks for 200 words or more on three things: care, feeding, and housing. Make sure those three reach 200 words by themselves. The interesting facts, your reason, and the local laws can go in your writing too, or you can tell your counselor about them.
+
 A strong response is easier to write when you break it into clear parts.
 
 {{< drg/checklist title="What Your Write-Up Should Cover" subtitle="Use these five buckets to organize your ideas" >}}
