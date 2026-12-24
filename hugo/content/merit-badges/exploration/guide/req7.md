@@ -91,7 +91,7 @@ If one part feels vague, fix it now.
 
 ### Use the SAFE Checklist seriously
 
-The SAFE Checklist helps you go over the four parts of SAFE: **S**upervision, **A**ssessment, **F**itness and skill, and **E**quipment and environment. It is a useful way to test whether your expedition plan matches the team's age, experience, and conditions.
+The SAFE Checklist helps you go over the four parts of SAFE: **S**upervision, **A**ssessment, **F**itness and skill, and **E**quipment and environment. The requirement asks you to go through it **with your counselor**, so plan time for that before you leave.
 
 {{< drg/external-link
     title="Scouting America SAFE Checklist (PDF)"
