@@ -63,7 +63,7 @@ When you write, label opinion clearly. Words like *best*, *terrible*, *boring*, 
 
 ### Public Figure
 
-A **public figure** is someone who has unusual influence or visibility, such as an elected official, celebrity, or well-known community leader. Public figures usually face a higher legal standard in defamation cases because open discussion about public people is important in a democracy.
+A **public figure** is someone who has unusual influence or visibility, such as a celebrity, famous athlete, or well-known community leader. Courts treat elected officials much the same way, but call them *public officials*. Both usually face a higher legal standard in defamation cases because open discussion about public people is important in a democracy.
 
 ### Privacy
 
@@ -74,7 +74,7 @@ A **public figure** is someone who has unusual influence or visibility, such as 
 In journalism law, **actual malice** does not mean simple meanness. It means publishing something while knowing it is false or while recklessly ignoring whether it is true. That standard is especially important in cases involving public figures.
 
 {{< drg/did-you-know >}}
-A journalist can still get a story wrong without committing actual malice. The key question is whether the reporter acted responsibly and tried honestly to verify the truth.
+A journalist can still get a story wrong without committing actual malice. The key question is whether the reporter knew the story was false, or seriously doubted it, and published it anyway. A careless mistake is bad journalism, but it isn't actual malice.
 {{< /drg/did-you-know >}}
 
 ## Ethics: Legal Does Not Always Mean Right
