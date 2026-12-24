@@ -66,7 +66,7 @@ Severe bleeding can lead to shock — a life-threatening condition where the bod
 
 **How to respond:**
 1. Call 911 immediately.
-2. Have the person lie down and elevate their legs about 12 inches (unless the injury is to the head, neck, or spine).
+2. Have the person lie down and elevate their legs about 12 inches (unless the head, neck, back, hip, or leg may be injured, or raising the legs causes pain).
 3. Keep them warm with a blanket or jacket.
 4. Continue applying direct pressure to any bleeding wound.
 5. Do not give them food or water.

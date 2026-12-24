@@ -93,7 +93,7 @@ A miter is a joint where two pieces meet at an angle — most commonly 45 degree
 
 Dowel joints use round wooden pegs (dowels) inserted into matching holes in both pieces. They are strong, hidden from view, and relatively easy to make.
 
-- Use a brace and bit or drill press to bore holes.
+- Bore the holes with a brace and bit, or with a hand-held power drill while an adult supervises. Don't use a drill press: the merit badge pamphlet says no one under 18 may operate one.
 - Mark hole locations precisely using dowel centers (small metal points that transfer the mark from one piece to the other).
 - Use fluted dowels — the grooves allow glue and air to escape.
 
