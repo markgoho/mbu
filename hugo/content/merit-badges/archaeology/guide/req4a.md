@@ -28,11 +28,11 @@ For every site you choose, you should be able to answer these questions:
 
 ### Example Sites in the United States
 
-**Mesa Verde, Colorado** — This cliff dwelling complex in southwestern Colorado was home to Ancestral Puebloan people from about 600 CE to 1300 CE. Cowboys and ranchers noticed the structures in the cliffs in the 1880s, and systematic archaeological study began soon after. The site preserves hundreds of stone dwellings built into natural rock alcoves, along with pottery, tools, and evidence of farming. Mesa Verde helps answer questions about how communities adapted to a challenging environment and why they eventually moved away — possibly due to prolonged drought.
+**Mesa Verde, Colorado** — Ancestral Pueblo people lived here, in southwestern Colorado, from about 550 CE to 1300 CE. They built the famous cliff dwellings near the end of that time. Cowboys and ranchers noticed the structures in the cliffs in the 1880s, and systematic archaeological study began soon after. The site preserves hundreds of stone dwellings built into natural rock alcoves, along with pottery, tools, and evidence of farming. Mesa Verde helps answer questions about how communities adapted to a challenging environment and why they eventually moved away — possibly due to prolonged drought.
 
 **Cahokia Mounds, Illinois** — Located near present-day St. Louis, Cahokia was the largest pre-Columbian city north of Mexico. At its peak around 1100 CE, it may have had a population of 20,000 people. The site features massive earthen mounds (including Monks Mound, which is 100 feet tall), a wooden solar calendar called "Woodhenge," and evidence of long-distance trade networks. Cahokia challenges the common assumption that pre-contact North America was sparsely populated and shows that complex urban societies thrived here.
 
-**Jamestown, Virginia** — The first permanent English settlement in North America (1607). Archaeologists rediscovered the original fort site in 1994 after it had been considered lost for centuries. Excavations have uncovered over two million artifacts, revealing the harsh realities of early colonial life — including evidence of starvation, conflict, and adaptation.
+**Jamestown, Virginia** — The first permanent English settlement in North America (1607). Archaeologists rediscovered the original fort site in 1994 after it had been considered lost for centuries. Excavations have uncovered more than four million artifacts, revealing the harsh realities of early colonial life — including evidence of starvation, conflict, and adaptation.
 
 ### Example Sites Outside the United States
 
@@ -40,15 +40,15 @@ For every site you choose, you should be able to answer these questions:
 
 **Great Zimbabwe, Southern Africa** — A massive stone-walled complex built between the 11th and 15th centuries CE. European explorers in the 1800s refused to believe it was built by African people, but archaeological evidence clearly shows it was the capital of a thriving Shona civilization. Great Zimbabwe is an important example of how archaeology can correct historical prejudices.
 
-**Lascaux Cave, France** — Discovered in 1940 by four teenagers and their dog, Lascaux contains some of the most spectacular prehistoric cave paintings in the world, dating to about 17,000 years ago. The paintings depict bulls, horses, deer, and abstract symbols, offering a window into the minds and lives of Ice Age people.
+**Lascaux Cave, France** — Discovered in 1940 by four teenagers and their dog, Lascaux contains some of the most spectacular prehistoric cave paintings in the world, dating to about 21,000 years ago. (Older books say 17,000. Scientists have since corrected the way they turn radiocarbon results into calendar years.) The paintings depict bulls, horses, deer, and abstract symbols, offering a window into the minds and lives of Ice Age people.
 
 {{< drg/did-you-know >}}
-One popular story says a dog named Robot led the way to the hole that opened into Lascaux. The teenagers who climbed down found themselves surrounded by art that had not been seen by human eyes in 17,000 years.
+One popular story says a dog named Robot led the way to the hole that opened into Lascaux. The teenagers who climbed down found themselves surrounded by art that had not been seen by human eyes in about 21,000 years.
 {{< /drg/did-you-know >}}
 
 ### Comparing Ages
 
-When you present your five sites to your counselor, arrange them from oldest to youngest. This comparison helps illustrate the enormous span of human history that archaeology covers. A conversation about Lascaux (17,000 years old), Mesa Verde (1,400 years old), and Jamestown (400 years old) shows how different the human story looks at different points in time.
+When you present your five sites to your counselor, arrange them from oldest to youngest. This comparison helps illustrate the enormous span of human history that archaeology covers. A conversation about Lascaux (about 21,000 years old), Mesa Verde (almost 1,500 years old), and Jamestown (400 years old) shows how different the human story looks at different points in time.
 
 {{< drg/tip >}}
 Create a simple timeline on paper or poster board showing your five sites. Mark each one with its approximate date, location, and one key discovery. A visual timeline makes it easy for your counselor (and your audience in Req 4b) to see how the sites relate to each other.

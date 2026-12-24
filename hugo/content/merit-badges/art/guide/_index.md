@@ -15,7 +15,7 @@ Whether you have been drawing since you could hold a crayon or you have never pi
 
 ### Then — The First Artists
 
-Long before written language existed, humans were making art. The cave paintings at Lascaux, France — created roughly 17,000 years ago — show galloping horses, leaping bulls, and mysterious symbols. Those ancient artists used natural pigments, such as charcoal and colored minerals, and worked on stone walls deep in a dark cave.
+Long before written language existed, humans were making art. The cave paintings at Lascaux, France — created roughly 21,000 years ago — show galloping horses, leaping bulls, and mysterious symbols. Those ancient artists used natural pigments, such as charcoal and colored minerals, and worked on stone walls deep in a dark cave.
 
 Throughout history, art has marked every major civilization. Egyptian painters covered tomb walls with stories of the afterlife. Greek sculptors carved figures so lifelike they seemed ready to step off their pedestals. Renaissance masters like Leonardo da Vinci and Michelangelo pushed art into new frontiers of realism, anatomy, and perspective. In every era, art captured what people valued, feared, celebrated, and dreamed about.
 

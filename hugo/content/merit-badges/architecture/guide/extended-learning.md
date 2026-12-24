@@ -33,7 +33,7 @@ The ancient Romans invented a type of concrete so durable that structures like t
 
 The tools architects use have changed dramatically over the centuries, but the goal remains the same: turn an idea in someone's mind into a building you can walk through.
 
-For most of architectural history, every drawing was done by hand. Architects used drafting tables, T-squares, triangles, compasses, and fine-point pencils to produce incredibly detailed construction drawings. A single set of drawings for a large building could take months to complete, and every copy had to be traced by hand or reproduced with a blueprint machine that used ammonia and UV light.
+For most of architectural history, every drawing was done by hand. Architects used drafting tables, T-squares, triangles, compasses, and fine-point pencils to produce incredibly detailed construction drawings. A single set of drawings for a large building could take months to complete, and every copy had to be traced by hand or reproduced as a blueprint: bright light shone through the drawing onto treated paper, which was then washed in water. That left white lines on a blue background. Later copy machines used ammonia and made dark lines on white paper instead.
 
 In the 1980s, **Computer-Aided Design (CAD)** software — most notably AutoCAD — revolutionized the profession. Architects could draw faster, edit without starting over, and share files electronically. But early CAD was essentially a digital drafting board — you were still drawing lines on a flat screen.
 

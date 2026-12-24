@@ -109,7 +109,7 @@ The requirement specifies four labels that must appear on your drawing:
 {{< drg/checklist title="Required Labels" subtitle="Every floor plan must include these" >}}
 - Your name (who drew it)
 - The date (when you drew it)
-- What room you drew (e.g., "Living Room — 123 Oak Street")
+- What room you drew (e.g., "Living Room"). Leave your address off: a floor plan of your home is private
 - The scale of the drawing (1/4" = 1'-0")
 {{< /drg/checklist >}}
 

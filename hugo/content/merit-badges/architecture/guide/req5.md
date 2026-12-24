@@ -29,7 +29,7 @@ An **architect** designs buildings and oversees their construction. They work wi
 
 A **landscape architect** designs outdoor spaces — parks, campuses, residential gardens, public plazas, waterfront areas, and trail systems. They shape the land, select plantings, design water features, and plan how people move through outdoor environments.
 
-**Education:** A Bachelor's or Master's degree in landscape architecture from an accredited program. Most states require licensing, which involves completing supervised experience and passing the Landscape Architect Registration Examination (LARE).
+**Education:** A Bachelor's or Master's degree in landscape architecture from an accredited program. All states require a license, which involves completing supervised experience and passing the Landscape Architect Registration Examination (LARE).
 
 **Skills:** Knowledge of plants, soils, hydrology, and ecology; site planning and grading; CAD and geographic information systems (GIS); understanding of accessibility standards.
 
