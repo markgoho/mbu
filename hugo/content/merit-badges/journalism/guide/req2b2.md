@@ -13,7 +13,7 @@ next_title: "Choose a Storytelling Challenge"
 
 A station tour shows how many moving parts stand behind a two-minute report. News staff may include anchors, reporters, producers, assignment editors, camera operators, audio engineers, editors, and control-room staff. Each person handles one piece of the puzzle, but the final result has to feel smooth and accurate to the audience.
 
-Go with your parent, guardian, or another trusted adult, both for the tour and if you go out with a reporter.
+Go with your parent, guardian, or another adult they choose, both for the tour and if you go out with a reporter.
 
 ## Departments to Watch For
 

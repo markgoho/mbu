@@ -71,7 +71,7 @@ When you learn to listen carefully, ask good questions, explain value, and follo
 
 {{< drg/experience-card
   title="Shadow a local small-business owner"
-  details="Get your parent's or guardian's permission, and have them or another trusted adult with you. Ask how they attract customers, handle repeat business, and decide what to promote. You will see that sales and operations are closely connected."
+  details="Get your parent's or guardian's permission, and have them or another adult they choose with you. Ask how they attract customers, handle repeat business, and decide what to promote. You will see that sales and operations are closely connected."
 >}}
 
 {{< drg/experience-card

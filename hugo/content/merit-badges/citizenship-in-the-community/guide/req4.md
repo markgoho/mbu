@@ -118,7 +118,7 @@ Here are some strong questions to include — but feel free to add your own:
 - **Reflect.** What surprised you? What did you learn that you did not know before?
 
 {{< drg/safety-first >}}
-Never conduct an interview alone. Have a parent, guardian, or other trusted adult with you — either in person or on the call. This is both a safety precaution and a show of respect.
+Never conduct an interview alone. Have a parent, guardian, or another adult they choose with you — either in person or on the call. This is both a safety precaution and a show of respect.
 {{< /drg/safety-first >}}
 
 ## Requirement 4c: Sharing What You Learned

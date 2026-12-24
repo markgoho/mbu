@@ -17,7 +17,7 @@ Option 3d asks you to have a real conversation with a real person who works in t
 ## Before the Interview
 
 {{< drg/be-prepared >}}
-Get approval from your parent or guardian **and** your counselor before you make contact with the interviewee. Do not contact anyone you found independently without first checking with your counselor. Your counselor may know qualified people in your area, or may want to help arrange the interview. Bring a parent, guardian, or another trusted adult to the interview, or have one join the call. Never meet someone alone, and never go onto railroad property without the railroad's permission.
+Get approval from your parent or guardian **and** your counselor before you make contact with the interviewee. Do not contact anyone you found independently without first checking with your counselor. Your counselor may know qualified people in your area, or may want to help arrange the interview. Bring a parent, guardian, or another adult they choose to the interview, or have one join the call. Never meet someone alone, and never go onto railroad property without the railroad's permission.
 {{< /drg/be-prepared >}}
 
 ### Finding Someone to Interview

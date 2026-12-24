@@ -81,8 +81,8 @@ Government spending is the other side of the tax coin. The federal, state, and l
 
 These three forces do not operate independently — they interact with each other. For example:
 
-- During a recession, the government might **cut interest rates** and **increase spending** to get money flowing again. This is like pressing the gas pedal on the economy.
-- During a period of rapid inflation (prices rising too fast), the government might **raise interest rates** to slow things down. This is like tapping the brakes.
+- During a recession, the Federal Reserve might **cut interest rates**, and Congress might **increase spending**, to get money flowing again. This is like pressing the gas pedal on the economy.
+- During a period of rapid inflation (prices rising too fast), the Federal Reserve might **raise interest rates** to slow things down. This is like tapping the brakes.
 - Tax changes often accompany spending changes. A government might cut taxes to stimulate business growth, or raise taxes to fund a new infrastructure program.
 
 {{< drg/be-prepared title="When the Economy Slows Down" >}}

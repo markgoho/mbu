@@ -15,7 +15,7 @@ next_title: "Investigating a Community Issue"
 
 ## Requirement 3a: Attend a Government Meeting
 
-The requirement says **in person**. Watching a meeting online or on TV does not count. Tell your parent or guardian where you are going and bring them or another trusted adult. A council, school board, or local court session is fine. For any other state or local government meeting, get your counselor's approval first.
+The requirement says **in person**. Watching a meeting online or on TV does not count. Tell your parent or guardian where you are going and bring them or another adult they choose. A council, school board, or local court session is fine. For any other state or local government meeting, get your counselor's approval first.
 
 ### Why Attend a Government Meeting?
 

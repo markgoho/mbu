@@ -32,7 +32,7 @@ Here are a few careers connected to this badge:
 Each one uses different strengths. Some roles are hands-on and mechanical. Some focus on communication and scheduling. Others involve problem-solving, compliance, data, or customer service.
 
 {{< drg/safety-first >}}
-Get your parent or guardian's permission before you search online, interview someone, or visit a workplace. Bring a parent, guardian, or another trusted adult to any interview or visit.
+Get your parent or guardian's permission before you search online, interview someone, or visit a workplace. Bring a parent, guardian, or another adult they choose to any interview or visit.
 {{< /drg/safety-first >}}
 
 ## What to Research

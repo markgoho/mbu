@@ -43,7 +43,7 @@ Listen carefully instead of rushing to the next question. If the person says som
 Take notes even if you have permission to record. Notes help you mark important moments, emotions, and exact wording you may want to quote later.
 
 {{< drg/safety-first >}}
-Follow your parent or guardian's guidance about where and how the interview happens. Bring them or another trusted adult to the interview, or have them on the call. Never meet the person alone. Be respectful about topics the person does not want to discuss.
+Follow your parent or guardian's guidance about where and how the interview happens. Bring them or another adult they choose to the interview, or have them on the call. Never meet the person alone. Be respectful about topics the person does not want to discuss.
 {{< /drg/safety-first >}}
 
 ## Turning It Into a Report

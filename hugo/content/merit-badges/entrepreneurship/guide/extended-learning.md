@@ -81,7 +81,7 @@ The best way to learn entrepreneurship is to practice it. Seek out these experie
 
 **Sell at a farmers' market or craft fair.** Nothing teaches you more about customers, pricing, and marketing than standing behind a table and selling your product face-to-face. Many markets have affordable booth fees for youth vendors, and some offer special "young entrepreneur" days.
 
-**Shadow a business owner for a day.** Ask the entrepreneur you interviewed in [Req 3](/merit-badges/entrepreneurship/guide/req3/) if you can spend a day watching them work. Get your parent's or guardian's permission first, and have them or another trusted adult there with you. Seeing the behind-the-scenes reality — the emails, the decision-making, the problem-solving — gives you insight that no classroom can provide.
+**Shadow a business owner for a day.** Ask the entrepreneur you interviewed in [Req 3](/merit-badges/entrepreneurship/guide/req3/) if you can spend a day watching them work. Get your parent's or guardian's permission first, and have them or another adult they choose there with you. Seeing the behind-the-scenes reality — the emails, the decision-making, the problem-solving — gives you insight that no classroom can provide.
 
 ### F. Organizations and Resources
 

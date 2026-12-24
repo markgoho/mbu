@@ -14,7 +14,7 @@ next_title: "Crime Prevention Careers"
 Talking to someone who works in crime prevention every day is one of the most valuable parts of this badge. You'll hear real stories, learn about careers you may not have known existed, and get a perspective that no book or website can provide.
 
 {{< drg/safety-first >}}
-Before you contact anyone, get **your parent or guardian's permission** and **your counselor's approval**. The requirement asks for both. Bring a parent, guardian, or another trusted adult to the interview, or have one with you on the call. Never meet someone alone.
+Before you contact anyone, get **your parent or guardian's permission** and **your counselor's approval**. The requirement asks for both. Bring a parent, guardian, or another adult they choose to the interview, or have one with you on the call. Never meet someone alone.
 {{< /drg/safety-first >}}
 
 ## Who Can You Interview?

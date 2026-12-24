@@ -24,7 +24,7 @@ Pick someone you admire — someone whose story would be interesting to an audie
 
 This could be a family member, a teacher, a Scoutmaster, a neighbor, or a community leader. Pick someone you know fairly well, or someone you like or respect because of their position, talent, or career.
 
-Get your parent or guardian's permission first. If you meet anyone outside your family, bring your parent, guardian, or another trusted adult, or have them on the call. Never meet alone.
+Get your parent or guardian's permission first. If you meet anyone outside your family, bring your parent, guardian, or another adult they choose, or have them on the call. Never meet alone.
 
 ## Conducting the Interview
 

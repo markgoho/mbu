@@ -18,7 +18,7 @@ The key word in this requirement is **average**. Your counselor does not need to
 
 ## What Counts as Good Evidence?
 
-The best proof is something official and easy to read, such as a report card, progress report, online grade summary printed from your school system, or another school record that clearly shows your term average. Bring the most complete version you can get.
+The best proof is something official and easy to read, such as a report card, transcript, online grade summary printed from your school system, or another school record that clearly shows your term average. Bring the most complete version you can get.
 
 If your school uses letter grades, a B average usually meets the requirement. If it uses percentages or points, check whether the total is at least 80 percent. If your school uses standards-based grades instead of letters, ask your counselor what school documentation best shows equivalent performance.
 
@@ -78,12 +78,9 @@ If your school does not hand out one simple average, prepare before meeting your
 
 ## What Your Counselor Wants to See
 
-By the end of this requirement, your counselor should be able to say:
+Your counselor needs to see one thing: a B average or better for a full term or semester.
 
-1. Yes, this Scout had a B average or better for a full term or semester.
-2. Yes, this Scout understands the habits that helped make that happen.
-
-If you can show both, you are doing more than proving a number. You are showing that you know how to support your own learning.
+You may also get to talk about the habits that helped you earn it. That isn't required, but it shows that you know how to support your own learning.
 
 
 If your story is more about rising grades than steady grades, the next option may describe your experience even better.

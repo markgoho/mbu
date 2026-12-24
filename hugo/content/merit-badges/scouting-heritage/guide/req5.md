@@ -25,7 +25,7 @@ Pick one:
 
 ## How to Research
 
-Get your parent or guardian's permission before you search online, interview anyone, or visit a site. Bring them or another trusted adult to interviews and visits, and never meet anyone alone.
+Get your parent or guardian's permission before you search online, interview anyone, or visit a site. Bring them or another adult they choose to interviews and visits, and never meet anyone alone.
 
 The requirement gives you several approved methods. Here are practical tips for each:
 

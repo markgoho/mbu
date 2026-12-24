@@ -74,7 +74,7 @@ Walking in with a plan makes the difference between a great interview and an awk
 - What advice would you give to a young person thinking about starting a business?
 
 {{< drg/checklist title="Interview Preparation Checklist" subtitle="Complete these steps before your interview" >}}
-- Get your parent's or guardian's permission, and plan for them or another trusted adult to be with you, in person or on the call. Never meet the person alone.
+- Get your parent's or guardian's permission, and plan for them or another adult they choose to be with you, in person or on the call. Never meet the person alone.
 - Identify and contact the entrepreneur at least one week in advance.
 - Confirm the date, time, and location (or video call link).
 - Write out your questions in a notebook or on a printed sheet.

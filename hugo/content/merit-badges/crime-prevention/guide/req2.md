@@ -59,7 +59,7 @@ When people are connected to their community, crime goes down. Social isolation 
 - **Community athletic leagues** provide positive outlets and adult supervision during after-school hours — a peak time for juvenile crime
 
 {{< drg/tip >}}
-For your research, get your parent or guardian's permission and interview a leader from one of these groups in your community, with a parent or another trusted adult along. Ask them specifically how their work prevents crime. You may be surprised by the connections they draw — a soccer league coach, for example, might explain how giving kids a safe place to be after school keeps them out of risky situations.
+For your research, get your parent or guardian's permission and interview a leader from one of these groups in your community, with a parent or another adult they choose along. Ask them specifically how their work prevents crime. You may be surprised by the connections they draw — a soccer league coach, for example, might explain how giving kids a safe place to be after school keeps them out of risky situations.
 {{< /drg/tip >}}
 
 ## Requirement 2d: Private Security

@@ -18,7 +18,7 @@ For this option you interview a salesperson. The numbered parts show what you sh
 
 Choose someone who really sells for part of their job or all of it. That could be someone in retail, insurance, real estate, fundraising, wholesale supply, technology, or another field your counselor approves.
 
-Get your parent's or guardian's permission first, and have them or another trusted adult with you, in person or on the call. Send your request politely. Say who you are, which merit badge you are working on, how long the interview should take, and whether you can meet in person, by phone, or by video.
+Get your parent's or guardian's permission first, and have them or another adult they choose with you, in person or on the call. Send your request politely. Say who you are, which merit badge you are working on, how long the interview should take, and whether you can meet in person, by phone, or by video.
 
 ## Requirement 6a1
 

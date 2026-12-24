@@ -30,7 +30,7 @@ Good candidates include:
 You will be surprised how many adults were in Scouting. Start by asking around — at dinner, at church, at community events. When people find out you are working on Scouting Heritage, former Scouts often love to share their stories.
 {{< /drg/tip >}}
 
-Get your parent or guardian's permission first. Bring them or another trusted adult to each interview, or have them on the call. Never meet anyone alone, even a leader you know well.
+Get your parent or guardian's permission first. Bring them or another adult they choose to each interview, or have them on the call. Never meet anyone alone, even a leader you know well.
 
 ## Preparing Your Questions
 

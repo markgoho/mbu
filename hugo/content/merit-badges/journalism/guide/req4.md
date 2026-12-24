@@ -17,7 +17,7 @@ This requirement covers three ways to tell the story of a public event:
 - **Req 4b:** write broadcast-style stories and a critical review
 - **Req 4c:** tell the event story through photographs, captions, and a synopsis
 
-Tell your parent or guardian which event you picked, and go with them or another trusted adult.
+Tell your parent or guardian which event you picked, and go with them or another adult they choose.
 
 ## Your Three Choices
 

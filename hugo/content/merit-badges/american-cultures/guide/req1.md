@@ -21,7 +21,7 @@ Pick your three cultural groups for the entire badge early on. Requirements 2, 3
 
 ---
 
-For every option that takes you somewhere or has you meet someone, get your parent or guardian's permission first, and bring them or another trusted adult.
+For every option that takes you somewhere or has you meet someone, get your parent or guardian's permission first, and bring them or another adult they choose.
 
 ### Option A: Attend a Festival or Celebration
 
@@ -107,7 +107,7 @@ A one-on-one conversation can teach you things no book or website ever could. He
 - "What has changed about your community's traditions over time?"
 
 {{< drg/safety-first >}}
-Always arrange conversations through a trusted adult — your parent, counselor, or Scout leader. Have your parent, guardian, or another trusted adult with you the whole time, even in a public place or on a video call. Never meet anyone alone.
+Always arrange conversations through a trusted adult — your parent, counselor, or Scout leader. Have your parent, guardian, or another adult they choose with you the whole time, even in a public place or on a video call. Never meet anyone alone.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

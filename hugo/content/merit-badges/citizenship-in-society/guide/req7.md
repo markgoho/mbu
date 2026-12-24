@@ -51,7 +51,7 @@ Ask your parents, teachers, or Scoutmaster for suggestions. Adults in your life 
 A good interview does not happen by accident. Prepare your questions in advance so you can make the most of the person's time and learn as much as possible.
 
 {{< drg/checklist title="Interview Preparation" subtitle="Steps to take before you sit down" >}}
-- Get your parent or guardian's permission first, and plan to have them or another trusted adult with you, in person or on the call. Never meet the person alone.
+- Get your parent or guardian's permission first, and plan to have them or another adult they choose with you, in person or on the call. Never meet the person alone.
 - Reach out to the person and explain why you want to talk to them (for the Citizenship in Society merit badge).
 - Ask when and where they would like to meet (or if a phone/video call works better).
 - Research them briefly — look up their organization, their work, or their background so you can ask informed questions.

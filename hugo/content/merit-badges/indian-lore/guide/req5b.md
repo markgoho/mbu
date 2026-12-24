@@ -48,7 +48,7 @@ The last question matters most. Your discussion with your counselor should make 
     url="https://www.youtube.com/watch?v=N2CmYbpjIz8" >}}
 
 {{< drg/safety-first >}}
-Get your parent or guardian's permission, and go with them or another trusted adult. If the event is crowded, outdoors, or very hot, take normal outing precautions. Stay with your group, keep track of meeting points, drink water, and follow all event staff instructions. Respectful behavior includes basic personal responsibility.
+Get your parent or guardian's permission, and go with them or another adult they choose. If the event is crowded, outdoors, or very hot, take normal outing precautions. Stay with your group, keep track of meeting points, drink water, and follow all event staff instructions. Respectful behavior includes basic personal responsibility.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

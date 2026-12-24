@@ -19,7 +19,7 @@ Choose **one** of the two options below. Both give you a hands-on look at how th
 
 ## Option A: Attend a Court Session
 
-Watching a real court proceeding is one of the most eye-opening parts of this merit badge. Courtrooms are open to the public, and you usually do not need a reservation or invitation. A few are closed, including many cases about children, so call first. Go with a parent, guardian, or another trusted adult.
+Watching a real court proceeding is one of the most eye-opening parts of this merit badge. Courtrooms are open to the public, and you usually do not need a reservation or invitation. A few are closed, including many cases about children, so call first. Go with a parent, guardian, or another adult they choose.
 
 ### How to Find a Court Session
 
