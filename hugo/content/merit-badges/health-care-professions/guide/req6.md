@@ -13,7 +13,7 @@ next_title: "Confidentiality and HIPAA"
 
 Before a patient ever trusts a doctor with a diagnosis, surgery, or painful personal question, there has to be something deeper than job training. There has to be an ethical promise. The Physician's Oath is one of medicine's oldest symbols of that promise.
 
-When people talk about the Physician's Oath, they usually mean the **Hippocratic Oath**, a tradition that reaches back to ancient Greece and the physician Hippocrates. The exact words have changed many times over the centuries, and different medical schools may use different versions today. But the big ideas remain powerful.
+When people talk about the Physician's Oath, they usually mean the **Hippocratic Oath**, a tradition that reaches back to ancient Greece and the physician Hippocrates. The exact words have changed many times over the centuries, and different medical schools may use different versions today. But the big ideas remain powerful. The merit badge pamphlet prints a modern one: the [Physician's Pledge](https://www.wma.net/policies-post/wma-declaration-of-geneva/) of the World Medical Association, last updated in 2017.
 
 ## What the Oath Means
 
