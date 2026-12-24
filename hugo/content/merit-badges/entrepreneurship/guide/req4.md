@@ -72,7 +72,7 @@ Your counselor may push back on your idea — not to discourage you, but to help
 
 If you are struggling to fill your brainstorming list, here are some categories to spark your thinking. Do not copy these directly — use them as springboards for ideas that fit your skills, your community, and your interests:
 
-- **Outdoor services:** lawn mowing, leaf raking, snow shoveling, garden planting, pressure washing
+- **Outdoor services:** lawn mowing, leaf raking, snow shoveling, garden planting, washing bikes and outdoor furniture by hand
 - **Pet services:** dog walking, pet sitting, aquarium maintenance, homemade dog treats
 - **Tech services:** website building, social media management, phone/tablet tutoring for seniors
 - **Creative products:** custom artwork, handmade jewelry, photography, calligraphy cards
