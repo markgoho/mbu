@@ -69,7 +69,7 @@ Other good choices might include recruiter, customer-service representative, bil
 
 {{< drg/external-link
     title="14 Jobs in the Trucking Industry Other Than Driving"
-    url="https://www.bestyetexpresstrucking.com/jobs-in-the-trucking-industry/?utm_source=chatgpt.com"
+    url="https://www.bestyetexpresstrucking.com/jobs-in-the-trucking-industry/"
     description="Use this overview to see how many important trucking careers exist beyond the driver seat and compare different roles in the industry." >}}
 
 {{< drg/be-prepared title="Make your list stronger" >}}

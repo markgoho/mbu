@@ -106,7 +106,7 @@ Your explanation can include these points:
 
 {{< drg/external-link
     title="Understanding Freight Shipping Insurance: A Comprehensive Guide"
-    url="https://www.flockfreight.com/blog/understanding-freight-shipping-insurance-a-comprehensive-guide?utm_source=chatgpt.com"
+    url="https://www.flockfreight.com/blog/understanding-freight-shipping-insurance-a-comprehensive-guide"
     description="Use this guide to understand the difference between basic carrier liability and added freight insurance protection." >}}
 
 {{< drg/be-prepared title="What paperwork matters most" >}}

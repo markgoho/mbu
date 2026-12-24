@@ -28,11 +28,11 @@ Someone takes an elbow to the mouth during a game and spits out a permanent toot
 
 - **Step 1: Stay calm and find the tooth.** Pick it up by the **crown** (the white part you normally see). **Never touch the root** — the fragile cells on the root surface are what allow the tooth to reattach.
 - **Step 2: Assess the tooth.** Is it a permanent (adult) tooth? Do **not** put a baby tooth back yourself, because you could damage the permanent tooth growing underneath. Keep it moist and take the child and the tooth to a dentist.
-- **Step 3: Gently rinse if dirty.** If the tooth fell on the ground, rinse it briefly (no more than 10 seconds) under clean running water. **Do not scrub, scrape, or use soap.** Do not wrap it in tissue or let it dry out.
+- **Step 3: Gently rinse if dirty.** If the tooth fell on the ground, rinse it gently in **milk**, saline, or the person's own saliva. If you have none of those, hold it under clean running water for no more than 10 seconds. **Do not scrub, scrape, or use soap.** Do not wrap it in tissue or let it dry out.
 - **Step 4: Try to reimplant it.** If the person is awake and alert, gently push the tooth back into its socket with steady pressure, without touching the root. Have the person bite down on a clean cloth to hold it in place. This is the best option by far.
 - **Step 5: If you cannot reimplant it, keep it moist.** Place the tooth in one of these storage solutions (listed from best to worst):
-  1. **Tooth preservation kit** (such as Save-a-Tooth or Hank's Balanced Salt Solution) — best option if available
-  2. **Cold milk** — the next best choice; the pH and osmolality are close to what root cells need
+  1. **Tooth preservation kit** (such as Save-a-Tooth or Hank's Balanced Salt Solution) — a top choice, but only if you already have one with you
+  2. **Cold milk** — the best choice most people can get quickly; the pH and osmolality are close to what root cells need
   3. **Saliva** — have the person hold the tooth inside their cheek (only if they are old enough not to swallow it)
   4. **Plain saline** (salt water made for rinsing; not contact lens cleaning or disinfecting solution)
   5. **Water** — last resort; it will cause root cells to swell and die faster than the other options, but it is better than letting the tooth dry out
@@ -57,7 +57,7 @@ These common mistakes can destroy a knocked-out tooth's chances of survival:
 {{< drg/checklist title="Knocked-Out Tooth Response" subtitle="Quick reference for the field" >}}
 - Find the tooth and pick it up by the crown only
 - Confirm it is a permanent tooth (not a baby tooth)
-- Rinse gently under water if dirty (no scrubbing)
+- If dirty, rinse gently in milk, or in water for no more than 10 seconds (no scrubbing)
 - Reimplant in the socket if possible; bite on gauze to hold
 - If reimplantation is not possible, store in milk, saliva, or saline
 - Control bleeding with gauze or clean cloth
@@ -65,7 +65,7 @@ These common mistakes can destroy a knocked-out tooth's chances of survival:
 - Get to a dentist or ER within 30 minutes
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/knocked-out-tooth-steps.avif" alt="Four steps for a knocked-out adult tooth. 1: hold it by the white crown, not the root. 2: if it is dirty, rinse it under running water for up to 10 seconds. 3: put it back into its socket, root first. 4: or, if that is not possible, put it in milk" caption="Adult teeth only. Never put a baby tooth back. Then get to a dentist right away." >}}
+{{< drg/image src="images/knocked-out-tooth-steps.avif" alt="Four steps for a knocked-out adult tooth. 1: hold it by the white crown, not the root. 2: if it is dirty, rinse it under running water for up to 10 seconds. 3: put it back into its socket, root first. 4: or, if that is not possible, put it in milk" caption="Adult teeth only. Milk is better than water for the rinse if you have it. Never put a baby tooth back. Then get to a dentist right away." >}}
 
 ## What If You Earned First Aid?
 

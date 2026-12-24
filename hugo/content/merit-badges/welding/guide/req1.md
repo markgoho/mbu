@@ -133,7 +133,7 @@ This requirement is about staying calm and taking the correct first step. You ar
 
 {{< drg/external-link
     title="How to Treat Welding Burns (website)"
-    url="https://weldingheadquarters.com/how-to-treat-welding-burns/?utm_source=chatgpt.com"
+    url="https://weldingheadquarters.com/how-to-treat-welding-burns/"
     description="A practical overview of mild welding-burn care and the warning signs that mean a burn needs professional treatment." >}}
 
 ### Fume inhalation and dizziness

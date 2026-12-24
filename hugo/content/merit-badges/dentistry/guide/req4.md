@@ -54,7 +54,7 @@ If you visited a dental office for [Req 3](/merit-badges/dentistry/guide/req3/),
 | **Autoclave** | A sterilization machine that uses pressurized steam at 250°F (121°C) to kill all bacteria, viruses, and spores on dental instruments between patients. |
 
 {{< drg/tip >}}
-For this requirement, you need to name at least five of each. Do not just memorize a list — understand what each one does. Your counselor may ask you to describe the purpose of the instruments and equipment you name.
+For this requirement, you need to name at least five of each. Do not just memorize a list — understand what each one does. The requirement only asks for the names, but knowing what each one does makes them easier to remember.
 {{< /drg/tip >}}
 
 {{< drg/image src="images/dental-instruments-labeled.avif" alt="Six common dental instruments arranged on a sterilization tray: mouth mirror, explorer, periodontal probe, scaler, excavator, and cotton forceps, each labeled" >}}
