@@ -14,12 +14,12 @@ next_title: "Sound Signals and Silent Scout Signals"
 
 ## What Is Braille?
 
-**Braille** is a tactile writing system—a system you read with your fingertips instead of your eyes. It was created by **Louis Braille**, a French teenager who lost his sight after an accident in his father's workshop when he was three. In 1824, at age 15, he adapted a military communication system called "night writing" (developed by Charles Barbier for soldiers to read orders in the dark) into what became the standard tactile alphabet used worldwide today.
+**Braille** is a tactile writing system—a system you read with your fingertips instead of your eyes. It was created by **Louis Braille**, a French teenager who lost his sight after an accident in his father's workshop when he was three. In 1824, at age 15, he adapted a system of raised dots invented by Charles Barbier into what became the standard tactile alphabet used worldwide today.
 
 Barbier's original system used 12 raised dots arranged in two columns of six. Louis Braille recognized that the cell was too tall to feel with one fingertip, so he reduced it to **six dots arranged in a two-wide, three-tall grid**—the standard braille cell still used today.
 
 {{< drg/did-you-know >}}
-Charles Barbier called his system "night writing" (*écriture nocturne*). He intended it for soldiers to pass messages on the battlefield without striking a match or making a sound. Louis Braille heard a demonstration of it at age 12 and spent years refining it into the system that bears his name.
+You will often read that Barbier invented "night writing" so soldiers could pass messages in the dark, and that he showed it to Louis Braille when Louis was 12. The Library of Congress reports newer research that disagrees: Barbier wanted to help people who could not read print, including blind people. The two may not have met until years after Braille finished his own system.
 {{< /drg/did-you-know >}}
 
 ## How Braille Is Read

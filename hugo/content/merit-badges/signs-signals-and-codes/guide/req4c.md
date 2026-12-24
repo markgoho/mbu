@@ -99,7 +99,7 @@ For each flag, your counselor discussion should cover:
 - Why that message matters in a real maritime context
 
 {{< drg/did-you-know >}}
-Nautical flags are used by both commercial shipping and naval vessels across the world. The International Code of Signals is published in dozens of languages, so a ship from any country can decode a flag hoist from any other—no translator needed.
+Nautical flags are used by both commercial shipping and naval vessels across the world. The International Code of Signals is published in several languages, and each flag means the same thing in all of them, so a ship from any country can decode a flag hoist from any other—no translator needed.
 {{< /drg/did-you-know >}}
 
 {{< drg/next-page

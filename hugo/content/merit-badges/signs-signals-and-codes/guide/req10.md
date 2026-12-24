@@ -28,7 +28,7 @@ Secret writing is as old as warfare and diplomacy. Here are the key milestones:
 
 ### Ancient Times
 
-**The Spartan Scytale (~700 BCE)** — Spartan commanders used a cylindrical rod called a scytale. A strip of leather was wound around the rod and the message was written along the rod's length. When unwound, the leather showed only a meaningless jumble. Only a rod of the same diameter could decode it—the first known transposition cipher.
+**The Spartan Scytale (~400s BCE)** — According to the later Greek writer Plutarch, Spartan commanders used a cylindrical rod called a scytale. A strip of leather was wound around the rod and the message was written along the rod's length. When unwound, the leather showed only a meaningless jumble. Only a rod of the same diameter could decode it—the first known transposition cipher.
 
 **Caesar Cipher (~50 BCE)** — Julius Caesar used a simple substitution cipher: shift every letter three positions forward in the alphabet. A became D, B became E, and so on. Simple by modern standards, but effective against enemies who had no idea alphabetic substitution was being used.
 
@@ -74,7 +74,7 @@ You need to create a code, write a message of up to 25 words using it, share the
 
 **Rail fence cipher (transposition)** — Write your message in a zigzag pattern across two or more rows, then read across each row in order. "HELLO WORLD" in a two-rail fence becomes HLOOL / ELWRD → ciphertext "HLOOLELWRD". This rearranges rather than substitutes.
 
-**Mixed code** — Combine substitution with a keyword: agree on a key word, remove duplicate letters, write the keyword first, then continue the remaining alphabet. This makes frequency analysis harder.
+**Mixed code** — Combine substitution with a keyword: agree on a key word, remove duplicate letters, write the keyword first, then continue the remaining alphabet. There is no simple shift to guess, so it is harder to crack than a Caesar cipher. Frequency analysis still works on it, though, because each letter always turns into the same letter.
 
 ### Tips for a Stronger Code
 
