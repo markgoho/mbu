@@ -40,7 +40,7 @@ Typical preparation includes:
 
 ### Public safety, rescue, or commercial support diver
 
-Some divers support search operations, inspections, maintenance, construction, or other high-responsibility tasks. These jobs usually demand much stricter procedures, specialized equipment, and extra training beyond recreational scuba.
+Some divers support search operations, inspections, maintenance, construction, or other high-responsibility tasks. These jobs usually demand much stricter procedures, specialized equipment, and extra training beyond recreational scuba. Commercial divers typically train at a commercial diving school, and a recreational card doesn't qualify you for that work.
 
 Typical preparation includes:
 
