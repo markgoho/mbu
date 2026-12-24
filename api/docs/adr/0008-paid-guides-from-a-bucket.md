@@ -24,7 +24,7 @@ Some counselor guides on merit-badge.university are paid (#365). Their source is
 
 ## Consequences
 
-- `Deps.GuidePass` decides who has a pass. It is nil until passes are sold, so every requirement page is locked.
+- [ADR 0009](0009-guide-pass-sold-through-stripe.md) decides who has a pass.
 - A template change here reaches the paid guides at their next publish, at most a day later.
 - A release or a withdrawal shows within about ten minutes: one minute for the manifest, ten for an overview in the CDN.
 - With no `GUIDES_BUCKET`, the API starts and serves no guide.

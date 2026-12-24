@@ -11,6 +11,7 @@ import (
 	"mbu/api/internal/clientip"
 	"mbu/api/internal/clock"
 	"mbu/api/internal/csrf"
+	"mbu/api/internal/guidepass"
 	"mbu/api/internal/guides"
 	"mbu/api/internal/idempotency"
 	"mbu/api/internal/internalauth"
@@ -69,9 +70,13 @@ type Deps struct {
 	// main() reads GUIDES_BUCKET or GUIDES_DIR; nil serves no guide.
 	Guides guides.Store
 
-	// GuidePass decides who reads a guide's requirement pages. Nil means
-	// that nobody can, which is what main() passes until passes are sold.
-	GuidePass guides.HasPass
+	// Stripe sells the pass to those guides (ADR 0009). main() reads
+	// STRIPE_SECRET_KEY; nil sells nothing.
+	Stripe *guidepass.Stripe
+
+	// SiteOrigin is the site a buyer comes back to from Stripe. main()
+	// reads SITE_ORIGIN.
+	SiteOrigin string
 }
 
 // routeClass is how a route is reached, which decides what guards it.

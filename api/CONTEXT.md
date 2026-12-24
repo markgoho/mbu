@@ -109,3 +109,13 @@ _Avoid_: Cleanup, deletion, GDPR job
 **Email Log**:
 The Youth-Protection audit trail of each transactional mail attempt for a University. It stores the Scout id, not the Scout's name or the mail body. In `api/` it is the mail outbox row (`registration_mail_outbox`): the row that a seat change writes and the drain sends is also the record of the attempt.
 _Avoid_: Mail history, sent mail
+
+### Counselor guides
+
+**Guide Pass**:
+What a buyer of the paid counselor guides on merit-badge.university holds: 12 months of every paid guide, for one payment. It belongs to the email of the purchase, not to an account. A full refund or a lost dispute revokes it.
+_Avoid_: Subscription, membership, license
+
+**Guide Device**:
+One browser that a Guide Pass opens the paid guides in. A pass has at most five, the newest ones.
+_Avoid_: Session (that is an adult signed in to the event platform)

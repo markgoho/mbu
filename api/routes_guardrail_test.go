@@ -24,6 +24,9 @@ var declaredPublicRoutes = map[string]bool{
 	"DELETE /api/session":                           true,
 	"GET /merit-badges/{badge}/counselor/{page...}": true,
 	"GET /api/guides/assets/{file}":                 true,
+	"POST /api/guides/checkout":                     true,
+	"GET /api/guides/return":                        true,
+	"POST /api/guides/stripe-webhook":               true,
 }
 
 // pathParam matches a {name} or {name...} wildcard in a pattern.

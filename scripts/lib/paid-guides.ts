@@ -34,19 +34,34 @@ const LOCKED_KEYS = [
 
 const LOCKED_DESCRIPTION = "This page is part of the paid counselor guides.";
 
-const LOCKED_BODY = `## This page is in the paid guides
+/** What sells the pass: the API opens Stripe's payment page (ADR 0009). */
+const lockedBody = (
+  badge: string,
+  page: string,
+) => `## This page is in the paid guides
 
 The overview of every counselor guide is free. The page for each requirement comes with a pass: what to expect, questions to ask, and what to do in the situations that come up.
 
-[Back to the overview](../)`;
+<form method="post" action="/api/guides/checkout">
+<input type="hidden" name="badge" value="${badge}">
+<input type="hidden" name="page" value="${page}">
+<button class="button" type="submit">Get the pass</button>
+</form>`;
+
+/** The page a guide file becomes: "req1/index.md" is "req1". */
+export function pageOf(file: string): string {
+  return file.replace(/(^|\/)_?index\.md$/, "").replace(/\.md$/, "");
+}
 
 /**
  * A guide page with its text taken out: the listed front matter, and a
- * notice for a body. A key that isn't listed is dropped, so a new field in
+ * notice with the button that sells the pass for a body. A key that isn't listed is dropped, so a new field in
  * a guide stays paid until someone adds it here.
  */
 export function lockedPage(
   source: string,
+  badge: string,
+  page: string,
   parseYaml: (text: string) => unknown,
 ): string {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)/);
@@ -55,7 +70,7 @@ export function lockedPage(
   const kept: Record<string, unknown> = { description: LOCKED_DESCRIPTION };
   for (const key of LOCKED_KEYS) if (key in data) kept[key] = data[key];
   // JSON is YAML, so Hugo reads it between the same marks.
-  return `---\n${JSON.stringify(kept, null, 2)}\n---\n\n${LOCKED_BODY}\n`;
+  return `---\n${JSON.stringify(kept, null, 2)}\n---\n\n${lockedBody(badge, page)}\n`;
 }
 
 /**

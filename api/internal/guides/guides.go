@@ -69,12 +69,8 @@ type Site struct {
 }
 
 // New builds a Site. A nil store holds no guide, so every page is a 404:
-// the local stack and CI run that way. A nil hasPass means that nobody
-// has a pass, so every requirement page is locked.
+// the local stack and CI run that way.
 func New(store Store, hasPass HasPass) *Site {
-	if hasPass == nil {
-		hasPass = func(*http.Request) (bool, error) { return false, nil }
-	}
 	return &Site{store: store, hasPass: hasPass}
 }
 
@@ -112,30 +108,45 @@ func (s *Site) readManifest(ctx context.Context) (manifest, error) {
 	return m, nil
 }
 
+// lookup returns the manifest, and whether page is a published page of a
+// released badge. "" is the overview. No store, or a store with nothing
+// published yet, has no page.
+func (s *Site) lookup(ctx context.Context, badge, page string) (m manifest, known bool, err error) {
+	if s.store == nil {
+		return manifest{}, false, nil
+	}
+	m, err = s.manifest(ctx)
+	if errors.Is(err, ErrNotFound) {
+		return manifest{}, false, nil
+	}
+	if err != nil {
+		return manifest{}, false, err
+	}
+	pages, released := m.Badges[badge]
+	return m, released && (page == "" || slices.Contains(pages, page)), nil
+}
+
+// HasPage reports whether page is a published page of a released badge.
+// "" is the overview.
+func (s *Site) HasPage(ctx context.Context, badge, page string) (bool, error) {
+	_, known, err := s.lookup(ctx, badge, page)
+	return known, err
+}
+
 // Page is GET /merit-badges/{badge}/counselor/{page...}: the overview
 // for everybody, and a requirement page or its locked twin. Only a page
 // that the manifest names reaches the store, so no path from a request
 // is ever used as a file name.
 func (s *Site) Page() http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if s.store == nil {
-			notFound(w)
-			return
-		}
-		m, err := s.manifest(r.Context())
-		if errors.Is(err, ErrNotFound) {
-			// Nothing was published yet.
-			notFound(w)
-			return
-		}
-		if err != nil {
-			unavailable(w, r, err)
-			return
-		}
 		badge, rest := r.PathValue("badge"), r.PathValue("page")
-		pages, released := m.Badges[badge]
 		page := strings.TrimSuffix(rest, "/")
-		if !released || (rest != "" && !slices.Contains(pages, page)) {
+		m, known, err := s.lookup(r.Context(), badge, page)
+		if err != nil {
+			Unavailable(w, r, err)
+			return
+		}
+		if !known || (page == "" && rest != "") {
 			notFound(w)
 			return
 		}
@@ -150,7 +161,7 @@ func (s *Site) Page() http.Handler {
 		}
 		pass, err := s.hasPass(r)
 		if err != nil {
-			unavailable(w, r, err)
+			Unavailable(w, r, err)
 			return
 		}
 		kind := "locked"
@@ -167,7 +178,7 @@ func (s *Site) send(w http.ResponseWriter, r *http.Request, cache, name string) 
 	body, err := s.store.Get(r.Context(), name)
 	if err != nil {
 		// The manifest names it, so a missing page is a fault, not a 404.
-		unavailable(w, r, err)
+		Unavailable(w, r, err)
 		return
 	}
 	writePage(w, http.StatusOK, cache, body)
@@ -193,7 +204,7 @@ func (s *Site) Asset() http.Handler {
 			return
 		}
 		if err != nil {
-			unavailable(w, r, err)
+			Unavailable(w, r, err)
 			return
 		}
 		w.Header().Set("Content-Type", "text/css; charset=utf-8")
@@ -206,16 +217,17 @@ func (s *Site) Asset() http.Handler {
 // notFound is the 404 of a page that is not there. A person reads it, so
 // it is a page and not the JSON body of apierr.
 func notFound(w http.ResponseWriter) {
-	writeMessage(w, http.StatusNotFound, "Page not found", "There's no counselor guide page at this address.")
+	WriteMessage(w, http.StatusNotFound, "Page not found", "There's no counselor guide page at this address.")
 }
 
-// unavailable logs err and answers 503 with a page.
-func unavailable(w http.ResponseWriter, r *http.Request, err error) {
+// Unavailable logs err and answers 503 with a page.
+func Unavailable(w http.ResponseWriter, r *http.Request, err error) {
 	log.Printf("guides: %q %q: %v", r.Method, r.URL.Path, err) //nolint:gosec // G706: %q escapes the request fields, so a crafted path cannot forge a log line
-	writeMessage(w, http.StatusServiceUnavailable, "This page isn't loading right now", "Please try again in a minute.")
+	WriteMessage(w, http.StatusServiceUnavailable, "This page isn't loading right now", "Please try again in a minute.")
 }
 
-func writeMessage(w http.ResponseWriter, status int, title, text string) {
+// WriteMessage answers a person with a short page that nothing caches.
+func WriteMessage(w http.ResponseWriter, status int, title, text string) {
 	w.Header().Set("X-Robots-Tag", "noindex")
 	// Without a value here, the CDN keeps a 404 for ten minutes, which
 	// would hide a new release.
