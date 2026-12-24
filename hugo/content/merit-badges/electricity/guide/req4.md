@@ -28,7 +28,7 @@ This requirement brings together two big ideas. First, you need to understand th
 | Type | Advantages | Disadvantages | Everyday example |
 |---|---|---|---|
 | **DC** | Great for batteries, electronics, and storage systems | Harder to change voltage with simple traditional equipment | Flashlight, phone battery, car battery |
-| **AC** | Efficient for long-distance transmission and home distribution | Can be more dangerous in household settings because of the voltage and supply system | Wall outlets, household lighting, appliances |
+| **AC** | Efficient for long-distance transmission and home distribution | Household AC is 120 volts or more, enough to kill, while small batteries are much lower | Wall outlets, household lighting, appliances |
 
 A good way to picture this is to imagine traffic. DC is like cars all moving in one direction on a one-way road. AC is like the direction of flow switching back and forth repeatedly on the same path.
 

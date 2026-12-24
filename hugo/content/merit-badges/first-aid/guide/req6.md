@@ -265,7 +265,7 @@ Lightning strikes carry 100 million to 1 billion volts — but they're extremely
 3. Call 911.
 4. Treat burns with cool water and sterile dressings.
 
-**Prevention:** No place outside is safe in a thunderstorm. When you hear thunder or see lightning, get into a sturdy building or a hard-topped vehicle, and stay there until 30 minutes after the last thunder. Tents and picnic shelters don't protect you. If you can't reach shelter, stay away from tall trees, open fields, ridgelines, water, and metal. Spread out (don't huddle together — ground current can injure multiple people). As a last resort, crouch low with your feet together. Don't lie flat.
+**Prevention:** No place outside is safe in a thunderstorm. When you hear thunder or see lightning, get into a sturdy building or a hard-topped vehicle, and stay there until 30 minutes after the last thunder. Tents and picnic shelters don't protect you. If you can't reach shelter, stay away from tall trees, open fields, ridgelines, water, and metal. Spread out (don't huddle together — ground current can injure multiple people). Keep moving toward shelter. Older advice said to crouch, but the National Weather Service says crouching doesn't make you safer. Don't lie flat.
 
 ### Electric Shock
 

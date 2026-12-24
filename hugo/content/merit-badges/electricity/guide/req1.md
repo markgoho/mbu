@@ -64,7 +64,7 @@ If you cannot turn off the power immediately and your counselor is asking for a 
 
 Before you do that, stand on something dry that doesn't conduct electricity, such as a rubber mat or a wooden stool. Don't touch pipes, faucets, or other metal. If you can't push the wire away, the pamphlet's last choice is to loop a dry sweater or towel around the person without touching them, and pull them clear.
 
-This is only for household wires. **Never try to rescue someone who is touching a power line outdoors.** Stay at least 20 feet away, keep others back, and call 911. Wait until the utility company says the power is off.
+This is only for household wires. **Never try to rescue someone who is touching a power line outdoors.** Stay at least 35 feet away, about three car lengths, keep others back, and call 911. The pamphlet says 20 feet, but the Electrical Safety Foundation says the ground can be live up to 35 feet away, and farther when it is wet. Wait until the utility company says the power is off.
 
 {{< drg/be-prepared title="A Person Frozen to a Damaged Appliance Cord" safety="true" >}}
 You walk into the laundry room and someone is gripping a damaged cord and cannot let go.
@@ -166,7 +166,7 @@ If you can hear thunder, you are close enough to be struck by lightning. An open
 
 The best move is to get to a substantial building or a fully enclosed metal-roof vehicle as fast as you safely can. Avoid lone trees, open water, ridge tops, tents, picnic shelters, and metal objects. If you are trapped outside with no better shelter, move to a lower area away from tall isolated objects and spread your group out so one strike does not injure everyone at once. In a forest, stay near a lower stand of trees. Never lie flat on the ground. Stay in your safe shelter until at least 30 minutes after the last thunder you hear.
 
-Older advice sometimes mentioned a crouch position as if it were a safe solution. It is really only a last-ditch way to reduce risk when no real shelter exists. The true goal is always to reach safer shelter early.
+Older advice told people to crouch. The National Weather Service says crouching does not make you any safer outdoors. Keep moving until you reach a safe building or vehicle, and head for one early.
 
 {{< drg/did-you-know >}}
 Lightning can strike more than 10 miles from the center of a storm. That is why the first distant rumble of thunder matters — the storm does not need to be directly overhead yet to be dangerous.
