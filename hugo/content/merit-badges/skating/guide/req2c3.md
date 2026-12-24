@@ -32,7 +32,7 @@ In-line skating gear falls into two categories: equipment that is **required** t
 
 **Mouth guard.** Recommended for aggressive skating or when skating at speed; protects your teeth.
 
-**Reflective clothing or vest.** Important for skating in low-light conditions or near roads. Motorists need to see you — bright colors by day, reflective by night.
+**Reflective clothing or vest.** Helps other people see you, along with bright colors. It doesn't make night skating safe: Scouting's safety rules say not to skate at night.
 
 {{< drg/checklist title="Gear Checklist" subtitle="Complete before every in-line skating session" >}}
 - Helmet — correctly fitted and buckled

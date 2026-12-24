@@ -16,7 +16,7 @@ Skate parks operate on an informal but important set of rules that protect every
 
 ### General Safety Rules
 
-**Always wear protective gear.** Helmet, knee pads, elbow pads, and wrist guards are required when skating at most public parks for youth skaters, and strongly recommended for all. There are no exceptions when you are learning.
+**Always wear protective gear.** Scouting America requires a helmet, knee pads, elbow pads, and wrist guards for all outdoor skating, at any skill level. Many skate parks require them too, indoors or out.
 
 **Skate within your skill level.** Attempting features well beyond your current ability — oversized ramps, very high rails, steep drops — dramatically increases injury risk. Progress is earned gradually.
 

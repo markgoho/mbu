@@ -49,8 +49,10 @@ Learn to fall safely before you try speed or advanced skills. Bend your knees wh
 
 ### Protective Gear That Mitigates Hazards
 
+The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/) requires a helmet, knee pads, elbow pads, and wrist protectors for **all** outdoor skating, ice included. At an indoor skating center the gear is optional, but a helmet is still smart. The same rules say not to skate at night, and never to skate on a street that hasn't been blocked off to traffic.
+
 {{< drg/checklist title="Standard Skating Safety Gear" subtitle="Know what each piece protects" >}}
-- Helmet: Protects the skull and brain from impact — required for skateboarding and in-line skating, strongly recommended for all skating
+- Helmet: Protects the skull and brain from impact
 - Wrist guards: Prevent the most common skating injury — wrist fractures from falls
 - Knee pads: Absorb impact and protect the knee joint and kneecap
 - Elbow pads: Protect the elbow joint and surrounding skin from abrasion

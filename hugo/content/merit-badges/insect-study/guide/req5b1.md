@@ -41,7 +41,7 @@ Do not assume she is missing.
 - **Watch the quieter chambers**: The queen often stays deeper in the nest.
 - **Look for size differences**: She may be longer or broader than workers.
 - **Be patient**: Colonies shift positions during feeding, cleaning, or changes in light.
-- **Describe what you can prove**: Even if the queen stays hidden, you can still explain worker roles and chamber functions.
+- **Come back later**: The requirement says to find the queen, so try another day or another colony if she stays hidden. Meanwhile, note the workers' jobs and what each chamber is for.
   {{< /drg/be-prepared >}}
 
 This option pairs nicely with Req 5a because it gives you direct evidence of what social behavior looks like. The colony is not just a crowd. It is an organized system.

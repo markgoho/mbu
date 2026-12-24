@@ -32,7 +32,7 @@ Mammals eat insects too. Bats catch flying insects at night. Bears, raccoons, sk
     url="https://www.youtube.com/watch?v=hRDx5HbvqvM" >}}
 
 {{< drg/did-you-know >}}
-A single little brown bat can eat hundreds of insects in one hour. That makes bats important nighttime partners in controlling insect populations.
+Many bats eat insects that fly at night. That makes them important partners in controlling insect populations after dark.
 {{< /drg/did-you-know >}}
 
 ## Requirement 6b

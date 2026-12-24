@@ -36,7 +36,7 @@ An adult should check the thickness by drilling or chiseling test holes, startin
 
 **Carry rescue equipment.** Before anyone skates, have these items at the ice's edge: a throw rope or ring buoy, a long branch or ladder, and a first-aid kit. Cell phones should be waterproofed in a pocket close to your body (warmth keeps batteries alive in cold).
 
-**Dress appropriately.** Wear warm layers, and wear a life jacket under your outer layer any time you go out on natural ice. A life jacket doesn't make thin ice safe: if the ice isn't thick enough, stay off. Ice picks (a pair of pointed handles on a lanyard worn around the neck) can help a person self-rescue by stabbing the ice edge to pull themselves out.
+**Dress appropriately.** Wear a helmet, knee and elbow pads, and wrist protectors, which Scouting America requires for skating outdoors. Wear warm layers, and wear a life jacket under your outer layer any time you go out on natural ice. A life jacket doesn't make thin ice safe: if the ice isn't thick enough, stay off. Ice picks (a pair of pointed handles on a lanyard worn around the neck) can help a person self-rescue by stabbing the ice edge to pull themselves out.
 
 **Plan your escape.** Know where the nearest warm shelter, vehicle, or building is before you skate. Hypothermia can set in faster than people expect.
 
