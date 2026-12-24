@@ -79,7 +79,7 @@ Common liability risks for youth-run businesses:
 For your business plan, list two or three realistic risks and explain what you would do to minimize each one. For example, a cookie business might address allergens by clearly labeling every ingredient and asking customers about allergies before accepting an order.
 
 {{< drg/safety-first >}}
-If your business involves food preparation, working with tools, or providing services at other people's homes, get a parent's or guardian's permission and talk through safety before you begin. Make sure they know where you are and when you will be back, and never work alone at a stranger's home. For mowing, the American Academy of Pediatrics says to be at least 12 for a push mower and 16 for a riding mower. Some activities may require adult supervision, insurance, or compliance with local health and safety regulations.
+If your business involves food preparation, working with tools, or providing services at other people's homes, get a parent's or guardian's permission and talk through safety before you begin. Make sure they know where you are and when you will be back, and never work alone at a stranger's home. Scouting's tool rules allow lawn mowers and string trimmers only if you are 14, or 13 and have finished eighth grade, and riding mowers are for adults only. Some activities may require adult supervision, insurance, or compliance with local health and safety regulations.
 {{< /drg/safety-first >}}
 
 ### Licensing Requirements
