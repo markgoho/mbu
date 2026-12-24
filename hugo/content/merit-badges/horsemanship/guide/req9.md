@@ -54,7 +54,7 @@ Clean tack after use according to stable routine. Wipe off sweat, dirt, and dust
 
 Correct saddling and bridling should look quiet and organized, not rushed. Brush the horse first so dirt does not get trapped under tack. Place the pad and saddle in the right position, then adjust slightly backward into place instead of scraping hair the wrong way. Tighten the girth or cinch gradually.
 
-When bridling, keep control of the horse calmly, protect the ears, and guide the bit gently into the mouth. Never bang the teeth with the bit or force the head around roughly.
+Before you bridle, untie the lead rope. Then slip the halter off the nose and buckle it around the neck, so you can still hold the horse. A horse tied by the neck can be badly hurt if it pulls back. When bridling, keep control of the horse calmly, protect the ears, and guide the bit gently into the mouth. Never bang the teeth with the bit or force the head around roughly.
 
 {{< drg/video
     title="How to Saddle a Horse (video)"

@@ -35,7 +35,7 @@ Most horses are safest when you approach at the shoulder, speaking calmly so the
 Wear an equestrian helmet that meets the ASTM standard, with the strap fastened, any time you ride or work around a horse. A bike helmet or other sports helmet won't protect you the same way. Wear closed-toe boots with a hard sole and a heel so your foot is less likely to slide through a stirrup. Don't wear sneakers or other light, flexible shoes. Tie back long hair, avoid loose strings that can catch on tack, and keep tools, brushes, and lead ropes picked up instead of scattered across the aisle.
 
 {{< drg/safety-first >}}
-Never wrap a lead rope around your hand, wrist, or waist. If a horse pulls back, that rope can tighten instantly and cause serious injury. Fold the extra rope in loose loops instead.
+Never wrap a lead rope around your hand, wrist, or waist. If a horse pulls back, that rope can tighten instantly and cause serious injury. Fold the extra rope back and forth in your hand instead, and never hold it in loops.
 {{< /drg/safety-first >}}
 
 ### Handle With Calm, Clear Pressure
