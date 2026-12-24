@@ -18,10 +18,12 @@ import (
 // 6 that says why not. GET /api/universities/{id}/public is declared by
 // #242 and mounted by #251, which adds its rate limit.
 var declaredPublicRoutes = map[string]bool{
-	"GET /api/health":                   true,
-	"GET /api/universities/{id}/public": true,
-	"POST /api/session":                 true,
-	"DELETE /api/session":               true,
+	"GET /api/health":                               true,
+	"GET /api/universities/{id}/public":             true,
+	"POST /api/session":                             true,
+	"DELETE /api/session":                           true,
+	"GET /merit-badges/{badge}/counselor/{page...}": true,
+	"GET /api/guides/assets/{file}":                 true,
 }
 
 // pathParam matches a {name} or {name...} wildcard in a pattern.

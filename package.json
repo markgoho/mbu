@@ -6,6 +6,7 @@
   "scripts": {
     "prepare": "bash scripts/install-hooks.sh",
     "guides:dev": "bash scripts/guides-dev.sh",
+    "guides:build": "bun scripts/build-paid-guides.ts",
     "check:paid-guides": "bash scripts/check-paid-guides.sh",
     "sync:badges": "bun scripts/sync-requirements-api.ts",
     "sync:badges:api": "bun scripts/sync-requirements-api.ts",

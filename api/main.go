@@ -16,11 +16,13 @@ import (
 	"mbu/api/internal/authn"
 	"mbu/api/internal/clientip"
 	"mbu/api/internal/clock"
+	"mbu/api/internal/guides"
 	"mbu/api/internal/internalauth"
 	"mbu/api/internal/mail"
 
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/stdlib"
+	"google.golang.org/api/option"
 )
 
 // resolvePort reads PORT, which Cloud Run sets, and defaults to 8080.
@@ -156,6 +158,24 @@ func mailSender(getenv func(string) string, logf func(string, ...any)) mail.Send
 		strings.TrimSpace(getenv("MAILGUN_API_BASE")))
 }
 
+// guideStore opens the published paid counselor guides (ADR 0008):
+// GUIDES_BUCKET on Cloud Run, or GUIDES_DIR, a folder that
+// scripts/build-paid-guides.ts wrote, on a local run. With neither set
+// there are no guides, and the service still starts.
+func guideStore(ctx context.Context, getenv func(string) string, opts ...option.ClientOption) (guides.Store, error) {
+	if bucket := strings.TrimSpace(getenv("GUIDES_BUCKET")); bucket != "" {
+		store, err := guides.OpenBucket(ctx, bucket, opts...)
+		if err != nil {
+			return nil, fmt.Errorf("GUIDES_BUCKET: %w", err)
+		}
+		return store, nil
+	}
+	if dir := strings.TrimSpace(getenv("GUIDES_DIR")); dir != "" {
+		return guides.Files{FS: os.DirFS(dir)}, nil
+	}
+	return nil, nil //nolint:nilnil // no store is a valid state: routes() then serves no guide
+}
+
 func main() {
 	// coverage:ignore reason: reads the real environment, not exercised by unit tests; firebaseProjectID is
 	projectID, err := firebaseProjectID(os.Getenv)
@@ -191,6 +211,13 @@ func main() {
 		log.Fatalf("config: %v", err)
 	}
 
+	// coverage:ignore reason: reads the real environment, not exercised by unit tests; guideStore is
+	guideFiles, err := guideStore(context.Background(), os.Getenv)
+	if err != nil {
+		// coverage:ignore reason: reads the real environment, not exercised by unit tests; guideStore is
+		log.Fatalf("config: %v", err)
+	}
+
 	// coverage:ignore reason: wires the real Deps main() serves from; routes() is exercised by main_test.go
 	deps := Deps{
 		Verifier:        verifier,
@@ -201,6 +228,7 @@ func main() {
 		Accounts:        verifier,
 		InternalAuth:    internalGuard(os.Getenv, internalauth.GoogleValidator),
 		Mail:            mailSender(os.Getenv, log.Printf),
+		Guides:          guideFiles,
 	}
 	// coverage:ignore reason: wires the real Deps main() serves from; routes() is exercised by main_test.go
 	port := resolvePort(os.Getenv)

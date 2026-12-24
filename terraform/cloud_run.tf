@@ -128,6 +128,11 @@ resource "google_cloud_run_v2_service" "api" {
         name  = "EXPECTED_ORIGINS"
         value = "https://mbu-platform.web.app,https://mbu-platform.firebaseapp.com"
       }
+      # The published paid counselor guides (guides.tf, ADR 0008).
+      env {
+        name  = "GUIDES_BUCKET"
+        value = google_storage_bucket.guides.name
+      }
     }
   }
 

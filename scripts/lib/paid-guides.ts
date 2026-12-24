@@ -1,0 +1,87 @@
+/** The text rules of scripts/build-paid-guides.ts, apart from its files. */
+
+/** Where the Go API serves a paid page's stylesheet. */
+export const ASSET_PATH = "/api/guides/assets/";
+
+/** The slugs in released.txt: one a line, `#` starts a comment. */
+export function parseReleased(text: string): string[] {
+  const slugs = text
+    .split("\n")
+    .map(line => line.replace(/#.*/, "").trim())
+    .filter(Boolean);
+  for (const slug of slugs) {
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug))
+      throw new Error(`Not a badge slug: "${slug}"`);
+  }
+  return [...new Set(slugs)].sort();
+}
+
+/** The front matter a locked page keeps: what the menu and the head need. */
+const LOCKED_KEYS = [
+  "title",
+  "linkTitle",
+  "nav_title",
+  "group_title",
+  "crumb",
+  "req_number",
+  "weight",
+  "layout",
+  "counselor",
+  "badge",
+  "audience",
+  "cascade",
+];
+
+const LOCKED_DESCRIPTION = "This page is part of the paid counselor guides.";
+
+const LOCKED_BODY = `## This page is in the paid guides
+
+The overview of every counselor guide is free. The page for each requirement comes with a pass: what to expect, questions to ask, and what to do in the situations that come up.
+
+[Back to the overview](../)`;
+
+/**
+ * A guide page with its text taken out: the listed front matter, and a
+ * notice for a body. A key that isn't listed is dropped, so a new field in
+ * a guide stays paid until someone adds it here.
+ */
+export function lockedPage(
+  source: string,
+  parseYaml: (text: string) => unknown,
+): string {
+  const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)/);
+  if (!match) throw new Error("The page has no front matter");
+  const data = parseYaml(match[1]) as Record<string, unknown>;
+  const kept: Record<string, unknown> = { description: LOCKED_DESCRIPTION };
+  for (const key of LOCKED_KEYS) if (key in data) kept[key] = data[key];
+  // JSON is YAML, so Hugo reads it between the same marks.
+  return `---\n${JSON.stringify(kept, null, 2)}\n---\n\n${LOCKED_BODY}\n`;
+}
+
+/**
+ * Point a page at its own copy of the stylesheet. The main site's name
+ * carries a hash and goes away when a deploy changes the design, and the
+ * guides are built at another time.
+ */
+export function useOwnStylesheet(html: string): {
+  html: string;
+  stylesheets: string[];
+} {
+  const names = new Set<string>();
+  const rewritten = html.replace(
+    /(["'=])\/css\/([a-z0-9.-]+\.css)/g,
+    (_, before, name) => {
+      names.add(name);
+      return `${before}${ASSET_PATH}${name}`;
+    },
+  );
+  return { html: rewritten, stylesheets: [...names] };
+}
+
+/** The badges whose counselor guide a page links to. */
+export function paidGuideLinks(html: string): string[] {
+  const links = html.matchAll(
+    /href=["']?(?:https:\/\/merit-badge\.university)?\/merit-badges\/([a-z0-9-]+)\/counselor\b/g,
+  );
+  return [...new Set([...links].map(m => m[1]))];
+}
