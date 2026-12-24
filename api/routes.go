@@ -11,6 +11,7 @@ import (
 	"mbu/api/internal/clientip"
 	"mbu/api/internal/clock"
 	"mbu/api/internal/csrf"
+	"mbu/api/internal/guides"
 	"mbu/api/internal/idempotency"
 	"mbu/api/internal/internalauth"
 	"mbu/api/internal/mail"
@@ -63,6 +64,14 @@ type Deps struct {
 	// MailgunSender when MAILGUN_API_KEY is set, else a logging
 	// FakeSender; tests pass a *mail.FakeSender.
 	Mail mail.Sender
+
+	// Guides holds the published paid counselor guides (ADR 0008).
+	// main() reads GUIDES_BUCKET or GUIDES_DIR; nil serves no guide.
+	Guides guides.Store
+
+	// GuidePass decides who reads a guide's requirement pages. Nil means
+	// that nobody can, which is what main() passes until passes are sold.
+	GuidePass guides.HasPass
 }
 
 // routeClass is how a route is reached, which decides what guards it.
@@ -226,6 +235,7 @@ func buildRoutes(d Deps) *router {
 	registerUniversitiesRoutes(rt, d)
 	registerRegistrationsRoutes(rt, d)
 	registerInternalRoutes(rt, d)
+	registerGuidesRoutes(rt, d)
 	return rt
 }
 

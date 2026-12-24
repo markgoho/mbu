@@ -17,4 +17,8 @@ locals {
 
   # The repository whose GitHub Actions runs may federate into this project.
   github_repository = "markgoho/mbu"
+
+  # The private repository of the paid counselor guides. It federates through
+  # a pool of its own (guides.tf), never through the one of github_repository.
+  guides_repository = "markgoho/mbu-guides"
 }

@@ -13,6 +13,7 @@ locals {
     "run.googleapis.com",              # the `mbu-api` service (#259)
     "secretmanager.googleapis.com",    # the secret shells (#259)
     "sqladmin.googleapis.com",         # Cloud SQL (#259)
+    "storage.googleapis.com",          # the paid guides' bucket (guides.tf)
     "sts.googleapis.com",              # the Workload Identity token exchange
   ])
 }

@@ -64,7 +64,7 @@ The step is done when the last recheck's findings are fixed, decided in the tria
 ### 6. Get rulings signed off, then merge or release
 
 A **ruling** is any line that changes what a counselor may accept or require: each "Reasonable to expect", each "You can't ask for", and each Situations answer that says met or not met. - **A free guide:** list every ruling in the PR body, in plain words, and get the owner's explicit OK before merging. The step is done when the owner has approved them and the PR is merged.
-- **A paid guide:** list every ruling in `rulings/<badge>.md` in the private repo, then push to its `trunk` without waiting. The guide is **unreleased**. The owner approves the rulings later, and only then does the badge's slug go in `released.txt`. The step is done when the guide and its rulings are pushed.
+- **A paid guide:** list every ruling in `rulings/<badge>.md` in the private repo, then push to its `trunk` without waiting. The guide is **unreleased**. The owner approves the rulings later, and only then does the badge's slug go in `released.txt`. The step is done when the guide and its rulings are pushed. A released guide is published by the private repo's workflow (`api/docs/adr/0008-paid-guides-from-a-bucket.md`).
 
 ## Page anatomy
 

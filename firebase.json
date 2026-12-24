@@ -26,6 +26,22 @@
           "type": 301
         }
       ],
+      "rewrites": [
+        {
+          "source": "/merit-badges/*/counselor{,/**}",
+          "run": {
+            "serviceId": "mbu-api",
+            "region": "us-east4"
+          }
+        },
+        {
+          "source": "/api/guides/**",
+          "run": {
+            "serviceId": "mbu-api",
+            "region": "us-east4"
+          }
+        }
+      ],
       "headers": [
         {
           "source": "**/*.avif",
