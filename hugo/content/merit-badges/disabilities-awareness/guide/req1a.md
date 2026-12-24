@@ -98,10 +98,9 @@ Never assume you know what someone is capable of based on how they look. A perso
 | A student with autism | An autistic student |
 | A person who uses a wheelchair | A wheelchair-bound person (always avoid) |
 | A person with epilepsy | An epileptic |
-| A person with a visual impairment | A blind person |
 | A child with Down syndrome | A Down syndrome child |
 
-There is one important exception: some communities prefer **identity-first language**. Many people in the Deaf community prefer "Deaf person" because they view deafness as a cultural identity, not a medical condition. Some autistic adults prefer "autistic person" because they see autism as an integral part of who they are, not something they "have." When in doubt, ask the person how they prefer to be described — and then use their preference.
+There is one important exception: some communities prefer **identity-first language**. Many blind people simply say "blind," and the National Federation of the Blind sees nothing wrong with the word. Many people in the Deaf community prefer "Deaf person" because they view deafness as a cultural identity, not a medical condition. Some autistic adults prefer "autistic person" because they see autism as an integral part of who they are, not something they "have." When in doubt, ask the person how they prefer to be described — and then use their preference.
 
 {{< drg/tip >}}
 The easiest rule to remember: lead with the person, not the condition. And if you are not sure which language someone prefers, just ask. The question itself shows respect.

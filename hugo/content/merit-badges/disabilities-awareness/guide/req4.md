@@ -6,7 +6,7 @@ req_number: "4"
 prev: "/merit-badges/disabilities-awareness/guide/req3/"
 prev_title: "Personal Experiences"
 next: "/merit-badges/disabilities-awareness/guide/req4-option-a/"
-next_title: "Req 4 Option A — Visible Accessibility"
+next_title: "Req 4 Option A — Access"
 ---
 
 {{< drg/requirement number="4" />}}
@@ -15,7 +15,7 @@ This requirement asks you to become a detective. You will visit two locations yo
 
 You have **two options** to choose from:
 
-- **[Option A — Visible Accessibility](/merit-badges/disabilities-awareness/guide/req4-option-a/):** Focus on physical accessibility for people with visible disabilities (mobility, vision, hearing). Look for ramps, elevators, accessible restrooms, signage, and other features.
+- **[Option A — Access](/merit-badges/disabilities-awareness/guide/req4-option-a/):** Focus on physical accessibility for people with disabilities. Look for ramps, elevators, accessible restrooms, signage, and other features.
 
 - **[Option B — Invisible Disability Accommodations](/merit-badges/disabilities-awareness/guide/req4-option-b/):** Focus on accommodations for people with invisible disabilities (chronic pain, anxiety, sensory processing, learning differences). Look for quiet spaces, sensory accommodations, flexible seating, and staff training.
 

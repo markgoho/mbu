@@ -45,7 +45,7 @@ Focus on what the Scout has accomplished, not on their limitations. Ask about th
 - "What would you want people my age to know?"
 
 {{< drg/safety-first >}}
-Remember: it is never okay to ask someone about their disability unless they volunteer the information or you have a trusted relationship. If you are reaching out to someone you do not know well, explain your merit badge project first and let them decide if they want to participate. Have your parent, guardian, or another approved adult with you, and do not hold the conversation alone with an adult, in person or online.
+It is OK to ask politely about someone's disability, and it is just as OK for them not to talk about it. Explain your merit badge project first and let them decide if they want to take part. If they skip a question, move on. Have your parent, guardian, or another approved adult with you, and do not hold the conversation alone with an adult, in person or online.
 {{< /drg/safety-first >}}
 
 ---
@@ -117,14 +117,14 @@ If you choose this option, try to go beyond just listing aids. Learn how specifi
 
 ## Option 3e — Plan or Participate in an Awareness Activity
 
-**What to do:** Plan or take part in an activity that helps other people understand what it is like to live with a disability. This could be a simulation, a presentation, a community event, or something you design yourself.
+**What to do:** Plan or take part in an activity that helps other people understand what it is like to live with a disability. This could be a presentation, a barrier hunt, a community event, or something you design yourself.
 
 ### Activity Ideas
 
-**Simulation experiences** (use with caution — see safety note below):
-- Navigate your school or Scout meeting place in a wheelchair and note every barrier you encounter
-- Wear earplugs during a meeting and try to follow the conversation
-- Wear simulation goggles that mimic visual impairments while trying to read or pour a glass of water
+**Barrier hunts:**
+- Walk through your school or Scout meeting place with a tape measure and note every step, narrow door, and heavy door that would stop someone who uses a wheelchair
+- Watch a video with the sound off, first without captions and then with them, and talk about what the captions add
+- Check whether your troop's flyers and website are easy to read with large text or a screen reader
 
 **Educational presentations:**
 - Create a presentation for your troop about person-first language
@@ -132,7 +132,7 @@ If you choose this option, try to go beyond just listing aids. Learn how specifi
 - Invite a speaker with a disability to share their story with your troop or pack
 
 {{< drg/safety-first >}}
-Disability simulations can be powerful learning tools, but they must be handled with care. Keep them physically safe: anyone who cannot see or hear well, or who is new to a wheelchair, needs a partner beside them and must stay away from stairs, ramps, and traffic. A five-minute wheelchair ride does not replicate the lifelong experience of a disability — and poorly designed simulations can actually reinforce negative stereotypes (like the idea that disability is tragic or limiting). Always pair a simulation with a conversation with someone who actually has the disability. Focus on environmental barriers, not on how "hard" it is to be disabled.
+Think twice before you plan a simulation, such as wearing a blindfold or borrowing a wheelchair. Scouting's own Inclusion Toolbox says most disability advocates discourage using them to build empathy. If your counselor approves one, keep it physically safe: anyone who cannot see or hear well, or who is new to a wheelchair, needs a partner beside them and must stay away from stairs, ramps, and traffic. A few minutes of pretending will seem harder than real life does to someone who has had years to build skills, and it can leave people feeling pity instead of respect. Always pair a simulation with a conversation with someone who actually has the disability. Focus on environmental barriers, not on how "hard" it is to be disabled.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/awareness-activity-troop.avif" alt="A Scout presenting about disability awareness to an engaged group of fellow Scouts at a troop meeting using a poster board" >}}
