@@ -142,7 +142,7 @@ For your demonstration with your counselor, you need to create three examples of
 When demonstrating for your counselor:
 
 1. **Show the process, not just the result.** Start with your prompt, show the AI's response, then explain what you would adjust if the response was not quite right (iteration).
-2. **Use a real AI tool.** Run your prompts in a tool like ChatGPT, Google Gemini, or Microsoft Copilot so you can show live results.
+2. **Try a real AI tool if you can.** It isn't required, but with a parent's permission you could run your prompts in a tool like ChatGPT, Google Gemini, or Microsoft Copilot so you can show live results.
 3. **Explain your choices.** Tell your counselor why you structured the prompt the way you did — which principles from Requirement 6c you applied.
 4. **Be honest about limitations.** If the AI gives an incorrect or unhelpful response, point that out. Identifying weaknesses shows critical thinking.
    {{< /drg/be-prepared >}}
