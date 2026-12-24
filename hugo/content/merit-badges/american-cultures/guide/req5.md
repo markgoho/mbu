@@ -17,7 +17,7 @@ This requirement has two parts: a **talk** (you present information) and a **dis
 
 ### Part 1: Your Talk
 
-Your talk should be 5–10 minutes long and cover how people from different cultural groups have lived alongside each other in America — the good, the hard, and the hopeful.
+The requirement doesn't set a length, but 5–10 minutes is a good target. Your talk should cover how people from different cultural groups have lived alongside each other in America — the good, the hard, and the hopeful.
 
 #### Planning Your Talk
 
