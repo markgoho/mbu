@@ -14,7 +14,7 @@ next_title: "Study Inventors"
 A good inventor interview is not about getting perfect answers. It is about discovering what inventing looks like in real life. How did the person notice the problem? What failed at first? Who helped? What changed between the first idea and the final result? Those details are where the best learning happens.
 
 {{< drg/safety-first >}}
-This requirement specifically says to get your parent or guardian's permission and your counselor's approval first. Follow that exactly. Never meet the inventor alone. Bring your parent or guardian or another adult, and have that adult join any phone or video call and be copied on emails and texts.
+This requirement specifically says to get your parent or guardian's permission and your counselor's approval first. Follow that exactly. Never meet the inventor alone. Bring your parent, guardian, or another adult they choose, and have that adult join any phone or video call and be copied on emails and texts.
 {{< /drg/safety-first >}}
 
 ## Who counts as an inventor?

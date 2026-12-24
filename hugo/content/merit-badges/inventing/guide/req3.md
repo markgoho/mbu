@@ -131,7 +131,7 @@ That is why claims matter so much. If the claims describe a certain combination 
 
 - It is not just "being inspired by" a product.
 - It is not automatically copying every feature exactly.
-- It is not decided by appearance alone.
+- For a utility patent, which protects how something works, looking alike isn't what counts. For a design patent, the look is exactly what is compared.
 
 Instead, it is a legal question about whether protected claimed features were used without permission.
 

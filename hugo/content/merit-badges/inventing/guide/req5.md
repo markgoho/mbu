@@ -15,7 +15,7 @@ This requirement turns you from observer to improver. Instead of inventing from 
 
 ## Pick the right product
 
-Choose something you have actually used on an overnight trip. That matters because you need firsthand experience with the product's strengths and frustrations.
+Choose something you have actually used on an overnight camping trip **with your troop**. That matters because you need firsthand experience with the product's strengths and frustrations.
 
 Good choices might include:
 

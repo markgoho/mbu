@@ -47,7 +47,7 @@ Some plants rely on animals other than insects:
 
 - **Hummingbirds** — Pollinate tubular red and orange flowers.
 - **Bats** — Pollinate hundreds of tropical plants, including agave and some cacti.
-- **Wind** — Grasses, corn, wheat, and many trees are wind-pollinated, producing huge amounts of lightweight pollen.
+- **Wind** — Most grasses, corn, and many trees are wind-pollinated, producing huge amounts of lightweight pollen. Wheat is a grass that mostly pollinates itself.
 
 ## Threats to Pollinators
 

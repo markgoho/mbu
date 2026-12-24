@@ -28,7 +28,7 @@ Field Botany takes you out of the garden and into the natural world. You will vi
 Start early: requirements 8c1–8c5 require visits to natural areas, and 8c4 (pressing specimens) needs lead time—pressed plants take 1–2 weeks to dry completely. Coordinate with your counselor before collecting any plants to confirm which species may be collected on the property you intend to use.
 
 {{< drg/safety-first >}}
-Go with a buddy, get permission, and tell an adult where you will be and when you will be back. Learn to spot poison ivy, poison oak, poison sumac, giant hogweed, and wild parsnip before you go. Wear long pants and closed-toe shoes, use insect repellent, and check for ticks when you get home. Watch where you put your hands and feet, because snakes hide in brush and under logs. Leave right away if you hear thunder.
+Get permission, go with a parent or guardian or with your troop's leaders, and tell someone at home where you will be and when you will be back. Learn to spot poison ivy, poison oak, poison sumac, giant hogweed, and wild parsnip before you go. Wear long pants and closed-toe shoes, use insect repellent, and check for ticks when you get home. Watch where you put your hands and feet, because snakes hide in brush and under logs. Leave right away if you hear thunder.
 {{< /drg/safety-first >}}
 
 A field notebook is your most important tool throughout this option. Record dates, locations (GPS coordinates or clear descriptions), weather conditions, and everything you observe—your counselor will expect to discuss your field notes.
