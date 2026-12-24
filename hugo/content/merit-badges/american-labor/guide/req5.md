@@ -62,7 +62,7 @@ Labor Day became a federal holiday in 1894, making the United States one of the 
 
 #### The Civil Rights Era and Beyond (1960s–Present)
 
-- César Chávez and Dolores Huerta organized farmworkers in California, leading to the creation of the United Farm Workers (UFW) and new protections for agricultural laborers.
+- Larry Itliong, Dolores Huerta, and César Chávez organized farmworkers in California, leading to the creation of the United Farm Workers (UFW) and new protections for agricultural laborers.
 - The Occupational Safety and Health Act (1970) created OSHA and established the right to a safe workplace.
 - Union membership has declined since the 1950s, falling from about one-third of workers to 20% in 1983 and 10% in 2025.
 - Public sector unions (teachers, firefighters, government workers) have become a larger share of the union movement.
@@ -122,7 +122,8 @@ After watching, be ready to discuss:
 Many individuals have shaped the American labor movement. Here are some notable figures to consider:
 
 - **Samuel Gompers** — Founder of the American Federation of Labor
-- **César Chávez** — Co-founder of the United Farm Workers
+- **Larry Itliong** — Filipino American organizer who led the 1965 Delano grape strike with farmworkers and helped found the United Farm Workers
+- **César Chávez** — Co-founder of the United Farm Workers. In 2026, women [came forward](https://www.npr.org/2026/03/18/nx-s1-5752253/cesar-chavez-sexual-assault-dolores-huerta-united-farm-workers) to say that he had abused them. Talk with your parent or guardian before you research him.
 - **Dolores Huerta** — Co-founder of the United Farm Workers and lifelong labor and civil rights activist
 - **Eugene V. Debs** — Railroad union leader and advocate for industrial unionism
 - **Mother Jones (Mary Harris Jones)** — Organizer who fought against child labor and for miners' rights
