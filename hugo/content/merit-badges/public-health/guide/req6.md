@@ -64,7 +64,7 @@ Signs of an opioid overdose include a person who will not wake up, slow or gurgl
 - **Prevention**: education, safe storage, refusal skills, supportive adults, treatment resources
 {{< /drg/checklist >}}
 
-{{< drg/external-link title="CDC — Health Effects of Tobacco Use" url="https://www.cdc.gov/tobacco/about/health-effects.html" description="A clear overview of how tobacco affects multiple body systems and why secondhand exposure matters." >}}
+{{< drg/external-link title="CDC — Cigarette Smoking" url="https://www.cdc.gov/tobacco/about/index.html" description="A clear overview of how tobacco affects multiple body systems and why secondhand exposure matters." >}}
 
 {{< drg/external-link title="NIDA — Drug Use and Addiction" url="https://nida.nih.gov/publications/drugfacts/understanding-drug-use-addiction" description="A reliable explanation of how misuse and addiction affect the brain, behavior, and health." >}}
 

@@ -49,7 +49,7 @@ Microorganisms grow best when they have moisture, nutrients, the right temperatu
 
 ### Preventing growth and spread
 
-Germs multiply fastest between 40°F and 140°F, which is often called the **danger zone**. Keep cold food at 40°F or below and hot food at 140°F or above. Put perishable food in the refrigerator within 2 hours, or within 1 hour if it is hotter than 90°F outside.
+Germs multiply fastest between 40°F and 140°F, which is often called the **danger zone**. Keep cold food at 40°F or below and hot food at 140°F or above. Restaurants follow a slightly different code, 41°F and 135°F, which is what the picture below shows. Put perishable food in the refrigerator within 2 hours, or within 1 hour if it is hotter than 90°F outside.
 
 The best prevention methods are keeping food out of the danger zone, avoiding cross-contamination, cleaning surfaces, washing hands, chilling leftovers quickly, and using safe storage times.
 

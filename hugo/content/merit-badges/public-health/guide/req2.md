@@ -76,8 +76,8 @@ Even when no vaccine is available, public health still has tools. Those tools in
     url="https://www.youtube.com/watch?v=k7DGeWlKu0Q" >}}
 
 {{< drg/external-link
-    title="CDC — Vaccines for Children and Teens"
-    url="https://www.cdc.gov/vaccines-children-teens/vaccinations/teen.html"
+    title="CDC — Recommended Vaccines for Ages 7 to 18"
+    url="https://www.cdc.gov/vaccines/imz-schedules/adolescent-easyread.html"
     description="A reliable place to review how vaccine recommendations are organized for young people." >}}
 
 {{< drg/external-link

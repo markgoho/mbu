@@ -65,7 +65,7 @@ At home, dishwashers and hot running water do much of the work. At camp, you nee
 1. **Scrape food scraps first.** Less food left on dishes means less organic material for germs.
 2. **Wash in hot, soapy water.** This removes grease and visible dirt.
 3. **Rinse in clean, hot water.** Use tongs so you do not burn your hands.
-4. **Or sanitize in a cold rinse.** If your rinse water is cold, treat it with six drops of unscented chlorine bleach per gallon at least 30 minutes before you use it. An adult should handle the bleach. Never mix bleach with another cleaner.
+4. **Or sanitize in a cold rinse.** If your rinse water is cold, rinse off the soap first. Then dip the dishes in a second tub with **1 tablespoon** of plain, unscented chlorine bleach per gallon of clean water ([CDC](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html)). The pamphlet says six drops, but that is about the amount for making water safe to drink. An adult should handle the bleach. Never mix bleach with another cleaner.
 5. **Air-dry completely.** Towels can spread contamination if they are dirty. Air-drying is usually safer than wiping everything dry with the same cloth.
 
 ### Keeping gear sanitary

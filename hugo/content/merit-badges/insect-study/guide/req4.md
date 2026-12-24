@@ -77,6 +77,8 @@ Your scrapbook is the evidence that your observations were organized and thought
 
 If you cannot identify every insect all the way to species, be honest about it. It is better to label one as “syrphid fly, family Syrphidae” than to guess wrong. Your counselor wants to see careful work, not fake certainty.
 
+The requirement names four things to include somewhere in the scrapbook: **photographs, sketches, illustrations, and articles**. Sketches are ones you draw. Illustrations can come from a field guide or website, and articles from a magazine, newspaper, or website. Write down where each one came from.
+
 {{< drg/video
     title="How to Start a Bug Collection (video)"
     url="https://youtu.be/_Ep2ronR_io?si=VWUcH8SZodx_njzz" >}}
