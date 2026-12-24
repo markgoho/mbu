@@ -59,7 +59,7 @@ Do not choose only by salary. A career may sound impressive on paper but still b
     description="Career profiles, outlook data, pay ranges, and job information for reporting, editing, announcing, and related communication work." >}}
 
 {{< drg/external-link
-    title="Poynter — Journalism Careers"
+    title="Poynter Institute"
     url="https://www.poynter.org/"
     description="Training, industry insight, and resources from a leading journalism education organization." >}}
 
