@@ -14,10 +14,14 @@ next_title: "Community Energy Waste"
 
 This requirement turns the badge from theory into real life. You are not just talking about energy anymore. You are observing how your household uses it, where it costs money, and what changes actually make a difference.
 
-You have two jobs here:
+You have four jobs here:
 
-- **Requirement 4a** helps you measure how energy reaches your home or vehicle and how it is billed.
-- **Requirement 4b** helps you track smarter choices over 14 days and reflect on what really changed.
+- **The audit:** walk through your home and look at how it uses energy.
+- **The 14-day log:** write down what you and your family did to use less energy.
+- **Requirement 4a:** list your home's energy types, how they are delivered and measured, and what they cost, **or** record the fuel, miles, and trips of a vehicle.
+- **Requirement 4b:** describe wiser ways to use energy, and explain sustainable energy sources, reuse, and recycling.
+
+You need the audit and the log whichever path you choose in 4a.
 
 {{< drg/download title="Energy Audit Log Worksheet" url="/merit-badges/energy/guide/energy-audit-log/" type="printable" description="Print this worksheet to track energy sources, bill details, transportation fuel, and your 14-day energy-saving log." >}}
 
@@ -25,7 +29,7 @@ You have two jobs here:
 
 {{< drg/requirement number="4a" />}}
 
-A home energy audit starts with noticing inputs. Many homes use more than one kind of energy. Electricity may power lights, refrigerators, computers, and air conditioning. Natural gas might heat water or air. Some homes use propane, heating oil, wood, or other fuels. If your family prefers, you can track a vehicle instead and focus on fuel use, mileage, and trips.
+A home energy audit starts with noticing inputs. Many homes use more than one kind of energy. Electricity may power lights, refrigerators, computers, and air conditioning. Natural gas might heat water or air. Some homes use propane, heating oil, wood, or other fuels. For 4a, you can record a vehicle's fuel use, mileage, and trips instead of listing home energy. You still do the home audit and the log.
 
 For household energy, look at a recent bill with permission from your parent or guardian. Electricity is commonly measured in **kilowatt-hours (kWh)**. Natural gas may be measured in **therms** or **cubic feet**. Propane and heating oil are often measured by the gallon. The bill also shows cost, which matters because efficiency is not just about science. It also affects family budgets.
 
@@ -37,7 +41,7 @@ If you choose the transportation path, track practical data: what fuel the vehic
 - **Either path**: note patterns, not just numbers. Where is the biggest use? What seems frequent? What seems wasteful?
 {{< /drg/checklist >}}
 
-## Requirement 4b: Track wiser use for 14 days
+## Your 14-day log and requirement 4b: Wiser use
 
 {{< drg/requirement number="4b" />}}
 
