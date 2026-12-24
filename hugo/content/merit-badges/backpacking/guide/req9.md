@@ -51,14 +51,14 @@ A good hike plan is your roadmap for the day. It keeps your crew organized, on s
 - Communication plan (cell coverage expected? satellite communicator?)
 
 {{< drg/tip >}}
-A common hiking pace with a loaded pack is about 2 miles per hour on flat terrain, dropping to 1–1.5 mph on steep uphills. Add 30 minutes per 1,000 feet of elevation gain. Use these estimates to build a realistic schedule — rushing leads to injuries and poor decisions.
+A common hiking pace with a loaded pack is about 2 miles per hour on flat terrain, dropping to 1–1.5 mph on steep uphills. For climbing, the pamphlet adds an hour for every 1,000 feet of elevation gain, which gives a relaxed pace with time for breaks. Some hikers add only 30 minutes. Use these estimates to build a realistic schedule — rushing leads to injuries and poor decisions.
 {{< /drg/tip >}}
 
 ### Requirement 9b: Pre-Hike Inspection
 
 {{< drg/requirement number="9b" />}}
 
-Before anyone shoulders a pack, the crew leader should conduct a thorough inspection. This is your last chance to catch problems before you are on the trail.
+Before anyone shoulders a pack, **you** inspect the patrol and its gear, even if someone else is the crew leader. This is your last chance to catch problems before you are on the trail.
 
 {{< drg/checklist title="Pre-Hike Inspection" subtitle="Check every item before departure" >}}
 - Every crew member has the Scout Basic Essentials (see Requirement 2a).
@@ -114,8 +114,8 @@ A poorly adjusted pack causes sore shoulders, back pain, and blisters on your hi
 
 **How to adjust the fit:**
 
-1. **Hip belt first:** The top of the hip belt should sit on your iliac crest (the top of your hip bones). Tighten it firmly — the hip belt should carry 70–80% of the pack's weight.
-2. **Shoulder straps:** Tighten until the straps wrap over your shoulders with no gap, but do not over-tighten. Your shoulders should carry only 20–30% of the weight.
+1. **Hip belt first:** The top of the hip belt should sit on your iliac crest (the top of your hip bones). Tighten it firmly — the hip belt should carry 80–90% of the pack's weight.
+2. **Shoulder straps:** Tighten until the straps wrap over your shoulders with no gap, but do not over-tighten. Your shoulders should carry only 10–20% of the weight.
 3. **Load lifters:** These small straps connect the top of your shoulder straps to the top of the pack frame. Tighten them to about a 45-degree angle to pull the pack weight closer to your body and off your shoulders.
 4. **Sternum strap:** Buckle across your chest and adjust so it sits comfortably without restricting breathing.
 

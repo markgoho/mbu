@@ -73,7 +73,7 @@ You are a mile into a trek and your shoulders already ache. Your pack feels like
 
 - **Step 1**: Stop and take the pack off. Loosen all the straps.
 - **Step 2**: Reassess what you are carrying. Is there anything you can redistribute to crew members?
-- **Step 3**: Readjust the pack — tighten the hip belt first (it should carry 70–80% of the weight on your hips), then adjust the shoulder straps and load lifters.
+- **Step 3**: Readjust the pack — tighten the hip belt first (it should carry 80–90% of the weight on your hips), then adjust the shoulder straps and load lifters.
 - **Step 4**: If the weight is simply too much, discuss with your crew leader. It is better to cache non-essential items or redistribute weight now than to injure yourself.
 {{< /drg/be-prepared >}}
 
