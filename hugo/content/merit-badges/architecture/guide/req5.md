@@ -23,7 +23,7 @@ An **architect** designs buildings and oversees their construction. They work wi
 
 **Skills:** Design thinking, drawing and modeling (both by hand and with software like AutoCAD and Revit), knowledge of building codes and structural systems, communication, and project management.
 
-**Salary range:** Median pay was $99,280 per year in 2025.
+**Pay:** The median was $99,280 a year in May 2025, says the Bureau of Labor Statistics.
 
 ### 2. Landscape Architect
 
@@ -33,7 +33,7 @@ A **landscape architect** designs outdoor spaces — parks, campuses, residentia
 
 **Skills:** Knowledge of plants, soils, hydrology, and ecology; site planning and grading; CAD and geographic information systems (GIS); understanding of accessibility standards.
 
-**Salary range:** Median pay was $79,870 per year in 2025.
+**Pay:** The median was $79,870 a year in May 2025, says the Bureau of Labor Statistics.
 
 ### 3. Interior Designer
 
@@ -43,7 +43,7 @@ An **interior designer** plans the layout and design of interior spaces. They ch
 
 **Skills:** Space planning, color theory, material selection, building codes (especially fire safety and accessibility), CAD software, and client communication.
 
-**Salary range:** Median pay was $67,190 per year in 2025.
+**Pay:** The median was $67,190 a year in May 2025, says the Bureau of Labor Statistics.
 
 ### 4. Urban Planner
 
@@ -53,7 +53,7 @@ An **urban planner** designs the layout of entire communities — not individual
 
 **Skills:** Data analysis, geographic information systems (GIS), public speaking and community engagement, knowledge of zoning laws and regulations, long-range strategic thinking.
 
-**Salary range:** Median pay was $89,320 per year in 2025.
+**Pay:** The median was $89,320 a year in May 2025, says the Bureau of Labor Statistics.
 
 {{< drg/image src="images/architecture-careers.avif" alt="Four professionals representing different architecture careers: an architect reviewing blueprints, a landscape architect sketching a park design outdoors, an interior designer selecting material samples, and an urban planner presenting a city map" >}}
 
@@ -65,7 +65,7 @@ A **civil engineer** designs the structural systems that keep buildings standing
 
 **Skills:** Mathematics (especially physics and calculus), structural analysis, knowledge of building materials, CAD software, project management.
 
-**Salary range:** Median pay was $100,840 per year in 2025.
+**Pay:** The median was $100,840 a year in May 2025, says the Bureau of Labor Statistics.
 
 ### 6. Construction Manager
 
@@ -75,7 +75,7 @@ A **construction manager** oversees the actual building process. They coordinate
 
 **Skills:** Leadership, budgeting and cost estimation, scheduling, knowledge of building codes and safety regulations, communication, problem-solving under pressure.
 
-**Salary range:** Median pay was $114,990 per year in 2025.
+**Pay:** The median was $114,990 a year in May 2025, says the Bureau of Labor Statistics.
 
 {{< drg/did-you-know >}}
 Architecture is one of the few professions that combines art and science in equal measure. Architects must be creative enough to imagine a building that has never existed — and technical enough to make sure it will not fall down.

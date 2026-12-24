@@ -120,7 +120,7 @@ Here is an example to show the depth your counselor will expect:
 | **Advancement** | EIT → P.E. → Senior Engineer → Project Manager → Principal/Partner |
 
 {{< drg/did-you-know >}}
-Engineering graduates earn some of the highest starting salaries of any bachelor's degree. According to the National Association of Colleges and Employers, the average starting salary for engineering graduates in 2023 was over $75,000 — compared to about $60,000 for all bachelor's degree graduates combined.
+Engineering graduates earn some of the highest starting salaries of any bachelor's degree. According to the National Association of Colleges and Employers, employers expected to pay new engineering graduates in the Class of 2026 about $81,200 a year on average. Only computer science graduates were expected to start higher.
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="Career Research Checklist" subtitle="Make sure you cover everything" >}}

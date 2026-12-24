@@ -17,7 +17,7 @@ This requirement asks you to look ahead — either toward a potential career in 
 
 {{< drg/requirement number="9a" />}}
 
-Digital technology careers are among the fastest-growing and highest-paying fields in the economy. Here are some paths worth researching:
+Digital technology careers are among the fastest-growing and highest-paying fields in the economy. Here are some paths worth researching. The pay figures come from the U.S. Bureau of Labor Statistics. Median means half earned more and half earned less, so a first job usually pays less.
 
 ### Software Developer / Engineer
 
@@ -25,7 +25,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 **Education:** Bachelor's degree in computer science (typical) or coding bootcamp + portfolio. Many successful developers are self-taught.
 
-**Median salary:** $130,000–$150,000/year (U.S.)
+**Median salary:** $135,980 a year for software developers (May 2025)
 
 ### Cybersecurity Analyst
 
@@ -33,7 +33,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 **Education:** Bachelor's degree in cybersecurity, computer science, or IT. Professional certifications (CompTIA Security+, CISSP) are highly valued.
 
-**Median salary:** $110,000–$130,000/year
+**Median salary:** $129,180 a year for information security analysts (May 2025)
 
 ### Data Scientist / Data Analyst
 
@@ -41,7 +41,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 **Education:** Bachelor's or master's degree in data science, statistics, computer science, or mathematics.
 
-**Median salary:** $100,000–$140,000/year
+**Median salary:** $120,230 a year for data scientists (May 2025)
 
 ### UX/UI Designer
 
@@ -49,7 +49,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 **Education:** Bachelor's degree in design, human-computer interaction, or related field. A strong portfolio matters more than the specific degree.
 
-**Median salary:** $90,000–$120,000/year
+**Median salary:** $104,000 a year for web and digital interface designers (May 2025)
 
 ### Network / Systems Administrator
 
@@ -57,7 +57,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 **Education:** Bachelor's degree in IT or computer science. Certifications (CompTIA Network+, Cisco CCNA) are important.
 
-**Median salary:** $85,000–$105,000/year
+**Median salary:** $99,130 a year for network and computer systems administrators (May 2025)
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Computer and IT Occupations"

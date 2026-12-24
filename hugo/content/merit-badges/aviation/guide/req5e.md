@@ -15,7 +15,7 @@ Aviation is not just about pilots. Thousands of careers keep aircraft flying saf
 
 ### Career Categories in Aviation
 
-Here are several career areas to consider. Pick three that interest you and then research one in depth.
+Here are several career areas to consider. Pick three that interest you and then research one in depth. The pay and growth numbers come from the Bureau of Labor Statistics. Median means half earned more and half earned less.
 
 ### Airline Pilot
 

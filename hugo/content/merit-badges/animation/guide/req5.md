@@ -13,7 +13,7 @@ next_title: "Extended Learning"
 
 ## Career Paths in Animation
 
-Animation is a massive industry with roles for artists, technicians, storytellers, and everything in between. Below are several career paths to explore. You need to learn about **three** and go deep on **one**. The salary ranges are rough guesses, so check them against the U.S. Bureau of Labor Statistics page linked below. It gives a median pay of $102,030 a year for special effects artists and animators in May 2025, and it expects little or no job growth from 2025 to 2035.
+Animation is a massive industry with roles for artists, technicians, storytellers, and everything in between. Below are several career paths to explore. You need to learn about **three** and go deep on **one**. The U.S. Bureau of Labor Statistics does not track most of these job titles one by one. The closest job it tracks is special effects artists and animators. Their median pay was $102,030 a year in May 2025, which means half earned more and half earned less. It expects little or no job growth from 2025 to 2035.
 
 ### Character Animator
 
@@ -22,7 +22,6 @@ Character animators are the people who make characters move, emote, and feel ali
 - **Day-to-day:** Receive a scene from the director, study the storyboard and voice recording, then create the character's performance frame by frame.
 - **Skills needed:** Strong understanding of the 12 principles, acting ability, observation of human and animal movement, drawing or 3D software skills.
 - **Education:** A bachelor's degree in animation, fine arts, or a related field is common. Many animators also attend specialized animation schools like CalArts, Ringling College, or Sheridan College. A strong portfolio matters more than the degree itself.
-- **Salary range:** $50,000–$100,000+ depending on experience and studio.
 
 ### Storyboard Artist
 
@@ -31,7 +30,6 @@ Storyboard artists translate scripts into visual sequences — they draw the "co
 - **Day-to-day:** Read the script, sketch rough sequences (boards), pitch them to the director in review sessions, and revise based on feedback.
 - **Skills needed:** Strong drawing skills, storytelling instincts, understanding of cinematography and composition, ability to work fast.
 - **Education:** A degree in animation, illustration, or film. Some storyboard artists come from comic book or graphic novel backgrounds. A portfolio of sequential art is essential.
-- **Salary range:** $55,000–$95,000+.
 
 ### 3D Modeler
 
@@ -40,7 +38,6 @@ Storyboard artists translate scripts into visual sequences — they draw the "co
 - **Day-to-day:** Receive concept art from designers, build the 3D model in software like Maya, ZBrush, or Blender, refine surface details, and hand off to riggers and texture artists.
 - **Skills needed:** Strong understanding of form, anatomy, and proportion. Proficiency in 3D modeling software. Attention to detail.
 - **Education:** A degree in 3D animation, computer graphics, or game design. Self-taught modelers with strong portfolios can also enter the field. Online courses and tutorials are widely available.
-- **Salary range:** $50,000–$90,000+.
 
 {{< drg/image src="images/animation-career-roles.avif" alt="Three side-by-side panels showing different animation careers: a character animator at a tablet bringing a digital character to life, a storyboard artist sketching sequential panels on a large drawing board, and a 3D modeler sculpting a virtual character on a dual-monitor setup" >}}
 
@@ -51,7 +48,7 @@ Motion graphics designers animate text, logos, shapes, and data for commercials,
 - **Day-to-day:** Design and animate graphics using software like After Effects, Cinema 4D, or Figma. Work with clients to communicate messages visually.
 - **Skills needed:** Graphic design fundamentals, typography, color theory, animation principles, software proficiency.
 - **Education:** A degree in graphic design, visual communication, or animation. This field is especially open to self-taught professionals with strong demo reels.
-- **Salary range:** $45,000–$85,000+.
+- **Pay:** There is no official figure for this exact job. Another close match is graphic designers, whose median pay was $62,960 a year in May 2025 (Bureau of Labor Statistics).
 
 ### Technical Director (TD)
 
@@ -60,7 +57,7 @@ Technical directors solve the hard engineering problems in animation. How do you
 - **Day-to-day:** Write scripts and tools for animators, troubleshoot rendering problems, develop custom effects (water, fire, fur, cloth), and optimize pipelines.
 - **Skills needed:** Programming (Python, C++, MEL), understanding of physics and mathematics, problem-solving mindset, familiarity with animation software.
 - **Education:** A degree in computer science, computer graphics, or technical animation. Strong programming skills are essential.
-- **Salary range:** $70,000–$120,000+.
+- **Pay:** There is no official figure for this exact job. Because TDs write code, another close match is software developers, whose median pay was $135,980 a year in May 2025 (Bureau of Labor Statistics).
 
 ### Game Animator
 
@@ -69,7 +66,6 @@ Game animators create the movement for characters and objects in video games. Un
 - **Day-to-day:** Create walk cycles, attack animations, idle poses, and transition animations. Work closely with game designers and programmers to ensure animations feel responsive.
 - **Skills needed:** Understanding of game engines (Unity, Unreal Engine), animation principles, rigging basics, ability to create animations that work in a real-time interactive environment.
 - **Education:** A degree in game design, animation, or computer science. Many game animators build skills through game jams (short game-building competitions) and personal projects.
-- **Salary range:** $50,000–$95,000+.
 
 ## How to Research Your Chosen Career
 

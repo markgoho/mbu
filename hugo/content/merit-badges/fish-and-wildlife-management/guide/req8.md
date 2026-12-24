@@ -25,7 +25,7 @@ The skills you've been building throughout this badge — field observation, dat
 
 **Certification**: The Wildlife Society offers the Certified Wildlife Biologist (CWB) credential, which requires a combination of education, experience, and demonstrated professional competency. Many employers prefer or require it.
 
-**Salary range**: Entry-level state wildlife biologist positions typically start at $35,000–$50,000 depending on the state. Federal positions start somewhat higher under the General Schedule pay system ($45,000–$65,000 at GS-7 or GS-9). Senior biologists and managers can earn $70,000–$100,000+.
+**Pay**: The Bureau of Labor Statistics does not publish starting pay. As a guide, the lowest-paid 10 percent of zoologists and wildlife biologists earned less than $49,100 a year in May 2025. For real starting pay, read job postings from your state wildlife agency and on USAJOBS, the federal job site.
 
 **Job outlook**: Employment of zoologists and wildlife biologists is projected to grow about 4% from 2025 to 2035, and the median pay was $76,780 in May 2025 (Bureau of Labor Statistics). Competition for state positions can be intense, and field experience differentiates candidates.
 
@@ -39,7 +39,7 @@ The skills you've been building throughout this badge — field observation, dat
 
 **Unique pathways**: Aquaculture (fish farming for food production) is a rapidly growing field that applies many of the same skills. Marine fisheries offers opportunities in coastal states. Water quality consulting combines fisheries and environmental science.
 
-**Salary range**: Entry-level state fisheries biologist positions: $35,000–$52,000. Federal positions: $45,000–$70,000. Private sector aquaculture and consulting roles vary widely.
+**Pay**: The Bureau of Labor Statistics has no separate figure for fisheries biologists. The closest job it tracks is zoologists and wildlife biologists, described above. Private sector aquaculture and consulting roles vary widely.
 
 ### 3. Conservation Officer / Game Warden
 
@@ -51,7 +51,7 @@ The skills you've been building throughout this badge — field observation, dat
 
 **Physical requirements**: Conservation officer positions have physical fitness standards that are typically more rigorous than other fish and wildlife positions. Background investigations, polygraph examinations, and psychological evaluations are standard.
 
-**Salary range**: Starting salaries vary significantly by state: $35,000–$55,000 is typical, with full law enforcement benefits (pension, health care). Many states offer premium pay for working irregular hours and remote locations.
+**Pay**: The median for fish and game wardens was $74,060 a year in May 2025, says the Bureau of Labor Statistics. It expects these jobs to shrink 6% from 2025 to 2035. Starting pay is usually lower and varies by state, with full law enforcement benefits (pension, health care). Many states offer premium pay for working irregular hours and remote locations.
 
 ## Other Careers to Explore
 

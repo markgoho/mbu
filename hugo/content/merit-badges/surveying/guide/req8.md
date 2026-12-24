@@ -44,7 +44,7 @@ After choosing one path, gather information in a structured way so your discussi
 - **Experience:** What entry-level work helps someone get started?
 - **Expenses:** What could cost money, such as school, equipment, exams, or travel?
 - **Employment outlook:** Are jobs growing in your region or nationally?
-- **Starting salary and advancement:** What might a beginner earn, and how can they move up? For comparison, the median pay in 2025 was $75,440 for surveyors and $54,240 for surveying and mapping technicians.
+- **Starting salary and advancement:** What might a beginner earn, and how can they move up? For comparison, the Bureau of Labor Statistics says median pay in May 2025 was $75,440 a year for surveyors and $54,240 for surveying and mapping technicians.
 - **Your interest:** Which parts of the job sound exciting, and which parts do not?
 {{< /drg/checklist >}}
 

@@ -24,7 +24,7 @@ Sustainability is not just a hobby or a badge topic — it is a rapidly growing 
 - **Education:** Bachelor's degree in environmental science, biology, or chemistry (some positions require a master's)
 - **Training:** Fieldwork experience, GIS (geographic information systems), data analysis
 - **Example roles:** Environmental consultant, conservation biologist, water quality specialist, wildlife manager
-- **Median salary:** $82,220 per year (May 2025)
+- **Median salary:** $82,220 a year for environmental scientists (Bureau of Labor Statistics, May 2025)
 
 ### Renewable Energy
 
@@ -33,10 +33,10 @@ The transition to clean energy is creating thousands of jobs in solar, wind, geo
 - **Education:** Ranges from trade certificates (solar panel installation) to engineering degrees (designing wind turbines)
 - **Training:** Technical training, electrical knowledge, safety certifications
 - **Example roles:** Solar installer, wind turbine technician, energy engineer, battery storage specialist
-- **Median salary:** $48,000–$100,000+ depending on role
+- **Median salary:** $53,140 a year for solar installers and $64,120 for wind turbine technicians (Bureau of Labor Statistics, May 2025)
 
 {{< drg/did-you-know >}}
-Solar panel installer and wind turbine technician are among the fastest-growing occupations in the United States. Wind turbine technician jobs are projected to grow by 30% from 2025 to 2035 — far faster than almost any other career.
+Solar panel installer and wind turbine technician are among the fastest-growing occupations in the United States. The Bureau of Labor Statistics expects solar installer jobs to grow 37% and wind turbine technician jobs to grow 30% from 2025 to 2035. The average for all jobs is 3%.
 {{< /drg/did-you-know >}}
 
 ### Urban Planning and Architecture
@@ -46,7 +46,7 @@ Solar panel installer and wind turbine technician are among the fastest-growing 
 - **Education:** Bachelor's or master's degree in urban planning, architecture, or landscape architecture
 - **Training:** LEED certification (Leadership in Energy and Environmental Design), CAD software, community engagement skills
 - **Example roles:** Urban planner, green building architect, landscape architect, sustainability consultant
-- **Median salary:** $80,000–$110,000
+- **Median salary:** $89,320 a year for urban planners, $99,280 for architects, and $79,870 for landscape architects (Bureau of Labor Statistics, May 2025)
 
 ### Corporate Sustainability
 
@@ -55,7 +55,7 @@ Many companies now hire **sustainability managers** to reduce their environmenta
 - **Education:** Bachelor's degree in environmental science, business, or sustainability; MBA with a sustainability focus is increasingly valued
 - **Training:** Carbon accounting, supply chain analysis, ESG (Environmental, Social, and Governance) reporting
 - **Example roles:** Chief Sustainability Officer, ESG analyst, corporate sustainability manager, supply chain sustainability specialist
-- **Median salary:** $80,000–$130,000+
+- **Median salary:** There is no official figure for sustainability managers. The closest job the Bureau tracks is probably project management specialists, at $102,320 a year (Bureau of Labor Statistics, May 2025)
 
 ### Waste Management and Recycling
 
@@ -64,7 +64,7 @@ Many companies now hire **sustainability managers** to reduce their environmenta
 - **Education:** Bachelor's degree in environmental engineering, environmental science, or related field
 - **Training:** Hazardous waste handling certifications, regulatory compliance, logistics
 - **Example roles:** Recycling coordinator, waste management engineer, composting facility manager, hazardous waste specialist
-- **Median salary:** $60,000–$90,000
+- **Median salary:** $107,110 a year for environmental engineers and $49,450 for hazardous materials removal workers (Bureau of Labor Statistics, May 2025)
 
 ### Environmental Policy and Law
 
@@ -73,7 +73,7 @@ Many companies now hire **sustainability managers** to reduce their environmenta
 - **Education:** Law degree (for attorneys) or master's in public policy, environmental policy, or related field
 - **Training:** Understanding of environmental law, regulatory frameworks, policy analysis
 - **Example roles:** Environmental attorney, policy analyst, government regulatory specialist, nonprofit advocacy director
-- **Median salary:** $80,000–$150,000+
+- **Median salary:** $159,670 a year for all lawyers (Bureau of Labor Statistics, May 2025). There is no separate figure for environmental lawyers
 
 ### Agriculture and Food Systems
 
@@ -82,7 +82,7 @@ Many companies now hire **sustainability managers** to reduce their environmenta
 - **Education:** Bachelor's degree in agriculture, food science, or environmental science
 - **Training:** Soil science, organic farming practices, food safety, supply chain management
 - **Example roles:** Organic farm manager, food systems researcher, agricultural extension agent, aquaculture specialist
-- **Median salary:** $55,000–$85,000
+- **Median salary:** $89,900 a year for farmers, ranchers, and other agricultural managers, and $81,970 for agricultural and food scientists (Bureau of Labor Statistics, May 2025)
 
 ## Researching a Career
 

@@ -15,7 +15,7 @@ Dentistry is not just one job — it is an entire ecosystem of careers. Some req
 
 ## Career Options in Dentistry
 
-Here are more than three career paths to consider. Pick the ones that interest you, then choose one for your deep-dive research.
+Here are more than three career paths to consider. Pick the ones that interest you, then choose one for your deep-dive research. The pay figures come from the U.S. Bureau of Labor Statistics. Median means half earned more and half earned less, so a first job usually pays less.
 
 ### Dentist (DDS or DMD)
 
@@ -24,7 +24,7 @@ General dentists are the primary care providers of oral health. They examine, di
 - **Education:** 4 years of college + 4 years of dental school
 - **Degree:** Doctor of Dental Surgery (DDS) or Doctor of Dental Medicine (DMD) — these are equivalent degrees
 - **Licensure:** Pass the National Board Dental Examination and a state or regional clinical exam
-- **Salary range:** Approximately $160,000–$210,000 per year (median around $170,000)
+- **Median pay:** $170,950 a year for general dentists (May 2025)
 
 ### Dental Hygienist
 
@@ -32,7 +32,7 @@ Hygienists are licensed professionals who specialize in preventive oral care. Th
 
 - **Education:** 2–4 years (associate or bachelor's degree in dental hygiene)
 - **Licensure:** Pass the National Board Dental Hygiene Examination and a state clinical exam
-- **Salary range:** Approximately $65,000–$90,000 per year (median around $81,000)
+- **Median pay:** $98,100 a year (May 2025)
 
 {{< drg/did-you-know >}}
 Dental hygiene is consistently ranked as one of the best healthcare jobs in America for work-life balance. Many hygienists work only three or four days per week and still earn a full-time salary.
@@ -44,7 +44,7 @@ Dental assistants work alongside dentists during procedures, prepare treatment r
 
 - **Education:** Certificate or diploma program (9–12 months), or on-the-job training in some states
 - **Certification:** Certified Dental Assistant (CDA) credential is available through the Dental Assisting National Board (DANB) — optional in some states, required in others
-- **Salary range:** Approximately $38,000–$50,000 per year (median around $44,000)
+- **Median pay:** $48,070 a year (May 2025)
 
 ### Orthodontist
 
@@ -52,7 +52,7 @@ Orthodontists specialize in aligning teeth and correcting bite problems using br
 
 - **Education:** 4 years of college + 4 years of dental school + 2–3 years of orthodontic residency
 - **Licensure:** Same as dentist, plus specialty board certification
-- **Salary range:** Approximately $200,000–$350,000+ per year
+- **Median pay:** $289,140 a year (May 2025)
 
 ### Oral Surgeon
 
@@ -60,7 +60,7 @@ Oral and maxillofacial surgeons perform complex procedures including wisdom toot
 
 - **Education:** 4 years of college + 4 years of dental school + 4–6 years of surgical residency
 - **Licensure:** Same as dentist, plus specialty board certification
-- **Salary range:** Approximately $250,000–$400,000+ per year
+- **Median pay:** $352,220 a year (May 2025)
 
 ### Dental Laboratory Technician
 
@@ -68,7 +68,7 @@ Lab technicians create the crowns, bridges, dentures, and orthodontic appliances
 
 - **Education:** 2-year associate degree or certificate program, or apprenticeship
 - **Certification:** Certified Dental Technician (CDT) credential is available — voluntary but valued
-- **Salary range:** Approximately $38,000–$58,000 per year (median around $46,000)
+- **Median pay:** $49,610 a year (May 2025)
 
 ### Dental Public Health Professional
 

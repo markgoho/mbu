@@ -27,14 +27,14 @@ Astronomy opens doors to many career paths — not just "astronomer." The skills
 
 - **Education:** Ph.D. in astronomy, astrophysics, or physics (typically 5–7 years after a bachelor's degree).
 - **Key skills:** Advanced mathematics, physics, computer programming, data analysis.
-- **Pay:** The median for astronomers was $128,820 in May 2025. Half earned less, and new astronomers usually do.
+- **Pay:** The median for astronomers was $128,820 a year in May 2025, says the Bureau of Labor Statistics. Half earned less, and new astronomers usually do.
 - **Outlook:** About 8% growth from 2025 to 2035, but it is a tiny field of about 2,400 jobs, so competition is strong.
 
 **Aerospace Engineer** — Designs spacecraft, satellites, telescopes, and instruments used in space exploration. Aerospace engineers apply physics and engineering to build the hardware that makes space science possible.
 
 - **Education:** Bachelor's degree in aerospace engineering, mechanical engineering, or physics. Master's degree helpful for advanced positions.
 - **Key skills:** Mathematics, physics, computer-aided design, materials science.
-- **Pay:** The median was $134,960 in May 2025. New engineers usually start lower.
+- **Pay:** The median was $134,960 a year in May 2025, says the Bureau of Labor Statistics. New engineers usually start lower.
 - **Outlook:** About 8% growth from 2025 to 2035, much faster than average.
 
 **Planetarium Director / Educator** — Develops and presents astronomy programs for the public, manages planetarium facilities, and creates educational content. This career combines astronomy knowledge with communication and teaching skills.

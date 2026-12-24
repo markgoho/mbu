@@ -27,25 +27,27 @@ Before you choose your option, take a look at the broad landscape of AI and auto
 
 These roles involve building, training, and maintaining AI systems:
 
-| Career                        | What They Do                                                              | Typical Education                                                         | Salary Range       |
-| ----------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------ |
-| **Machine Learning Engineer** | Design and build AI models that learn from data                           | Bachelor's or Master's in CS, Math, or Engineering                        | $110,000–$200,000+ |
-| **Data Scientist**            | Analyze large datasets to find patterns and insights                      | Bachelor's or Master's in Data Science, Statistics, or CS                 | $95,000–$165,000   |
-| **AI Research Scientist**     | Push the boundaries of what AI can do through original research           | Ph.D. in Computer Science, Mathematics, or related field                  | $120,000–$250,000+ |
-| **Robotics Engineer**         | Design and program robots that use AI to interact with the physical world | Bachelor's or Master's in Robotics, Mechanical, or Electrical Engineering | $90,000–$160,000   |
-| **NLP Engineer**              | Build systems that understand and generate human language                 | Bachelor's or Master's in CS or Computational Linguistics                 | $100,000–$180,000  |
+| Career                        | What They Do                                                              | Typical Education                                                         |
+| ----------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| **Machine Learning Engineer** | Design and build AI models that learn from data                           | Bachelor's or Master's in CS, Math, or Engineering                        |
+| **Data Scientist**            | Analyze large datasets to find patterns and insights                      | Bachelor's or Master's in Data Science, Statistics, or CS                 |
+| **AI Research Scientist**     | Push the boundaries of what AI can do through original research           | Ph.D. in Computer Science, Mathematics, or related field                  |
+| **Robotics Engineer**         | Design and program robots that use AI to interact with the physical world | Bachelor's or Master's in Robotics, Mechanical, or Electrical Engineering |
+| **NLP Engineer**              | Build systems that understand and generate human language                 | Bachelor's or Master's in CS or Computational Linguistics                 |
 
 ### Applied and Creative Careers
 
 These roles use AI as a tool within another field:
 
-| Career                    | What They Do                                                    | Typical Education                                          | Salary Range       |
-| ------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------- | ------------------ |
-| **Prompt Engineer**       | Craft effective prompts to get the best results from AI systems | Varies — strong writing and analytical skills              | $80,000–$150,000   |
-| **AI Product Manager**    | Guide the development of AI-powered products and features       | Bachelor's in Business, CS, or related field + experience  | $100,000–$180,000  |
-| **AI Ethics Specialist**  | Ensure AI systems are fair, transparent, and used responsibly   | Bachelor's or Master's in Ethics, Philosophy, Law, or CS   | $90,000–$160,000   |
-| **AI in Healthcare**      | Apply AI to medical diagnosis, drug discovery, and patient care | Medical degree or Master's/Ph.D. in Biomedical Informatics | $100,000–$200,000+ |
-| **Automation Specialist** | Design and implement automated workflows for businesses         | Bachelor's in IT, CS, or Business + certifications         | $75,000–$130,000   |
+| Career                    | What They Do                                                    | Typical Education                                          |
+| ------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------- |
+| **Prompt Engineer**       | Craft effective prompts to get the best results from AI systems | Varies — strong writing and analytical skills              |
+| **AI Product Manager**    | Guide the development of AI-powered products and features       | Bachelor's in Business, CS, or related field + experience  |
+| **AI Ethics Specialist**  | Ensure AI systems are fair, transparent, and used responsibly   | Bachelor's or Master's in Ethics, Philosophy, Law, or CS   |
+| **AI in Healthcare**      | Apply AI to medical diagnosis, drug discovery, and patient care | Medical degree or Master's/Ph.D. in Biomedical Informatics |
+| **Automation Specialist** | Design and implement automated workflows for businesses         | Bachelor's in IT, CS, or Business + certifications         |
+
+The Bureau of Labor Statistics does not track most of these job titles, so there is no official pay figure for them. It does track some close matches. In May 2025, median pay was $120,230 a year for data scientists, $135,980 for software developers, and $140,300 for computer and information research scientists. Half earned more and half earned less, and a first job usually pays less.
 
 ### Emerging Careers
 
