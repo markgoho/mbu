@@ -39,7 +39,7 @@ Electronics technicians install, test, maintain, and repair electronic equipment
 
 **Certifications:** The Electronics Technicians Association (ETA) and ISCET (International Society of Certified Electronics Technicians) offer certifications that demonstrate competence and can increase earning potential. CompTIA A+ certification is valuable for technicians working with computers.
 
-**Pay:** The median for electrical and electronics technicians was $77,180 a year in May 2024, says the Bureau of Labor Statistics. Look up the newest figure when you do your research.
+**Pay:** The median for electrical and electronics technicians was $78,190 a year in May 2025, says the Bureau of Labor Statistics. Look up the newest figure when you do your research.
 
 **Job outlook:** Strong demand exists in healthcare (biomedical equipment technicians), telecommunications, and industrial automation. As technology becomes more complex, qualified technicians who can maintain and repair it remain essential.
 
