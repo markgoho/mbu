@@ -15,7 +15,7 @@ Public speaking is not only about standing in front of a crowd and giving a spee
 
 ### What Is Parliamentary Procedure?
 
-Parliamentary procedure is a set of rules for running meetings fairly and efficiently. The most widely used set of rules is called **Robert's Rules of Order**, written by Henry Martyn Robert in 1876. Robert was a U.S. Army officer who attended a church meeting that turned into chaos because nobody agreed on how to run it. He decided to write a guidebook, and it has been the standard ever since.
+Parliamentary procedure is a set of rules for running meetings fairly and efficiently. The most widely used set of rules is called **Robert's Rules of Order**, written by Henry Martyn Robert in 1876. Robert was a U.S. Army officer who was asked, without warning, to run a meeting at a church and realized he did not know how. He tried anyway, was very embarrassed, and decided to learn. That led to his guidebook, and it has been the standard ever since.
 
 The core idea behind parliamentary procedure is simple: every member of a group deserves a fair chance to speak, propose ideas, and vote — and no one person should dominate the conversation.
 
@@ -28,7 +28,7 @@ The original edition of Robert's Rules of Order was just 176 pages. Today's edit
 Every formal meeting has specific roles. Understanding who does what is the first step to running a meeting well.
 
 - **Chair (or Presiding Officer):** The person who runs the meeting. The chair calls the meeting to order, recognizes speakers, keeps the discussion on track, and calls for votes. The chair stays neutral during debate.
-- **Secretary:** Takes notes (called "minutes") on what happens during the meeting. The minutes include what was discussed, what was decided, and any votes taken.
+- **Secretary:** Takes notes (called "minutes") on what happens during the meeting. The minutes record what the group did: each motion, who made it, and whether it passed. They are not a record of what everyone said.
 - **Members:** Everyone else in the meeting. Members can propose ideas (motions), discuss them, and vote on them.
 
 ### The Flow of a Meeting
@@ -38,7 +38,7 @@ A formal meeting follows a set order, called an **agenda**. Here is a typical st
 1. **Call to Order** — The chair says, "The meeting will come to order."
 2. **Reading of Minutes** — The secretary reads the notes from the last meeting. Members approve them or suggest corrections.
 3. **Reports** — Officers or committees share updates.
-4. **Old Business** — Unfinished items from previous meetings.
+4. **Unfinished Business** — Items left over from the last meeting. Many groups call this "old business."
 5. **New Business** — New items for discussion and decision.
 6. **Announcements** — General information for members.
 7. **Adjournment** — The chair officially ends the meeting.
@@ -68,7 +68,7 @@ Not all motions are created equal. Some motions take priority over others. Here 
 
 **Main Motion** — Introduces a new topic for the group to consider. This is the most common type. "I move that we buy new troop T-shirts."
 
-**Amendment** — Changes a motion that is already on the table. "I move to amend the motion to specify blue T-shirts instead of red." The amendment is voted on first, then the original motion (as amended, if the amendment passes).
+**Amendment** — Changes a motion the group is already discussing. "I move to amend the motion to specify blue T-shirts instead of red." The amendment is voted on first, then the original motion (as amended, if the amendment passes).
 
 **Motion to Lay on the Table** — Sets aside a motion for a short time so the group can deal with something more urgent. "I move to lay the motion on the table."
 
@@ -85,7 +85,7 @@ Not all motions are created equal. Some motions take priority over others. Here 
 For this requirement, you may either lead a discussion or meeting using parliamentary procedure, or answer your counselor's questions about the rules. If you choose to lead a meeting, here is how to prepare:
 
 {{< drg/checklist title="Meeting Leader Preparation" subtitle="Get ready to chair a meeting" >}}
-- Write an agenda: List the items to be discussed in the correct order (call to order, minutes, reports, old business, new business, announcements, adjournment).
+- Write an agenda: List the items to be discussed in the correct order (call to order, minutes, reports, unfinished business, new business, announcements, adjournment).
 - Assign a secretary: Someone needs to take minutes. Ask a fellow Scout before the meeting starts.
 - Prepare at least one item for new business: Have a motion ready so the group has something to practice with.
 - Review the motion process: Know the six steps from memory so you can guide the group through them.
@@ -109,7 +109,7 @@ This happens in almost every meeting. As the chair, here is how to handle it:
 {{< drg/safety-first >}}
 Parliamentary procedure exists to protect fairness. Avoid these common errors that undermine the process:
 
-- **Skipping the second.** Every main motion needs a second before discussion can begin. If nobody seconds it, the motion dies.
+- **Skipping the second.** In most meetings, a main motion needs a second before discussion can begin. If nobody seconds it, the motion dies. Small boards and committees, about a dozen people or fewer, may skip the second.
 - **Debating before a motion is on the floor.** Discussion should only happen after a motion has been made, seconded, and stated by the chair.
 - **The chair taking sides.** If you are leading the meeting, stay neutral. If you want to debate, temporarily hand the chair to someone else.
 - **Cutting off discussion.** Every member has the right to speak. Do not rush to a vote until everyone who wants to speak has had a chance.

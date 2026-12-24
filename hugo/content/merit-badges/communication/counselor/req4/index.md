@@ -34,7 +34,7 @@ Letting pauses happen | People often say the best part after a silence.
 {{< mbc/qa >}}
 They interviewed a parent | Fine. They know, like or respect them.
 By phone or video | Fine. The pamphlet's own example is a phone interview.
-By email or text | Not met yet. The Scout has to **listen**. A short call to follow up on the answers would do. If the Scout types because of a disability, such as being deaf or not speaking, that's how they talk, and it's fine (10.1.2.1). Allow the same if it's the other person who types for that reason.
+By email or text | Not met yet. The Scout has to **listen**. A short call to follow up on the answers would do. If the Scout types because of a disability, such as being deaf or not speaking, that's how they talk, and it's fine (10.1.2.2). Allow the same if it's the other person who types for that reason.
 They can't think of a follow-up question they asked | Still met if they listened. The text doesn't ask for follow-up questions. Ask "When did you want to know more? What did you do while they talked?"
 They already knew it all and skipped the interview | Not met. Ten minutes and three questions they don't know the answer to would do.
 An interview for school or another badge | It can count if it fits this one (7.0.0.3). The introduction and the phone call are still needed.
@@ -55,5 +55,5 @@ They read it from a card | Fine.
 "I'd just call and ask them" | Not met yet. That's telling. The text says **show**. Hold a pretend phone and play the other person.
 They would text or email instead | Not met yet. The text says **call**. They can still show the call, even if they'd send a text in real life.
 They forgot the date or the place | Play the person: "When is it?" An answer is all it takes.
-A Scout who doesn't use the phone by voice | A video relay call, a text relay call or a speech device is that Scout's way of calling (10.1.2.1).
+A Scout who doesn't use the phone by voice | A video relay call, a text relay call or a speech device is that Scout's way of calling (10.1.2.2).
 {{< /mbc/qa >}}
