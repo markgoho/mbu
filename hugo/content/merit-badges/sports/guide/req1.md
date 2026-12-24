@@ -120,7 +120,7 @@ A concussion does not require someone to be knocked unconscious. Many concussion
 | Fracture | Keep it still the way you found it and get medical help. Call 911 if bone shows or the person cannot be moved safely. |
 | Knocked-out tooth | Hold it by the white part, not the root. Rinse it gently if it is dirty. Put a permanent tooth back in the socket, or keep it in milk. Get to a dentist within 30 minutes. |
 | Neck or back injury | Call 911. Do not move the person. Tell them to keep still until help arrives. |
-| Concussion | Stop play and do not go back in that day. See a doctor before playing again. Call 911 for passing out, a worsening headache, repeated vomiting, a seizure, slurred speech, unequal pupils, or growing confusion. |
+| Concussion | Stop play and do not go back in that day. See a doctor before playing again. Call 911 for passing out, a headache that lasts or gets worse, vomiting, a change in vision or behavior, a seizure, slurred speech, unequal pupils, or confusion. |
 | Collapse, no response, not breathing normally | Call 911, start CPR, and send someone for an AED. |
 
 {{< drg/checklist title="What your counselor wants to hear" subtitle="Show understanding, not memorized words" >}}
