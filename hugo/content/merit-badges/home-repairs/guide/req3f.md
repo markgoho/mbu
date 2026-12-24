@@ -21,6 +21,10 @@ A loose railing or shifting stair tread is not just annoying. It is a direct saf
     title="How to Repair a Loose Newel Post (video)"
     url="https://youtu.be/u6_TNkcGL5I?si=IZ3WIUKz3Ldi2VXw" >}}
 
+{{< drg/safety-first >}}
+The newel post video shows a job for a professional or a skilled adult. Watch it to learn how the parts fit together, and choose a loose step or rail for your own repair.
+{{< /drg/safety-first >}}
+
 ## What Makes This Repair Important
 
 A loose handrail can often be tightened, but if the main post (the newel post) is loose, the pamphlet says to call a professional. An adult should do any work at 4 feet or higher.
