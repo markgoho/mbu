@@ -58,7 +58,7 @@ Not all computers look like computers. **Embedded systems** are specialized comp
 Digital technology only becomes truly powerful when devices talk to each other. **Networking technology** includes everything from the Wi-Fi router in your home to the undersea fiber-optic cables that carry internet traffic between continents. Cell towers, Bluetooth, satellite links, and Ethernet cables all fall into this category. Understanding how networks operate helps you grasp why your video call sometimes freezes and how your email reaches someone on the other side of the planet.
 
 {{< drg/safety-first >}}
-Connected devices can be doorways for hackers if not properly secured. Always change default passwords on smart devices, keep firmware updated, and never connect to unknown Wi-Fi networks without a VPN. You will learn more about digital safety throughout this badge.
+Connected devices can be doorways for hackers if not properly secured. Always change default passwords on smart devices, keep firmware updated, and make sure a public Wi-Fi network is the real one before you join. Most websites now encrypt what you send, so public Wi-Fi is usually safe, but look for the lock or "https" before you type anything private. You will learn more about digital safety throughout this badge.
 {{< /drg/safety-first >}}
 
 ### Data & Storage

@@ -39,7 +39,7 @@ The Digital Safety video is part of Scouting America's Youth Protection training
 
 ## Key Concepts to Remember
 
-After watching the video, make sure you can discuss these ideas with your counselor:
+Req 1 only asks you to view the video. These ideas are worth remembering, and some come up again later in the badge:
 
 ### Personal Information
 

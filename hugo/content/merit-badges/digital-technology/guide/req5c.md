@@ -81,7 +81,7 @@ When your browser connects to an HTTPS website, they perform a "handshake" to es
 
 1. Your browser says "I want a secure connection" and sends a list of encryption methods it supports
 2. The server responds with its **security certificate** and chosen encryption method
-3. Your browser verifies the certificate with the Certificate Authority
+3. Your browser checks that the certificate was signed by a Certificate Authority on its own list of trusted ones
 4. If the certificate checks out, your browser and the server exchange encryption keys
 5. From this point on, all data between you and the server is encrypted — unreadable to anyone who intercepts it
 

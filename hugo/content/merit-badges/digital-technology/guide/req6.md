@@ -93,7 +93,7 @@ Focus on using word processing features like headers, bold/italic text, bulleted
 **What you will demonstrate:**
 - Taking a clear, well-composed photograph of a real troop activity
 - Transferring the photo from one device to another (phone to computer, for example)
-- Methods: email attachment, AirDrop/Nearby Share, USB cable, cloud upload, or messaging app
+- Methods: email attachment, AirDrop or Quick Share, USB cable, cloud upload, or messaging app
 
 This is the most straightforward option, but take it seriously — focus on getting a good photo with clear composition and adequate lighting, not just a quick snapshot.
 
@@ -105,7 +105,7 @@ This is the most straightforward option, but take it seriously — focus on gett
 
 **What to record:** Consider recording something useful — a patrol meeting summary, a trail description, or a reflection on a Scouting experience. Make sure the recording is clear and audible.
 
-**Transfer methods:** Email the file, upload to cloud storage, transfer via USB, use AirDrop/Nearby Share, or use a messaging app.
+**Transfer methods:** Email the file, upload to cloud storage, transfer via USB, use AirDrop or Quick Share, or use a messaging app.
 
 ## Option G: Blog
 
