@@ -14,6 +14,10 @@ next_title: "Choose a Reporting Project"
 
 This option makes you an ocean observer from space. Instead of collecting one sample at one moment, you follow the same location over three weeks and look for changing patterns.
 
+## Get Approval First
+
+The requirement asks for your counselor's approval and your parent or guardian's permission. Get both before you start your three weeks online.
+
 ## Pick a Good Location
 
 Choose a place where the ocean or coast is active enough to reveal change. Good choices include:
