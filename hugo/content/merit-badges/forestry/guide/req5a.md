@@ -11,6 +11,10 @@ next_title: "Logging or Wood Products Visit"
 
 {{< drg/requirement number="5a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This option is your chance to see forest management where it actually happens. Instead of looking at a forest as one big green background, you will look at it the way a forester does: as a place with goals, constraints, and history.
 
 ## What to Observe During the Visit

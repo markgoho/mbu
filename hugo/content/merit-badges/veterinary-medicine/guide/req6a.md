@@ -12,6 +12,10 @@ next_title: "Shadow a Public-Service Veterinarian"
 
 {{< drg/requirement number="6a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A veterinary facility can look calm from the waiting room and still be full of fast decision-making behind the scenes. One patient may need vaccines, another may need surgery, and another may arrive as an emergency. This requirement is your chance to notice how the team works together when real animals and real owners are involved.
 
 ## Before your visit

@@ -11,6 +11,10 @@ next_title: "Professional Websites Research"
 
 {{< drg/requirement number="6c" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 One of the best ways to picture your future in graphic arts is to visit a place where people are learning it on purpose. A school program can show you how skills are taught step by step, from basic design and computer tools to printing, production, packaging, photography, and portfolio building.
 
 ## What to Look For in a School Program

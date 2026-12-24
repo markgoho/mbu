@@ -12,6 +12,10 @@ next_title: "Visiting a Plant Conservation Organization"
 
 {{< drg/requirement number="8c6d" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 An herbarium is a library of preserved plants. Instead of books, it stores labeled specimens that researchers can study for decades or even centuries. This option is a strong choice if you want to see how plant records support science.
 
 ## Requirement 8c6d1

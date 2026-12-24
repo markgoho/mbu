@@ -12,6 +12,10 @@ next_title: "Teach Weather Safety"
 
 {{< drg/requirement number="10b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission first, and have them with you for the visit, call, or interview. Don't meet or message someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This option is about local knowledge. Weather is never completely generic. A mountain town, farming region, coastline, desert city, and river valley can all face very different hazards. By talking with a weather professional, you learn what matters most where you live and how warnings actually reach the people who need them.
 
 ## Who you can talk to

@@ -96,6 +96,10 @@ All modern Thoroughbred racehorses trace their ancestry back to just three found
 
 {{< drg/requirement number="6.horse.d" req_path="6.horse.d" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 {{< drg/checklist title="Questions to Ask During Your Visit" subtitle="Or research these topics online" >}}
 - What breeds are kept at this farm and for what purpose?
 - How are the horses housed and exercised?

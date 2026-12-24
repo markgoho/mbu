@@ -12,6 +12,10 @@ next_title: "Food Safety in Action"
 
 {{< drg/requirement number="5a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This option is about hidden systems. Most people flush, throw something away, and stop thinking about it. Public health workers cannot do that. They have to make sure sewage and trash are collected, separated, treated, and disposed of in ways that do not contaminate water, soil, food, or air.
 
 ## Requirement 5a1

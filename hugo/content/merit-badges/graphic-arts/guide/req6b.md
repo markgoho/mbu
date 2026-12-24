@@ -11,6 +11,10 @@ next_title: "School Program Visit"
 
 {{< drg/requirement number="6b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A commercial print job often starts with a customer problem: "We need event programs by Friday," or "We need product labels that hold up in a freezer," or "We need an employee handbook that looks professional and opens flat." This option helps you see how graphic arts professionals turn those requests into finished products through planning, production, finishing, and delivery.
 
 ## What "Beginning to End" Usually Means

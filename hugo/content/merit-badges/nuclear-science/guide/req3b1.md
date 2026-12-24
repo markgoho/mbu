@@ -12,6 +12,10 @@ next_title: "Compare Major Accelerators"
 
 {{< drg/requirement number="3b1" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This option is about learning how real scientists think. Even a short visit can teach you a lot if you arrive ready to listen, observe, and ask questions that go beyond "What do you do here?"
 
 ## What to look for during your visit

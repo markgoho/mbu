@@ -17,6 +17,10 @@ This option covers beef production systems, facility design, meat cuts and gradi
 
 {{< drg/requirement number="6.beef-cattle.a" req_path="6.beef-cattle.a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 There are three main beef production systems, and each plays a different role in getting beef from pasture to plate:
 
 **1. Feeding market cattle for harvest** — These are feedlot operations where cattle are brought to a target weight on a high-energy grain diet. Feedlots typically handle hundreds or thousands of cattle at a time. The goal is efficient weight gain and consistent meat quality.

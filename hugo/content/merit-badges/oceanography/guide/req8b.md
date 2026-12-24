@@ -12,6 +12,10 @@ next_title: "Tour a Research Ship"
 
 {{< drg/requirement number="8b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 You must choose exactly one visit option for this requirement. Both options help you see oceanography as a real working field, but they highlight different parts of the job.
 
 ## Your Options

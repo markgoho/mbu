@@ -12,6 +12,10 @@ next_title: "Boxes and Corrugated Containers"
 
 {{< drg/requirement number="7b" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A paper mill takes pulp and turns it into a product with a specific job: writing, printing, wrapping, absorbing, or packaging. Your sample matters because it gives you something concrete to discuss with your counselor. The best description connects the product's use to the way the mill made it.
 
 ## What to Notice About the Sample

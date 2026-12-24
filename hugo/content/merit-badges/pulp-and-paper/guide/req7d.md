@@ -12,6 +12,10 @@ next_title: "Research and Development"
 
 {{< drg/requirement number="7d" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A recycling facility shows you the paper industry's second life. This is where old boxes, office paper, mixed paper, and cardboard are separated, cleaned up, compacted, and prepared to go back into manufacturing. If your visit goes well, you will see that recycling is not magic. It depends on sorting, good equipment, and people keeping contaminants out of the system.
 
 ## What Operations You May See

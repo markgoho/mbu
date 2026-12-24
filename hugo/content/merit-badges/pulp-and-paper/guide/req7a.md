@@ -12,6 +12,10 @@ next_title: "Inside a Paper Mill"
 
 {{< drg/requirement number="7a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A pulp mill is where the tree stops being a log and starts becoming papermaking fiber. If you visit one, pay attention to the sequence. The requirement is not asking for every machine name. It is asking whether you can explain how wood is changed into cellulose fibers that can later become paper.
 
 ## What Happens First

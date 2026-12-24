@@ -11,6 +11,10 @@ next_title: "Local Dog Laws"
 
 {{< drg/requirement number="8" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 This requirement takes you beyond reading and talking. It puts you in a place where dog care happens for real every day. Whether you visit a veterinary hospital or an animal shelter, you will see how much teamwork, planning, and responsibility go into helping dogs stay healthy and safe.
 
 ### If You Visit a Veterinary Hospital

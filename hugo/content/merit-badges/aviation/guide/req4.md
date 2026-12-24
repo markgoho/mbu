@@ -17,6 +17,10 @@ Airports are where aviation meets the ground. They are complex operations with s
 
 {{< drg/requirement number="4a" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 Visiting a general aviation airport (not just a big commercial terminal) is a great way to see the full scope of airport operations. Many small airports welcome visitors and some even have observation areas.
 
 **Key things to learn about:**

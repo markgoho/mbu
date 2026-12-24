@@ -11,6 +11,10 @@ next_title: "Pollinators & Honeybees"
 
 {{< drg/requirement number="5" />}}
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
+{{< /drg/safety-first >}}
+
 A great gardener learns from plants, but also from people who work with plants every day. Requirement 5 gets you out of your own yard and into places where gardening knowledge is organized, tested, and shared. This visit should give you ideas you could not get from guessing on your own.
 
 ## What These Places Actually Do
