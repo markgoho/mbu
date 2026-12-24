@@ -243,6 +243,7 @@ You interact with radio-based devices far more often than you probably realize. 
 - Garage door opener
 - Baby monitor (some models)
 - Walkie-talkies (FRS/GMRS)
+- NOAA Weather Radio (an analog FM voice, with short digital bursts that carry the alert codes)
 
 **Digital:**
 - Smartphone (cellular, Wi-Fi, Bluetooth, GPS, NFC)
@@ -259,7 +260,6 @@ You interact with radio-based devices far more often than you probably realize. 
 - Smart home devices (Wi-Fi, Zigbee, Z-Wave)
 - GPS navigation unit
 - Satellite radio receiver (SiriusXM)
-- NOAA Weather Radio
 
 ---
 

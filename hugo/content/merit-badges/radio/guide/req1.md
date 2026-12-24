@@ -231,7 +231,7 @@ If someone receives an electrical burn:
 1. **Ensure the scene is safe.** Do not touch the victim if they are still in contact with the electrical source. Turn off the power at the plug or the breaker first. If you cannot, stay back, call 911, and wait for help.
 2. **Call 911** for any electrical burn. Current can cause internal injuries that aren't visible on the surface.
 3. **Check breathing and pulse.** Electrical shock can cause cardiac arrest. Be prepared to perform CPR.
-4. **Cover visible burns** with a sterile, non-adhesive dressing. Do not apply ice, butter, or ointments.
+4. **Cool the burn** with clean, cool running water once the power is off, if the person is awake and breathing normally. Then **cover it** with a sterile, non-adhesive dressing. Do not apply ice, butter, or ointments.
 5. **Watch for shock.** Lay the victim flat, keep them warm, and monitor their condition until help arrives.
 
 {{< drg/did-you-know >}}

@@ -191,7 +191,7 @@ This requirement has seven parts (a through g). Prepare to discuss all of them w
 Both FRS and GMRS use frequencies in the **UHF band around 462 and 467 MHz.** They share 22 channels:
 
 - **Channels 1–7:** Shared FRS/GMRS (up to 2W FRS, up to 5W GMRS)
-- **Channels 8–14:** FRS-only (0.5W maximum)
+- **Channels 8–14:** Shared FRS/GMRS (0.5W maximum for both; only handheld radios)
 - **Channels 15–22:** Shared FRS/GMRS (up to 2W FRS, up to 50W GMRS)
 
 Information is encoded using **FM (frequency modulation)**. Many radios also support **CTCSS (Continuous Tone-Coded Squelch System)** — sub-audible tones that allow your radio to filter out transmissions from other users on the same channel. These are the "privacy codes" advertised on consumer radios (though they provide no actual privacy — anyone can hear you; the codes just filter what *your* radio plays through the speaker).
@@ -201,7 +201,7 @@ Information is encoded using **FM (frequency modulation)**. Many radios also sup
 ### (c) Transmit Power
 
 - **FRS:** Maximum 2 watts on channels 1–7 and 15–22; maximum 0.5 watts on channels 8–14.
-- **GMRS:** Up to 5 watts on channels 1–7; up to 50 watts on channels 15–22. Repeater input channels (467 MHz) allow up to 50 watts.
+- **GMRS:** Up to 5 watts on channels 1–7; up to 0.5 watts on channels 8–14; up to 50 watts on channels 15–22. Repeater input channels (467 MHz) allow up to 50 watts.
 
 More power generally means greater range, but the relationship is not linear — doubling power does not double range. Antenna quality and height matter more than raw power for UHF signals.
 
