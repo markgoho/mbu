@@ -82,13 +82,13 @@ The Blue Card (or its digital Scoutbook record) is your official proof that you 
 | Step | What You Do | Who Is Involved | Helpful Tip |
 | :--- | :--- | :--- | :--- |
 | Step 1: Talk to Your Scoutmaster | Ask for a Blue Card and counselor recommendation | You & Scoutmaster | Make sure you have your Scoutmaster's approval before contacting a counselor. |
-| Step 2: Contact the Counselor | Reach out with your buddy to introduce yourself | You, Buddy & Counselor | Confirm you are using the newest badge requirements. |
+| Step 2: Contact the Counselor | Introduce yourself, with your parent or guardian included | You, Parent or Guardian & Counselor | Confirm you are using the newest badge requirements. |
 | Step 3: Complete Requirements | Do the activities, demonstrations, and logs | You & Buddy | Keep neat, dated notes so you can easily show your work. |
-| Step 4: Review with Counselor | Show your completed work and get signed off | You, Buddy & Counselor | Make sure the counselor signs all sections of the card. |
+| Step 4: Review with Counselor | Show your completed work and get signed off | You, Parent or Guardian & Counselor | Make sure the counselor signs all sections of the card. |
 | Step 5: Turn in Your Card | Give the signed card to your troop advancement chair | You & Advancement Chair | Keep your signed "Applicant" stub safe in your binder forever! |
 
 {{< drg/safety-first >}}
-**Always Use the Buddy System**:
+**Never Meet a Counselor Alone**:
 Whenever meeting with a Merit Badge Counselor—in person, over Zoom, or by email—have your parent or guardian there or included in the messages. In a group session, two registered adult leaders have to be there. Another Scout alone isn't enough. Scouting America's safeguarding rules never allow private one-on-one contact with a counselor.
 {{< /drg/safety-first >}}
 
