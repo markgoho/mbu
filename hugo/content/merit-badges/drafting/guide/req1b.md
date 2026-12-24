@@ -79,7 +79,7 @@ Before CAD, every note and number on a drawing was lettered by hand, so neat let
 Before lettering your actual title blocks, practice on scrap paper:
 
 1. Draw sets of horizontal guidelines at 1/8-inch spacing
-2. Letter the full alphabet (uppercase only — Gothic lettering uses ALL CAPS)
+2. Letter the full alphabet (start with capitals, which most drawings use; the pamphlet shows small letters too)
 3. Letter the numerals 0 through 9
 4. Practice your name, today's date, and a sample drawing title
 5. Check that your letters are uniform in height and spacing

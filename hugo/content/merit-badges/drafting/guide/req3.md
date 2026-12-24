@@ -114,8 +114,8 @@ Regardless of which software and drawing type you choose, every CAD drawing for 
 
 {{< drg/checklist title="CAD Drawing Checklist" subtitle="Must-haves for your Requirement 3 drawing" >}}
 - Drawing created in CAD software (not hand-drawn and scanned).
-- Correct scale indicated in the title block.
-- Proper dimensions with dimension lines, extension lines, and values.
+- For an architectural or mechanical drawing (3a or 3b): correct scale indicated in the title block.
+- For 3a or 3b: proper dimensions with dimension lines, extension lines, and values.
 - Title block filled in with all relevant information.
 - Notes explaining materials, construction methods, or component values.
 - Bill of materials listing all the major components (required for the electrical option).
