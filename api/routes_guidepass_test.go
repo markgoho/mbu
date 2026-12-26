@@ -508,6 +508,7 @@ func TestGuideStripe(t *testing.T) {
 		{"no price", env(key, "sk_live_x", secret, "s"), false, errStripeIncomplete},
 		{"a test key on a local run", env(key, "sk_test_x", secret, "s", price, "p"), true, nil},
 		{"a test key with the real guides", env(key, "sk_test_x", secret, "s", price, "p", bucket, "b"), false, errStripeTestKey},
+		{"a live key without the real guides", env(key, "sk_live_x", secret, "s", price, "p"), false, errStripeLiveKey},
 		{"a live key", env(key, "sk_live_x", secret, "s", price, "p", bucket, "b"), true, nil},
 		{"a restricted live key", env(key, "rk_live_x", secret, "s", price, "p", bucket, "b"), true, nil},
 	}

@@ -61,11 +61,29 @@ var errNoDatabaseURL = errors.New("DATABASE_URL is not set")
 // api/docs/infrastructure.md has the numbers.
 const maxOpenConns = 4
 
+// errBadMaxConns stops startup when DATABASE_MAX_CONNS is set to anything
+// but a whole number from 1 to maxOpenConns.
+var errBadMaxConns = fmt.Errorf("DATABASE_MAX_CONNS is not a whole number from 1 to %d", maxOpenConns)
+
+// poolSize reads DATABASE_MAX_CONNS: unset is maxOpenConns. The paywall
+// sandbox sets less, because it shares the instance (paywall-sandbox.md).
+func poolSize(getenv func(string) string) (int, error) {
+	raw := strings.TrimSpace(getenv("DATABASE_MAX_CONNS"))
+	if raw == "" {
+		return maxOpenConns, nil
+	}
+	size, err := strconv.Atoi(raw)
+	if err != nil || size < 1 || size > maxOpenConns {
+		return 0, fmt.Errorf("%w: %q", errBadMaxConns, raw)
+	}
+	return size, nil
+}
+
 // openDB opens the Postgres pool from DATABASE_URL with the pgx driver.
 // The URL logs in as a member of app_runtime (ADR 0002). A malformed URL
 // stops startup; the pool does not connect yet, so a database that is
 // down fails the first query, not startup. The pool holds at most
-// maxOpenConns connections.
+// poolSize connections.
 func openDB(getenv func(string) string) (*sql.DB, error) {
 	dsn := strings.TrimSpace(getenv("DATABASE_URL"))
 	if dsn == "" {
@@ -75,9 +93,13 @@ func openDB(getenv func(string) string) (*sql.DB, error) {
 	if err != nil {
 		return nil, fmt.Errorf("parse DATABASE_URL: %w", err)
 	}
+	size, err := poolSize(getenv)
+	if err != nil {
+		return nil, err
+	}
 	db := stdlib.OpenDB(*cfg)
-	db.SetMaxOpenConns(maxOpenConns)
-	db.SetMaxIdleConns(maxOpenConns)
+	db.SetMaxOpenConns(size)
+	db.SetMaxIdleConns(size)
 	return db, nil
 }
 
@@ -181,13 +203,15 @@ func guideStore(ctx context.Context, getenv func(string) string, opts ...option.
 var (
 	errStripeIncomplete = errors.New("STRIPE_SECRET_KEY is set, so STRIPE_WEBHOOK_SECRET and STRIPE_GUIDES_PRICE_ID must be too")
 	errStripeTestKey    = errors.New("GUIDES_BUCKET is set, so STRIPE_SECRET_KEY must be a live key")
+	errStripeLiveKey    = errors.New("GUIDES_BUCKET is not set, so STRIPE_SECRET_KEY must be a test key")
 )
 
 // guideStripe builds the seller of the guide pass (ADR 0009) from
 // STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET and STRIPE_GUIDES_PRICE_ID.
 // With no key nothing is for sale. A key without the other two stops
 // startup: a buyer could pay and get nothing. So does a test key next to
-// the real guides: Stripe's test card would open them for free.
+// the real guides: Stripe's test card would open them for free. And so
+// does a live key without them: a sandbox must not take real money.
 func guideStripe(getenv func(string) string) (*guidepass.Stripe, error) {
 	key := strings.TrimSpace(getenv("STRIPE_SECRET_KEY"))
 	if key == "" {
@@ -198,8 +222,12 @@ func guideStripe(getenv func(string) string) (*guidepass.Stripe, error) {
 	if webhookSecret == "" || priceID == "" {
 		return nil, errStripeIncomplete
 	}
-	if strings.TrimSpace(getenv("GUIDES_BUCKET")) != "" && !guidepass.Live(key) {
+	realGuides := strings.TrimSpace(getenv("GUIDES_BUCKET")) != ""
+	switch live := guidepass.Live(key); {
+	case realGuides && !live:
 		return nil, errStripeTestKey
+	case !realGuides && live:
+		return nil, errStripeLiveKey
 	}
 	return guidepass.NewStripe(key, webhookSecret, priceID), nil
 }

@@ -319,6 +319,32 @@ func TestOpenDB(t *testing.T) {
 	}
 }
 
+func TestOpenDB_DatabaseMaxConns(t *testing.T) {
+	env := func(size string) func(string) string {
+		return func(key string) string {
+			if key == "DATABASE_MAX_CONNS" {
+				return size
+			}
+			return "postgres://app@127.0.0.1:1/mbu?sslmode=disable"
+		}
+	}
+	db, err := openDB(env(" 2 "))
+	if err != nil {
+		t.Fatalf("openDB with DATABASE_MAX_CONNS=2: %v", err)
+	}
+	if got := db.Stats().MaxOpenConnections; got != 2 {
+		t.Errorf("MaxOpenConnections = %d, want 2", got)
+	}
+	if err := db.Close(); err != nil {
+		t.Fatalf("close: %v", err)
+	}
+	for _, bad := range []string{"0", "-1", "5", "two"} {
+		if _, err := openDB(env(bad)); !errors.Is(err, errBadMaxConns) {
+			t.Errorf("openDB with DATABASE_MAX_CONNS=%q error = %v, want errBadMaxConns", bad, err)
+		}
+	}
+}
+
 // TestOpenDB_TheCloudRunDSNDialsTheCloudSQLSocket pins the shape of the
 // DATABASE_URL secret value in api/docs/infrastructure.md: Cloud Run
 // mounts the Cloud SQL socket under /cloudsql, and the URL has no host

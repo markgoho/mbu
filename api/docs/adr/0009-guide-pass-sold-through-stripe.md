@@ -19,7 +19,7 @@
 6. **A pass opens the guides in its five newest browsers.** A sixth signs out the oldest, which limits sharing and locks nobody out.
 7. **The return address works for one hour after the purchase.** It is in the browser's history, so it must not open the guides all year.
 8. **Only a released guide can be bought.** The form names its page, and a page that `current.json` does not name is a 404. With no released guide, nothing is for sale.
-9. **A test key cannot run next to the real guides.** With `GUIDES_BUCKET` set, a key that is not a live key stops startup. Anyone can pay with Stripe's test card.
+9. **A test key cannot run next to the real guides.** With `GUIDES_BUCKET` set, a key that is not a live key stops startup. Anyone can pay with Stripe's test card. Without `GUIDES_BUCKET`, a live key stops startup, so [the sandbox](../paywall-sandbox.md) takes no real money.
 10. **No Stripe SDK.** The service makes two calls and checks one signature. `Stripe-Version` is pinned.
 
 ## Consequences
