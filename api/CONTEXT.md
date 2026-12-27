@@ -121,5 +121,5 @@ One browser that a Guide Pass opens the paid guides in. A pass has at most five,
 _Avoid_: Session (that is an adult signed in to the event platform)
 
 **Access Link**:
-The link mailed to the holder of a Guide Pass who asks for one. It adds the browser it is opened in as a Guide Device of every live pass of that email. It works once, for an hour.
+The link mailed to the holder of a Guide Pass who asks for one. It adds the browser it is opened in as a Guide Device of every live pass of that email. It works for an hour.
 _Avoid_: Magic link, login link
