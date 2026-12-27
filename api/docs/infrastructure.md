@@ -21,7 +21,7 @@ A difference between `terraform/` and the live project makes `plan` non-empty, a
 | The Cloud Run service `mbu-api` (not its image) and its `allUsers` `roles/run.invoker` grant                                        | `cloud_run.tf`           | The environment, the identity, the Cloud SQL mount, scaling and the probe are the shape. The deploy pipeline sets only the image (#260). `deletion_protection` and `prevent_destroy`.                                        |
 | The Cloud Scheduler jobs `process-outbox-drain` and `retention-purge`, and the Scheduler agent's grant on `internal-caller@`        | `scheduler.tf`, `iam.tf` | A missing or wrong job is silent: no mail goes out and no purge runs. The target URL, the audience and the schedule are the shape. No `prevent_destroy`: a job holds no data. See [The Scheduler jobs](#the-scheduler-jobs). |
 | The bucket `merit-badge-university-guides`, the service account `guides-publish@`, the Workload Identity pool `mbu-guides-actions`, and their grants | `guides.tf` | The paid counselor guides ([ADR 0008](adr/0008-paid-guides-from-a-bucket.md)). The pool is separate because `mbu-deploy@` trusts any trunk run in the `github-actions` pool. `prevent_destroy`. |
-| The paywall sandbox: the Cloud Run service `mbu-api-sandbox`, `mbu-sandbox-runtime@`, three `mbu-sandbox-*` secret shells and their grants | `sandbox.tf` | A copy of the API for Stripe test purchases ([paywall-sandbox.md](paywall-sandbox.md)). No `prevent_destroy`: it holds nothing worth keeping. |
+| The paywall sandbox: the Cloud Run service `mbu-api-sandbox`, `mbu-sandbox-runtime@`, five `mbu-sandbox-*` secret shells and their grants, and the job `sandbox-outbox-drain` | `sandbox.tf` | A copy of the API for Stripe test purchases ([paywall-sandbox.md](paywall-sandbox.md)). No `prevent_destroy`: it holds nothing worth keeping. |
 
 Project IAM is always `google_project_iam_member`, one principal-role pair for each resource. `google_project_iam_policy` and `google_project_iam_binding` are never used: both are authoritative and would remove the bindings that Firebase and Google's service agents hold.
 
@@ -139,6 +139,8 @@ The same statement signs a person out of every browser. A grant needs no `DELETE
 | ---------------------- | -------------------- | -------------------------------------- | ---------------- | --------------------------- |
 | `process-outbox-drain` | `* * * * *`          | `/api/internal/outboxes/drain` (#257)  | 120 s            | None: the next tick retries |
 | `retention-purge`      | `23 9 * * *` (09:23) | `/api/internal/retention/purge` (#256) | 180 s            | 3, from 60 s backoff        |
+
+The paywall sandbox has its own copy of the drain, `sandbox-outbox-drain` (`sandbox.tf`), which calls `mbu-api-sandbox`.
 
 **The audience is the base URL.** Each job sets `oidc_token.audience` to `local.api_base_url`, the same value as `INTERNAL_OIDC_AUDIENCE`. Cloud Scheduler sets an unset audience to the full target URL with the path, and the guard answers 401 to that token.
 

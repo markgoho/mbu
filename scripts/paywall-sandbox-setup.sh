@@ -4,6 +4,7 @@
 #
 #   scripts/paywall-sandbox-setup.sh database   the database and its login
 #   scripts/paywall-sandbox-setup.sh webhook    Stripe's webhook endpoint
+#   scripts/paywall-sandbox-setup.sh mailgun    Mailgun's test domain and its key
 #
 # Each part puts its secret straight into Secret Manager and prints none. A
 # secret that already has a value is left alone, so a second run is safe.
@@ -80,10 +81,33 @@ webhook() {
   echo "Stripe sends the sandbox's events to $webhook_url."
 }
 
+mailgun() {
+  if has_value mbu-sandbox-mailgun-domain && has_value mbu-sandbox-mailgun-key; then
+    echo "The Mailgun secrets already have values."
+    return
+  fi
+  local domain key
+  read -rp "Mailgun test domain (sandbox….mailgun.org): " domain
+  # Any other domain mails whoever types an address into the sandbox.
+  if [[ ! $domain =~ ^sandbox[a-z0-9]+\.mailgun\.org$ ]]; then
+    echo "That is not a Mailgun test domain" >&2
+    exit 1
+  fi
+  read -rsp "Its sending key (nothing shows): " key
+  echo
+  if [[ -z $key ]]; then
+    echo "No key" >&2
+    exit 1
+  fi
+  printf %s "$domain" | write_secret mbu-sandbox-mailgun-domain
+  printf %s "$key" | write_secret mbu-sandbox-mailgun-key
+  echo "The sandbox can send mail after terraform apply."
+}
+
 case ${1:-} in
-database | webhook) "$1" ;;
+database | webhook | mailgun) "$1" ;;
 *)
-  sed -n '2,10s/^# \{0,1\}//p' "$0"
+  sed -n '2,11s/^# \{0,1\}//p' "$0"
   exit 1
   ;;
 esac
