@@ -139,10 +139,6 @@ func TestGuideAccess_AHolderOpensANewBrowser(t *testing.T) {
 	f.wantPage(second, pagePaid)
 	f.now = testNow.Add(time.Hour)
 	f.wantDead(token)
-
-	// The new browser's cookie ends with the pass.
-	f.now = testNow.AddDate(1, 0, 0)
-	f.wantPage(cookie, pageLocked)
 }
 
 func TestGuideAccess_ALinkOpensEveryPurchase(t *testing.T) {
@@ -224,9 +220,6 @@ func TestGuideAccess_WhatEndsALink(t *testing.T) {
 		{"an hour", func(f *accessFixture) { f.now = f.now.Add(time.Hour) }},
 		{"a refund", func(f *accessFixture) {
 			f.stripeSends(eventRefunded, map[string]any{keyPayment: paymentOne, keyRefunded: true})
-		}},
-		{"the end of the pass", func(f *accessFixture) {
-			f.exec(`UPDATE guide_passes SET starts_at = $1, ends_at = $2`, f.now.AddDate(-1, 0, 0), f.now)
 		}},
 	}
 	for _, tt := range tests {

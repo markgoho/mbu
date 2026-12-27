@@ -35,8 +35,9 @@ type Store interface {
 }
 
 // HasPass reports whether the request comes from somebody who may read
-// the requirement pages.
-type HasPass func(r *http.Request, badge string) (bool, error)
+// the requirement pages. It may set a cookie on w, so nothing may cache
+// the answer.
+type HasPass func(w http.ResponseWriter, r *http.Request, badge string) (bool, error)
 
 // manifestTTL is how long one instance uses the manifest it read. It
 // bounds how long a new release, or a guide taken back, takes to show.
@@ -159,7 +160,7 @@ func (s *Site) Page() http.Handler {
 			http.Redirect(w, r, "/merit-badges/"+badge+"/counselor/"+page+"/", http.StatusMovedPermanently) //nolint:gosec // G710: badge and page are names the manifest holds, on this host
 			return
 		}
-		pass, err := s.hasPass(r, badge)
+		pass, err := s.hasPass(w, r, badge)
 		if err != nil {
 			Unavailable(w, r, err)
 			return

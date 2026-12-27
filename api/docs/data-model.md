@@ -471,9 +471,9 @@ CREATE INDEX sessions_expires_at_idx ON sessions (expires_at);
 
 ### `guide_passes`, `guide_devices` and `guide_access_links`
 
-Source: none. The pass to the paid counselor guides of merit-badge.university ([ADR 0009](adr/0009-guide-pass-sold-through-stripe.md)). Migrations `00008` to `00010` hold the DDL and the reason for each constraint. They have no link to `users`: a buyer has no account.
+Source: none. The pass to the paid counselor guides of merit-badge.university ([ADR 0009](adr/0009-guide-pass-sold-through-stripe.md)). Migrations `00008` to `00011` hold the DDL and the reason for each constraint. They have no link to `users`: a buyer has no account.
 
-- `guide_passes`: one row for each paid Stripe Checkout Session, unique by `stripe_session_id`. `email` is lowercased. A pass is live when `starts_at <= now < ends_at` and `revoked_at` is `NULL`. `revoked_reason` is `refunded` or `dispute_lost`. `badge` is the one guide it opens, and `NULL` is every guide. `updates_agreed_at` is when the buyer agreed to updates by mail, and `NULL` is no.
+- `guide_passes`: one row for each paid Stripe Checkout Session, unique by `stripe_session_id`. `email` is lowercased. A pass has no end: it is live from `starts_at` for as long as `revoked_at` is `NULL`. `revoked_reason` is `refunded` or `dispute_lost`. `badge` is the one guide it opens, and `NULL` is every guide. `updates_agreed_at` is when the buyer agreed to updates by mail, and `NULL` is no.
 - `guide_devices`: one row for each browser a pass opens guides in. `token_hash` is the SHA-256 (hex) of the token in the `__session` cookie. A browser with several passes has a row for each, with the same `token_hash`. A pass keeps its five newest rows. Deleting a pass deletes its devices (`CASCADE`).
 - `guide_access_links`: one row for each link a holder asked for by email. It is a mail outbox row and the link in one. `pending` has no token; the drain makes one, mails it and stores its SHA-256 with `expires_at`, an hour later, and the row is `sent`. A failed send follows `outbox.Retry`, then `failed`. `used_at` is set by the first use. `badge` and `page` are where the link lands. The Retention Purge deletes a row 48 hours after `created_at`.
 

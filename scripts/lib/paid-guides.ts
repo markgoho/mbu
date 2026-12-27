@@ -51,7 +51,7 @@ const lockedBody = (
 
 The overview of every counselor guide is free. The page for each requirement comes with a pass: what to expect, questions to ask, and what to do in the situations that come up.
 
-Buy this guide, or every paid guide. Either way it's one payment for 12 months, plus any sales tax, and it doesn't renew.
+Buy this guide, or every paid guide. Either way it's one payment for lifetime access, plus any sales tax.
 
 <form class="pass-offers" method="post" action="/api/guides/checkout">
 <input type="hidden" name="badge" value="${badge}">
