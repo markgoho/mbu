@@ -9,6 +9,7 @@ import (
 	"log"
 	"net/http"
 	"os"
+	"regexp"
 	"strconv"
 	"strings"
 	"time"
@@ -16,6 +17,7 @@ import (
 	"mbu/api/internal/authn"
 	"mbu/api/internal/clientip"
 	"mbu/api/internal/clock"
+	"mbu/api/internal/feedback"
 	"mbu/api/internal/guidepass"
 	"mbu/api/internal/guides"
 	"mbu/api/internal/internalauth"
@@ -240,6 +242,33 @@ func siteOrigin(getenv func(string) string) string {
 	return "https://merit-badge.university"
 }
 
+// The refusals of feedbackIssues.
+var (
+	errFeedbackIncomplete = errors.New("FEEDBACK_REPO and FEEDBACK_GITHUB_TOKEN must be set together")
+	errBadFeedbackRepo    = errors.New("FEEDBACK_REPO is not owner/name")
+)
+
+// repoName is a GitHub repository as owner/name.
+var repoName = regexp.MustCompile(`^[A-Za-z0-9-]+/[A-Za-z0-9_.-]+$`)
+
+// feedbackIssues builds the client that opens the site's feedback as
+// issues (ADR 0010) from FEEDBACK_REPO and FEEDBACK_GITHUB_TOKEN. With
+// neither, feedback is off. One without the other, or a name that is not
+// a repository, stops startup: every message would be lost.
+func feedbackIssues(getenv func(string) string) (*feedback.GitHub, error) {
+	repo := strings.TrimSpace(getenv("FEEDBACK_REPO"))
+	token := strings.TrimSpace(getenv("FEEDBACK_GITHUB_TOKEN"))
+	switch {
+	case repo == "" && token == "":
+		return nil, nil //nolint:nilnil // off is a valid state: the route then answers 404
+	case repo == "" || token == "":
+		return nil, errFeedbackIncomplete
+	case !repoName.MatchString(repo):
+		return nil, fmt.Errorf("%w: %q", errBadFeedbackRepo, repo)
+	}
+	return feedback.NewGitHub(repo, token), nil
+}
+
 func main() {
 	// coverage:ignore reason: reads the real environment, not exercised by unit tests; firebaseProjectID is
 	projectID, err := firebaseProjectID(os.Getenv)
@@ -289,6 +318,13 @@ func main() {
 		log.Fatalf("config: %v", err)
 	}
 
+	// coverage:ignore reason: reads the real environment, not exercised by unit tests; feedbackIssues is
+	issues, err := feedbackIssues(os.Getenv)
+	if err != nil {
+		// coverage:ignore reason: reads the real environment, not exercised by unit tests; feedbackIssues is
+		log.Fatalf("config: %v", err)
+	}
+
 	// coverage:ignore reason: wires the real Deps main() serves from; routes() is exercised by main_test.go
 	deps := Deps{
 		Verifier:        verifier,
@@ -302,6 +338,7 @@ func main() {
 		Guides:          guideFiles,
 		Stripe:          stripe,
 		SiteOrigin:      siteOrigin(os.Getenv),
+		Feedback:        issues,
 	}
 	// coverage:ignore reason: wires the real Deps main() serves from; routes() is exercised by main_test.go
 	port := resolvePort(os.Getenv)

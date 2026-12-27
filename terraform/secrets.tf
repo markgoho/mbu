@@ -107,3 +107,32 @@ resource "google_secret_manager_secret_iam_member" "mailgun_api_key_runtime_acce
   role      = "roles/secretmanager.secretAccessor"
   member    = google_service_account.api_runtime.member
 }
+
+# FEEDBACK_GITHUB_TOKEN of mbu-api: a fine-grained GitHub token that may
+# write issues in markgoho/mbu-feedback, and nothing else (ADR 0010).
+resource "google_secret_manager_secret" "feedback_github_token" {
+  project             = local.project_id
+  secret_id           = "mbu-feedback-github-token"
+  deletion_protection = true
+
+  replication {
+    user_managed {
+      replicas {
+        location = local.region
+      }
+    }
+  }
+
+  lifecycle {
+    prevent_destroy = true
+  }
+
+  depends_on = [google_project_service.enabled["secretmanager.googleapis.com"]]
+}
+
+resource "google_secret_manager_secret_iam_member" "feedback_github_token_runtime_accessor" {
+  project   = google_secret_manager_secret.feedback_github_token.project
+  secret_id = google_secret_manager_secret.feedback_github_token.secret_id
+  role      = "roles/secretmanager.secretAccessor"
+  member    = google_service_account.api_runtime.member
+}

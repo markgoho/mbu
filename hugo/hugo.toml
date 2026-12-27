@@ -59,6 +59,11 @@ enableGitInfo = true
   siteTitleShort = 'MBU'
   tagline = 'Your comprehensive resource for Scouting America merit badges.'
 
+  # The feedback form (api/docs/adr/0010). The API opens each message as an
+  # issue in the private repository markgoho/mbu-feedback.
+  [params.theme.feedback]
+    endpoint = '/api/feedback'
+
   [params.theme.cta]
     label = 'Browse badges'
     href = '/merit-badges/'

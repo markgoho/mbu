@@ -25,7 +25,11 @@ You can block or delete cookies in your browser, and the free pages still work.
 - **A cookie.** It keeps your guides open in your browser. Without it, we can't tell that you paid.
 - **Updates, only if you ask.** If you tick "Send me updates about Merit Badge University", we save that choice and its date, and we may email you news about the site. Every update has an unsubscribe link. If you don't tick it, we won't send you marketing.
 
-To limit abuse, our server also keeps a short-lived count of requests from an IP address when someone buys or opens a guide.
+To limit abuse, our server also keeps a short-lived count of requests from an IP address when someone buys or opens a guide or sends feedback.
+
+## When you send feedback
+
+The feedback form sends us your message and the page you sent it from. We keep messages in a private list on GitHub. The form on counselor pages also has a box for your email address, which you can leave empty. We use it only to answer you. Please don't put anyone's name or contact details in a message.
 
 ## Who else sees it
 
@@ -33,7 +37,7 @@ Only the companies named here, to do the jobs described here, or someone the law
 
 ## How long we keep it
 
-We keep your purchase record, with your email address, until you ask us to delete it. Stripe keeps its own payment records.
+We keep your purchase record, with your email address, until you ask us to delete it. Stripe keeps its own payment records. We keep feedback for as long as it helps us improve the site, or until you ask us to delete it.
 
 ## Children
 
