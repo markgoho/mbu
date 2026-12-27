@@ -1,0 +1,38 @@
+# The paywall sandbox
+
+<https://mbu-sandbox.web.app> sells the guide pass with Stripe's test card, so the whole purchase can be tried on a deployed site ([ADR 0009](adr/0009-guide-pass-sold-through-stripe.md)). It locks the **free** Camping guide as if it were a paid one: anyone can open it with the test card, so it never holds the text of a paid guide.
+
+| Part | Sandbox | Real |
+| --- | --- | --- |
+| Site | Hosting site `mbu-sandbox` (`firebase.sandbox.json`) | `merit-badge-university` |
+| API | Cloud Run `mbu-api-sandbox` (`terraform/sandbox.tf`) | `mbu-api` |
+| Database | `mbu_sandbox` on `mbu-pg`, login `sandbox_login` | `mbu` |
+| Guides | `/guides` in the image, from `scripts/build-paywall-sandbox.sh` | the guides bucket |
+| Stripe | a sandbox key and price | a live key |
+
+`mbu-sandbox-runtime@` cannot read the real service's secrets or guides. A live Stripe key stops the sandbox at startup, and a test key stops the real service.
+
+`.github/workflows/paywall-sandbox.yml` deploys it on a push to trunk that changes `api/` or the guide build, when the repository variable `PAYWALL_SANDBOX_ENABLED` is `true`.
+
+## Try it
+
+1. Open <https://mbu-sandbox.web.app/merit-badges/camping/counselor/> and choose a requirement. It is locked.
+2. Select **Get the pass**. On Stripe's page, use any email, the card `4242 4242 4242 4242`, any future date and any CVC.
+3. Stripe sends you back, and every requirement page is open in this browser.
+4. Refund the payment in full in the Stripe sandbox. The pages lock again within a few seconds.
+
+## Set it up
+
+Once, as the project owner, on the laptop:
+
+1. `npx firebase-tools hosting:sites:create mbu-sandbox --project merit-badge-university`
+2. In `terraform/`: `terraform apply -target=google_secret_manager_secret.sandbox`. A service whose secret has no value does not start, so the values come before the rest.
+3. `scripts/paywall-sandbox-setup.sh database`
+4. Add the sandbox's `sk_test_` key to the secret `mbu-sandbox-stripe-key`. Run this in your own terminal, not through Claude. The prompt shows nothing:
+
+   ```sh
+   read -rsp "Stripe sandbox key: " MBU_SANDBOX_STRIPE_KEY && printf %s "$MBU_SANDBOX_STRIPE_KEY" | gcloud secrets versions add mbu-sandbox-stripe-key --project merit-badge-university --data-file=- ; unset MBU_SANDBOX_STRIPE_KEY
+   ```
+
+5. `scripts/paywall-sandbox-setup.sh webhook`
+6. `terraform apply`, then merge, run the workflow by hand, and set `PAYWALL_SANDBOX_ENABLED`.

@@ -65,3 +65,6 @@ api/coverage.out
 .terraform.tfstate.lock.info
 tfplan
 docs/research/persona-reviews/raw/
+
+# The built paywall sandbox (scripts/build-paywall-sandbox.sh)
+/sandbox/
