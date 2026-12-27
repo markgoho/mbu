@@ -12,7 +12,6 @@ This policy covers merit-badge.university. "We" means Merit Badge University, an
 ## When you visit
 
 - **Visit counts.** [Pirsch](https://pirsch.io/privacy) counts visits: the page, the site you came from, your browser and device type, your country and city, and actions such as what you search for here. It uses no cookies and doesn't store your IP address.
-- **How pages are used.** We use Microsoft Clarity to see how people use the site, through heatmaps and replays of clicks, scrolling and mouse movement. It uses cookies, and Microsoft receives this data. It hides what you type into form fields. Counselor guides that you pay for don't use Clarity. See the [Microsoft Privacy Statement](https://www.microsoft.com/privacy/privacystatement).
 - **Videos.** Some pages have YouTube videos. YouTube may set cookies and collect data when one loads. See [Google's privacy policy](https://policies.google.com/privacy).
 - **Hosting.** Google Firebase hosts the site and ImageKit delivers its pictures. Like any web host, they receive your IP address when your browser asks for a page or a picture.
 - **Light or dark theme.** Your choice is saved in your own browser. It isn't sent to us.
