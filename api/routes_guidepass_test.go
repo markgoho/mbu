@@ -12,6 +12,7 @@ import (
 	"net/http/httptest"
 	"net/url"
 	"strings"
+	"sync"
 	"testing"
 	"time"
 
@@ -47,16 +48,27 @@ type fakeStripe struct {
 	t        *testing.T
 	sessions map[string]string
 	opened   []url.Values
-	// answer, when set, answers every call.
+	// answer, when set, answers every call. A call that the server aborts
+	// can still run when the client has its error, so mu guards it.
+	mu     sync.Mutex
 	answer http.HandlerFunc
+}
+
+func (s *fakeStripe) answerWith(answer http.HandlerFunc) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.answer = answer
 }
 
 func (s *fakeStripe) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	if r.Header.Get("Authorization") != "Bearer sk_test_key" || r.Header.Get("Stripe-Version") == "" {
 		s.t.Errorf("a call with no key or no version: %v", r.Header)
 	}
-	if s.answer != nil {
-		s.answer(w, r)
+	s.mu.Lock()
+	answer := s.answer
+	s.mu.Unlock()
+	if answer != nil {
+		answer(w, r)
 		return
 	}
 	if r.Method == http.MethodPost && r.URL.Path == "/v1/checkout/sessions" {
@@ -412,7 +424,7 @@ func TestGuidePass_StripeFaults(t *testing.T) {
 		"no answer":                  func(http.ResponseWriter, *http.Request) { panic(http.ErrAbortHandler) },
 	} {
 		t.Run(name, func(t *testing.T) {
-			f.stripe.answer = answer
+			f.stripe.answerWith(answer)
 			if got := f.do(http.MethodPost, guidepass.CheckoutPath, "", "badge=chess"); got.status != http.StatusServiceUnavailable {
 				t.Errorf("checkout = %d, want 503", got.status)
 			}

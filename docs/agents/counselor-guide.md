@@ -86,7 +86,7 @@ Front matter: `title` (what the requirement is about, in plain words), `group_ti
 
 Then, in order:
 
-1. **Lede:** one or two sentences, and only if they say something the blocks don't. "Requirement N of M" comes from the layout.
+1. **Lede:** one or two sentences, and only if they say something the blocks don't. The layout puts "Requirement N of M" at the foot of the page, not under the title.
 2. **You can't ask for:** one bold-lead line naming what counselors wrongly ask for, when there's a real risk of it.
 3. **The blocks:** see the next section.
 4. **What to listen for:** `mbc/qa` rows, when the requirement is a list of named things.
