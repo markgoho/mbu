@@ -11,6 +11,7 @@ import (
 	"mbu/api/internal/clientip"
 	"mbu/api/internal/clock"
 	"mbu/api/internal/csrf"
+	"mbu/api/internal/feedback"
 	"mbu/api/internal/guidepass"
 	"mbu/api/internal/guides"
 	"mbu/api/internal/idempotency"
@@ -77,6 +78,10 @@ type Deps struct {
 	// SiteOrigin is the site a buyer comes back to from Stripe. main()
 	// reads SITE_ORIGIN.
 	SiteOrigin string
+
+	// Feedback opens the public site's feedback as GitHub issues (ADR
+	// 0010). main() reads FEEDBACK_REPO; nil takes no feedback.
+	Feedback *feedback.GitHub
 }
 
 // routeClass is how a route is reached, which decides what guards it.
@@ -241,6 +246,7 @@ func buildRoutes(d Deps) *router {
 	registerRegistrationsRoutes(rt, d)
 	registerInternalRoutes(rt, d)
 	registerGuidesRoutes(rt, d)
+	registerFeedbackRoutes(rt, d)
 	return rt
 }
 
