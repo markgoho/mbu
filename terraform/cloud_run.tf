@@ -87,8 +87,8 @@ resource "google_cloud_run_v2_service" "api" {
 
       # api/docs/environment.md, "Deployed" column, is the list. Not set on
       # purpose: INTERNAL_WORKER_SECRET (ADR 0005: unset refuses the
-      # X-Internal-Secret header), MAILGUN_API_BASE (the US host is the
-      # default), and MAILGUN_API_KEY until #106 (the fake sender, #257).
+      # X-Internal-Secret header) and MAILGUN_API_BASE (the US host is the
+      # default).
       env {
         name = "DATABASE_URL"
         value_source {
@@ -116,6 +116,15 @@ resource "google_cloud_run_v2_service" "api" {
       env {
         name  = "INTERNAL_OIDC_CALLERS"
         value = google_service_account.internal_caller.email
+      }
+      env {
+        name = "MAILGUN_API_KEY"
+        value_source {
+          secret_key_ref {
+            secret  = google_secret_manager_secret.mailgun_api_key.secret_id
+            version = "latest"
+          }
+        }
       }
       env {
         name  = "MAILGUN_DOMAIN"
@@ -161,9 +170,10 @@ resource "google_cloud_run_v2_service" "api" {
 
   depends_on = [
     google_project_service.enabled["run.googleapis.com"],
-    # A revision whose identity cannot read DATABASE_URL or reach Cloud SQL
-    # does not start.
+    # A revision whose identity cannot read DATABASE_URL or MAILGUN_API_KEY,
+    # or reach Cloud SQL, does not start.
     google_secret_manager_secret_iam_member.pg_app_runtime_dsn_runtime_accessor,
+    google_secret_manager_secret_iam_member.mailgun_api_key_runtime_accessor,
     google_project_iam_member.api_runtime_cloudsql_client,
   ]
 }

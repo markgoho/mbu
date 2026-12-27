@@ -10,10 +10,9 @@
 #   - `*_deploy_accessor`: mbu-deploy@, which reads the payload in a GitHub
 #     Actions job (#260's migrate step).
 #
-# `mbu-mailgun-api-key` is not here yet: until #106 makes the Mailgun
-# sending key, the service has no MAILGUN_API_KEY and uses the fake sender
-# (#257). #106 adds the shell, its runtime accessor and the env reference
-# in cloud_run.tf. A secret with no version would stop each new revision.
+# A secret with no version stops each new revision that names it. So apply
+# `mbu-mailgun-api-key` and its accessor first, add the key, and then apply
+# the rest (api/docs/infrastructure.md, runbook).
 #
 # Both protections are on each shell: `deletion_protection` (the provider
 # refuses to delete it) and `lifecycle.prevent_destroy` (Terraform refuses
@@ -77,4 +76,34 @@ resource "google_secret_manager_secret_iam_member" "pg_migrate_dsn_deploy_access
   secret_id = google_secret_manager_secret.pg_migrate_dsn.secret_id
   role      = "roles/secretmanager.secretAccessor"
   member    = google_service_account.deploy.member
+}
+
+# MAILGUN_API_KEY of mbu-api: the domain sending key of
+# mg.merit-badge.university (#106). Never a placeholder: a set key selects
+# the real sender (#257).
+resource "google_secret_manager_secret" "mailgun_api_key" {
+  project             = local.project_id
+  secret_id           = "mbu-mailgun-api-key"
+  deletion_protection = true
+
+  replication {
+    user_managed {
+      replicas {
+        location = local.region
+      }
+    }
+  }
+
+  lifecycle {
+    prevent_destroy = true
+  }
+
+  depends_on = [google_project_service.enabled["secretmanager.googleapis.com"]]
+}
+
+resource "google_secret_manager_secret_iam_member" "mailgun_api_key_runtime_accessor" {
+  project   = google_secret_manager_secret.mailgun_api_key.project
+  secret_id = google_secret_manager_secret.mailgun_api_key.secret_id
+  role      = "roles/secretmanager.secretAccessor"
+  member    = google_service_account.api_runtime.member
 }

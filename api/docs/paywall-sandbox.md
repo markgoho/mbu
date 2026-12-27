@@ -9,6 +9,7 @@
 | Database | `mbu_sandbox` on `mbu-pg`, login `sandbox_login` | `mbu` |
 | Guides | `/guides` in the image, from `scripts/build-paywall-sandbox.sh` | the guides bucket |
 | Stripe | a sandbox key and price | a live key |
+| Mail | Mailgun's test domain, sent by the job `sandbox-outbox-drain` | `mg.merit-badge.university` |
 
 `mbu-sandbox-runtime@` cannot read the real service's secrets or guides. A live Stripe key stops the sandbox at startup, and a test key stops the real service.
 
@@ -21,7 +22,13 @@
 3. Stripe sends you back, and every requirement page is open in this browser.
 4. Refund the payment in full in the Stripe sandbox. The pages lock again within a few seconds.
 
-The form under **Already have a pass?** answers, but no mail comes: the sandbox has no Mailgun key and no job that runs its outbox. `api/routes_guideaccess_test.go` covers the link.
+## Try the emailed link
+
+Buy the pass with an email address that is an **authorized recipient** of the Mailgun test domain. Mailgun delivers to nobody else, so the sandbox can't mail a stranger.
+
+1. Open a locked page in another browser or a private window.
+2. Under **Already have a pass?**, enter that address. The mail comes within a minute or two.
+3. Open its link in the same window and select **Open the guides**.
 
 ## Set it up
 
@@ -30,10 +37,16 @@ Once, as the project owner, on the laptop:
 1. `npx firebase-tools hosting:sites:create mbu-sandbox --project merit-badge-university`
 2. In `terraform/`: `terraform apply -target=google_secret_manager_secret.sandbox`. A service whose secret has no value does not start, so the values come before the rest.
 3. `scripts/paywall-sandbox-setup.sh database`
-4. Add the sandbox's `sk_test_` key to the secret `mbu-sandbox-stripe-key`. Run this in your own terminal, not through Claude. The prompt shows nothing:
+4. Add two keys. Run these in your own terminal, not through Claude. The prompts show nothing. First the sandbox's `sk_test_` key:
 
    ```sh
    read -rsp "Stripe sandbox key: " MBU_SANDBOX_STRIPE_KEY && printf %s "$MBU_SANDBOX_STRIPE_KEY" | gcloud secrets versions add mbu-sandbox-stripe-key --project merit-badge-university --data-file=- ; unset MBU_SANDBOX_STRIPE_KEY
+   ```
+
+   Then a sending key of Mailgun's test domain (Mailgun, the domain's **Sending Keys** tab):
+
+   ```sh
+   read -rsp "Mailgun test domain key: " MBU_SANDBOX_MAILGUN_KEY && printf %s "$MBU_SANDBOX_MAILGUN_KEY" | gcloud secrets versions add mbu-sandbox-mailgun-key --project merit-badge-university --data-file=- ; unset MBU_SANDBOX_MAILGUN_KEY
    ```
 
 5. `scripts/paywall-sandbox-setup.sh webhook`

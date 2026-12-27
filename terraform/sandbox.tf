@@ -10,11 +10,16 @@
 locals {
   sandbox_origin = "https://mbu-sandbox.web.app"
 
+  # The deterministic run.app URL, as local.api_base_url (cloud_run.tf). The
+  # drain job's audience and INTERNAL_OIDC_AUDIENCE must both be it.
+  sandbox_api_url = "https://mbu-api-sandbox-${local.project_number}.${local.region}.run.app"
+
   # What the sandbox reads from Secret Manager, by the variable it sets.
   sandbox_secrets = {
     DATABASE_URL          = "mbu-sandbox-pg-dsn"
     STRIPE_SECRET_KEY     = "mbu-sandbox-stripe-key"
     STRIPE_WEBHOOK_SECRET = "mbu-sandbox-stripe-webhook-secret"
+    MAILGUN_API_KEY       = "mbu-sandbox-mailgun-key"
   }
 }
 
@@ -142,6 +147,10 @@ resource "google_cloud_run_v2_service" "sandbox" {
       }
 
       # GUIDES_BUCKET is not set: with it, a test key stops startup.
+      #
+      # MAILGUN_DOMAIN is the test domain of the Mailgun account. It delivers
+      # only to recipients the account authorized. Anyone can buy a pass here
+      # for any address, so the real domain would mail strangers.
       dynamic "env" {
         for_each = {
           GCP_PROJECT_ID         = local.project_id
@@ -150,6 +159,9 @@ resource "google_cloud_run_v2_service" "sandbox" {
           EXPECTED_ORIGINS       = local.sandbox_origin
           SITE_ORIGIN            = local.sandbox_origin
           GUIDES_DIR             = "/guides"
+          INTERNAL_OIDC_AUDIENCE = local.sandbox_api_url
+          INTERNAL_OIDC_CALLERS  = google_service_account.internal_caller.email
+          MAILGUN_DOMAIN         = "sandbox17fcdcb9b2c94ea99261f694e0da20a3.mailgun.org"
           STRIPE_GUIDES_PRICE_ID = "price_1UqzD4QCM0Grm0sqPugkzcw1"
         }
         content {
@@ -169,6 +181,11 @@ resource "google_cloud_run_v2_service" "sandbox" {
       template[0].labels["commit-sha"],
       template[0].labels["goog-terraform-provisioned"],
     ]
+
+    postcondition {
+      condition     = contains(self.urls, local.sandbox_api_url)
+      error_message = "mbu-api-sandbox does not serve local.sandbox_api_url, so its drain job would get a 401."
+    }
   }
 
   depends_on = [
@@ -184,4 +201,41 @@ resource "google_cloud_run_v2_service_iam_member" "sandbox_public_invoker" {
   name     = google_cloud_run_v2_service.sandbox.name
   role     = "roles/run.invoker"
   member   = "allUsers"
+}
+
+# Sends the sandbox's mail: the access link of a guide pass (ADR 0009). The
+# settings are those of process-outbox-drain (scheduler.tf). The token
+# opens nothing on mbu-api, which has another audience.
+resource "google_cloud_scheduler_job" "sandbox_outbox_drain" {
+  project          = local.project_id
+  region           = local.region
+  name             = "sandbox-outbox-drain"
+  description      = "Drains the mail outbox on mbu-api-sandbox. Runs every minute."
+  schedule         = "* * * * *"
+  time_zone        = "Etc/UTC"
+  attempt_deadline = "120s"
+  paused           = false
+
+  http_target {
+    http_method = "POST"
+    uri         = "${local.sandbox_api_url}/api/internal/outboxes/drain"
+
+    oidc_token {
+      audience              = local.sandbox_api_url
+      service_account_email = google_service_account.internal_caller.email
+    }
+  }
+
+  retry_config {
+    retry_count          = 0
+    max_retry_duration   = "0s"
+    min_backoff_duration = "5s"
+    max_backoff_duration = "3600s"
+    max_doublings        = 5
+  }
+
+  depends_on = [
+    google_service_account_iam_member.scheduler_agent_mints_internal_caller,
+    google_cloud_run_v2_service.sandbox,
+  ]
 }
