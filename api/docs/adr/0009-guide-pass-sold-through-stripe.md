@@ -24,8 +24,8 @@
 8. **Only a released guide can be bought.** The form names its page, and a page that `current.json` does not name is a 404. With no released guide, nothing is for sale.
 9. **A test key cannot run next to the real guides.** With `GUIDES_BUCKET` set, a key that is not a live key stops startup. Anyone can pay with Stripe's test card. Without `GUIDES_BUCKET`, a live key stops startup, so [the sandbox](../paywall-sandbox.md) takes no real money.
 10. **A holder gets into a new browser with a link by email.** The locked page has a form for the email of the purchase. Its answer is the same with and without a pass, so it tells nobody who bought one. An email gets at most three links an hour.
-    - The link works once, for an hour after the mail went out. It stops working when the last pass of that email ends.
-    - The address in the mail only shows a button. Mail scanners open every link, and would use up one that worked on a `GET`.
+    - The link works for an hour after the mail went out, more than once: a mail scanner that opens it first must not use it up. It stops working when the last pass of that email ends.
+    - A `GET` of the address changes nothing. Its page posts the link by itself, and has a button for a browser that runs no script. Each scanner that got a cookie would take one of the pass's five browsers, and most scanners run no script.
     - The mail goes through the outbox ([ADR 0004](0004-mail-outbox-with-scheduled-drain.md)). The drain makes the token when it sends, so the database only ever holds its SHA-256.
 11. **No Stripe SDK.** The service makes two calls and checks one signature. `Stripe-Version` is pinned.
 12. **Updates by mail are the buyer's choice.** The locked page has a box, "Send me updates about Merit Badge University", that starts empty. A tick goes through the session's metadata to `guide_passes.updates_agreed_at`, the time they agreed. `NULL` is no: that buyer gets access links and nothing else. The box is ours because Stripe's own (`consent_collection`) works only for buyers in the US.

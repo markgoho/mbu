@@ -115,7 +115,8 @@ func TestGuideAccess_AHolderOpensANewBrowser(t *testing.T) {
 	// A mail scanner opens the address, more than once.
 	for range 2 {
 		got := f.do(http.MethodGet, guidepass.OpenPath+"?token="+token, "", "")
-		if got.status != http.StatusOK || !strings.Contains(got.body, `name="token" value="`+token+`"`) || got.header.Get("Set-Cookie") != "" {
+		if got.status != http.StatusOK || !strings.Contains(got.body, `name="token" value="`+token+`"`) ||
+			!strings.Contains(got.body, "document.forms[0].submit()") || got.header.Get("Set-Cookie") != "" {
 			t.Fatalf("the address = %d %s, want a button and no cookie", got.status, got.body)
 		}
 		if got.header.Get("Cache-Control") != "private, no-store" || got.header.Get("Referrer-Policy") != "same-origin" {
@@ -129,6 +130,14 @@ func TestGuideAccess_AHolderOpensANewBrowser(t *testing.T) {
 		t.Fatalf("the button = %d to %q with cookie %q", got.status, got.header.Get("Location"), cookie)
 	}
 	f.wantPage(cookie, pagePaid)
+
+	// It works again until the hour ends: a scanner may have been first.
+	again, second := f.open(token, "")
+	if again.status != http.StatusSeeOther || second == "" {
+		t.Errorf("a second browser = %d with cookie %q, want it open too", again.status, second)
+	}
+	f.wantPage(second, pagePaid)
+	f.now = testNow.Add(time.Hour)
 	f.wantDead(token)
 
 	// The new browser's cookie ends with the pass.

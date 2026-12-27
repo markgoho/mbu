@@ -48,14 +48,15 @@ func (s *Shop) RequestAccess() http.Handler {
 			return
 		}
 		guides.WriteMessage(w, http.StatusOK, "Check your email",
-			"If that address has a pass, a link that opens the guides will arrive in a few minutes. It works once, for an hour. "+
+			"If that address has a pass, a link that opens the guides will arrive in a few minutes. It works for an hour. "+
 				"If nothing comes, check your spam folder, and check that it's the address you gave when you paid.")
 	})
 }
 
 // AskOpen is GET /api/guides/open, the address in the mail. It changes
-// nothing and shows a button, because mail scanners open every link and
-// would use it up.
+// nothing: its page posts the link by itself. Mail scanners open every
+// link, and each one that got a cookie would take one of the five browsers
+// of the pass. Most of them run no script.
 func (s *Shop) AskOpen() http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		token := r.FormValue("token")
@@ -68,14 +69,13 @@ func (s *Shop) AskOpen() http.Handler {
 			deadLink(w)
 			return
 		}
-		guides.WriteAction(w, "Open the counselor guides",
-			"This opens the guides in the browser you're using now, until your pass ends. To read them in another browser, copy this page's address there first.",
+		guides.WriteAction(w, "Opening your guides",
+			"If nothing happens, select the button.",
 			guides.Action{Path: OpenPath, Field: "token", Value: token, Button: "Open the guides"})
 	})
 }
 
-// Open is POST /api/guides/open, the button on that page. It uses the
-// link up, gives this browser its cookie, and goes to the page the link
+// Open is POST /api/guides/open, the button on that page. It gives this browser its cookie, and goes to the page the link
 // was asked from.
 func (s *Shop) Open() http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -122,5 +122,5 @@ func (s *Shop) Open() http.Handler {
 
 func deadLink(w http.ResponseWriter) {
 	guides.WriteMessage(w, http.StatusForbidden, "This link doesn't work anymore",
-		`A link works once, for an hour, while the pass lasts. To get a new one, open any locked guide page and use "Already have a pass?".`)
+		`A link works for an hour, while the pass lasts. To get a new one, open any locked guide page and use "Already have a pass?".`)
 }
