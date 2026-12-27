@@ -34,7 +34,10 @@ const LOCKED_KEYS = [
 
 const LOCKED_DESCRIPTION = "This page is part of the paid counselor guides.";
 
-/** What sells the pass: the API opens Stripe's payment page (ADR 0009). */
+/**
+ * What sells the pass, and what lets a holder in on a new browser: the API
+ * opens Stripe's payment page, or mails a link (ADR 0009).
+ */
 const lockedBody = (
   badge: string,
   page: string,
@@ -46,6 +49,18 @@ The overview of every counselor guide is free. The page for each requirement com
 <input type="hidden" name="badge" value="${badge}">
 <input type="hidden" name="page" value="${page}">
 <button class="button" type="submit">Get the pass</button>
+</form>
+
+### Already have a pass?
+
+Enter the email address you paid with, and we'll send a link that opens the guides in this browser.
+
+<form class="pass-access" method="post" action="/api/guides/access">
+<input type="hidden" name="badge" value="${badge}">
+<input type="hidden" name="page" value="${page}">
+<label for="pass-email">Email address</label>
+<input id="pass-email" type="email" name="email" autocomplete="email" maxlength="254" required>
+<button class="button" type="submit">Email me a link</button>
 </form>`;
 
 /** The page a guide file becomes: "req1/index.md" is "req1". */
@@ -55,8 +70,9 @@ export function pageOf(file: string): string {
 
 /**
  * A guide page with its text taken out: the listed front matter, and a
- * notice with the button that sells the pass for a body. A key that isn't listed is dropped, so a new field in
- * a guide stays paid until someone adds it here.
+ * notice with the two forms of the pass for a body. A key that isn't listed
+ * is dropped, so a new field in a guide stays paid until someone adds it
+ * here.
  */
 export function lockedPage(
   source: string,
@@ -67,7 +83,10 @@ export function lockedPage(
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)/);
   if (!match) throw new Error("The page has no front matter");
   const data = parseYaml(match[1]) as Record<string, unknown>;
-  const kept: Record<string, unknown> = { description: LOCKED_DESCRIPTION };
+  const kept: Record<string, unknown> = {
+    description: LOCKED_DESCRIPTION,
+    locked: true,
+  };
   for (const key of LOCKED_KEYS) if (key in data) kept[key] = data[key];
   // JSON is YAML, so Hugo reads it between the same marks.
   return `---\n${JSON.stringify(kept, null, 2)}\n---\n\n${lockedBody(badge, page)}\n`;

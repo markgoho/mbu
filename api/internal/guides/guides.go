@@ -228,6 +228,27 @@ func Unavailable(w http.ResponseWriter, r *http.Request, err error) {
 
 // WriteMessage answers a person with a short page that nothing caches.
 func WriteMessage(w http.ResponseWriter, status int, title, text string) {
+	writeShort(w, status, title, text, `<p><a href="/counselors/">All counselor guides</a></p>`)
+}
+
+// Action is a button that posts one field to Path.
+type Action struct {
+	Path, Field, Value, Button string
+}
+
+// WriteAction answers with a short page that has one button. The page's
+// address can hold a secret, so no other site gets it as a referrer.
+func WriteAction(w http.ResponseWriter, title, text string, a Action) {
+	// Not "no-referrer": with it the browser posts the form with the
+	// Origin "null", which csrf.Wrap refuses.
+	w.Header().Set("Referrer-Policy", "same-origin")
+	writeShort(w, http.StatusOK, title, text, fmt.Sprintf(
+		`<form method="post" action="%s"><input type="hidden" name="%s" value="%s"><button type="submit">%s</button></form>`,
+		html.EscapeString(a.Path), html.EscapeString(a.Field), html.EscapeString(a.Value), html.EscapeString(a.Button)))
+}
+
+// writeShort writes a page of a title, a text and the HTML end.
+func writeShort(w http.ResponseWriter, status int, title, text, end string) {
 	w.Header().Set("X-Robots-Tag", "noindex")
 	// Without a value here, the CDN keeps a 404 for ten minutes, which
 	// would hide a new release.
@@ -237,15 +258,15 @@ func WriteMessage(w http.ResponseWriter, status int, title, text string) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%[1]s | Merit Badge University</title>
-<style>body{max-width:36rem;margin:15vh auto;padding:0 1.25rem;font:1.125rem/1.6 system-ui,sans-serif}</style>
+<style>body{max-width:36rem;margin:15vh auto;padding:0 1.25rem;font:1.125rem/1.6 system-ui,sans-serif}button{padding:.6em 1.2em;border:0;border-radius:.4em;background:#45653a;color:#fff;font:inherit;font-weight:600;cursor:pointer}</style>
 </head>
 <body>
 <h1>%[1]s</h1>
 <p>%[2]s</p>
-<p><a href="/counselors/">All counselor guides</a></p>
+%[3]s
 </body>
 </html>
-`, html.EscapeString(title), html.EscapeString(text)))
+`, html.EscapeString(title), html.EscapeString(text), end))
 }
 
 func writePage(w http.ResponseWriter, status int, cache string, body []byte) {

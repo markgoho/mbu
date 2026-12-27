@@ -119,3 +119,7 @@ _Avoid_: Subscription, membership, license
 **Guide Device**:
 One browser that a Guide Pass opens the paid guides in. A pass has at most five, the newest ones.
 _Avoid_: Session (that is an adult signed in to the event platform)
+
+**Access Link**:
+The link mailed to the holder of a Guide Pass who asks for one. It adds the browser it is opened in as a Guide Device. It works once, for an hour.
+_Avoid_: Magic link, login link

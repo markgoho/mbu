@@ -2,7 +2,7 @@
 
 - **Status:** Accepted
 - **Date:** 2026-12-24
-- **Applies to:** `api/internal/guidepass`, migration `00008`, the locked page in `scripts/lib/paid-guides.ts`
+- **Applies to:** `api/internal/guidepass`, migrations `00008` and `00009`, the locked page in `scripts/lib/paid-guides.ts`
 - **Related:** #365, [ADR 0007](0007-api-owned-sessions.md), [ADR 0008](0008-paid-guides-from-a-bucket.md)
 
 ## Context
@@ -20,12 +20,17 @@
 7. **The return address works for one hour after the purchase.** It is in the browser's history, so it must not open the guides all year.
 8. **Only a released guide can be bought.** The form names its page, and a page that `current.json` does not name is a 404. With no released guide, nothing is for sale.
 9. **A test key cannot run next to the real guides.** With `GUIDES_BUCKET` set, a key that is not a live key stops startup. Anyone can pay with Stripe's test card. Without `GUIDES_BUCKET`, a live key stops startup, so [the sandbox](../paywall-sandbox.md) takes no real money.
-10. **No Stripe SDK.** The service makes two calls and checks one signature. `Stripe-Version` is pinned.
+10. **A holder gets into a new browser with a link by email.** The locked page has a form for the email of the purchase. Its answer is the same with and without a pass, so it tells nobody who bought one. A pass gets at most three links an hour.
+    - The link works once, for an hour after the mail went out. It stops working when the pass ends.
+    - The address in the mail only shows a button. Mail scanners open every link, and would use up one that worked on a `GET`.
+    - The mail goes through the outbox ([ADR 0004](0004-mail-outbox-with-scheduled-drain.md)). The drain makes the token when it sends, so the database only ever holds its SHA-256.
+11. **No Stripe SDK.** The service makes two calls and checks one signature. `Stripe-Version` is pinned.
 
 ## Consequences
 
 - With no `STRIPE_SECRET_KEY`, the API starts and sells nothing.
-- A buyer who changes browser after the first hour has no way in until access links are mailed. That needs working mail (#106), so the pass does not go on sale before it.
+- A buyer who changes browser needs working mail (#106), so the pass does not go on sale before it.
+- A buyer who mistyped their email at Stripe gets no link. Someone has to correct `guide_passes.email` by hand.
 - `EXPECTED_ORIGINS` must name `https://merit-badge.university` before the first sale, or `csrf.Wrap` refuses the form.
 - The event platform's session has the same cookie name. The two are on different hosts today. If the app moves to `merit-badge.university`, one of them needs another way.
 - `guide_passes` holds the buyer's email with no end date yet. The terms of sale decide how long it stays.

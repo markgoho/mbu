@@ -27,6 +27,9 @@ var declaredPublicRoutes = map[string]bool{
 	"POST /api/guides/checkout":                     true,
 	"GET /api/guides/return":                        true,
 	"POST /api/guides/stripe-webhook":               true,
+	"POST /api/guides/access":                       true,
+	"GET /api/guides/open":                          true,
+	"POST /api/guides/open":                         true,
 }
 
 // pathParam matches a {name} or {name...} wildcard in a pattern.

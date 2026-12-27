@@ -278,6 +278,29 @@ func TestPurge_DeletesExpiredIdempotencyKeysAndRateLimitBuckets(t *testing.T) {
 	}
 }
 
+// TestPurge_DeletesOldGuideLinks: a guide access link asked for 48 hours
+// ago goes; a newer one and the pass stay.
+func TestPurge_DeletesOldGuideLinks(t *testing.T) {
+	f := purgeFixture(t)
+	f.exec(`INSERT INTO guide_passes (stripe_session_id, email, starts_at, ends_at, created_at, updated_at)
+		VALUES ('cs_test_one', 'buyer@example.com', $1, $2, $1, $1)`, testNow, testNow.AddDate(1, 0, 0))
+	f.exec(`INSERT INTO guide_access_links (pass_id, badge, page, next_attempt_at, created_at)
+		SELECT id, '', page, created, created FROM guide_passes,
+		    (VALUES ('old', $1::timestamptz), ('new', $2::timestamptz)) v (page, created)`,
+		testNow.Add(-48*time.Hour), testNow.Add(-47*time.Hour))
+
+	resp := f.purge()
+	defer resp.Body.Close()
+
+	wantJSONBody(t, resp, purgeAll)
+	if f.count(`SELECT count(*) FROM guide_access_links WHERE page = 'new'`) != 1 || f.count(`SELECT count(*) FROM guide_access_links`) != 1 {
+		t.Error("guide links left are not only the one younger than 48 hours")
+	}
+	if f.count(`SELECT count(*) FROM guide_passes`) != 1 {
+		t.Error("the purge deleted the pass")
+	}
+}
+
 func TestPurge_ADatabaseFailureIsInternal(t *testing.T) {
 	d := testDeps()
 	d.DB = closedDB(t)

@@ -1,6 +1,7 @@
 package main
 
 import (
+	"mbu/api/internal/guidepass"
 	"mbu/api/internal/outbox"
 	"mbu/api/internal/regmail"
 	"mbu/api/internal/retention"
@@ -16,8 +17,10 @@ func registerInternalRoutes(rt *router, d Deps) {
 	rt.internal("POST /api/internal/retention/purge", retention.Purge(d.DB),
 		exempt("the purge is idempotent: a repeat finds nothing left to purge"))
 	// The mail drain (ADR 0004). Cloud Scheduler calls it each minute
-	// (#261). It runs each registered outbox; MBU has one.
+	// (#261). It runs each registered outbox; the guide links go first,
+	// because a person waits for one.
 	rt.internal("POST "+outbox.DrainPath, outbox.Drain(d.DB, []outbox.Registration{
+		guidepass.LinkMailer{Sender: d.Mail, Origin: d.SiteOrigin}.Registration(),
 		regmail.Worker{Sender: d.Mail}.Registration(),
 	}), exempt("each row is claimed under FOR UPDATE SKIP LOCKED: a repeat sends only what is still due"))
 }

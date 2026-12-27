@@ -65,12 +65,17 @@ func grant(ctx context.Context, db *sql.DB, s checkoutSession, now time.Time) er
 		     revoked_at, revoked_reason, created_at, updated_at)
 		 VALUES ($1, $2, $3, $4, $5, $6, $7, $4, $4)
 		 ON CONFLICT (stripe_session_id) DO NOTHING`,
-		s.ID, paymentIntent, strings.ToLower(strings.TrimSpace(s.CustomerDetails.Email)), now, now.AddDate(0, passMonths, 0),
+		s.ID, paymentIntent, normalEmail(s.CustomerDetails.Email), now, now.AddDate(0, passMonths, 0),
 		revokedAt, reason)
 	if err != nil {
 		return fmt.Errorf("guidepass: grant the pass: %w", err)
 	}
 	return nil
+}
+
+// normalEmail is the form an address is stored and looked up in.
+func normalEmail(email string) string {
+	return strings.ToLower(strings.TrimSpace(email))
 }
 
 // Why a pass was revoked.
@@ -104,7 +109,7 @@ func addDevice(ctx context.Context, db *sql.DB, passID string, now time.Time) (s
 		 )
 		 INSERT INTO guide_devices (token_hash, pass_id, created_at) VALUES ($1, $2, $3)`,
 		tokenHash(token), passID, now, maxDevices-1); err != nil {
-		// coverage:ignore reason: its one caller just read the same pool, so only a failure between the two statements reaches this
+		// coverage:ignore reason: each caller just read the same pool, so only a failure between the two statements reaches this
 		return "", fmt.Errorf("guidepass: add a device: %w", err)
 	}
 	return token, nil

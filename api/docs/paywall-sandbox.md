@@ -21,6 +21,8 @@
 3. Stripe sends you back, and every requirement page is open in this browser.
 4. Refund the payment in full in the Stripe sandbox. The pages lock again within a few seconds.
 
+The form under **Already have a pass?** answers, but no mail comes: the sandbox has no Mailgun key and no job that runs its outbox. `api/routes_guideaccess_test.go` covers the link.
+
 ## Set it up
 
 Once, as the project owner, on the laptop:
