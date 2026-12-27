@@ -20,6 +20,10 @@ const DefaultAPIBase = "https://api.mailgun.net"
 // overrides it.
 const DefaultDomain = "mg.merit-badge.university"
 
+// ReplyTo is where an answer to any mail goes: a monitored alias that
+// forwards to the owner. Nobody reads the From address.
+const ReplyTo = "admin@merit-badge.university"
+
 // sendTimeout bounds one send, so a hung Mailgun cannot hold an outbox
 // row lock for the whole drain.
 const sendTimeout = 10 * time.Second
@@ -62,6 +66,7 @@ func (m *MailgunSender) From() string {
 func (m *MailgunSender) Send(ctx context.Context, msg Message) (string, error) {
 	form := url.Values{}
 	form.Set("from", m.From())
+	form.Set("h:Reply-To", ReplyTo)
 	form.Set("to", msg.To)
 	form.Set("subject", msg.Subject)
 	form.Set("text", msg.Text)
