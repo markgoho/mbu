@@ -1,8 +1,9 @@
 {{/* award-tabs.html
 
   mbu override of uni-theme's award-tabs.html: the same tabs plus a
-  "Counselor guide" tab when the award has a counselor/ page. Drop this
-  file once uni-theme lists that tab itself.
+  "Counselor guide" tab when the award has a counselor/ page, or a
+  released paid one (partials/mbc/guide-url.html). Drop this file once
+  uni-theme lists that tab itself.
 
   The Overview / Requirements / Guide tab row for one award (a merit
   badge or a rank), for page-head.html's `tabs` param. A tab is listed
@@ -24,7 +25,7 @@
 {{ with $award.GetPage "guide" }}
   {{ $tabs = $tabs | append (dict "label" "Guide" "url" .RelPermalink "active" (eq $active "guide")) }}
 {{ end }}
-{{ with $award.GetPage "counselor" }}
-  {{ $tabs = $tabs | append (dict "label" "Counselor guide" "url" .RelPermalink "active" (eq $active "counselor")) }}
+{{ with partial "mbc/guide-url.html" $award }}
+  {{ $tabs = $tabs | append (dict "label" "Counselor guide" "url" . "active" (eq $active "counselor")) }}
 {{ end }}
 {{ return $tabs }}
