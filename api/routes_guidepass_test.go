@@ -368,8 +368,8 @@ func TestGuidePass_Return(t *testing.T) {
 		{"an unknown session", "session_id=cs_test_gone", 404, notBought, ""},
 		{"an id of the wrong shape", "session_id=../refunds", 404, notBought, ""},
 		{"no id", "", 404, notBought, ""},
-		{"nothing to pay", "session_id=cs_test_free", 303, "", "/counselors/"},
-		{"a page that is not a guide", "session_id=cs_test_one&badge=//evil.example&page=x", 303, "", "/counselors/"},
+		{"nothing to pay", "session_id=cs_test_free", 303, "", hub},
+		{"a page that is not a guide", "session_id=cs_test_one&badge=//evil.example&page=x", 303, "", hub},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -457,7 +457,7 @@ func TestGuidePass_DatabaseFaults(t *testing.T) {
 	if status := f.stripeSends(eventRefunded, map[string]any{keyPayment: paymentOne, keyRefunded: true}); status != http.StatusInternalServerError {
 		t.Errorf("refund = %d, want 500", status)
 	}
-	f.exec(`DROP TABLE guide_passes`)
+	f.exec(`DROP TABLE guide_passes CASCADE`)
 	if got, _ := f.comeBack(sessionOne, ""); got.status != http.StatusServiceUnavailable {
 		t.Errorf("return = %d, want 503", got.status)
 	}

@@ -403,8 +403,8 @@ func TestDrain_ADatabaseFailureNamesTheOutbox(t *testing.T) {
 	if resp.StatusCode != http.StatusInternalServerError {
 		t.Fatalf("status = %d, want 500", resp.StatusCode)
 	}
-	if got := apierrtest.Decode(t, resp); got.Code != apierr.CodeInternal || got.Message != "drain failed: registration-mail" {
-		t.Errorf("error = %+v, want INTERNAL naming registration-mail", got)
+	if got := apierrtest.Decode(t, resp); got.Code != apierr.CodeInternal || got.Message != "drain failed: guide-access-links, registration-mail" {
+		t.Errorf("error = %+v, want INTERNAL naming both outboxes", got)
 	}
 }
 

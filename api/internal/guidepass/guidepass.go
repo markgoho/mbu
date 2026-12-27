@@ -7,6 +7,7 @@
 package guidepass
 
 import (
+	"context"
 	"database/sql"
 	"encoding/json"
 	"errors"
@@ -160,35 +161,53 @@ func (s *Shop) Return() http.Handler {
 		if !has {
 			if now.Sub(p.CreatedAt) > returnWindow {
 				guides.WriteMessage(w, http.StatusForbidden, "This link has expired",
-					"It opens the guides for an hour after you buy the pass.")
+					`It opens the guides for an hour after you buy the pass. To get a new link by email, open any locked guide page and use "Already have a pass?".`)
 				return
 			}
-			token, err := addDevice(ctx, s.DB, p.ID, now)
-			if err != nil {
+			if err := s.openHere(w, r, p.ID, p.EndsAt); err != nil {
 				// coverage:ignore reason: findPass just read the same pool, so only a failure between the two statements reaches this
 				guides.Unavailable(w, r, err)
 				// coverage:ignore reason: findPass just read the same pool, so only a failure between the two statements reaches this
 				return
 			}
-			http.SetCookie(w, &http.Cookie{
-				Name:     authn.SessionCookieName,
-				Value:    token,
-				Path:     "/",
-				MaxAge:   int(p.EndsAt.Sub(now).Seconds()),
-				HttpOnly: true,
-				Secure:   true,
-				SameSite: http.SameSiteLaxMode,
-			})
 		}
-		to := guideHub
-		badge, page := r.FormValue("badge"), r.FormValue("page")
-		// The pass is theirs either way, so a fault here only changes
-		// where they land.
-		if known, err := s.Site.HasPage(ctx, badge, page); err == nil && known {
-			to = guidePath(badge, page)
-		}
-		redirect(w, r, to)
+		redirect(w, r, s.landing(ctx, r.FormValue("badge"), r.FormValue("page")))
 	})
+}
+
+// openHere makes the browser of r a device of the pass, which lasts until
+// endsAt. A browser that is one already keeps its cookie.
+func (s *Shop) openHere(w http.ResponseWriter, r *http.Request, passID string, endsAt time.Time) error {
+	now := clock.Now(r.Context())
+	has, err := holds(s.DB, r, passID)
+	if err != nil || has {
+		return err
+	}
+	token, err := addDevice(r.Context(), s.DB, passID, now)
+	if err != nil {
+		// coverage:ignore reason: holds just read the same table, so only a failure between the two statements reaches this
+		return err
+	}
+	http.SetCookie(w, &http.Cookie{
+		Name:     authn.SessionCookieName,
+		Value:    token,
+		Path:     "/",
+		MaxAge:   int(endsAt.Sub(now).Seconds()),
+		HttpOnly: true,
+		Secure:   true,
+		SameSite: http.SameSiteLaxMode,
+	})
+	return nil
+}
+
+// landing is where a reader goes once their pass is open here: the page
+// they came from, or the hub when that is unknown. The pass is theirs
+// either way, so a fault only changes where they land.
+func (s *Shop) landing(ctx context.Context, badge, page string) string {
+	if known, err := s.Site.HasPage(ctx, badge, page); err == nil && known {
+		return guidePath(badge, page)
+	}
+	return guideHub
 }
 
 // fulfil reads the Checkout Session id from Stripe and grants its pass.

@@ -15,6 +15,10 @@
   {{ $printPage := cond $isCounselor nil (.Site.GetPage (printf "%sprint/" .CurrentSection.RelPermalink)) }}
   {{ $tabs := partial "award-tabs.html" (dict "award" $badgePage "active" (cond $isCounselor "counselor" "guide")) }}
   {{ if $isCounselor }}{{ partial "mbc/style.html" . }}{{ end }}
+  {{/* A paid page as a visitor without a pass sees it (scripts/lib/paid-guides.ts). */}}
+  {{ if .Params.locked }}
+    {{ with resources.Get "css/components/pass-access.css" | minify }}<style>{{ .Content | safeCSS }}</style>{{ end }}
+  {{ end }}
 
   {{/* Where this page sits in the guide, shown with Previous / Next so
     the page head keeps the same shape on every tab. */}}

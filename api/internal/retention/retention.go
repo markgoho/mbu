@@ -16,6 +16,7 @@ import (
 
 	"mbu/api/internal/apierr"
 	"mbu/api/internal/clock"
+	"mbu/api/internal/guidepass"
 	"mbu/api/internal/idempotency"
 	"mbu/api/internal/policy"
 	"mbu/api/internal/ratelimit"
@@ -35,12 +36,12 @@ type PurgeResponse struct {
 	RegistrationsPurged   int64 `json:"registrationsPurged"`
 }
 
-// Purge is POST /api/internal/retention/purge. It does three independent
+// Purge is POST /api/internal/retention/purge. It does four independent
 // jobs, each idempotent: it purges the Registrations of each University
 // whose effective end is more than the window before now, it deletes
 // the idempotency keys older than 48 hours, and it deletes the
-// rate-limit buckets whose window has ended. It runs all three when one
-// fails, logs the counts (0 for a step that failed), and then answers
+// rate-limit buckets whose window has ended, and it deletes the guide
+// access links older than 48 hours. It runs all four when one fails, logs the counts (0 for a step that failed), and then answers
 // 500, so the next run tries again.
 func Purge(db *sql.DB) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -49,9 +50,10 @@ func Purge(db *sql.DB) http.Handler {
 		resp, purgeErr := purgeRegistrations(ctx, db, now)
 		keys, keysErr := idempotency.PurgeExpired(ctx, db, now)
 		buckets, bucketsErr := ratelimit.PurgeExpired(ctx, db, now)
-		log.Printf("retention: purged %d registrations of %d universities, %d idempotency keys, %d rate-limit buckets",
-			resp.RegistrationsPurged, resp.UniversitiesProcessed, keys, buckets)
-		if err := errors.Join(purgeErr, keysErr, bucketsErr); err != nil {
+		links, linksErr := guidepass.PurgeLinks(ctx, db, now)
+		log.Printf("retention: purged %d registrations of %d universities, %d idempotency keys, %d rate-limit buckets, %d guide links",
+			resp.RegistrationsPurged, resp.UniversitiesProcessed, keys, buckets, links)
+		if err := errors.Join(purgeErr, keysErr, bucketsErr, linksErr); err != nil {
 			apierr.WriteErr(w, r, err)
 			return
 		}

@@ -49,6 +49,15 @@ SECRET body
     expect(locked).toContain('name="page" value="req1"');
   });
 
+  test("lets a pass holder ask for a link by email", () => {
+    const form = lockedPage(page, "chess", "req1", YAML.parse).split(
+      'action="/api/guides/access"',
+    )[1];
+    expect(form).toContain('name="badge" value="chess"');
+    expect(form).toContain('name="page" value="req1"');
+    expect(form).toContain('type="email" name="email"');
+  });
+
   test("refuses a page with no front matter", () => {
     expect(() => lockedPage("SECRET", "chess", "req1", YAML.parse)).toThrow(
       "no front matter",

@@ -43,7 +43,7 @@ Use the terms in [`../CONTEXT.md`](../CONTEXT.md). The DDL blocks below are the 
 
 ## Tables
 
-Fifteen tables. The tree of ownership is: `users` → `scouts`, `idempotency_keys`; `universities` → `periods`, `classes`, `role_grants`; `classes` → `class_periods`, `class_counselors`, `registrations`, `registration_mail_outbox`. `guide_passes` → `guide_devices`. `rate_limit_buckets` and `sessions` belong to nothing. `idempotency_keys` and `rate_limit_buckets` come from #247 (they are not domain tables, see [their section](#idempotency_keys-and-rate_limit_buckets)), and `registration_mail_outbox` comes from #257 (see [its section](#emaillog-and-the-mail-outbox)).
+Sixteen tables. The tree of ownership is: `users` → `scouts`, `idempotency_keys`; `universities` → `periods`, `classes`, `role_grants`; `classes` → `class_periods`, `class_counselors`, `registrations`, `registration_mail_outbox`. `guide_passes` → `guide_devices`, `guide_access_links`. `rate_limit_buckets` and `sessions` belong to nothing. `idempotency_keys` and `rate_limit_buckets` come from #247 (they are not domain tables, see [their section](#idempotency_keys-and-rate_limit_buckets)), and `registration_mail_outbox` comes from #257 (see [its section](#emaillog-and-the-mail-outbox)).
 
 ### `users`
 
@@ -469,12 +469,13 @@ CREATE INDEX sessions_expires_at_idx ON sessions (expires_at);
 - `uid` has no foreign key: `POST /api/session` mints the row before the app bootstraps the `users` row. Account deletion deletes the rows of the uid in code (`authn.EndAllSessions`).
 - `created_at` is `clock.Now(ctx)` at the mint, and `expires_at` that plus `authn.SessionLifetime` (one week). A request past half the lifetime moves `expires_at`. A session ends `authn.MaxSessionAge` (30 days) after `created_at`, renewed or not. A lookup skips an expired row; each mint deletes all expired rows first (`sessions_expires_at_idx`). No `updated_at`: renewal moves `expires_at` and nothing else.
 
-### `guide_passes` and `guide_devices`
+### `guide_passes`, `guide_devices` and `guide_access_links`
 
-Source: none. The pass to the paid counselor guides of merit-badge.university ([ADR 0009](adr/0009-guide-pass-sold-through-stripe.md)). Migration `00008` holds the DDL and the reason for each constraint. They have no link to `users`: a buyer has no account.
+Source: none. The pass to the paid counselor guides of merit-badge.university ([ADR 0009](adr/0009-guide-pass-sold-through-stripe.md)). Migrations `00008` and `00009` hold the DDL and the reason for each constraint. They have no link to `users`: a buyer has no account.
 
 - `guide_passes`: one row for each paid Stripe Checkout Session, unique by `stripe_session_id`. `email` is lowercased. A pass is live when `starts_at <= now < ends_at` and `revoked_at` is `NULL`. `revoked_reason` is `refunded` or `dispute_lost`.
 - `guide_devices`: one row for each browser a pass opens the guides in. `token_hash` is the SHA-256 (hex) of the token in the `__session` cookie. A pass keeps its five newest rows. Deleting a pass deletes its devices (`CASCADE`).
+- `guide_access_links`: one row for each link a holder asked for by email. It is a mail outbox row and the link in one. `pending` has no token; the drain makes one, mails it and stores its SHA-256 with `expires_at`, an hour later, and the row is `sent`. A failed send follows `outbox.Retry`, then `failed`. `used_at` is set by the first use. `badge` and `page` are where the link lands. The Retention Purge deletes a row 48 hours after `created_at`.
 
 ## Denormalized fields: join or point-in-time record
 
@@ -696,6 +697,7 @@ Rule 8. "Database" means a foreign-key cascade. "Code" means work that Go must d
 | `idempotency_keys.uid` | `users.uid` | `CASCADE` | Erasure: a stored response can hold the account's personal data. |
 | `sessions.uid` | — | no foreign key | A session exists before the `users` row. Account deletion deletes the sessions in code, after the Firebase Auth user. |
 | `guide_devices.pass_id` | `guide_passes.id` | `CASCADE` | A device means nothing without its pass. |
+| `guide_access_links.pass_id` | `guide_passes.id` | `CASCADE` | The same for a link. |
 | `registration_mail_outbox.to_parent_uid`, `scout_id` | — | no foreign key | A promotion writes its row while it holds the Class lock. A foreign key check would then take a `KEY SHARE` lock on the promoted Scout and its Parent, against the lock order (Scout, then Class) of a Scout or account delete that waits for the same Class: a deadlock. So erasure is in code: the Scout delete deletes the rows of the Scout, the account delete the rows of the Parent, in their transactions. The audit record of a Scout lives as long as its Registrations. |
 | `registration_mail_outbox (university_id, class_id)` | `classes (university_id, id)` | `CASCADE` | The mail goes with its Class and University, as the Registrations do. |
 | `universities.created_by_uid`, `*_by_uid` | — | no foreign key | An audit record outlives the account. The review queue `LEFT JOIN`s `users` and shows `''` for a deleted account, as the TypeScript does. |
@@ -735,7 +737,7 @@ SELECT (SELECT count(*) FROM due), (SELECT count(*) FROM purged);
 - `r.purged_at IS NULL` makes it idempotent: a second run changes nothing, and a row an earlier run purged keeps its `purged_at`. Firestore needed batches of 500; one statement replaces them.
 - `universitiesProcessed` in the response counts each University past the cutoff, also one with no row left to purge (the TypeScript counts it so); `registrationsPurged` is the row count of the `UPDATE`. The University status does not matter, as in the TypeScript.
 - The purge clears the six snapshot columns and nothing else: `parent_consent_at`, `accepted_policy_version`, `status` and the timestamps stay. The two `registrations_*purged_check` constraints refuse a partial purge.
-- The same run calls `idempotency.PurgeExpired(ctx, db, now)`, which deletes the `idempotency_keys` rows 48 hours old or older (#247), and `ratelimit.PurgeExpired(ctx, db, now)`, which deletes the `rate_limit_buckets` rows whose window started 24 hours ago or earlier. The three are separate statements; the handler runs all three when one fails, logs the counts (0 for a step that failed), and answers `500` on any failure, so the next daily run tries again.
+- The same run calls `idempotency.PurgeExpired(ctx, db, now)`, which deletes the `idempotency_keys` rows 48 hours old or older (#247), and `ratelimit.PurgeExpired(ctx, db, now)`, which deletes the `rate_limit_buckets` rows whose window started 24 hours ago or earlier, and `guidepass.PurgeLinks(ctx, db, now)`, which deletes the `guide_access_links` rows 48 hours old or older. The four are separate statements; the handler runs all four when one fails, logs the counts (0 for a step that failed), and answers `500` on any failure, so the next daily run tries again.
 
 ## Firestore indexes and the queries that replace them
 
