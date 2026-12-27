@@ -37,8 +37,13 @@ const maxBodyBytes = 1 << 20
 
 // returnWindow is how long after the purchase its return address still
 // opens the guides in a browser. The address is in that browser's
-// history, so it must not work for the whole year.
+// history, so it must not work for as long as the pass does.
 const returnWindow = time.Hour
+
+// cookieAge is how long a browser keeps its cookie after its last visit to
+// a paid page. A pass has no end, but Chrome keeps no cookie longer than
+// this. A holder who stays away longer asks for a link by email.
+const cookieAge = 400 * 24 * time.Hour
 
 // guideHub is where a buyer lands when the page they came from is unknown.
 const guideHub = "/counselors/"
@@ -47,13 +52,20 @@ const guideHub = "/counselors/"
 // __session cookie, the only one Firebase Hosting lets through; a request
 // without it makes no query. The event platform's cookie has the same
 // name on another host, and its token names no device here.
+//
+// Each page that a pass opens sets the cookie again, so it lasts for as
+// long as the reader keeps coming back.
 func Reader(db *sql.DB) guides.HasPass {
-	return func(r *http.Request, badge string) (bool, error) {
+	return func(w http.ResponseWriter, r *http.Request, badge string) (bool, error) {
 		token := cookieToken(r)
 		if token == "" {
 			return false, nil
 		}
-		return opens(r.Context(), db, token, badge, clock.Now(r.Context()))
+		has, err := opens(r.Context(), db, token, badge, clock.Now(r.Context()))
+		if has {
+			setCookie(w, token)
+		}
+		return has, err
 	}
 }
 
@@ -64,6 +76,19 @@ func cookieToken(r *http.Request) string {
 		return ""
 	}
 	return cookie.Value
+}
+
+// setCookie gives the browser token for cookieAge.
+func setCookie(w http.ResponseWriter, token string) {
+	http.SetCookie(w, &http.Cookie{
+		Name:     authn.SessionCookieName,
+		Value:    token,
+		Path:     "/",
+		MaxAge:   int(cookieAge.Seconds()),
+		HttpOnly: true,
+		Secure:   true,
+		SameSite: http.SameSiteLaxMode,
+	})
 }
 
 // Shop sells the pass.
@@ -95,7 +120,7 @@ func (s *Shop) Checkout() http.Handler {
 		}
 		here := guidePath(badge, page)
 		it := itemFor(r.FormValue("offer"), badge)
-		has, err := Reader(s.DB)(r, it.Badge)
+		has, err := Reader(s.DB)(w, r, it.Badge)
 		if err != nil {
 			guides.Unavailable(w, r, err)
 			return
@@ -192,19 +217,11 @@ func (s *Shop) openHere(w http.ResponseWriter, r *http.Request, mine whose) (str
 	if err != nil || !lacks {
 		return old, err
 	}
-	token, endsAt, err := addDevice(r.Context(), s.DB, old, mine, now)
+	token, err := addDevice(r.Context(), s.DB, old, mine, now)
 	if err != nil {
 		return "", err
 	}
-	http.SetCookie(w, &http.Cookie{
-		Name:     authn.SessionCookieName,
-		Value:    token,
-		Path:     "/",
-		MaxAge:   int(endsAt.Sub(now).Seconds()),
-		HttpOnly: true,
-		Secure:   true,
-		SameSite: http.SameSiteLaxMode,
-	})
+	setCookie(w, token)
 	return token, nil
 }
 

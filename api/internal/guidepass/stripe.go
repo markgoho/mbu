@@ -86,9 +86,9 @@ func (s checkoutSession) refunded() bool {
 	return s.PaymentIntent != nil && s.PaymentIntent.LatestCharge != nil && s.PaymentIntent.LatestCharge.Refunded
 }
 
-// taxCode is "documents to view online, for a limited time". Managed
+// taxCode is "documents to view online, with permanent rights". Managed
 // Payments accepts only some codes, and this is one.
-const taxCode = "txcd_10503003"
+const taxCode = "txcd_10503004"
 
 // openCheckout makes a Checkout Session that sells it and returns the
 // address of Stripe's payment page. The session names its product and

@@ -216,7 +216,7 @@ func TestGuidePass_CheckoutOpensStripesPage(t *testing.T) {
 		"mode":                                "payment",
 		"managed_payments[enabled]":           "true",
 		"line_items[0][price_data][currency]": "usd",
-		"line_items[0][price_data][product_data][tax_code]": "txcd_10503003",
+		"line_items[0][price_data][product_data][tax_code]": "txcd_10503004",
 		"line_items[0][quantity]":                           "1",
 		"metadata[product]":                                 "counselor-guides",
 		"success_url":                                       siteURL + "/api/guides/return?badge=chess&page=req1&session_id={CHECKOUT_SESSION_ID}",
@@ -227,10 +227,10 @@ func TestGuidePass_CheckoutOpensStripesPage(t *testing.T) {
 		form string
 		want map[string]string
 	}{
-		{"&offer=guide", map[string]string{cents: "200", name: "Chess counselor guide, 12 months", "metadata[badge]": "chess"}},
-		{"&offer=all", map[string]string{cents: "4900", name: "All counselor guides, 12 months"}},
+		{"&offer=guide", map[string]string{cents: "200", name: "Chess counselor guide, lifetime access", "metadata[badge]": "chess"}},
+		{"&offer=all", map[string]string{cents: "4900", name: "All counselor guides, lifetime access"}},
 		{"&offer=all&updates=yes", map[string]string{
-			cents: "4900", name: "All counselor guides, 12 months",
+			cents: "4900", name: "All counselor guides, lifetime access",
 			"metadata[updates_agreed_at]": testNow.UTC().Format(time.RFC3339),
 		}},
 	} {
@@ -263,8 +263,8 @@ func TestGuidePass_ABuyerReadsTheGuides(t *testing.T) {
 		t.Fatalf("return = %d to %q, want %q", got.status, to, guidePage)
 	}
 	set := got.header.Get("Set-Cookie")
-	year := int(testNow.AddDate(1, 0, 0).Sub(testNow).Seconds())
-	for _, part := range []string{fmt.Sprintf("Max-Age=%d", year), "HttpOnly", "Secure", "SameSite=Lax", "Path=/"} {
+	const age = "Max-Age=34560000" // 400 days
+	for _, part := range []string{age, "HttpOnly", "Secure", "SameSite=Lax", "Path=/"} {
 		if !strings.Contains(set, part) {
 			t.Errorf("Set-Cookie = %q, want %s", set, part)
 		}
@@ -274,8 +274,8 @@ func TestGuidePass_ABuyerReadsTheGuides(t *testing.T) {
 	if n := f.count(`SELECT count(*) FROM guide_devices WHERE token_hash = $1`, cookie); n != 0 {
 		t.Error("the table holds the plaintext token")
 	}
-	if n := f.count(`SELECT count(*) FROM guide_passes WHERE email = 'buyer@example.com' AND ends_at = $1`, testNow.AddDate(1, 0, 0)); n != 1 {
-		t.Errorf("%d passes for the buyer that end in a year, want 1", n)
+	if n := f.count(`SELECT count(*) FROM guide_passes WHERE email = 'buyer@example.com'`); n != 1 {
+		t.Errorf("%d passes for the buyer, want 1", n)
 	}
 
 	// The same browser again: a reload of the return address, long after
@@ -291,11 +291,17 @@ func TestGuidePass_ABuyerReadsTheGuides(t *testing.T) {
 		t.Error("a pass holder was sent to pay again")
 	}
 
-	// Twelve months later it is over.
-	f.now = testNow.AddDate(1, 0, 0).Add(-time.Second)
+	// It has no end, and each visit keeps the cookie for longer. A locked
+	// page sets none.
+	f.now = testNow.AddDate(30, 0, 0)
 	f.wantPage(cookie, pagePaid)
-	f.now = testNow.AddDate(1, 0, 0)
-	f.wantPage(cookie, pageLocked)
+	kept := f.do(http.MethodGet, guidePage, cookie, "").header.Get("Set-Cookie")
+	if !strings.Contains(kept, cookie) || !strings.Contains(kept, age) {
+		t.Errorf("a visit set %q, want the same cookie for longer", kept)
+	}
+	if set := f.do(http.MethodGet, guidePage, "someone-elses-token", "").header.Get("Set-Cookie"); set != "" {
+		t.Errorf("a locked page set %q", set)
+	}
 }
 
 // sell puts a paid session in Stripe, and comes back from it in the

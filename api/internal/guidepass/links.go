@@ -30,15 +30,15 @@ const (
 )
 
 // requestLink writes the mail of a link for the live passes of email. The
-// row names the one that ends last, and the link opens them all. No pass, or too many links in the last hour, writes
+// row names the newest one, and the link opens them all. No pass, or too many links in the last hour, writes
 // nothing and is not an error.
 func requestLink(ctx context.Context, db *sql.DB, email, badge, page string, now time.Time) error {
 	if _, err := db.ExecContext(ctx,
 		`INSERT INTO guide_access_links (pass_id, badge, page, next_attempt_at, created_at)
 		 SELECT p.id, $2, $3, $4, $4 FROM (
 		     SELECT id FROM guide_passes
-		     WHERE email = $1 AND revoked_at IS NULL AND starts_at <= $4 AND ends_at > $4
-		     ORDER BY ends_at DESC, id LIMIT 1) p
+		     WHERE email = $1 AND revoked_at IS NULL AND starts_at <= $4
+		     ORDER BY starts_at DESC, id LIMIT 1) p
 		 WHERE (SELECT count(*) FROM guide_access_links l JOIN guide_passes o ON o.id = l.pass_id
 		        WHERE o.email = $1 AND l.created_at > $5) < $6`,
 		email, badge, page, now, now.Add(-time.Hour), linksPerHour); err != nil {
@@ -52,7 +52,7 @@ func requestLink(ctx context.Context, db *sql.DB, email, badge, page string, now
 // live pass: a refund of one leaves the link good for the others.
 const workingLink = `p.id = l.pass_id AND l.token_hash = $2 AND l.expires_at > $1
 	AND EXISTS (SELECT 1 FROM guide_passes o WHERE o.email = p.email
-	    AND o.revoked_at IS NULL AND o.starts_at <= $1 AND o.ends_at > $1)`
+	    AND o.revoked_at IS NULL AND o.starts_at <= $1)`
 
 // linkWorks reports whether token is a link of a live pass that has not
 // expired.

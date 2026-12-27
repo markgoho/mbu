@@ -24,9 +24,6 @@ const metaUpdates = "updates_agreed_at"
 // one signs out the oldest: that limits sharing and locks nobody out.
 const maxDevices = 5
 
-// passMonths is how long a pass lasts.
-const passMonths = 12
-
 // pass is one guide_passes row.
 type pass struct {
 	ID        string
@@ -68,11 +65,11 @@ func grant(ctx context.Context, db *sql.DB, s checkoutSession, now time.Time) er
 		reason = sql.NullString{String: reasonRefunded, Valid: true}
 	}
 	_, err := db.ExecContext(ctx,
-		`INSERT INTO guide_passes (stripe_session_id, stripe_payment_intent_id, email, badge, updates_agreed_at, starts_at, ends_at,
+		`INSERT INTO guide_passes (stripe_session_id, stripe_payment_intent_id, email, badge, updates_agreed_at, starts_at,
 		     revoked_at, revoked_reason, created_at, updated_at)
-		 VALUES ($1, $2, $3, NULLIF($8, ''), NULLIF($9, '')::timestamptz, $4, $5, $6, $7, $4, $4)
+		 VALUES ($1, $2, $3, NULLIF($7, ''), NULLIF($8, '')::timestamptz, $4, $5, $6, $4, $4)
 		 ON CONFLICT (stripe_session_id) DO NOTHING`,
-		s.ID, paymentIntent, normalEmail(s.CustomerDetails.Email), now, now.AddDate(0, passMonths, 0),
+		s.ID, paymentIntent, normalEmail(s.CustomerDetails.Email), now,
 		revokedAt, reason, s.Metadata[metaBadge], s.Metadata[metaUpdates])
 	if err != nil {
 		return fmt.Errorf("guidepass: grant the pass: %w", err)
@@ -103,8 +100,9 @@ func revoke(ctx context.Context, db *sql.DB, paymentIntent, reason string, now t
 	return nil
 }
 
-// live is the condition of a pass p that opens guides at the time $1.
-const live = `p.revoked_at IS NULL AND p.starts_at <= $1 AND p.ends_at > $1`
+// live is the condition of a pass p that opens guides at the time $1. A
+// pass has no end: only a refund or a lost dispute stops it.
+const live = `p.revoked_at IS NULL AND p.starts_at <= $1`
 
 // whose picks passes: the one with an id, or every one bought with an
 // email. The other field is empty.
@@ -128,18 +126,17 @@ func missing(ctx context.Context, db *sql.DB, token string, w whose, now time.Ti
 }
 
 // addDevice opens the live passes that w picks in one more browser. It
-// returns the browser's new cookie token and when its last pass ends. Only
-// the token's digest is stored.
+// returns the browser's new cookie token. Only its digest is stored.
 //
 // old is the token the browser has now. Its passes move to the new token,
 // so one cookie opens everything the browser held and holds. The token is
 // a new one each time: a cookie that somebody else planted never gets a
 // pass.
-func addDevice(ctx context.Context, db *sql.DB, old string, w whose, now time.Time) (token string, endsAt time.Time, err error) {
+func addDevice(ctx context.Context, db *sql.DB, old string, w whose, now time.Time) (token string, err error) {
 	tx, err := db.BeginTx(ctx, nil)
 	if err != nil {
 		// coverage:ignore reason: each caller just read the same pool, so only a failure between the two reaches this
-		return "", time.Time{}, fmt.Errorf("guidepass: begin: %w", err)
+		return "", fmt.Errorf("guidepass: begin: %w", err)
 	}
 	defer func() { _ = tx.Rollback() }()
 
@@ -169,20 +166,14 @@ func addDevice(ctx context.Context, db *sql.DB, old string, w whose, now time.Ti
 		},
 	} {
 		if _, err := tx.ExecContext(ctx, step.query, step.args...); err != nil {
-			return "", time.Time{}, fmt.Errorf("guidepass: add a device: %w", err)
+			return "", fmt.Errorf("guidepass: add a device: %w", err)
 		}
-	}
-	if err := tx.QueryRowContext(ctx,
-		`SELECT max(p.ends_at) FROM guide_passes p JOIN guide_devices d ON d.pass_id = p.id WHERE d.token_hash = $1`,
-		hash).Scan(&endsAt); err != nil {
-		// coverage:ignore reason: a database failure inside the transaction, not reachable from a test
-		return "", time.Time{}, fmt.Errorf("guidepass: read when the device ends: %w", err)
 	}
 	if err := tx.Commit(); err != nil {
 		// coverage:ignore reason: a database failure inside the transaction, not reachable from a test
-		return "", time.Time{}, fmt.Errorf("guidepass: commit: %w", err)
+		return "", fmt.Errorf("guidepass: commit: %w", err)
 	}
-	return token, endsAt, nil
+	return token, nil
 }
 
 // held returns the badges of the live passes that the browser with token

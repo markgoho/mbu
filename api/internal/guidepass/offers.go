@@ -41,9 +41,9 @@ type item struct {
 // itemFor is what the button offer sells on a page of badge.
 func itemFor(offer, badge string) item {
 	if offer == offerAll {
-		return item{Name: "All counselor guides, 12 months", Cents: prices[offerAll]}
+		return item{Name: "All counselor guides, lifetime access", Cents: prices[offerAll]}
 	}
-	return item{Badge: badge, Name: badgeTitle(badge) + " counselor guide, 12 months", Cents: prices[offerGuide]}
+	return item{Badge: badge, Name: badgeTitle(badge) + " counselor guide, lifetime access", Cents: prices[offerGuide]}
 }
 
 // badgeTitle is the name of badge, or its slug for one that is not in the

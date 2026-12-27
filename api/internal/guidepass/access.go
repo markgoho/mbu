@@ -122,5 +122,5 @@ func (s *Shop) Open() http.Handler {
 
 func deadLink(w http.ResponseWriter) {
 	guides.WriteMessage(w, http.StatusForbidden, "This link doesn't work anymore",
-		`A link works for an hour, while the pass lasts. To get a new one, open any locked guide page and use "Already have a pass?".`)
+		`A link works for an hour. To get a new one, open any locked guide page and use "Already have a pass?".`)
 }
