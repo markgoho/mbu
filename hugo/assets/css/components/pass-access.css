@@ -1,6 +1,24 @@
-/* The email form on a locked counselor guide page. Its HTML is in
+/* The two forms on a locked counselor guide page. Its HTML is in
    scripts/lib/paid-guides.ts, and layouts/merit-badges/guide.html loads
    this on a page with `locked: true`. */
+
+.pass-offers {
+  display: grid;
+  gap: 1rem;
+
+  label {
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    gap: 0.5rem;
+    align-items: baseline;
+  }
+}
+
+.pass-offers__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
 
 .pass-access {
   display: grid;

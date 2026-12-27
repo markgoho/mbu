@@ -136,6 +136,50 @@ func TestGuideAccess_AHolderOpensANewBrowser(t *testing.T) {
 	f.wantPage(cookie, pageLocked)
 }
 
+func TestGuideAccess_ALinkOpensEveryPurchase(t *testing.T) {
+	f := newAccessFixture(t)
+	f.sell("golf", "golf", "", "")
+	f.sell("art", "art", "", "")
+	f.sell("retired", "retired-badge", "", "")
+	// The first purchase, of every guide, is refunded after the link went
+	// out. The link still opens the others.
+	token := f.link()
+	f.stripeSends(eventRefunded, map[string]any{keyPayment: paymentOne, keyRefunded: true})
+	got, cookie := f.open(token, "")
+	if got.status != http.StatusOK || cookie == "" {
+		t.Fatalf("the button = %d with cookie %q", got.status, cookie)
+	}
+	for _, part := range []string{
+		"have a pass for the Chess guide", `<a href="/merit-badges/golf/counselor/">Golf</a>`, `<a href="/merit-badges/art/counselor/">Art</a>`,
+		`>retired-badge</a>`,
+	} {
+		if !strings.Contains(got.body, part) {
+			t.Errorf("the answer has no %q: %s", part, got.body)
+		}
+	}
+	f.wantPage(cookie, pageLocked)
+
+	// With the guide it was asked from among them, it lands there.
+	f.sell("chess", "chess", "", "")
+	got, cookie = f.open(f.link(), cookie)
+	if got.header.Get("Location") != guidePage {
+		t.Errorf("the button goes to %q, want the page", got.header.Get("Location"))
+	}
+	f.wantPage(cookie, pagePaid)
+}
+
+func TestGuideAccess_TheHourlyLimitIsForTheEmail(t *testing.T) {
+	f := newAccessFixture(t)
+	for i, name := range []string{"golf", "art", "chess", "camping"} {
+		f.now = f.now.Add(time.Minute)
+		f.sell(name, name, "", "")
+		f.ask(askForLink)
+		if n := f.count(countLinks); n != min(i+1, 3) {
+			t.Errorf("%d links after %d purchases", n, i+2)
+		}
+	}
+}
+
 func TestGuideAccess_ABrowserThatIsOpenKeepsItsCookie(t *testing.T) {
 	f := newAccessFixture(t)
 	cookie := f.buy()
@@ -267,6 +311,11 @@ func TestGuideAccess_Faults(t *testing.T) {
 	f.deps.Guides = guides.Files{FS: guideFiles()}
 	f.h = routes(f.deps)
 
+	f.exec(`REVOKE INSERT ON guide_devices FROM app_runtime`)
+	second := f.link()
+	if got, cookie := f.open(second, ""); got.status != http.StatusServiceUnavailable || cookie != "" {
+		t.Errorf("the button that cannot add a device = %d, want 503", got.status)
+	}
 	f.exec(`ALTER TABLE guide_devices RENAME TO gone`)
 	if got, cookie := f.open(token, "a-cookie"); got.status != http.StatusServiceUnavailable || cookie != "" {
 		t.Errorf("the button with no device table = %d, want 503", got.status)
@@ -274,6 +323,9 @@ func TestGuideAccess_Faults(t *testing.T) {
 	f.exec(`DROP TABLE guide_access_links`)
 	if got := f.ask(askForLink); got.status != http.StatusServiceUnavailable {
 		t.Errorf("asking = %d, want 503", got.status)
+	}
+	if got, _ := f.open(token, ""); got.status != http.StatusServiceUnavailable {
+		t.Errorf("the button with no link table = %d, want 503", got.status)
 	}
 	if got := f.do(http.MethodGet, guidepass.OpenPath+"?token="+token, "", ""); got.status != http.StatusServiceUnavailable {
 		t.Errorf("the address = %d, want 503", got.status)

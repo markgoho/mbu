@@ -48,19 +48,22 @@ const guideHub = "/counselors/"
 // without it makes no query. The event platform's cookie has the same
 // name on another host, and its token names no device here.
 func Reader(db *sql.DB) guides.HasPass {
-	return func(r *http.Request) (bool, error) {
-		return holds(db, r, "")
+	return func(r *http.Request, badge string) (bool, error) {
+		token := cookieToken(r)
+		if token == "" {
+			return false, nil
+		}
+		return opens(r.Context(), db, token, badge, clock.Now(r.Context()))
 	}
 }
 
-// holds reports whether the browser of r holds a live pass, or the pass
-// passID when it is not empty.
-func holds(db *sql.DB, r *http.Request, passID string) (bool, error) {
+// cookieToken is the token of the browser of r, "" for none.
+func cookieToken(r *http.Request) string {
 	cookie, err := r.Cookie(authn.SessionCookieName)
-	if err != nil || cookie.Value == "" {
-		return false, nil //nolint:nilerr // no cookie is an ordinary visitor
+	if err != nil {
+		return ""
 	}
-	return opens(r.Context(), db, cookie.Value, passID, clock.Now(r.Context()))
+	return cookie.Value
 }
 
 // Shop sells the pass.
@@ -73,9 +76,10 @@ type Shop struct {
 	Origin string
 }
 
-// Checkout is POST /api/guides/checkout, the form on a locked page. It
-// sends the buyer to Stripe's payment page. A badge that is not released
-// is a 404, so nothing can be sold while no guide is released.
+// Checkout is POST /api/guides/checkout, the form on a locked page. Its
+// buttons sell the guide of that page or every guide. It sends the buyer
+// to Stripe's payment page. A badge that is not released is a 404, so
+// nothing can be sold while no guide is released.
 func (s *Shop) Checkout() http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		r.Body = http.MaxBytesReader(w, r.Body, maxBodyBytes)
@@ -90,7 +94,8 @@ func (s *Shop) Checkout() http.Handler {
 			return
 		}
 		here := guidePath(badge, page)
-		has, err := holds(s.DB, r, "")
+		it := itemFor(r.FormValue("offer"), badge)
+		has, err := Reader(s.DB)(r, it.Badge)
 		if err != nil {
 			guides.Unavailable(w, r, err)
 			return
@@ -102,7 +107,11 @@ func (s *Shop) Checkout() http.Handler {
 		// Stripe puts the session's id in place of the braces, so they
 		// must not be escaped.
 		back := url.Values{"badge": {badge}, "page": {page}}
-		payURL, err := s.Stripe.openCheckout(r.Context(),
+		var updates string
+		if r.FormValue("updates") != "" {
+			updates = clock.Now(r.Context()).UTC().Format(time.RFC3339)
+		}
+		payURL, err := s.Stripe.openCheckout(r.Context(), it, updates,
 			s.Origin+ReturnPath+"?"+back.Encode()+"&session_id={CHECKOUT_SESSION_ID}", s.Origin+here)
 		if err != nil {
 			guides.Unavailable(w, r, err)
@@ -151,42 +160,41 @@ func (s *Shop) Return() http.Handler {
 			guides.WriteMessage(w, http.StatusForbidden, "This pass has ended", "The payment for it was returned.")
 			return
 		}
-		has, err := holds(s.DB, r, p.ID)
+		// Only this pass: the email of a purchase proves nothing about who
+		// typed it, so it opens no other one here.
+		mine := whose{PassID: p.ID}
+		lacks, err := missing(ctx, s.DB, cookieToken(r), mine, now)
 		if err != nil {
-			// coverage:ignore reason: findPass just read the same pool, so only a failure between the two statements reaches this
 			guides.Unavailable(w, r, err)
-			// coverage:ignore reason: findPass just read the same pool, so only a failure between the two statements reaches this
 			return
 		}
-		if !has {
-			if now.Sub(p.CreatedAt) > returnWindow {
-				guides.WriteMessage(w, http.StatusForbidden, "This link has expired",
-					`It opens the guides for an hour after you buy the pass. To get a new link by email, open any locked guide page and use "Already have a pass?".`)
-				return
-			}
-			if err := s.openHere(w, r, p.ID, p.EndsAt); err != nil {
-				// coverage:ignore reason: findPass just read the same pool, so only a failure between the two statements reaches this
-				guides.Unavailable(w, r, err)
-				// coverage:ignore reason: findPass just read the same pool, so only a failure between the two statements reaches this
-				return
-			}
+		if lacks && now.Sub(p.CreatedAt) > returnWindow {
+			guides.WriteMessage(w, http.StatusForbidden, "This link has expired",
+				`It opens your guides for an hour after you buy them. To get a new link by email, open any locked guide page and use "Already have a pass?".`)
+			return
+		}
+		if _, err := s.openHere(w, r, mine); err != nil {
+			// coverage:ignore reason: missing just read the same pool, so only a failure between the two statements reaches this
+			guides.Unavailable(w, r, err)
+			// coverage:ignore reason: missing just read the same pool, so only a failure between the two statements reaches this
+			return
 		}
 		redirect(w, r, s.landing(ctx, r.FormValue("badge"), r.FormValue("page")))
 	})
 }
 
-// openHere makes the browser of r a device of the pass, which lasts until
-// endsAt. A browser that is one already keeps its cookie.
-func (s *Shop) openHere(w http.ResponseWriter, r *http.Request, passID string, endsAt time.Time) error {
-	now := clock.Now(r.Context())
-	has, err := holds(s.DB, r, passID)
-	if err != nil || has {
-		return err
+// openHere makes the browser of r a device of the live passes that mine
+// picks, and returns its token. A browser that has them all keeps its
+// cookie.
+func (s *Shop) openHere(w http.ResponseWriter, r *http.Request, mine whose) (string, error) {
+	now, old := clock.Now(r.Context()), cookieToken(r)
+	lacks, err := missing(r.Context(), s.DB, old, mine, now)
+	if err != nil || !lacks {
+		return old, err
 	}
-	token, err := addDevice(r.Context(), s.DB, passID, now)
+	token, endsAt, err := addDevice(r.Context(), s.DB, old, mine, now)
 	if err != nil {
-		// coverage:ignore reason: holds just read the same table, so only a failure between the two statements reaches this
-		return err
+		return "", err
 	}
 	http.SetCookie(w, &http.Cookie{
 		Name:     authn.SessionCookieName,
@@ -197,7 +205,7 @@ func (s *Shop) openHere(w http.ResponseWriter, r *http.Request, passID string, e
 		Secure:   true,
 		SameSite: http.SameSiteLaxMode,
 	})
-	return nil
+	return token, nil
 }
 
 // landing is where a reader goes once their pass is open here: the page

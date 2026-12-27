@@ -201,14 +201,14 @@ func guideStore(ctx context.Context, getenv func(string) string, opts ...option.
 
 // The refusals of guideStripe.
 var (
-	errStripeIncomplete = errors.New("STRIPE_SECRET_KEY is set, so STRIPE_WEBHOOK_SECRET and STRIPE_GUIDES_PRICE_ID must be too")
+	errStripeIncomplete = errors.New("STRIPE_SECRET_KEY is set, so STRIPE_WEBHOOK_SECRET must be too")
 	errStripeTestKey    = errors.New("GUIDES_BUCKET is set, so STRIPE_SECRET_KEY must be a live key")
 	errStripeLiveKey    = errors.New("GUIDES_BUCKET is not set, so STRIPE_SECRET_KEY must be a test key")
 )
 
 // guideStripe builds the seller of the guide pass (ADR 0009) from
-// STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET and STRIPE_GUIDES_PRICE_ID.
-// With no key nothing is for sale. A key without the other two stops
+// STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET.
+// With no key nothing is for sale. A key without the secret stops
 // startup: a buyer could pay and get nothing. So does a test key next to
 // the real guides: Stripe's test card would open them for free. And so
 // does a live key without them: a sandbox must not take real money.
@@ -218,8 +218,7 @@ func guideStripe(getenv func(string) string) (*guidepass.Stripe, error) {
 		return nil, nil //nolint:nilnil // no seller is a valid state: every requirement page stays locked
 	}
 	webhookSecret := strings.TrimSpace(getenv("STRIPE_WEBHOOK_SECRET"))
-	priceID := strings.TrimSpace(getenv("STRIPE_GUIDES_PRICE_ID"))
-	if webhookSecret == "" || priceID == "" {
+	if webhookSecret == "" {
 		return nil, errStripeIncomplete
 	}
 	realGuides := strings.TrimSpace(getenv("GUIDES_BUCKET")) != ""
@@ -229,7 +228,7 @@ func guideStripe(getenv func(string) string) (*guidepass.Stripe, error) {
 	case !realGuides && live:
 		return nil, errStripeLiveKey
 	}
-	return guidepass.NewStripe(key, webhookSecret, priceID), nil
+	return guidepass.NewStripe(key, webhookSecret), nil
 }
 
 // siteOrigin reads SITE_ORIGIN, the public site that Stripe sends a buyer

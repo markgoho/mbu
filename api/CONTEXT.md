@@ -113,7 +113,7 @@ _Avoid_: Mail history, sent mail
 ### Counselor guides
 
 **Guide Pass**:
-What a buyer of the paid counselor guides on merit-badge.university holds: 12 months of every paid guide, for one payment. It belongs to the email of the purchase, not to an account. A full refund or a lost dispute revokes it.
+What a buyer of the paid counselor guides on merit-badge.university holds: 12 months of one paid guide, or of all of them, for one payment. A buyer can hold several. It belongs to the email of the purchase, not to an account. A full refund or a lost dispute revokes it.
 _Avoid_: Subscription, membership, license
 
 **Guide Device**:
@@ -121,5 +121,5 @@ One browser that a Guide Pass opens the paid guides in. A pass has at most five,
 _Avoid_: Session (that is an adult signed in to the event platform)
 
 **Access Link**:
-The link mailed to the holder of a Guide Pass who asks for one. It adds the browser it is opened in as a Guide Device. It works once, for an hour.
+The link mailed to the holder of a Guide Pass who asks for one. It adds the browser it is opened in as a Guide Device of every live pass of that email. It works once, for an hour.
 _Avoid_: Magic link, login link

@@ -41,19 +41,15 @@ type Stripe struct {
 	Key string
 	// WebhookSecret signs the events of the webhook endpoint (whsec_...).
 	WebhookSecret string
-	// PriceID is the one-time price of a pass. The price, and the tax
-	// code Managed Payments needs, are set in Stripe.
-	PriceID    string
-	BaseURL    string
-	HTTPClient *http.Client
+	BaseURL       string
+	HTTPClient    *http.Client
 }
 
 // NewStripe builds a Stripe client.
-func NewStripe(key, webhookSecret, priceID string) *Stripe {
+func NewStripe(key, webhookSecret string) *Stripe {
 	return &Stripe{
 		Key:           key,
 		WebhookSecret: webhookSecret,
-		PriceID:       priceID,
 		BaseURL:       DefaultAPIBase,
 		HTTPClient:    &http.Client{Timeout: callTimeout},
 	}
@@ -90,17 +86,31 @@ func (s checkoutSession) refunded() bool {
 	return s.PaymentIntent != nil && s.PaymentIntent.LatestCharge != nil && s.PaymentIntent.LatestCharge.Refunded
 }
 
-// openCheckout makes a Checkout Session for one pass and returns the
-// address of Stripe's payment page.
-func (s *Stripe) openCheckout(ctx context.Context, successURL, cancelURL string) (string, error) {
+// taxCode is "documents to view online, for a limited time". Managed
+// Payments accepts only some codes, and this is one.
+const taxCode = "txcd_10503003"
+
+// openCheckout makes a Checkout Session that sells it and returns the
+// address of Stripe's payment page. The session names its product and
+// price inline, so nothing has to be set up in Stripe for each guide.
+// updates is the value of metaUpdates.
+func (s *Stripe) openCheckout(ctx context.Context, it item, updates, successURL, cancelURL string) (string, error) {
 	form := url.Values{
-		"mode":                      {"payment"},
-		"managed_payments[enabled]": {"true"},
-		"line_items[0][price]":      {s.PriceID},
-		"line_items[0][quantity]":   {"1"},
-		"metadata[product]":         {product},
-		"success_url":               {successURL},
-		"cancel_url":                {cancelURL},
+		"mode":                                              {"payment"},
+		"managed_payments[enabled]":                         {"true"},
+		"line_items[0][price_data][currency]":               {"usd"},
+		"line_items[0][price_data][unit_amount]":            {strconv.Itoa(it.Cents)},
+		"line_items[0][price_data][product_data][name]":     {it.Name},
+		"line_items[0][price_data][product_data][tax_code]": {taxCode},
+		"line_items[0][quantity]":                           {"1"},
+		"metadata[product]":                                 {product},
+		"success_url":                                       {successURL},
+		"cancel_url":                                        {cancelURL},
+	}
+	for key, value := range map[string]string{metaBadge: it.Badge, metaUpdates: updates} {
+		if value != "" {
+			form.Set("metadata["+key+"]", value)
+		}
 	}
 	created, err := s.call(ctx, http.MethodPost, "/v1/checkout/sessions", form)
 	if err != nil {

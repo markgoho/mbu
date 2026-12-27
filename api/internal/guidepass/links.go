@@ -18,7 +18,7 @@ import (
 const (
 	// linkLifetime is how long a link works after its mail went out.
 	linkLifetime = time.Hour
-	// linksPerHour is how many links one pass gets in an hour, so that
+	// linksPerHour is how many links one email gets in an hour, so that
 	// nobody can fill a holder's inbox.
 	linksPerHour = 3
 	// linkRetention is how long a row stays after the request.
@@ -29,8 +29,8 @@ const (
 	linkBudget = 15 * time.Second
 )
 
-// requestLink writes the mail of a link to the live pass of email, the one
-// that ends last. No pass, or too many links in the last hour, writes
+// requestLink writes the mail of a link for the live passes of email. The
+// row names the one that ends last, and the link opens them all. No pass, or too many links in the last hour, writes
 // nothing and is not an error.
 func requestLink(ctx context.Context, db *sql.DB, email, badge, page string, now time.Time) error {
 	if _, err := db.ExecContext(ctx,
@@ -39,43 +39,43 @@ func requestLink(ctx context.Context, db *sql.DB, email, badge, page string, now
 		     SELECT id FROM guide_passes
 		     WHERE email = $1 AND revoked_at IS NULL AND starts_at <= $4 AND ends_at > $4
 		     ORDER BY ends_at DESC, id LIMIT 1) p
-		 WHERE (SELECT count(*) FROM guide_access_links l WHERE l.pass_id = p.id AND l.created_at > $5) < $6`,
+		 WHERE (SELECT count(*) FROM guide_access_links l JOIN guide_passes o ON o.id = l.pass_id
+		        WHERE o.email = $1 AND l.created_at > $5) < $6`,
 		email, badge, page, now, now.Add(-time.Hour), linksPerHour); err != nil {
 		return fmt.Errorf("guidepass: ask for a link: %w", err)
 	}
 	return nil
 }
 
+// workingLink is the condition of a link l of the pass p that still works
+// at the time $1, with the digest of its token in $2. The holder needs any
+// live pass: a refund of one leaves the link good for the others.
+const workingLink = `p.id = l.pass_id AND l.token_hash = $2 AND l.used_at IS NULL AND l.expires_at > $1
+	AND EXISTS (SELECT 1 FROM guide_passes o WHERE o.email = p.email
+	    AND o.revoked_at IS NULL AND o.starts_at <= $1 AND o.ends_at > $1)`
+
 // linkWorks reports whether token is an unused link of a live pass.
 func linkWorks(ctx context.Context, db *sql.DB, token string, now time.Time) (bool, error) {
 	var works bool
 	if err := db.QueryRowContext(ctx,
-		`SELECT EXISTS (
-		     SELECT 1 FROM guide_access_links l JOIN guide_passes p ON p.id = l.pass_id
-		     WHERE l.token_hash = $1 AND l.used_at IS NULL AND l.expires_at > $2
-		       AND p.revoked_at IS NULL AND p.ends_at > $2)`,
-		tokenHash(token), now).Scan(&works); err != nil {
+		`SELECT EXISTS (SELECT 1 FROM guide_access_links l, guide_passes p WHERE `+workingLink+`)`,
+		now, tokenHash(token)).Scan(&works); err != nil {
 		return false, fmt.Errorf("guidepass: look up a link: %w", err)
 	}
 	return works, nil
 }
 
-// usedLink is what a link opens and where it lands.
-type usedLink struct {
-	PassID, Badge, Page string
-	EndsAt              time.Time
-}
+// usedLink is whose passes a link opens and where it lands.
+type usedLink struct{ Email, Badge, Page string }
 
 // useLink marks the link of token used and returns what it opens. A link
 // that does not work is sql.ErrNoRows. Of two calls at once, one gets it.
 func useLink(ctx context.Context, db *sql.DB, token string, now time.Time) (usedLink, error) {
 	var u usedLink
 	if err := db.QueryRowContext(ctx,
-		`UPDATE guide_access_links l SET used_at = $2 FROM guide_passes p
-		 WHERE p.id = l.pass_id AND l.token_hash = $1 AND l.used_at IS NULL AND l.expires_at > $2
-		   AND p.revoked_at IS NULL AND p.ends_at > $2
-		 RETURNING p.id, p.ends_at, l.badge, l.page`,
-		tokenHash(token), now).Scan(&u.PassID, &u.EndsAt, &u.Badge, &u.Page); err != nil {
+		`UPDATE guide_access_links l SET used_at = $1 FROM guide_passes p WHERE `+workingLink+`
+		 RETURNING p.email, l.badge, l.page`,
+		now, tokenHash(token)).Scan(&u.Email, &u.Badge, &u.Page); err != nil {
 		return usedLink{}, fmt.Errorf("guidepass: use a link: %w", err)
 	}
 	return u, nil
@@ -185,7 +185,7 @@ func (m LinkMailer) sendOne(ctx context.Context, db *sql.DB) (more bool, err err
 // linkMail is the mail that carries link.
 func linkMail(to, link string) mail.Message {
 	const (
-		intro = "Use this link to open the counselor guides on Merit Badge University with your pass. It works once, for an hour, in the browser you open it in."
+		intro = "Use this link to open the counselor guides on Merit Badge University that you have a pass for. It works once, for an hour, in the browser you open it in."
 		outro = "If you didn't ask for this, you can ignore it."
 	)
 	return mail.Message{
