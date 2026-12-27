@@ -1,0 +1,14 @@
+{{- /* The address of a badge's counselor guide, or "" when it has none.
+  Param: the badge's landing Page.
+
+  A free guide is a page of this site. A paid one is not: the API serves
+  it at the same kind of address (api/docs/adr/0008-paid-guides-from-a-bucket.md),
+  so data/released-guides.json names the ones to link to. */ -}}
+{{- $url := "" -}}
+{{- $free := .GetPage "counselor" -}}
+{{- if $free -}}
+  {{- $url = $free.RelPermalink -}}
+{{- else if and .File (in (index hugo.Data "released-guides") .File.ContentBaseName) -}}
+  {{- $url = printf "%scounselor/" .RelPermalink -}}
+{{- end -}}
+{{- return $url -}}

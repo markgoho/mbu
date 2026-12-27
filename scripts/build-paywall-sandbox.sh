@@ -23,6 +23,7 @@ mkdir -p "$work/mbu" "$work/private/guides/$badge"
 ln -s "$root/node_modules" "$work/mbu/node_modules"
 mv "$work/mbu/hugo/content/merit-badges/$badge/counselor" "$work/private/guides/$badge/counselor"
 echo "$badge" >"$work/private/released.txt"
+echo "[\"$badge\"]" >"$work/mbu/hugo/data/released-guides.json"
 
 rm -rf "$out"
 mkdir -p "$out"

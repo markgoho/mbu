@@ -5,7 +5,7 @@
 {{/* The /counselors/ hub: tiles for the badge-agnostic pages (by
      weight: they're read in sequence), then the badges that have a
      counselor guide, Eagle-required first. Only guides that exist are
-     listed; there is no "coming soon" wall. A badge's counselor guide
+     listed, the free ones and the released paid ones; there is no "coming soon" wall. A badge's counselor guide
      itself uses merit-badges/guide.html. */}}
 {{ define "main" }}
   {{ partial "mbc/style.html" . }}
@@ -13,8 +13,8 @@
   {{ $eagle := slice }}
   {{ $other := slice }}
   {{ range partial "merit-badges/listed-badges.html" (site.GetPage "/merit-badges").Pages }}
-    {{ with .GetPage "counselor" }}
-      {{ $json := index hugo.Data "merit-badges" .Params.badge }}
+    {{ if partial "mbc/guide-url.html" . }}
+      {{ $json := index hugo.Data "merit-badges" .File.ContentBaseName }}
       {{ if $json.eagle_required }}{{ $eagle = $eagle | append . }}{{ else }}{{ $other = $other | append . }}{{ end }}
     {{ end }}
   {{ end }}
