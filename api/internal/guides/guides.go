@@ -236,14 +236,15 @@ type Action struct {
 	Path, Field, Value, Button string
 }
 
-// WriteAction answers with a short page that has one button. The page's
+// WriteAction answers with a short page that posts a by itself, and has a
+// button for a browser that runs no script. The page's
 // address can hold a secret, so no other site gets it as a referrer.
 func WriteAction(w http.ResponseWriter, title, text string, a Action) {
 	// Not "no-referrer": with it the browser posts the form with the
 	// Origin "null", which csrf.Wrap refuses.
 	w.Header().Set("Referrer-Policy", "same-origin")
 	writeShort(w, http.StatusOK, title, text, fmt.Sprintf(
-		`<form method="post" action="%s"><input type="hidden" name="%s" value="%s"><button type="submit">%s</button></form>`,
+		`<form method="post" action="%s"><input type="hidden" name="%s" value="%s"><button type="submit">%s</button></form><script>document.forms[0].submit()</script>`,
 		html.EscapeString(a.Path), html.EscapeString(a.Field), html.EscapeString(a.Value), html.EscapeString(a.Button)))
 }
 

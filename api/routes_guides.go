@@ -35,5 +35,5 @@ func registerGuidesRoutes(rt *router, d Deps) {
 		exempt("a repeat mails one more link, at most three an hour for a pass"))
 	open := limit("guides-open", 60)
 	rt.public("GET "+guidepass.OpenPath, open(shop.AskOpen()))
-	rt.public("POST "+guidepass.OpenPath, open(shop.Open()), exempt("a link works once"))
+	rt.public("POST "+guidepass.OpenPath, open(shop.Open()), exempt("a browser that is open already changes nothing"))
 }

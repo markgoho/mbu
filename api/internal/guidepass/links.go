@@ -50,11 +50,12 @@ func requestLink(ctx context.Context, db *sql.DB, email, badge, page string, now
 // workingLink is the condition of a link l of the pass p that still works
 // at the time $1, with the digest of its token in $2. The holder needs any
 // live pass: a refund of one leaves the link good for the others.
-const workingLink = `p.id = l.pass_id AND l.token_hash = $2 AND l.used_at IS NULL AND l.expires_at > $1
+const workingLink = `p.id = l.pass_id AND l.token_hash = $2 AND l.expires_at > $1
 	AND EXISTS (SELECT 1 FROM guide_passes o WHERE o.email = p.email
 	    AND o.revoked_at IS NULL AND o.starts_at <= $1 AND o.ends_at > $1)`
 
-// linkWorks reports whether token is an unused link of a live pass.
+// linkWorks reports whether token is a link of a live pass that has not
+// expired.
 func linkWorks(ctx context.Context, db *sql.DB, token string, now time.Time) (bool, error) {
 	var works bool
 	if err := db.QueryRowContext(ctx,
@@ -68,12 +69,13 @@ func linkWorks(ctx context.Context, db *sql.DB, token string, now time.Time) (bo
 // usedLink is whose passes a link opens and where it lands.
 type usedLink struct{ Email, Badge, Page string }
 
-// useLink marks the link of token used and returns what it opens. A link
-// that does not work is sql.ErrNoRows. Of two calls at once, one gets it.
+// useLink returns what the link of token opens, and marks its first use. A
+// link that does not work is sql.ErrNoRows. A used one works until it
+// expires, so a mail scanner that opens it first takes nothing away.
 func useLink(ctx context.Context, db *sql.DB, token string, now time.Time) (usedLink, error) {
 	var u usedLink
 	if err := db.QueryRowContext(ctx,
-		`UPDATE guide_access_links l SET used_at = $1 FROM guide_passes p WHERE `+workingLink+`
+		`UPDATE guide_access_links l SET used_at = COALESCE(l.used_at, $1) FROM guide_passes p WHERE `+workingLink+`
 		 RETURNING p.email, l.badge, l.page`,
 		now, tokenHash(token)).Scan(&u.Email, &u.Badge, &u.Page); err != nil {
 		return usedLink{}, fmt.Errorf("guidepass: use a link: %w", err)
@@ -185,7 +187,7 @@ func (m LinkMailer) sendOne(ctx context.Context, db *sql.DB) (more bool, err err
 // linkMail is the mail that carries link.
 func linkMail(to, link string) mail.Message {
 	const (
-		intro = "Use this link to open the counselor guides on Merit Badge University that you have a pass for. It works once, for an hour, in the browser you open it in."
+		intro = "Use this link to open the counselor guides on Merit Badge University that you have a pass for. It works for an hour, in the browser you open it in."
 		outro = "If you didn't ask for this, you can ignore it."
 	)
 	return mail.Message{

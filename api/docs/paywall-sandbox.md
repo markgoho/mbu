@@ -28,7 +28,8 @@ Buy the pass with an email address that is an **authorized recipient** of the Ma
 
 1. Open a locked page in another browser or a private window.
 2. Under **Already have a pass?**, enter that address. The mail comes within a minute or two.
-3. Open its link in the same window and select **Open the guides**.
+3. Gmail puts it in the spam folder, because the test domain fails DMARC.
+4. Open its link in the same window. The guide opens.
 
 ## Set it up
 
