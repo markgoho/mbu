@@ -22,6 +22,8 @@ Some counselor guides on merit-badge.university are paid (#365). Their source is
 9. **No session recording on these pages.** Microsoft Clarity records what is on a page, so it would send paid text to another company.
 10. **The private repository has its own Workload Identity pool.** `mbu-deploy@` trusts any trunk run in the `github-actions` pool, so a second repository there could deploy the API.
 
+11. **`hugo/data/released-guides.json` names the guides the site links to.** `/counselors/` and a badge's "Counselor guide" tab are static, and this repository can't see `released.txt`. A release is two steps: the slug goes in `released.txt`, and once the guide is published, in this file. The private repository's nightly run fails while the two differ.
+
 ## Consequences
 
 - [ADR 0009](0009-guide-pass-sold-through-stripe.md) decides who has a pass.
