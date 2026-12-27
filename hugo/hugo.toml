@@ -84,6 +84,9 @@ enableGitInfo = true
     [[params.theme.footerColumns.links]]
       label = 'For counselors'
       href = '/counselors/'
+    [[params.theme.footerColumns.links]]
+      label = 'Privacy policy'
+      href = '/privacy/'
 
 [params.imagekit]
   # Plain default endpoint. A dedicated "mbu" URL-endpoint was tried but
