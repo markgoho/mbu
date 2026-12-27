@@ -1,5 +1,7 @@
 /** The text rules of scripts/build-paid-guides.ts, apart from its files. */
 
+import prices from "../../api/internal/guidepass/prices.json";
+
 /** Where the Go API serves a paid page's stylesheet. */
 export const ASSET_PATH = "/api/guides/assets/";
 
@@ -34,6 +36,10 @@ const LOCKED_KEYS = [
 
 const LOCKED_DESCRIPTION = "This page is part of the paid counselor guides.";
 
+/** "$2", or "$2.50" for a price that isn't whole dollars. */
+const dollars = (cents: number) =>
+  `$${(cents / 100).toFixed(cents % 100 ? 2 : 0)}`;
+
 /**
  * What sells the pass, and what lets a holder in on a new browser: the API
  * opens Stripe's payment page, or mails a link (ADR 0009).
@@ -45,10 +51,16 @@ const lockedBody = (
 
 The overview of every counselor guide is free. The page for each requirement comes with a pass: what to expect, questions to ask, and what to do in the situations that come up.
 
-<form method="post" action="/api/guides/checkout">
+Buy this guide, or every paid guide. Either way it's one payment for 12 months, plus any sales tax, and it doesn't renew.
+
+<form class="pass-offers" method="post" action="/api/guides/checkout">
 <input type="hidden" name="badge" value="${badge}">
 <input type="hidden" name="page" value="${page}">
-<button class="button" type="submit">Get the pass</button>
+<div class="pass-offers__buttons">
+<button class="button" type="submit" name="offer" value="guide">This guide: ${dollars(prices.guide)}</button>
+<button class="button button-secondary" type="submit" name="offer" value="all">All guides: ${dollars(prices.all)}</button>
+</div>
+<label><input type="checkbox" name="updates" value="yes"><span>Send me updates about Merit Badge University (<a href="/privacy/">privacy policy</a>)</span></label>
 </form>
 
 ### Already have a pass?

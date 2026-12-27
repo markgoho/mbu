@@ -49,6 +49,19 @@ SECRET body
     expect(locked).toContain('name="page" value="req1"');
   });
 
+  test("sells this guide or every guide, at the prices the API charges", () => {
+    const locked = lockedPage(page, "chess", "req1", YAML.parse);
+    expect(locked).toContain('name="offer" value="guide">This guide: $2<');
+    expect(locked).toContain('name="offer" value="all">All guides: $49<');
+  });
+
+  test("asks about updates with a box that starts empty", () => {
+    const box = lockedPage(page, "chess", "req1", YAML.parse).match(
+      /<input type="checkbox"[^>]*>/,
+    )?.[0];
+    expect(box).toBe('<input type="checkbox" name="updates" value="yes">');
+  });
+
   test("lets a pass holder ask for a link by email", () => {
     const form = lockedPage(page, "chess", "req1", YAML.parse).split(
       'action="/api/guides/access"',

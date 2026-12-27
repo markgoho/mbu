@@ -19,7 +19,7 @@ badge=camping
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$work/mbu" "$work/private/guides/$badge"
-(cd "$root" && git ls-files -z hugo scripts package.json | xargs -0 cp --parents -t "$work/mbu")
+(cd "$root" && git ls-files -z hugo scripts package.json api/internal/guidepass/prices.json | xargs -0 cp --parents -t "$work/mbu")
 ln -s "$root/node_modules" "$work/mbu/node_modules"
 mv "$work/mbu/hugo/content/merit-badges/$badge/counselor" "$work/private/guides/$badge/counselor"
 echo "$badge" >"$work/private/released.txt"

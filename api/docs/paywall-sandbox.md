@@ -8,7 +8,7 @@
 | API | Cloud Run `mbu-api-sandbox` (`terraform/sandbox.tf`) | `mbu-api` |
 | Database | `mbu_sandbox` on `mbu-pg`, login `sandbox_login` | `mbu` |
 | Guides | `/guides` in the image, from `scripts/build-paywall-sandbox.sh` | the guides bucket |
-| Stripe | a sandbox key and price | a live key |
+| Stripe | a sandbox key | a live key |
 | Mail | Mailgun's test domain, sent by the job `sandbox-outbox-drain` | `mg.merit-badge.university` |
 
 `mbu-sandbox-runtime@` cannot read the real service's secrets or guides. A live Stripe key stops the sandbox at startup, and a test key stops the real service.
@@ -18,7 +18,7 @@
 ## Try it
 
 1. Open <https://mbu-sandbox.web.app/merit-badges/camping/counselor/> and choose a requirement. It is locked.
-2. Select **Get the pass**. On Stripe's page, use any email, the card `4242 4242 4242 4242`, any future date and any CVC.
+2. Select one of the two prices: this guide, or all guides. On Stripe's page, use any email, the card `4242 4242 4242 4242`, any future date and any CVC.
 3. Stripe sends you back, and every requirement page is open in this browser.
 4. Refund the payment in full in the Stripe sandbox. The pages lock again within a few seconds.
 

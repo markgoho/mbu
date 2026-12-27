@@ -36,7 +36,7 @@ type Store interface {
 
 // HasPass reports whether the request comes from somebody who may read
 // the requirement pages.
-type HasPass func(r *http.Request) (bool, error)
+type HasPass func(r *http.Request, badge string) (bool, error)
 
 // manifestTTL is how long one instance uses the manifest it read. It
 // bounds how long a new release, or a guide taken back, takes to show.
@@ -159,7 +159,7 @@ func (s *Site) Page() http.Handler {
 			http.Redirect(w, r, "/merit-badges/"+badge+"/counselor/"+page+"/", http.StatusMovedPermanently) //nolint:gosec // G710: badge and page are names the manifest holds, on this host
 			return
 		}
-		pass, err := s.hasPass(r)
+		pass, err := s.hasPass(r, badge)
 		if err != nil {
 			Unavailable(w, r, err)
 			return
@@ -245,6 +245,18 @@ func WriteAction(w http.ResponseWriter, title, text string, a Action) {
 	writeShort(w, http.StatusOK, title, text, fmt.Sprintf(
 		`<form method="post" action="%s"><input type="hidden" name="%s" value="%s"><button type="submit">%s</button></form>`,
 		html.EscapeString(a.Path), html.EscapeString(a.Field), html.EscapeString(a.Value), html.EscapeString(a.Button)))
+}
+
+// Link is a link to a page of the site.
+type Link struct{ Path, Text string }
+
+// WriteLinks answers with a short page that lists links.
+func WriteLinks(w http.ResponseWriter, title, text string, links []Link) {
+	var list strings.Builder
+	for _, l := range links {
+		fmt.Fprintf(&list, `<li><a href="%s">%s</a></li>`, html.EscapeString(l.Path), html.EscapeString(l.Text))
+	}
+	writeShort(w, http.StatusOK, title, text, "<ul>"+list.String()+"</ul>")
 }
 
 // writeShort writes a page of a title, a text and the HTML end.

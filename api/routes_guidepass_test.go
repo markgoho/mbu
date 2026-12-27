@@ -8,6 +8,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"maps"
 	"net/http"
 	"net/http/httptest"
 	"net/url"
@@ -92,9 +93,16 @@ func (s *fakeStripe) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 
 // stripeSession is a Checkout Session as Stripe's API answers it.
 func stripeSession(id, status, paymentIntent string, refunded bool) string {
-	return fmt.Sprintf(`{"id":%q,"payment_status":%q,"metadata":{"product":"counselor-guides"},
+	return stripeSale(id, status, paymentIntent, refunded, "", "")
+}
+
+// stripeSale is a Checkout Session that sold the guide of badge, "" for
+// every guide, to a buyer who agreed to updates at the time updates.
+func stripeSale(id, status, paymentIntent string, refunded bool, badge, updates string) string {
+	return fmt.Sprintf(`{"id":%q,"payment_status":%q,
+		"metadata":{"product":"counselor-guides","badge":%q,"updates_agreed_at":%q},
 		"customer_details":{"email":%q},"payment_intent":{"id":%q,"latest_charge":{"refunded":%t}}}`,
-		id, status, buyer, paymentIntent, refunded)
+		id, status, badge, updates, buyer, paymentIntent, refunded)
 }
 
 // passFixture is the API with a database, one released guide and a fake
@@ -113,7 +121,7 @@ func newPassFixture(t *testing.T) *passFixture {
 	}
 	server := httptest.NewServer(f.stripe)
 	t.Cleanup(server.Close)
-	seller := guidepass.NewStripe("sk_test_key", webhookSecret, "price_pass")
+	seller := guidepass.NewStripe("sk_test_key", webhookSecret)
 	seller.BaseURL = server.URL
 
 	f.deps = testDeps()
@@ -204,30 +212,45 @@ func (f *passFixture) stripeSends(kind string, object map[string]any) int {
 
 func TestGuidePass_CheckoutOpensStripesPage(t *testing.T) {
 	f := newPassFixture(t)
-	got := f.do(http.MethodPost, guidepass.CheckoutPath, "", "badge=chess&page=req1")
-	if got.status != http.StatusSeeOther || got.header.Get("Location") != payPage || got.header.Get("Cache-Control") != "private, no-store" {
-		t.Fatalf("checkout = %d %v, want an uncached redirect to %s", got.status, got.header, payPage)
+	shared := map[string]string{
+		"mode":                                "payment",
+		"managed_payments[enabled]":           "true",
+		"line_items[0][price_data][currency]": "usd",
+		"line_items[0][price_data][product_data][tax_code]": "txcd_10503003",
+		"line_items[0][quantity]":                           "1",
+		"metadata[product]":                                 "counselor-guides",
+		"success_url":                                       siteURL + "/api/guides/return?badge=chess&page=req1&session_id={CHECKOUT_SESSION_ID}",
+		"cancel_url":                                        siteURL + guidePage,
 	}
-	want := map[string]string{
-		"mode":                      "payment",
-		"managed_payments[enabled]": "true",
-		"line_items[0][price]":      "price_pass",
-		"line_items[0][quantity]":   "1",
-		"metadata[product]":         "counselor-guides",
-		"success_url":               siteURL + "/api/guides/return?badge=chess&page=req1&session_id={CHECKOUT_SESSION_ID}",
-		"cancel_url":                siteURL + guidePage,
-	}
-	if len(f.stripe.opened) != 1 || len(f.stripe.opened[0]) != len(want) {
-		t.Fatalf("Stripe was asked for %v", f.stripe.opened)
-	}
-	for key, value := range want {
-		if sent := f.stripe.opened[0].Get(key); sent != value {
-			t.Errorf("%s = %q, want %q", key, sent, value)
+	const cents, name = "line_items[0][price_data][unit_amount]", "line_items[0][price_data][product_data][name]"
+	for i, tt := range []struct {
+		form string
+		want map[string]string
+	}{
+		{"&offer=guide", map[string]string{cents: "200", name: "Chess counselor guide, 12 months", "metadata[badge]": "chess"}},
+		{"&offer=all", map[string]string{cents: "4900", name: "All counselor guides, 12 months"}},
+		{"&offer=all&updates=yes", map[string]string{
+			cents: "4900", name: "All counselor guides, 12 months",
+			"metadata[updates_agreed_at]": testNow.UTC().Format(time.RFC3339),
+		}},
+	} {
+		got := f.do(http.MethodPost, guidepass.CheckoutPath, "", "badge=chess&page=req1"+tt.form)
+		if got.status != http.StatusSeeOther || got.header.Get("Location") != payPage || got.header.Get("Cache-Control") != "private, no-store" {
+			t.Fatalf("checkout = %d %v, want an uncached redirect to %s", got.status, got.header, payPage)
+		}
+		maps.Copy(tt.want, shared)
+		if len(f.stripe.opened) != i+1 || len(f.stripe.opened[i]) != len(tt.want) {
+			t.Fatalf("%s: Stripe was asked for %v", tt.form, f.stripe.opened)
+		}
+		for key, value := range tt.want {
+			if sent := f.stripe.opened[i].Get(key); sent != value {
+				t.Errorf("%s: %s = %q, want %q", tt.form, key, sent, value)
+			}
 		}
 	}
 	if got := f.do(http.MethodPost, guidepass.CheckoutPath, "", "badge=chess"); got.status != http.StatusSeeOther ||
-		f.stripe.opened[1].Get("cancel_url") != siteURL+guideOverview {
-		t.Errorf("checkout from the overview = %d, cancel to %q", got.status, f.stripe.opened[1].Get("cancel_url"))
+		f.stripe.opened[3].Get("cancel_url") != siteURL+guideOverview {
+		t.Errorf("checkout from the overview = %d, cancel to %q", got.status, f.stripe.opened[3].Get("cancel_url"))
 	}
 }
 
@@ -273,6 +296,71 @@ func TestGuidePass_ABuyerReadsTheGuides(t *testing.T) {
 	f.wantPage(cookie, pagePaid)
 	f.now = testNow.AddDate(1, 0, 0)
 	f.wantPage(cookie, pageLocked)
+}
+
+// sell puts a paid session in Stripe, and comes back from it in the
+// browser with cookie. It returns the cookie the browser has then.
+func (f *passFixture) sell(name, badge, updates, cookie string) string {
+	f.t.Helper()
+	id := "cs_test_" + name
+	f.stripe.sessions[id] = stripeSale(id, "paid", "pi_"+name, false, badge, updates)
+	got, set := f.comeBack(id, cookie)
+	if got.status != http.StatusSeeOther || set == "" || set == cookie {
+		f.t.Fatalf("return = %d with cookie %q: %s", got.status, set, got.body)
+	}
+	return set
+}
+
+func TestGuidePass_OneGuideOrAll(t *testing.T) {
+	f := newPassFixture(t)
+	buys := func(cookie, offer string) bool {
+		before := len(f.stripe.opened)
+		f.do(http.MethodPost, guidepass.CheckoutPath, cookie, "badge=chess&page=req1&offer="+offer)
+		return len(f.stripe.opened) > before
+	}
+
+	golf := f.sell("golf", "golf", "", "")
+	f.wantPage(golf, pageLocked)
+	if !buys(golf, "guide") {
+		t.Error("a holder of another guide cannot buy this one")
+	}
+
+	// A second purchase in the same browser: one cookie opens both, and
+	// the old one opens nothing.
+	both := f.sell("chess", "chess", "", golf)
+	f.wantPage(both, pagePaid)
+	f.wantPage(golf, pageLocked)
+	if n := f.count(`SELECT count(*) FROM guide_devices`); n != 2 {
+		t.Errorf("%d devices, want one for each pass", n)
+	}
+	if buys(both, "guide") {
+		t.Error("a holder was sent to pay for the same guide again")
+	}
+	if !buys(both, "all") {
+		t.Error("a holder of one guide cannot buy them all")
+	}
+
+	// Refunding one purchase leaves the other.
+	all := f.sell("all", "", "", both)
+	f.stripeSends(eventRefunded, map[string]any{keyPayment: "pi_chess", keyRefunded: true})
+	f.wantPage(all, pagePaid)
+	if buys(all, "all") || buys(all, "guide") {
+		t.Error("a holder of every guide was sent to pay again")
+	}
+	f.stripeSends(eventRefunded, map[string]any{keyPayment: "pi_all", keyRefunded: true})
+	f.wantPage(all, pageLocked)
+}
+
+func TestGuidePass_ABuyerWhoWantsUpdates(t *testing.T) {
+	f := newPassFixture(t)
+	f.sell("quiet", "chess", "", "")
+	f.sell("updates", "chess", "2026-12-27T21:00:00Z", "")
+	if n := f.count(`SELECT count(*) FROM guide_passes WHERE updates_agreed_at IS NULL`); n != 1 {
+		t.Errorf("%d buyers who did not agree, want 1", n)
+	}
+	if n := f.count(`SELECT count(*) FROM guide_passes WHERE updates_agreed_at = '2026-12-27T21:00:00Z'`); n != 1 {
+		t.Errorf("%d buyers who agreed then, want 1", n)
+	}
 }
 
 func TestGuidePass_WebhookAndReturnGrantOnePass(t *testing.T) {
@@ -449,6 +537,9 @@ func TestGuidePass_DatabaseFaults(t *testing.T) {
 	if got := f.do(http.MethodPost, guidepass.CheckoutPath, cookie, "badge=chess"); got.status != http.StatusServiceUnavailable {
 		t.Errorf("checkout = %d, want 503", got.status)
 	}
+	if got, _ := f.comeBack(sessionOne, cookie); got.status != http.StatusServiceUnavailable {
+		t.Errorf("return with no device table = %d, want 503", got.status)
+	}
 	f.exec(`REVOKE INSERT, UPDATE ON guide_passes FROM app_runtime`)
 	f.exec(`DELETE FROM guide_passes`)
 	if got, _ := f.comeBack(sessionOne, ""); got.status != http.StatusServiceUnavailable {
@@ -508,21 +599,20 @@ func TestGuideStripe(t *testing.T) {
 			return ""
 		}
 	}
-	const key, secret, price, bucket = "STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_GUIDES_PRICE_ID", "GUIDES_BUCKET" //nolint:gosec // G101: names of variables, not their values
+	const key, secret, bucket = "STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "GUIDES_BUCKET" //nolint:gosec // G101: names of variables, not their values
 	tests := []struct {
 		name   string
 		getenv func(string) string
 		sells  bool
 		err    error
 	}{
-		{"no key", env(secret, "s", price, "p"), false, nil},
+		{"no key", env(secret, "s"), false, nil},
 		{"a key alone", env(key, "sk_live_x"), false, errStripeIncomplete},
-		{"no price", env(key, "sk_live_x", secret, "s"), false, errStripeIncomplete},
-		{"a test key on a local run", env(key, "sk_test_x", secret, "s", price, "p"), true, nil},
-		{"a test key with the real guides", env(key, "sk_test_x", secret, "s", price, "p", bucket, "b"), false, errStripeTestKey},
-		{"a live key without the real guides", env(key, "sk_live_x", secret, "s", price, "p"), false, errStripeLiveKey},
-		{"a live key", env(key, "sk_live_x", secret, "s", price, "p", bucket, "b"), true, nil},
-		{"a restricted live key", env(key, "rk_live_x", secret, "s", price, "p", bucket, "b"), true, nil},
+		{"a test key on a local run", env(key, "sk_test_x", secret, "s"), true, nil},
+		{"a test key with the real guides", env(key, "sk_test_x", secret, "s", bucket, "b"), false, errStripeTestKey},
+		{"a live key without the real guides", env(key, "sk_live_x", secret, "s"), false, errStripeLiveKey},
+		{"a live key", env(key, "sk_live_x", secret, "s", bucket, "b"), true, nil},
+		{"a restricted live key", env(key, "rk_live_x", secret, "s", bucket, "b"), true, nil},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {

@@ -162,6 +162,8 @@ resource "google_cloud_run_v2_service" "sandbox" {
           INTERNAL_OIDC_AUDIENCE = local.sandbox_api_url
           INTERNAL_OIDC_CALLERS  = google_service_account.internal_caller.email
           MAILGUN_DOMAIN         = "sandbox17fcdcb9b2c94ea99261f694e0da20a3.mailgun.org"
+          # Not read anymore: prices are in api/internal/guidepass/prices.json.
+          # Remove it with the next apply.
           STRIPE_GUIDES_PRICE_ID = "price_1UqzD4QCM0Grm0sqPugkzcw1"
         }
         content {

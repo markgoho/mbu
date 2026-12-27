@@ -4,6 +4,7 @@ import (
 	"database/sql"
 	"errors"
 	"net/http"
+	"slices"
 
 	"mbu/api/internal/clock"
 	"mbu/api/internal/guides"
@@ -79,19 +80,43 @@ func (s *Shop) AskOpen() http.Handler {
 func (s *Shop) Open() http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		r.Body = http.MaxBytesReader(w, r.Body, maxFormBytes)
-		link, err := useLink(r.Context(), s.DB, r.PostFormValue("token"), clock.Now(r.Context()))
+		now := clock.Now(r.Context())
+		link, err := useLink(r.Context(), s.DB, r.PostFormValue("token"), now)
 		if errors.Is(err, sql.ErrNoRows) {
 			deadLink(w)
 			return
-		}
-		if err == nil {
-			err = s.openHere(w, r, link.PassID, link.EndsAt)
 		}
 		if err != nil {
 			guides.Unavailable(w, r, err)
 			return
 		}
-		redirect(w, r, s.landing(r.Context(), link.Badge, link.Page))
+		// The mail went to the address of the purchases, so all of them
+		// open here.
+		token, err := s.openHere(w, r, whose{Email: link.Email})
+		if err != nil {
+			guides.Unavailable(w, r, err)
+			return
+		}
+		badges, err := held(r.Context(), s.DB, token, now)
+		if err != nil {
+			// coverage:ignore reason: openHere just used the same pool, so only a failure between the two reaches this
+			guides.Unavailable(w, r, err)
+			// coverage:ignore reason: openHere just used the same pool, so only a failure between the two reaches this
+			return
+		}
+		to := s.landing(r.Context(), link.Badge, link.Page)
+		if to == guideHub || slices.Contains(badges, "") || slices.Contains(badges, link.Badge) {
+			redirect(w, r, to)
+			return
+		}
+		// They asked from a guide they did not buy: say what is open, or
+		// the locked page would look like a link that failed.
+		var open []guides.Link
+		for _, badge := range badges {
+			open = append(open, guides.Link{Path: guidePath(badge, ""), Text: badgeTitle(badge)})
+		}
+		guides.WriteLinks(w, "Your guides are open",
+			"You don't have a pass for the "+badgeTitle(link.Badge)+" guide. This browser now opens:", open)
 	})
 }
 
