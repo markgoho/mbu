@@ -130,12 +130,27 @@ resource "google_cloud_run_v2_service" "api" {
         name  = "MAILGUN_DOMAIN"
         value = "mg.merit-badge.university"
       }
+      # The site's feedback form opens issues here (ADR 0010).
+      env {
+        name  = "FEEDBACK_REPO"
+        value = "markgoho/mbu-feedback"
+      }
+      env {
+        name = "FEEDBACK_GITHUB_TOKEN"
+        value_source {
+          secret_key_ref {
+            secret  = google_secret_manager_secret.feedback_github_token.secret_id
+            version = "latest"
+          }
+        }
+      }
       # The browser origins of the app on the app-site Hosting target
-      # (.firebaserc). csrf.Wrap refuses a state-changing request with any
-      # other Origin header (ADR 0007); unset stops startup.
+      # (.firebaserc), and of the public site, for its forms. csrf.Wrap
+      # refuses a state-changing request with any other Origin header
+      # (ADR 0007); unset stops startup.
       env {
         name  = "EXPECTED_ORIGINS"
-        value = "https://mbu-platform.web.app,https://mbu-platform.firebaseapp.com"
+        value = "https://mbu-platform.web.app,https://mbu-platform.firebaseapp.com,https://merit-badge.university"
       }
       # The published paid counselor guides (guides.tf, ADR 0008).
       env {
@@ -170,10 +185,11 @@ resource "google_cloud_run_v2_service" "api" {
 
   depends_on = [
     google_project_service.enabled["run.googleapis.com"],
-    # A revision whose identity cannot read DATABASE_URL or MAILGUN_API_KEY,
-    # or reach Cloud SQL, does not start.
+    # A revision whose identity cannot read one of its secrets, or
+    # reach Cloud SQL, does not start.
     google_secret_manager_secret_iam_member.pg_app_runtime_dsn_runtime_accessor,
     google_secret_manager_secret_iam_member.mailgun_api_key_runtime_accessor,
+    google_secret_manager_secret_iam_member.feedback_github_token_runtime_accessor,
     google_project_iam_member.api_runtime_cloudsql_client,
   ]
 }

@@ -86,13 +86,12 @@ const (
 	counselorPage = "/merit-badges/first-aid/counselor/req1/"
 	senderAddress = "leader@example.com"
 
-	fieldKind        = "kind"
-	fieldMessage     = "message"
-	fieldPage        = "page"
-	fieldRequirement = "requirement"
-	fieldEmail       = "email"
-	kindProblem      = "problem"
-	labelFeedback    = "feedback"
+	fieldKind     = "kind"
+	fieldMessage  = "message"
+	fieldPage     = "page"
+	fieldEmail    = "email"
+	kindProblem   = "problem"
+	labelFeedback = "feedback"
 )
 
 func TestFeedback_OpensAnIssue(t *testing.T) {
@@ -101,11 +100,11 @@ func TestFeedback_OpensAnIssue(t *testing.T) {
 		fields map[string]string
 		want   openedIssue
 	}{
-		"about a requirement": {
-			map[string]string{fieldKind: kindProblem, fieldMessage: " The link\r\nis broken ", fieldPage: campingPage, fieldRequirement: "4.b"},
+		"about a page": {
+			map[string]string{fieldKind: kindProblem, fieldMessage: " The link\r\nis broken ", fieldPage: campingPage},
 			openedIssue{
-				Title:  "[camping/requirements 4.b] The link is broken",
-				Body:   "**Page:** " + siteURL + campingPage + "#4.b\n**Requirement:** 4.b\n\n```text\nThe link\nis broken\n```\n",
+				Title:  "[camping/requirements] The link is broken",
+				Body:   "**Page:** " + siteURL + campingPage + "\n\n```text\nThe link\nis broken\n```\n",
 				Labels: []string{labelFeedback, kindProblem},
 			},
 		},
@@ -157,7 +156,7 @@ func TestFeedback_RefusesWhatItCannotUse(t *testing.T) {
 		"a message that is too big": {fieldMessage, strings.Repeat("é", 4001)},
 		"another site":              {fieldPage, "https://example.com/"},
 		"a page that is too long":   {fieldPage, "/" + strings.Repeat("a", 300)},
-		"a requirement with markup": {fieldRequirement, "4](x)"},
+		"a page with markup":        {fieldPage, "/a](x)"},
 		"no address":                {fieldEmail, "leader"},
 		"an address with a name":    {fieldEmail, "Lee <" + senderAddress + ">"},
 		"an address with backticks": {fieldEmail, "a`b@example.com"},

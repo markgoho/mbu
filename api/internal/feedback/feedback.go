@@ -40,9 +40,6 @@ var (
 	// pagePath is a page of the site. It has no character that means
 	// something in Markdown or that could name another host.
 	pagePath = regexp.MustCompile(`^/[A-Za-z0-9/_.-]*$`)
-	// requirementPath is a Requirement Path, such as "4.b" or
-	// "2.beef-cattle-option.a".
-	requirementPath = regexp.MustCompile(`^[A-Za-z0-9][A-Za-z0-9_.-]{0,99}$`)
 	// counselorPage is a page written for adults, the only kind that asks
 	// for an email address.
 	counselorPage = regexp.MustCompile(`^/(counselors|merit-badges/[^/]+/counselor)(/|$)`)
@@ -50,11 +47,10 @@ var (
 
 // message is the body the form sends.
 type message struct {
-	Kind        string `json:"kind"`
-	Message     string `json:"message"`
-	Page        string `json:"page"`
-	Requirement string `json:"requirement"`
-	Email       string `json:"email"`
+	Kind    string `json:"kind"`
+	Message string `json:"message"`
+	Page    string `json:"page"`
+	Email   string `json:"email"`
 	// Website is a field no person sees. A script that fills in every
 	// field fills it in too.
 	Website string `json:"website"`
@@ -108,8 +104,6 @@ func (m *message) clean() (field, problem string) {
 		return "message", "the message is longer than 4000 characters"
 	case len(m.Page) > maxPage || !pagePath.MatchString(m.Page):
 		return "page", "not a page of this site"
-	case m.Requirement != "" && !requirementPath.MatchString(m.Requirement):
-		return "requirement", "not a requirement"
 	}
 	if !counselorPage.MatchString(m.Page) {
 		m.Email = ""
@@ -136,16 +130,8 @@ func (m *message) issue(origin string) issue {
 	if where == "" {
 		where = "home"
 	}
-	link := origin + m.Page
-	if m.Requirement != "" {
-		where += " " + m.Requirement
-		link += "#" + m.Requirement
-	}
 	var body strings.Builder
-	body.WriteString("**Page:** " + link + "\n")
-	if m.Requirement != "" {
-		body.WriteString("**Requirement:** " + m.Requirement + "\n")
-	}
+	body.WriteString("**Page:** " + origin + m.Page + "\n")
 	if m.Email != "" {
 		body.WriteString("**Reply to:** `" + m.Email + "`\n")
 	}

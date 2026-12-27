@@ -40,6 +40,13 @@
             "serviceId": "mbu-api",
             "region": "us-east4"
           }
+        },
+        {
+          "source": "/api/feedback",
+          "run": {
+            "serviceId": "mbu-api",
+            "region": "us-east4"
+          }
         }
       ],
       "headers": [
