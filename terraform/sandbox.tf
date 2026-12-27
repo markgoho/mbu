@@ -19,13 +19,7 @@ locals {
     DATABASE_URL          = "mbu-sandbox-pg-dsn"
     STRIPE_SECRET_KEY     = "mbu-sandbox-stripe-key"
     STRIPE_WEBHOOK_SECRET = "mbu-sandbox-stripe-webhook-secret"
-    # Mailgun's own test domain (sandbox….mailgun.org) and its key. It
-    # delivers only to recipients the account authorized. Anyone can buy a
-    # pass here for any address, so the real domain would mail strangers.
-    # The domain is no secret, but it comes with the key, and without it
-    # the API would use the real domain.
-    MAILGUN_API_KEY = "mbu-sandbox-mailgun-key"
-    MAILGUN_DOMAIN  = "mbu-sandbox-mailgun-domain"
+    MAILGUN_API_KEY       = "mbu-sandbox-mailgun-key"
   }
 }
 
@@ -153,6 +147,10 @@ resource "google_cloud_run_v2_service" "sandbox" {
       }
 
       # GUIDES_BUCKET is not set: with it, a test key stops startup.
+      #
+      # MAILGUN_DOMAIN is the test domain of the Mailgun account. It delivers
+      # only to recipients the account authorized. Anyone can buy a pass here
+      # for any address, so the real domain would mail strangers.
       dynamic "env" {
         for_each = {
           GCP_PROJECT_ID         = local.project_id
@@ -163,6 +161,7 @@ resource "google_cloud_run_v2_service" "sandbox" {
           GUIDES_DIR             = "/guides"
           INTERNAL_OIDC_AUDIENCE = local.sandbox_api_url
           INTERNAL_OIDC_CALLERS  = google_service_account.internal_caller.email
+          MAILGUN_DOMAIN         = "sandbox17fcdcb9b2c94ea99261f694e0da20a3.mailgun.org"
           STRIPE_GUIDES_PRICE_ID = "price_1UqzD4QCM0Grm0sqPugkzcw1"
         }
         content {

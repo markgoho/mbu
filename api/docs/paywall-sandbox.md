@@ -36,11 +36,17 @@ Once, as the project owner, on the laptop:
 
 1. `npx firebase-tools hosting:sites:create mbu-sandbox --project merit-badge-university`
 2. In `terraform/`: `terraform apply -target=google_secret_manager_secret.sandbox`. A service whose secret has no value does not start, so the values come before the rest.
-3. `scripts/paywall-sandbox-setup.sh database`, then `scripts/paywall-sandbox-setup.sh mailgun`
-4. Add the sandbox's `sk_test_` key to the secret `mbu-sandbox-stripe-key`. Run this in your own terminal, not through Claude. The prompt shows nothing:
+3. `scripts/paywall-sandbox-setup.sh database`
+4. Add two keys. Run these in your own terminal, not through Claude. The prompts show nothing. First the sandbox's `sk_test_` key:
 
    ```sh
    read -rsp "Stripe sandbox key: " MBU_SANDBOX_STRIPE_KEY && printf %s "$MBU_SANDBOX_STRIPE_KEY" | gcloud secrets versions add mbu-sandbox-stripe-key --project merit-badge-university --data-file=- ; unset MBU_SANDBOX_STRIPE_KEY
+   ```
+
+   Then a sending key of Mailgun's test domain (Mailgun, the domain's **Sending Keys** tab):
+
+   ```sh
+   read -rsp "Mailgun test domain key: " MBU_SANDBOX_MAILGUN_KEY && printf %s "$MBU_SANDBOX_MAILGUN_KEY" | gcloud secrets versions add mbu-sandbox-mailgun-key --project merit-badge-university --data-file=- ; unset MBU_SANDBOX_MAILGUN_KEY
    ```
 
 5. `scripts/paywall-sandbox-setup.sh webhook`
