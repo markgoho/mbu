@@ -478,6 +478,7 @@ func TestDrain_SendsThroughMailgun(t *testing.T) {
 	}
 	for field, want := range map[string]string{
 		"from":              "Merit Badge University <notifications@mg.merit-badge.university>",
+		"h:Reply-To":        "admin@merit-badge.university",
 		"to":                emailParent,
 		"subject":           subjectEnrolled,
 		"text":              "Your scout is enrolled in the Camping merit badge class. See you there!",
