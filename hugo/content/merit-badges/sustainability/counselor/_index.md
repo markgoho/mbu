@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "mostly choices and discussion, plus one outdoor activity"
 counselor: true
 badge: sustainability
 audience:

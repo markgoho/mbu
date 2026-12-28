@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "a 13-week budget and a 7-day diary"
 counselor: true
 badge: personal-management
 audience:

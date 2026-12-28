@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "five days of news, two of four options and a letter to Congress"
 counselor: true
 badge: citizenship-in-the-nation
 audience:

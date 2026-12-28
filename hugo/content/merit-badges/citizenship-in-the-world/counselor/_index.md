@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "mostly conversation, a world map and two ways to meet the world"
 counselor: true
 badge: citizenship-in-the-world
 audience:

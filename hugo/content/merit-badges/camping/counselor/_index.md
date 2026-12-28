@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "20 nights, and most of it happens without you"
 counselor: true
 badge: camping
 audience:

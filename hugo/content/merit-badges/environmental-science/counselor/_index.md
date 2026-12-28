@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "two days outdoors, six pick-one choices and a troop report"
 counselor: true
 badge: environmental-science
 audience:

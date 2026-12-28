@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "water rescues, practiced with a partner"
 counselor: true
 badge: lifesaving
 audience:

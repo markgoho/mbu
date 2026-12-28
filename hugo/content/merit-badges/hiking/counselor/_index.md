@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "five long hikes, each with a plan you approve first"
 counselor: true
 badge: hiking
 audience:

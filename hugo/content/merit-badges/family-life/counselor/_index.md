@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "90 days of chores, two projects and a family meeting"
 counselor: true
 badge: family-life
 audience:

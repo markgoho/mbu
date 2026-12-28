@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "a speech, a public meeting and a troop program"
 counselor: true
 badge: communication
 audience:

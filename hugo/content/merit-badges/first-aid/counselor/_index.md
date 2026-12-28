@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "hands-on skills and a CPR class"
 counselor: true
 badge: first-aid
 audience:
