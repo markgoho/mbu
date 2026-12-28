@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "a bike check, a riding test and seven rides"
 counselor: true
 badge: cycling
 audience:

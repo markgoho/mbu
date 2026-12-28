@@ -1,16 +1,10 @@
 {{- /* A hub tile for one badge's counselor guide. Param: the badge's
   landing Page, which has a guide (mbc/guide-url.html). It shows the badge's
-  emblem and name, linking to the guide, and a muted line: the number of
-  requirements, then a free guide's `tile_note` (what sets this badge
-  apart, e.g. its clocks), or "Paid". */ -}}
+  emblem and name, linking to the guide. A paid guide also gets a muted
+  line, "Paid". */ -}}
 {{- $slug := .File.ContentBaseName -}}
-{{- $n := len (index hugo.Data "merit-badges" $slug).requirements -}}
-{{- $meta := printf "%d requirements" $n -}}
-{{- with .GetPage "counselor" -}}
-  {{- with .Params.tile_note }}{{ $meta = printf "%s · %s" $meta . }}{{ end -}}
-{{- else -}}
-  {{- $meta = printf "%s · Paid" $meta -}}
-{{- end -}}
+{{- $meta := "Paid" -}}
+{{- if .GetPage "counselor" }}{{ $meta = "" }}{{ end -}}
 {{- partial "link-tile.html" (dict
   "url" (partial "mbc/guide-url.html" .)
   "title" (strings.TrimSuffix " Merit Badge" .Title)

@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "ten emergencies, a family plan and a service project"
 counselor: true
 badge: emergency-preparedness
 audience:

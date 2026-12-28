@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "strokes, rescues and dives, shown to you in the water"
 counselor: true
 badge: swimming
 audience:

@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "meals at home, in camp and on the trail"
 counselor: true
 badge: cooking
 audience:

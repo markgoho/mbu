@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "much of it shown on a device"
 counselor: true
 badge: cybersecurity
 audience:

@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "a 12-week program, planned with you first"
 counselor: true
 badge: personal-fitness
 audience:

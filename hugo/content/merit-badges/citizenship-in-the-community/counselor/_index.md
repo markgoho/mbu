@@ -6,7 +6,6 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "a public meeting, an interview and eight hours"
 counselor: true
 badge: citizenship-in-the-community
 audience:
