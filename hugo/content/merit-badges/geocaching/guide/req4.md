@@ -37,6 +37,32 @@ That is why geocaching always needs both technology and common sense. If your un
 Geocaching became practical only after civilian GPS accuracy improved in 2000. Better location precision turned satellite navigation into a hobby that millions of people could use for everyday treasure hunting.
 {{< /drg/did-you-know >}}
 
+### Try it: How far did you "travel" standing still?
+
+Each GPS reading is a new estimate, so the numbers can wander even when you do not. A signal that bounces off a wall or cliff takes a longer path to your receiver, which makes that satellite seem farther away than it is. The next reading may use a slightly different mix of signals and land somewhere else.
+
+This practice exercise is not part of the requirement, but it will help you explain how GPS works. Imagine you set your receiver on a picnic table and it records these four readings:
+
+- **Reading 1:** the starting point
+- **Reading 2:** 7 meters north of reading 1
+- **Reading 3:** 4 meters east of reading 2
+- **Reading 4:** 7 meters south of reading 3
+
+Sketch the four points on paper and connect them in order. Then answer three questions before you read on:
+
+1. How long is the track the GPS recorded?
+2. How far apart are the first and last readings?
+3. How far did the receiver really move?
+
+The track is 7 + 4 + 7 = **18 meters** long. The first and last readings are only **4 meters** apart. The receiver moved **0 meters**, because it never left the table. Adding up every small jump turns errors into distance, which is one reason a recorded hike can come out longer than the trail.
+
+Now test a real device. Put a GPS unit or phone down in an open spot, away from traffic, and leave it still. Write down its coordinates once a minute until you have four readings. Then do the same beside a tall building or under thick trees. Which set of readings is more spread out? If the numbers barely change, that is a real result too, because some devices smooth out small jumps.
+
+{{< drg/external-link
+    title="Science of How — Why Does GPS Drift When You're Standing Still?"
+    url="https://www.scienceofhow.com/gps-drift-when-standing-still/"
+    description="Another worked example, with diagrams, of how a receiver that stays still can record a track." >}}
+
 ## Teaching GPS with the EDGE method
 
 Scouting's Teaching EDGE method gives you a simple way to show your counselor that you can do more than push buttons. EDGE stands for **Explain, Demonstrate, Guide, Enable**.
