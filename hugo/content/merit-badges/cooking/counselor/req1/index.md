@@ -43,7 +43,7 @@ All six foods: meat, fish, chicken, eggs, dairy, vegetables. For each, how to **
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.e" >}}
-Why labels matter, and where on a package they'd find an allergen: in the ingredient list, or in a "Contains" line beside it. They can do it for common allergens like the ones in the text, with the list in front of them if they like. Some hide under other names, such as whey for milk.
+Why labels matter, and where on a package they'd find an allergen: in the ingredient list, or in a "Contains" line beside it. They can do it for the nine groups in the text, with the list in front of them if they like. Some hide under other names, such as whey for milk.
 
 **Ask:** "Here's a box of crackers. Could you serve these to someone who can't have milk? How do you know?"
 {{< /mbc/expect >}}
@@ -68,7 +68,7 @@ Eggs | Kept cold, in the fridge or a cooler, in a carton or case that protects t
 Dairy | Kept cold, in the fridge or on ice in a cooler. Check the date.
 Vegetables | Rinsed under running water, on a clean board.
 Safe temperatures | For when they cook; 1c doesn't ask for them. All chicken and turkey, ground too, and leftovers 165°F. Other ground meat and egg dishes 160°F. Steaks, chops and roasts 145°F, then a three-minute rest. Fish 145°F.
-Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame. The requirement names seven; fish and sesame are worth teaching.
+Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame. The requirement names all nine.
 "May contain" | A voluntary warning. A label without one isn't a promise.
 {{< /mbc/terms >}}
 
@@ -87,5 +87,5 @@ Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy an
 1c: They don't eat meat or fish | They still describe how it's handled. They don't have to touch it.
 1d: They call lactose intolerance an allergy | Not met yet. Ask "Which one could stop someone breathing?"
 1d: They start to tell you about their own allergy | Let them share what they like. Don't ask for more.
-1e: They can only do it for peanuts | Not met yet. The text says allergens. Hand them the list and a label: "Which of these are in here?"
+1e: They can only do it for peanuts | Not met yet. The text names nine groups. Hand them the list and a label: "Which of these are in here?"
 {{< /mbc/qa >}}

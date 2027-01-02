@@ -6,7 +6,7 @@ req_number: "1e"
 prev: "/merit-badges/cooking/guide/req1d/"
 prev_title: "Allergies & Food Illness"
 next: "/merit-badges/cooking/guide/req2a/"
-next_title: "MyPlate Food Groups"
+next_title: "Food Groups & Servings"
 ---
 
 {{< drg/requirement number="1e" />}}
@@ -22,7 +22,7 @@ Labels also help you:
 - **Make healthier choices** by comparing products
 - **Plan balanced meals** by checking serving sizes and nutrient content
 - **Budget wisely** by understanding what you are actually paying for
-- **Follow dietary guidelines** like the MyPlate recommendations you will learn in [Req 2](/merit-badges/cooking/guide/req2a/)
+- **Follow dietary guidelines** like the USDA recommendations you will learn in [Req 2](/merit-badges/cooking/guide/req2a/)
 
 ### Anatomy of a Food Label
 
@@ -42,7 +42,7 @@ If sugar (or one of its many names — high fructose corn syrup, dextrose, sucro
 
 ### Spotting Allergens on Labels
 
-U.S. law requires that the Big Nine allergens be clearly identified on food labels. Manufacturers must do this in one of two ways:
+U.S. law requires that nine major allergens, often called the Big Nine, be clearly identified on food labels: milk, eggs, fish, Crustacean shellfish, tree nuts, wheat, peanuts, soybeans, and sesame. Manufacturers must do this in one of two ways:
 
 **Method 1 — "Contains" statement:** A bold line near the ingredients list that says something like: **Contains: milk, wheat, soy.**
 
@@ -60,7 +60,9 @@ Allergens do not always go by their common names. Here are some tricky ones to w
 | **Soy** | Edamame, miso, tempeh, tofu, textured vegetable protein (TVP) |
 | **Peanuts** | Groundnuts, arachis oil, monkey nuts |
 | **Tree nuts** | Marzipan, nougat, praline, gianduja, nut butters |
-| **Shellfish** | Surimi (imitation crab), glucosamine |
+| **Crustacean shellfish** | Shrimp, crab, lobster, crayfish, glucosamine |
+| **Fish** | Anchovies (in Worcestershire sauce and Caesar dressing), surimi (imitation crab), fish sauce |
+| **Sesame** | Tahini, sesame oil, benne, halvah |
 
 {{< drg/did-you-know >}}
 "May contain" warnings (like "manufactured in a facility that also processes peanuts") are voluntary — companies are not legally required to include them. If you are cooking for someone with a severe allergy, contact the manufacturer directly if you are unsure about cross-contact risk.

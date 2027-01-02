@@ -12,7 +12,7 @@
     },
     {
       "id": "two-evacuation-routes",
-      "file": "req2a.md",
+      "file": "req2f.md",
       "style": "diagram",
       "drawn": true,
       "description": "A street map with two different routes from home to one meeting place, one solid and one dashed",
@@ -23,7 +23,7 @@
     },
     {
       "id": "smoke-detector-test",
-      "file": "req2b.md",
+      "file": "req2e.md",
       "description": "A Scout reaching up to press the test button on a smoke detector mounted on a hallway ceiling",
       "width": 800,
       "height": 447,
@@ -31,7 +31,7 @@
     },
     {
       "id": "home-escape-plan",
-      "file": "req2b.md",
+      "file": "req2e.md",
       "style": "diagram",
       "drawn": true,
       "description": "A floor plan with a first way out of every room through the front door and a second way out through a window, all ending at one tree",
@@ -42,7 +42,7 @@
     },
     {
       "id": "disaster-kit-spread",
-      "file": "req2c.md",
+      "file": "req2g.md",
       "description": "A family disaster kit laid out on a table showing water jugs, canned food, flashlights, batteries, first aid kit, weather radio, and important documents in a waterproof bag",
       "width": 800,
       "height": 447,
@@ -50,34 +50,15 @@
     },
     {
       "id": "ground-to-air-signals",
-      "file": "req5.md",
+      "file": "req4.md",
       "description": "Overhead view of large ground-to-air signal symbols (V, X, arrow) made from rocks and branches arranged on a sandy clearing in a forest opening",
       "width": 800,
       "height": 447,
       "v": "960c8e7e"
     },
     {
-      "id": "stretcher-carry-trail",
-      "file": "req6.md",
-      "description": "Four Scouts working as a team to carry a stretcher along a narrow woodland trail, communicating and watching the path",
-      "width": 800,
-      "height": 447,
-      "v": "f81729df"
-    },
-    {
-      "id": "blanket-stretcher-folds",
-      "file": "req6.md",
-      "style": "diagram",
-      "drawn": true,
-      "description": "End view of a blanket stretcher in three steps: one pole on the blanket, the second pole on the folded part, the rest folded back over",
-      "value": "Shows how the layers wrap both poles, which is what holds the patient",
-      "width": 960,
-      "height": 890,
-      "v": "d95481bb"
-    },
-    {
       "id": "incident-command-chart",
-      "file": "req7.md",
+      "file": "req5.md",
       "style": "diagram",
       "drawn": true,
       "description": "The Incident Commander above four equal sections: Operations, Planning, Logistics and Finance",

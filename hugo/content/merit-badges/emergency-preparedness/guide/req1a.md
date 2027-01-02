@@ -6,7 +6,7 @@ req_number: "1a"
 prev: "/merit-badges/emergency-preparedness/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/emergency-preparedness/guide/req1b/"
-next_title: "10 Emergency Scenarios"
+next_title: "Six Kinds of Emergencies"
 ---
 
 {{< drg/requirement number="1a" />}}
@@ -35,7 +35,7 @@ Prevention means taking action to avoid an emergency in the first place. This is
 - Checking weather forecasts before a hike prevents getting caught in a storm.
 
 {{< drg/tip >}}
-Prevention is the most powerful aspect because it eliminates the emergency entirely. When reviewing your 10 emergency scenarios for Requirement 1b, always start by asking: "Could this have been prevented?"
+Prevention is the most powerful aspect because it eliminates the emergency entirely. When reviewing your six emergencies for Requirement 1b, always start by asking: "Could this have been prevented?"
 {{< /drg/tip >}}
 
 ---
@@ -145,11 +145,11 @@ These five aspects are not separate steps that happen one at a time. They overla
 | Recovery | After | Restore and rebuild |
 
 {{< drg/tip >}}
-As you work through Requirement 1b, use these five aspects as column headers in your chart. For each emergency scenario, think through what you can do at each stage. This framework will serve you through the entire merit badge.
+As you work through Requirement 1b, use these five aspects as column headers in your chart. For each emergency, think through what you can do at each stage. This framework will serve you through the entire merit badge.
 {{< /drg/tip >}}
 
 ### Video Resource
 
 {{< drg/video title="5 Steps of Disaster Risk Management" url="https://youtu.be/xjlPmSXj24Y" >}}
 
-{{< drg/next-page text="You now understand the five aspects of emergency preparedness — the framework you will use throughout this badge." teaser="Apply these five aspects to 10 real emergency scenarios and build your preparedness chart." url="/merit-badges/emergency-preparedness/guide/req1b/" >}}
+{{< drg/next-page text="You now understand the five aspects of emergency preparedness — the framework you will use throughout this badge." teaser="Apply these five aspects to six kinds of emergencies and build your chart." url="/merit-badges/emergency-preparedness/guide/req1b/" >}}

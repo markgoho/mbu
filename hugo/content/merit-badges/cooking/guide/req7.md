@@ -19,7 +19,7 @@ This is a **choose one** requirement. Read both options below, pick the one that
 
 {{< drg/requirement number="7a" />}}
 
-The culinary world offers a wide range of careers — far beyond what most people think of when they hear "cooking job." Here are several paths to consider (you need to identify three and research one in depth):
+The culinary world offers a wide range of careers — far beyond what most people think of when they hear "cooking job." Here are several paths to consider (look at several, then research one in depth):
 
 **Executive Chef / Head Chef**
 The leader of a restaurant kitchen. An executive chef creates menus, manages staff, orders ingredients, controls costs, and ensures every plate meets their standards. Most executive chefs have years of experience and formal culinary training.
@@ -49,7 +49,8 @@ When researching a career, look at the Bureau of Labor Statistics (BLS) Occupati
 **What to research for your chosen career:**
 - Education and training required (culinary school, college degree, apprenticeship?)
 - Certifications (ServSafe, ACF certification?)
-- Typical starting salary and salary range for experienced professionals
+- Salary, from entry level to experienced
+- Job duties — what does a normal day look like?
 - Job outlook — is the field growing or shrinking?
 - Advancement path — where can you go from the entry-level position?
 - Expenses to get started (tuition, equipment, licensing fees)
@@ -63,7 +64,7 @@ When researching a career, look at the Bureau of Labor Statistics (BLS) Occupati
 
 ---
 
-### Option B — Cooking as a Hobby or Healthy Lifestyle
+### Option B — A Hobby, Volunteer Activity, or Healthy Lifestyle
 
 {{< drg/requirement number="7b" />}}
 
@@ -87,12 +88,15 @@ The skills from this merit badge translate directly to a lifetime of outdoor coo
 **Meal Prep and Budget Cooking**
 Learning to plan, prep, and cook a week's worth of meals in advance is a practical hobby that saves time and money. It is especially valuable for college students and young adults.
 
-**What to research for your chosen hobby:**
-- What additional skills or training would help you improve?
-- What equipment or tools would you invest in?
+**Volunteering**
+Soup kitchens, community meals, and food pantries need helpers, and so do troop and pack dinners. Ask about the youngest age and whether a parent has to come along.
+
+**What to research for your choice:**
+- What training would you need?
+- What would it cost, such as equipment, classes, or ingredients?
 - Are there local clubs, classes, or communities you could join?
 - What are your short-term goals (next 6 months) and long-term goals (next 5 years)?
-- What organizations could support your growth?
+- What organizations promote or support it?
 
 {{< drg/did-you-know >}}
 People who often cook dinner at home eat healthier and take in fewer calories than people who cook less, according to a study described by Harvard Health. Cooking is not just a hobby — it is a health strategy.
@@ -109,6 +113,6 @@ People who often cook dinner at home eat healthier and take in fewer calories th
     description="Research-backed insights on how learning to cook improves your diet, social life, and overall well-being." >}}
 
 {{< drg/next-page
-    text="You have explored careers or hobbies in cooking."
+    text="You have explored a career, hobby, volunteer activity, or healthy lifestyle in cooking."
     teaser="Go beyond the badge with deep dives, real-world experiences, and organizations to join."
     url="/merit-badges/cooking/guide/extended-learning/" >}}

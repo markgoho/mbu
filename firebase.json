@@ -3,7 +3,12 @@
     {
       "target": "main-site",
       "public": "hugo/public",
-      "ignore": ["firebase.json", "**/.DS_Store", "**/.git/**", "**/node_modules/**"],
+      "ignore": [
+        "firebase.json",
+        "**/.DS_Store",
+        "**/.git/**",
+        "**/node_modules/**"
+      ],
       "redirects": [
         {
           "source": "/worksheets/:slug-worksheet.pdf",
@@ -18,6 +23,56 @@
         {
           "source": "/merit-badges/familylife/:rest*",
           "destination": "/merit-badges/family-life/:rest*",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/cycling/guide/req2{,/}",
+          "destination": "/merit-badges/cycling/guide/req2a/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/cycling/guide/req5{,/}",
+          "destination": "/merit-badges/cycling/guide/req4/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/cycling/guide/req6a{,/}",
+          "destination": "/merit-badges/cycling/guide/req5a/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/cycling/guide/req6b{,/}",
+          "destination": "/merit-badges/cycling/guide/req5b/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/guide/req8{,/}",
+          "destination": "/merit-badges/emergency-preparedness/guide/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/guide/req9{,/}",
+          "destination": "/merit-badges/emergency-preparedness/guide/req6/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/guide/req10{,/}",
+          "destination": "/merit-badges/emergency-preparedness/guide/req7/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/counselor/req8{,/}",
+          "destination": "/merit-badges/emergency-preparedness/counselor/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/counselor/req9{,/}",
+          "destination": "/merit-badges/emergency-preparedness/counselor/req6/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/counselor/req10{,/}",
+          "destination": "/merit-badges/emergency-preparedness/counselor/req7/",
           "type": 301
         },
         {

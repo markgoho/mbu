@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/cycling/guide/req6b/"
-prev_title: "Trail Biking Option"
+prev: "/merit-badges/cycling/guide/req6/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction
@@ -16,7 +16,7 @@ Getting the right bike fit is one of the best investments you can make as a cycl
 
 There are five key contact points between your body and the bike: hands (two), feet (two), and seat (one). Each one needs to be set up correctly.
 
-- **Saddle height:** You covered the basics in Requirement 4b. As you ride more, you will fine-tune this. A difference of just 5 millimeters can affect your comfort and power on a long ride.
+- **Saddle height:** You covered the basics in Requirement 3a. As you ride more, you will fine-tune this. A difference of just 5 millimeters can affect your comfort and power on a long ride.
 - **Saddle fore/aft:** Slide the saddle forward or back on its rails to position your knee directly over the pedal spindle when the cranks are level.
 - **Handlebar reach:** If you feel stretched out or cramped, you may need a shorter or longer stem. Comfortable reach means a slight bend in the elbows with relaxed shoulders.
 - **Handlebar width:** Your handlebars should be approximately the same width as your shoulders.
@@ -65,7 +65,6 @@ You do not need expensive gear to ride safely. A good set of rechargeable lights
 {{< /drg/tip >}}
 
 ### F. Cycling Experiences
-
 
 Ready to take your riding to the next level? These experiences will challenge you and create memories that last a lifetime.
 

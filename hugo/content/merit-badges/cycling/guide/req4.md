@@ -1,187 +1,156 @@
 ---
-title: "Inspect, Adjust & Repair"
+title: "Basic Bike Handling"
 layout: guide
-group_title: "4. Bicycle Maintenance"
+group_title: "4. Basic Skills"
 req_number: "4"
 prev: "/merit-badges/cycling/guide/req3/"
-prev_title: "Clothing, Gear & Helmets"
-next: "/merit-badges/cycling/guide/req5/"
-next_title: "Basic Bike Handling"
+prev_title: "Clean, Adjust & Repair"
+next: "/merit-badges/cycling/guide/req5a/"
+next_title: "Road Biking Option"
 ---
 
 {{< drg/requirement number="4" />}}
 
-A well-maintained bicycle is a safe bicycle. Knowing how to inspect, adjust, and repair your bike is one of the most practical skills you will learn in this merit badge. It saves money, keeps you safe, and builds the confidence to ride anywhere.
+This requirement is all about demonstrating that you can control your bike confidently and safely. Your counselor will watch you perform each of these skills, so practice them until they feel natural. If your bike has no gears, you can skip the shifting part. The requirement says so.
 
-### The Pre-Ride Safety Check
+### Mounting Your Bicycle
 
-Before every ride, you should do a quick inspection to make sure your bike is ready. A common method is the **ABC Quick Check**:
+It sounds simple, but there is a right way to get on a bike — one that keeps you balanced and in control from the start.
 
-{{< drg/checklist title="ABC Quick Check" subtitle="Do this before every ride" >}}
-- **A — Air:** Squeeze your tires. Are they firm? Check that they are inflated to the pressure listed on the tire sidewall.
-- **B — Brakes:** Squeeze each brake lever. Do the brakes engage firmly before the lever touches the handlebar? Do the pads contact the rim (or rotor) evenly?
-- **C — Chain:** Look at your chain. Is it clean and lubricated? Does it run smoothly without skipping or grinding?
-- **Quick — Quick releases:** If your wheels have quick-release levers, make sure they are fully closed and tight. Give each wheel a tug to confirm it is secure.
-- **Check — Check it over:** Take a quick look at the whole bike. Are the handlebars straight? Is the seat at the right height? Is anything loose, cracked, or missing?
-{{< /drg/checklist >}}
+1. Stand on the left side of the bike (the side away from the chain and gears).
+2. Squeeze both brakes to keep the bike from rolling.
+3. Swing your right leg over the saddle.
+4. Place one foot on a pedal at the 2 o'clock position (slightly forward and up). This gives you power to push off.
+5. Release the brakes, push down on the pedal, and lift yourself onto the saddle as the bike begins to move.
 
 {{< drg/tip >}}
-The ABC Quick Check takes less than 60 seconds once you get the hang of it. Make it a habit — like putting on your helmet — and you will catch problems before they strand you on the side of the road.
+The "power pedal" start (placing your pedal at 2 o'clock) gives you a strong first stroke so you can get up to balancing speed quickly. Practice this on a flat surface until it feels smooth.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/abc-quick-check.avif" alt="A Scout crouches beside a bicycle and presses the front tire to check that it is firm, while another Scout watches" >}}
+### Starting and Stopping
 
-### Clean Your Bike
+#### Normal Starts
 
-The requirement says to clean your bike as well as adjust it. Clean it before the inspection, because worn or broken parts are easier to see on a clean bike.
+Use the power pedal technique described above. Push off, get both feet on the pedals, and begin pedaling smoothly. Avoid wobbling — start in a low gear so you can accelerate without straining.
 
-- Wash the frame, spokes, rims, and tires with a soft brush or rag and mild soapy water. Rinse and dry.
-- Brush the chain, chainrings, cassette, and derailleurs with bike degreaser or dish soap. Wipe them dry, then lubricate the chain.
-- Wipe the rims or brake rotors with a clean, dry rag. Keep wax and oil off them.
-- Never use a high-pressure washer. It forces water into the bearings, and they rust.
+#### Normal Stops
 
-### Requirement 4a — Safety Inspection Points
+1. Stop pedaling and coast briefly.
+2. Apply both brakes gradually and evenly. The front brake does most of the stopping, so squeeze it smoothly and never grab it.
+3. As the bike slows, shift your weight slightly back.
+4. Just before you stop, lean the bike slightly to one side and place that foot on the ground.
 
-{{< drg/requirement number="4a" />}}
+#### Emergency Stops
 
-Beyond the pre-ride ABC check, there are deeper inspection points to check on a regular basis (weekly for frequent riders, or before longer rides):
-
-{{< drg/checklist title="Regular Inspection Points" subtitle="Check these weekly or before long rides" >}}
-- Tires: Look for cuts, bulges, embedded glass or thorns, and worn tread. Replace tires with visible cord or deep cuts.
-- Wheels: Spin each wheel and watch for wobbles (side-to-side movement). A wobbly wheel may need truing.
-- Spokes: Squeeze pairs of spokes together. They should feel firm and evenly tensioned. A loose or broken spoke needs repair.
-- Brakes: Check pad wear. Most brake pads have wear indicators — replace them when the grooves are gone. Make sure cables move freely without fraying.
-- Chain: A worn chain causes poor shifting and accelerates wear on your gears. A bike shop can measure chain stretch.
-- Pedals: Spin them — they should rotate smoothly. Check that they are tight on the crank arms.
-- Handlebars and stem: Grab the front wheel between your knees and try to twist the handlebars. They should not move. Check that the stem bolts are tight.
-- Seat and seat post: The seat should not tilt or twist when you push on it. The seat post clamp should be tight.
-- Reflectors and lights: Make sure all required reflectors and lights are present and working.
-{{< /drg/checklist >}}
-
-### Requirement 4b — Saddle and Handlebar Fit
-
-{{< drg/requirement number="4b" />}}
-
-A properly fitted bike prevents injury and makes riding more comfortable and efficient. Two adjustments matter most: saddle height and handlebar position.
-
-#### Saddle Height
-
-Your saddle height affects your power, comfort, and knee health. Here's how to set it:
-
-1. Sit on the bike with one pedal at the lowest point (6 o'clock position).
-2. Place your heel on the pedal. Your leg should be fully extended — straight but not locked.
-3. Now put the ball of your foot on the pedal (normal pedaling position). Your knee should have a slight bend — about 25 to 30 degrees.
-
-If your hips rock side-to-side when you pedal, your saddle is too high. If your knees feel crunched or you bounce on the seat, it is too low.
-
-#### Saddle Fore/Aft Position
-
-The saddle also slides forward and backward on its rails. With the pedals level (3 o'clock and 9 o'clock), your forward knee should be directly over the pedal axle. Adjust the saddle position until this lines up.
-
-#### Handlebar Height and Reach
-
-For most recreational and fitness riding, the handlebars should be level with or slightly above the saddle. This puts you in a comfortable, upright position. As you become more experienced and want a more aerodynamic position, you may lower them — but start high for comfort.
-
-{{< drg/did-you-know >}}
-Professional cyclists spend hours in wind tunnels perfecting their bike fit. Even a few millimeters of saddle height change can affect power output and comfort over a long ride.
-{{< /drg/did-you-know >}}
-
-### Requirement 4c — Brakes and Derailleurs
-
-{{< drg/requirement number="4c" />}}
-
-#### Brake Adjustment
-
-Your brakes need to stop you quickly and evenly. Here is what to check:
-
-- **Rim brakes:** The pads should contact the rim squarely — not rubbing the tire or missing the rim. The gap between pad and rim should be about 1–2 mm on each side. Adjust using the barrel adjuster on the brake lever or the cable anchor bolt.
-- **Disc brakes:** The rotor should spin freely between the pads without rubbing. If the brake squeals or rubs, the caliper may need to be realigned. Hydraulic disc brakes are self-adjusting for pad wear; mechanical disc brakes may need cable tension adjustment.
-
-#### Derailleur Adjustment
-
-The derailleur moves your chain between gears. When properly adjusted, gear changes are smooth and quiet. When misadjusted, the chain skips, rattles, or falls off.
-
-- **Limit screws:** Prevent the chain from shifting too far inward (into the spokes) or too far outward (off the smallest gear). Adjustment requires a small Phillips or flathead screwdriver.
-- **Cable tension:** Controls how precisely the derailleur moves between gears. Use the barrel adjuster on the shifter or derailleur to fine-tune.
-- **Indexing:** Shift through all gears. If the chain hesitates when shifting to a larger gear, increase cable tension slightly. If it hesitates when shifting to a smaller gear, decrease tension.
-
-{{< drg/tip >}}
-Derailleur adjustment can be tricky. If you are new to it, watch a tutorial video and practice on your own bike before your counselor meeting. A bike stand or a friend holding the bike makes it much easier.
-{{< /drg/tip >}}
-
-### Requirement 4d — Lubrication Points
-
-{{< drg/requirement number="4d" />}}
-
-A properly lubricated bike runs quieter, shifts better, and lasts longer. Here are the key points that need regular lubrication:
-
-{{< drg/checklist title="Lubrication Points" subtitle="Keep your bike running smoothly" >}}
-- Chain: The most important part to lubricate. Apply chain lube to each link while slowly turning the pedals backward. Wipe off the excess — a wet, drippy chain attracts dirt and grit.
-- Derailleur pivot points: A small drop of oil on each pivot keeps the derailleurs moving freely.
-- Brake pivot points: A tiny drop of oil on the pivot bolt (not on the pads or rims!) keeps brakes operating smoothly.
-- Cable housings: If cables feel sticky, a drop of lube where the cable enters the housing helps them slide freely.
-- Pedal threads: Apply grease to the pedal threads before installing them to prevent them from seizing in the crank arms.
-- Seat post: Apply a thin layer of grease to prevent the seat post from seizing inside the frame. (For carbon frames, use carbon-specific assembly paste instead of grease.)
-{{< /drg/checklist >}}
+An emergency stop is a maximum-effort stop — you need to go from full speed to zero in the shortest distance possible. The requirement doesn't name it, but practice it anyway. This skill could save your life.
 
 {{< drg/safety-first >}}
-Never get lubricant on your brake pads, brake rotors, or wheel rims. Oil on braking surfaces eliminates your stopping power and can be extremely dangerous. If you accidentally contaminate a braking surface, clean it immediately with rubbing alcohol.
+In an emergency stop, apply both brakes firmly and simultaneously. Shift your weight as far back as possible — slide your rear end behind the saddle if needed. This prevents the rear wheel from lifting off the ground and throwing you over the handlebars. Practice this skill at moderate speeds in a safe, open area until the technique is automatic.
 {{< /drg/safety-first >}}
 
-### Requirement 4e — Fixing a Flat Tire
-
-{{< drg/requirement number="4e" />}}
-
-Flat tires happen to everyone. Being able to fix one on the side of the road is an essential cycling skill. Practice this at home until you can do it confidently.
-
-{{< drg/checklist title="Fixing a Flat" subtitle="Step by step" >}}
-- Remove the wheel from the bike. For rear wheels, shift to the smallest gear first to make removal easier.
-- Deflate the tube completely by pressing the valve core.
-- Insert tire levers under the tire bead (the edge that hooks onto the rim) and pry one side of the tire off the rim. Work around the wheel with the levers until one side of the tire is free.
-- Pull the tube out of the tire.
-- For this requirement, slip the other side of the tire off the rim too, so the tire comes all the way off. On a ride, one side is usually enough.
-- Inspect the inside of the tire by running your fingers carefully along the interior. Feel for the object that caused the flat (a thorn, piece of glass, or wire). Remove it so it doesn't puncture your new tube.
-- If patching: Find the hole by inflating the tube slightly and listening or feeling for escaping air. Rough up the area around the hole with sandpaper, apply rubber cement, wait for it to get tacky, and press the patch firmly in place.
-- If the tire is all the way off, put one side back on the rim before the tube goes in.
-- Put the patched or new tube into the tire, starting at the valve. Tuck it neatly inside the tire all the way around.
-- Push the tire bead back onto the rim using your hands. Avoid using tire levers for this step if possible — they can pinch and puncture the tube.
-- Inflate the tire to the pressure listed on the sidewall. Check that the tire is seated evenly on the rim.
-- Reinstall the wheel and confirm the brakes are working.
-{{< /drg/checklist >}}
-
-{{< drg/be-prepared title="Flat Tire on the Trail?" >}}
-- Always carry a spare tube, tire levers, and a mini pump or CO2 inflator on every ride.
-- A CO2 inflator is faster than a hand pump but gives you only one shot — carry a backup.
-- Practice at home before you need to do it on the road. A relaxed, practiced repair takes 10 minutes; a panicked first attempt can take 30.
+{{< drg/be-prepared title="Practice Emergency Stops" >}}
+- Find an empty parking lot or quiet street.
+- Start at a moderate speed (about 10–12 mph).
+- Pick a line on the ground and try to stop before reaching it.
+- Gradually increase your speed as your technique improves.
+- Practice in both dry and wet conditions — wet braking distances are much longer.
 {{< /drg/be-prepared >}}
 
-### Requirement 4f — Meeting Local Laws
+{{< drg/image src="images/emergency-stop-position.avif" alt="A cyclist from the side in a hard stop, with hips moved back behind the saddle, arms reaching forward, pedals level and hands squeezing both brakes" >}}
 
-{{< drg/requirement number="4f" />}}
+### Riding in a Straight Line
 
-This ties back to what you learned in Requirement 2. Most local laws require:
+Riding in a straight line sounds easy, but it takes practice — especially at low speeds. A cyclist who weaves is unpredictable and unsafe, especially in traffic.
 
-- A working front brake and rear brake
-- A white front light visible from 500 feet (for night riding)
-- A red rear reflector or red rear light visible from 300 feet
-- A bell or horn (in some cities)
-- Reflectors on pedals and wheels (in some states)
+Tips for straight-line riding:
+- Look ahead, not down at your front wheel. Your bike follows your eyes.
+- Keep a relaxed but firm grip on the handlebars. Tight, white-knuckle grips cause wobbling.
+- Use your core muscles (abs and back) to stabilize your body, not your arms.
+- Practice riding along a painted line in a parking lot. Try to keep your front wheel on the line for 50 feet, then 100 feet.
 
-Check your state and local regulations and make sure your bike meets every requirement before your counselor inspection.
+### Turning
+
+Turning a bicycle is different from turning a car. Your body, not just the handlebars, controls the direction.
+
+#### Slow-Speed Turns
+
+At low speeds, you steer by turning the handlebars in the direction you want to go and leaning your body slightly. Keep pedaling through the turn to maintain balance.
+
+#### High-Speed Turns
+
+At higher speeds, you lean the bike into the turn. The faster you go, the more you lean. Your inside pedal should be up (at 12 o'clock) to avoid scraping the ground, and your outside pedal should be down (at 6 o'clock) with your weight pressing into it.
+
+{{< drg/tip >}}
+Look through the turn, not at the ground in front of your wheel. Your bike goes where your eyes go. Pick a spot at the exit of the turn and focus on it as you lean through.
+{{< /drg/tip >}}
+
+### Shifting Gears
+
+Modern bikes have many gears — anywhere from 7 to 30 or more. Knowing when and how to shift keeps you pedaling efficiently and prevents mechanical problems.
+
+#### When to Shift
+
+- **Shift before you need to.** If you see a hill coming, shift to an easier gear before you start climbing — not halfway up when you are straining.
+- **Shift to maintain cadence.** Cadence is your pedaling speed, measured in revolutions per minute (RPM). A comfortable cadence for most riders is 70–90 RPM. If your legs are spinning too fast, shift to a harder gear. If you are grinding slowly, shift to an easier gear.
+
+#### How to Shift
+
+- **Ease up on the pedals slightly** while shifting. The chain needs a moment of reduced tension to move smoothly between gears.
+- **Shift one gear at a time.** Avoid shifting multiple gears at once — it can cause the chain to skip or drop.
+- **Never shift under heavy load** (like standing and mashing up a steep hill). This puts enormous stress on the chain and derailleur and can cause damage.
+
+{{< drg/did-you-know >}}
+On a bike with both front and rear gears, the front gears (chainrings) make big changes in difficulty, while the rear gears (cassette) make smaller, fine-tuning adjustments. Think of the front as "big jumps" and the rear as "fine-tuning."
+{{< /drg/did-you-know >}}
+
+### Scanning for Traffic and Hazards
+
+Scanning means looking all around for traffic and hazards, including behind you. Keep your eyes moving: far ahead, close in front, to both sides, and back again. Looking behind you while riding in a straight line takes the most practice. It is hard for new cyclists because turning your head tends to pull the handlebars and cause you to swerve.
+
+{{< drg/image src="images/cyclist-scanning-road.avif" alt="A Scout in a bright yellow jersey and a helmet looks over a shoulder while riding, with both hands on the handlebars" >}}
+
+{{< drg/checklist title="Scanning Technique" subtitle="Look behind without swerving" >}}
+- Keep a firm grip on the handlebars with your right hand and a light grip with your left.
+- Drop your left hand to your side (or onto your left thigh).
+- Turn your head and look over your left shoulder.
+- Bring your head back and return your hand to the handlebar.
+- Practice this in a parking lot along a painted line — you should be able to scan without drifting off the line.
+{{< /drg/checklist >}}
+
+{{< drg/tip >}}
+Scanning is essential for changing lanes, making left turns, and being aware of traffic behind you. Practice it daily until it is second nature. Your counselor will check that you can scan without swerving.
+{{< /drg/tip >}}
+
+### Signaling
+
+Hand signals communicate your intentions to drivers and other cyclists. You learned the specific signals in [Requirement 1e](/merit-badges/cycling/guide/req1e/) — now you need to demonstrate them while riding.
+
+The key is timing: signal early enough for others to react (at least 100 feet before your turn), then return your hand to the handlebar before you make the maneuver. You need both hands on the handlebars to control the bike during a turn or stop.
+
+### Putting It All Together
+
+When your counselor evaluates you, they are looking for smooth, confident execution of all these skills. The best way to prepare is to practice each skill individually and then combine them into a continuous ride:
+
+1. Mount the bike using the power pedal start.
+2. Ride in a straight line for 50–100 feet.
+3. Shift through several gears smoothly, if your bike has them.
+4. Scan over your left shoulder without swerving.
+5. Signal a left turn and execute it.
+6. Signal a right turn and execute it.
+7. Come to a normal, controlled stop.
+8. Ride again and practice an emergency stop.
 
 ### Explore More Resources
 
-{{< drg/video title="Checklist, Maintenance, and Inspection | Scouting America" url="https://vimeo.com/1125028194" >}}
+{{< drg/video title="Mastering Basic Bicycle Handling Skills | Scouting America" url="https://vimeo.com/1125028294" >}}
 
-{{< drg/video title="Changing a Tire with Disc Brakes | Scouting America" url="https://vimeo.com/1125028160" >}}
+{{< drg/video title="Bike Tips: Proper Shifting Technique" url="https://youtu.be/7kc-CHtlQyM" >}}
 
-{{< drg/video title="Changing a Tire with Caliper Brakes | Scouting America" url="https://vimeo.com/1125028134" >}}
+{{< drg/video title="Bicycle Safer Journey" url="https://youtu.be/XMj_95C5ihk" >}}
 
-{{< drg/external-link title="5 Things to Check Before Every Bike Ride — Scout Life" url="https://scoutlife.org/features/169458/5-things-to-check-before-every-bike-ride/" description="A quick guide to pre-ride safety checks from Scout Life magazine." >}}
-
-{{< drg/external-link title="Bicycle Safety Checklist (PDF)" url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Cycling/Bicycle%20Safety%20Checklist.pdf" description="The official Scouting America bicycle safety checklist — print it out and use it." >}}
+{{< drg/external-link title="People for Bikes — Riding Skills" url="https://www.peopleforbikes.org/" description="Resources for becoming a more confident and skilled cyclist." >}}
 
 {{< drg/next-page
-    text="Now that your bike is clean, adjusted, and road-ready"
-    teaser="it's time to learn the bike handling skills you will demonstrate for your counselor."
-    url="/merit-badges/cycling/guide/req5/" >}}
+    text="You have the basic handling skills."
+    teaser="Choose your kind of riding: road, mountain, or mixed trails, paths, and streets."
+    url="/merit-badges/cycling/guide/req5a/" >}}

@@ -22,12 +22,12 @@ Ask yourself:
 - **Fruits and vegetables:** Do you eat them at every meal, or are they missing from most of your plate?
 - **Whole grains vs. refined grains:** Is most of your bread and pasta white, or do you choose whole grain options?
 - **Protein variety:** Do you eat the same protein source every day, or do you mix it up with poultry, fish, beans, and nuts?
-- **Dairy:** Are you getting three cups a day, including options like yogurt and cheese?
+- **Dairy:** Are you getting three servings a day, or fortified alternatives?
 - **Sugary drinks:** How many sodas, sports drinks, or sweet teas do you drink in a day?
 - **Snacking:** Are your snacks nutrient-rich (fruit, nuts, yogurt) or mostly empty calories (chips, candy, cookies)?
 
 {{< drg/tip >}}
-Try the "plate test" at your next meal. Look at your plate and mentally divide it into sections. Does it look like the MyPlate model — half fruits and vegetables, a quarter protein, a quarter grains? If your plate is mostly one color, it is probably not balanced.
+Try the "plate test" at your next meal. Look at your plate and mentally divide it into sections. Are there vegetables or fruit, a protein food, and a whole grain? What is missing? If your plate is mostly one color, it is probably not balanced.
 {{< /drg/tip >}}
 
 ### Common Eating Habits to Improve
@@ -44,11 +44,11 @@ Here are patterns that many teens (and adults) recognize in themselves:
 
 **Not enough variety.** Eating the same foods every day means you miss out on nutrients found in other foods. Challenge yourself to try one new fruit, vegetable, or whole grain each week.
 
-{{< drg/image src="images/healthy-vs-typical-plate.avif" alt="Side-by-side comparison of two plates: one with a typical teen meal (burger, fries, soda) and one following MyPlate guidelines (grilled chicken, vegetables, brown rice, fruit, water)" >}}
+{{< drg/image src="images/healthy-vs-typical-plate.avif" alt="Side-by-side comparison of two plates: one with a typical teen meal (burger, fries, soda) and one following healthy eating guidelines (grilled chicken, vegetables, brown rice, fruit, water)" >}}
 
 ### Setting Realistic Goals
 
-Your counselor does not expect you to overhaul your entire diet overnight. What they want to see is that you can identify one or two specific, realistic changes and explain why they matter.
+Your counselor does not expect you to overhaul your entire diet overnight. What they want to see is that you can name a few specific, realistic changes that would bring you closer to the current USDA guidelines, and explain why they matter.
 
 Good examples of realistic goals:
 
@@ -60,6 +60,12 @@ Good examples of realistic goals:
 {{< drg/did-you-know >}}
 Research shows that people who cook their own meals at home eat more fruits, vegetables, and whole grains — and consume less sugar, fat, and sodium — compared to people who eat out frequently. By earning this merit badge, you are already building one of the most important healthy eating habits there is.
 {{< /drg/did-you-know >}}
+
+### Fitting It to Your Own Needs
+
+The guidelines are for most people. Your changes should fit you. If you have a food allergy, diabetes, or another special dietary need, or your family doesn't eat certain foods, plan around it. For example, a Scout who can't have milk might add fortified soy milk or lactose-free yogurt. If a doctor or dietitian has given you a plan, follow that plan.
+
+You choose how much of this to share with your counselor.
 
 ### Making It Stick
 

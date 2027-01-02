@@ -14,7 +14,9 @@ A day hike is enough. It's the only requirement where the food has to be carried
 - **One breakfast, one lunch, one dinner, one snack.** None repeats a menu from 4 or 5 ([note above requirement 1](/merit-badges/cooking/counselor/#the-note-above-requirement-1)).
 - For **three to five people**, counting the Scout. They can be any age.
 - **Light** enough to carry, and **nothing that needs a fridge**
-- Built from **MyPlate or the current USDA model**
+- Built from the **current USDA guidelines**
+- **An explanation** of how it meets the group's needs for the hike they've planned
+- What anyone **can't eat**
 - A list of **equipment and utensils**
 {{< /mbc/expect >}}
 

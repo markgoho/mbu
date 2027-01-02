@@ -78,14 +78,6 @@
       "v": "3b5f4700"
     },
     {
-      "id": "myplate-diagram",
-      "file": "req2a.md",
-      "description": "A colorful, appetizing dinner plate divided into the five MyPlate food group sections. The plate has real food arranged in each section: fruits (strawberries, orange slices), vegetables (broccoli, carrots), grains (brown rice), protein (grilled chicken), with a glass of milk beside it representing dairy. Clean white background, top-down view.",
-      "width": 800,
-      "height": 447,
-      "v": "09244455"
-    },
-    {
       "id": "soda-sugar-cubes",
       "file": "req2b.md",
       "style": "diagram",

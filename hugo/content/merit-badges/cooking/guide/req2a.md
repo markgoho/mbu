@@ -1,96 +1,118 @@
 ---
-title: "MyPlate Food Groups"
+title: "Food Groups & Servings"
 layout: guide
 group_title: "2. Nutrition"
 req_number: "2a"
 prev: "/merit-badges/cooking/guide/req1e/"
 prev_title: "Reading Food Labels"
 next: "/merit-badges/cooking/guide/req2b/"
-next_title: "Oils & Sugars"
+next_title: "Fats & Sugars"
 ---
 
 {{< drg/requirement number="2a" />}}
 
-Nutrition is the foundation of everything you cook. If you are going to prepare meals for yourself, your family, and your patrol, you need to understand what a balanced plate looks like. The USDA's **MyPlate** model makes this straightforward.
+Nutrition is the foundation of everything you cook. To plan meals for yourself, your family, and your patrol, you need to know the food groups and how much of each one people need. The U.S. Department of Agriculture (USDA) publishes guidelines that answer both questions.
 
-### What Is MyPlate?
+### Use the Current Guidelines
 
-MyPlate replaced the old Food Pyramid in 2011. Instead of stacking food groups on top of each other, MyPlate shows a simple dinner plate divided into four sections — Fruits, Vegetables, Grains, and Proteins — with a small circle on the side for Dairy. The visual message is clear: fill half your plate with fruits and vegetables, and split the other half between grains and protein.
+The guidelines change every five years. The ones to use now are the **Dietary Guidelines for Americans, 2025–2030**, together with the two-page **Daily Servings Guide**. You may have learned about MyPlate at school. That was an earlier model, and its amounts are measured differently, so use the new guide for this requirement.
 
-{{< drg/image src="images/myplate-diagram.avif" alt="A colorful plate divided into the five MyPlate food group sections (Fruits, Vegetables, Grains, Protein, Dairy) with example foods arranged on each section" >}}
+{{< drg/external-link
+    title="USDA Daily Servings Guide (PDF)"
+    url="https://www.realfood.gov/documents/Daily%20Serving%20Sizes.pdf"
+    description="Serving sizes and daily servings for every calorie level. You need this page for the requirement." >}}
+
+{{< drg/external-link
+    title="Dietary Guidelines for Americans, 2025–2030 (PDF)"
+    url="https://www.realfood.gov/documents/DGA.pdf"
+    description="The full guidelines, in ten pages." >}}
+
+### What You Need for Each Group
+
+For all five groups, have three things ready:
+
+1. **Five foods** in the group, so 25 in all
+2. **How many servings a day** fit *your* calorie needs
+3. **Examples of one serving**
+
+### Find Your Column
+
+The Daily Servings Guide has a column for each calorie level. To pick yours, first estimate how many calories you need. [Req 2c](/merit-badges/cooking/guide/req2c/) shows you how, so it helps to do that estimate now.
+
+Here are some of the levels from the guide:
+
+| Servings per day | 1,800 calories | 2,200 calories | 2,600 calories | 3,000 calories |
+|---|---|---|---|---|
+| **Fruits** | 1½ | 2 | 2 | 2½ |
+| **Vegetables** | 3 | 3½ | 4¼ | 4¾ |
+| **Whole grains** | 2–4 | 2¼–4½ | 3–6 | 3¼–6½ |
+| **Protein foods** | 2½–3½ | 3½–4½ | 3½–4½ | 4–5 |
+| **Dairy** | 3 | 3 | 3 | 3 |
+
+The guide also lists healthy fats, which you will explore in [Req 2b](/merit-badges/cooking/guide/req2b/). This requirement asks only about the five groups above.
 
 ### The Five Food Groups
 
-For this requirement, you need to provide five examples from each group, know the recommended daily servings, and understand serving sizes. Here is a guide to get you started — but remember, the requirement asks you to come up with your own examples when you meet with your counselor.
+Here is a start. The requirement asks for your own examples, so think of foods you really eat.
 
 #### 1. Fruits
 
-Fruits provide vitamins (especially vitamin C), fiber, and natural sugars for energy. Eating a variety of colorful fruits gives you a wider range of nutrients.
+Fruits provide vitamins (especially vitamin C), fiber, and natural sugars for energy.
 
-- **Daily recommendation:** 1½ to 2 cups per day (for most teens)
-- **What counts as 1 cup?** 1 medium apple, 1 large banana, 1 cup of berries, ½ cup of dried fruit, or 1 cup of 100% fruit juice
+- **One serving:** 1 cup of raw fruit or ½ cup of dried fruit
+- **Ideas:** apples, oranges, bananas, grapes, berries, watermelon, peaches, mangoes
 
-Think about fruits you already enjoy — apples, oranges, bananas, grapes, strawberries, blueberries, watermelon, peaches, mangoes, and more. Try to include whole fruits more often than juice, because whole fruits contain fiber that juice does not.
+Choose whole fruit more often than juice, because whole fruit has fiber that juice does not. The guidelines say to keep juice portions small.
 
 {{< drg/tip >}}
-Frozen and canned fruits (packed in water or their own juice, not heavy syrup) count just as much as fresh. They are often cheaper, last longer, and are just as nutritious — making them great options for camp meal planning.
+Frozen, canned, and dried fruits and vegetables count too, if little or no sugar is added. They cost less and last longer, which makes them handy for camp.
 {{< /drg/tip >}}
 
 #### 2. Vegetables
 
-Vegetables are nutritional powerhouses. They provide fiber, vitamins A and C, potassium, and folate. The USDA recommends eating vegetables from all five subgroups throughout the week: dark green, red/orange, beans and peas, starchy, and other.
+Vegetables provide fiber, vitamins A and C, potassium, and folate. Eat many colors through the week.
 
-- **Daily recommendation:** 2½ to 3 cups per day (for most teens)
-- **What counts as 1 cup?** 1 cup of raw or cooked vegetables, 2 cups of raw leafy greens, or 1 cup of 100% vegetable juice
+- **One serving:** 1 cup raw or cooked, or 2 cups of leafy greens
+- **Ideas:** broccoli, carrots, spinach, sweet potatoes, corn, green beans, peppers, tomatoes
 
-Think broadly — broccoli, carrots, spinach, sweet potatoes, corn, green beans, bell peppers, tomatoes, celery, and many more.
+#### 3. Whole Grains
 
-#### 3. Grains
+Grains give you energy, along with B vitamins, iron, and fiber. This group counts **whole** grains. White bread, white rice, and regular pasta are refined grains, and the guidelines say to cut back on those.
 
-Grains provide energy in the form of carbohydrates, along with B vitamins, iron, and fiber (especially whole grains). The USDA recommends that at least half of your grains be whole grains.
-
-- **Daily recommendation:** 6 to 8 ounce-equivalents per day (for most teens)
-- **What counts as 1 ounce-equivalent?** 1 slice of bread, 1 cup of ready-to-eat cereal, or ½ cup of cooked rice, pasta, or oatmeal
-
-Whole grains include whole wheat bread, brown rice, oatmeal, quinoa, and whole corn tortillas. Refined grains include white bread, white rice, and regular pasta.
+- **One serving:** ½ cup of cooked oats, brown rice, barley, quinoa, or buckwheat; 1 slice of bread; or 1 tortilla
+- **Ideas:** oatmeal, brown rice, whole wheat bread, quinoa, whole-grain tortillas, popcorn
 
 {{< drg/did-you-know >}}
-The word "whole" in "whole grain" means the entire grain kernel is used — the bran, germ, and endosperm. Refined grains have the bran and germ removed, which strips away fiber, iron, and B vitamins. That is why whole grains are more nutritious.
+The word "whole" in "whole grain" means the entire grain kernel is used — the bran, germ, and endosperm. Refined grains have the bran and germ removed, which strips away fiber, iron, and B vitamins.
 {{< /drg/did-you-know >}}
 
-#### 4. Proteins
+#### 4. Protein Foods
 
-Proteins build and repair your muscles, bones, skin, and blood. This group includes much more than just meat — beans, nuts, seeds, eggs, and soy products are all excellent protein sources.
+Protein builds and repairs your muscles, bones, skin, and blood. This group is much more than meat.
 
-- **Daily recommendation:** 5 to 6½ ounce-equivalents per day (for most teens)
-- **What counts as 1 ounce-equivalent?** 1 ounce of meat, poultry, or fish; 1 egg; ¼ cup of cooked beans; 1 tablespoon of peanut butter; or ½ ounce of nuts or seeds
+- **One serving:** 3 ounces of cooked meat, poultry, or seafood; 1 egg; ½ cup of beans, peas, or lentils; 1 ounce of nuts or seeds; 2 tablespoons of nut butter; or 3 ounces of soy
+- **Ideas:** chicken, fish, beef, eggs, black beans, lentils, peanut butter, almonds, tofu
 
-Vary your protein sources. Seafood, lean poultry, beans, and nuts offer different nutrients. Aim for at least 8 ounces of seafood per week.
+Three ounces of meat is about the size of a deck of cards.
 
-#### 5. Dairy
+#### 5. Dairy, Including Fortified Alternatives
 
-Dairy provides calcium, vitamin D, and protein — all essential for building strong bones during your teen years. If you are lactose intolerant, calcium-fortified soy beverages and lactose-free dairy products are good alternatives.
+Dairy provides calcium, vitamin D, and protein, which your bones need while you are growing.
 
-- **Daily recommendation:** 3 cups per day (for most teens)
-- **What counts as 1 cup?** 1 cup of milk or yogurt, 1½ ounces of natural cheese, or 2 ounces of processed cheese
+- **One serving:** 1 cup of milk, ¾ cup of yogurt, or 1 ounce of cheese
+- **Ideas:** milk, yogurt, cheddar, cottage cheese, kefir, fortified soy milk
 
-Think about milk, yogurt, cheese, cottage cheese, and calcium-fortified alternatives like soy milk.
+If you can't have dairy, look for alternatives that are **fortified**, which means calcium and vitamins were added. Lactose-free milk counts too.
 
-### Preparing for Your Counselor Discussion
+### Preparing for Your Counselor
 
-When you meet with your counselor, be ready to list five specific examples from each food group, state the daily serving recommendation, and describe what a single serving looks like. Do not just memorize a list — think about foods you actually eat and how they fit into the MyPlate model.
+Bring the Daily Servings Guide with your column marked. Then put it to use: "I need about 2,200 calories, so that's 2 servings of fruit. A cup of grapes is one, and half a cup of raisins is another."
 
-{{< drg/external-link
-    title="MyPlate — What Is MyPlate?"
-    url="https://web.archive.org/web/20251215010014/https://www.myplate.gov/eat-healthy/what-is-myplate"
-    description="An archived copy of USDA's MyPlate page on the five food groups. The live MyPlate site is no longer online." >}}
-
-{{< drg/external-link
-    title="USDA — Daily Servings by Calorie Level (PDF)"
-    url="https://www.realfood.gov/documents/Daily%20Serving%20Sizes.pdf"
-    description="Serving sizes and daily servings from the 2025–2030 Dietary Guidelines, if you use the current USDA model instead of MyPlate." >}}
+{{< drg/video
+    title="Healthy Eating Habits for Kids"
+    url="https://youtu.be/T77h5ddGIUY" >}}
 
 {{< drg/next-page
-    text="You now know the five food groups and what a balanced plate looks like."
-    teaser="Learn why limiting oils and sugars is important for your health."
+    text="You now know the five food groups and how much of each one you need."
+    teaser="Learn what fats do for your body, and which fats and sugars to limit."
     url="/merit-badges/cooking/guide/req2b/" >}}

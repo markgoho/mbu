@@ -4,7 +4,7 @@ layout: guide
 badge_name: "Cycling"
 group_title: "Getting Started"
 next: "/merit-badges/cycling/guide/req1a/"
-next_title: "Cycling Hazards"
+next_title: "Four Ride Situations"
 ---
 
 Few inventions have changed the world quite like the bicycle. With two wheels, a chain, and your own power, you can travel faster, farther, and more freely than on foot — all while having a blast. The Cycling merit badge teaches you how to ride safely, maintain your bike, and push your endurance on road or trail. Whether you are commuting to school, exploring a mountain singletrack, or training for a century ride, this badge will make you a stronger, smarter cyclist.
@@ -12,7 +12,7 @@ Few inventions have changed the world quite like the bicycle. With two wheels, a
 Cycling is also one of the merit badges that can count toward your Eagle Scout rank, so the skills you build here will serve you well on your entire Scouting journey.
 
 {{< drg/tip >}}
-Use a bike you power yourself. The official note above requirement 1 says electric and hybrid-electric bikes aren't permitted for this badge.
+Use a bike you power yourself. The official note for this badge says electric and hybrid-electric bikes aren't permitted for this badge.
 {{< /drg/tip >}}
 
 ## Then and Now
@@ -103,5 +103,5 @@ Now let's dive into the requirements for the Cycling Merit Badge!
 
 {{< drg/next-page
     text="You have learned about the many kinds of cycling and why this badge matters."
-    teaser="Find out about the hazards you may encounter while cycling — and how to stay safe."
+    teaser="Think through four things that could go wrong on a ride, and what you would do."
     url="/merit-badges/cycling/guide/req1a/" >}}

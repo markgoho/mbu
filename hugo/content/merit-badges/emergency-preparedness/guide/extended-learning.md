@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/emergency-preparedness/guide/req10/"
-prev_title: "Careers"
+prev: "/merit-badges/emergency-preparedness/guide/req7/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

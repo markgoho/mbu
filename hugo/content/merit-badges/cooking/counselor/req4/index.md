@@ -16,7 +16,7 @@ Three meals cooked, for the Scout and at least one adult. It can be a different 
 
 {{< mbc/expect path="4.a" >}}
 - **Menus for three full days:** three breakfasts, three lunches, three dinners, plus one dessert. No menu is used twice.
-- Built from **MyPlate or the current USDA model**. Look for the food groups across each day, not in every meal.
+- Built from the **current USDA guidelines**. Look for the food groups across each day, not in every meal.
 - **Enough** for the Scout and at least one adult
 - What anyone **can't eat**, and how the food will be kept **safe and separate**
 - A list of **equipment and utensils**, for serving as well as cooking
@@ -60,7 +60,7 @@ The Scout walks you through the menus and the list, and you talk about them. Bef
 {{< mbc/qa >}}
 4a: Cereal and milk for breakfast | Fine as a planned meal. If it's the breakfast they cook in 4d, they still have to prepare it, and it adds no cooking method.
 4a: The same lunch twice | Change one. The [note above requirement 1](/merit-badges/cooking/counselor/#the-note-above-requirement-1) says menus for these meals must not be repeated. The same bread or fruit can turn up again.
-4a: Three days with no vegetables | Not met yet. Point to the model they chose and ask what's missing.
+4a: Three days with no vegetables | Not met yet. Point to the Daily Servings Guide and ask what's missing.
 4b: No recipe or cost for the dessert | Suggest both. 4b asks for them for "each meal", so don't hold the badge for it.
 4b: One cost for everything | Not met yet. It says each meal. A bag of rice used in three dinners can be split roughly.
 4b: They already had most of the food | Price it anyway, from a store or a website. Don't ask for receipts.

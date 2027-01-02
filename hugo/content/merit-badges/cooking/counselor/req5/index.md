@@ -13,8 +13,10 @@ The biggest requirement in the badge, and the one that depends on other people's
 {{< mbc/expect path="5.a" >}}
 - **Two breakfasts, one lunch, one dinner, one snack, one dessert.** None repeats a menu from 4 or 6.
 - For the patrol or a group about that size: **up to eight youth**, counting the Scout
-- Built from **MyPlate or the current USDA model**, with enough for everyone
-- What anyone **can't eat**, and how food stays **cold, safe and separate** in camp
+- Built from the **current USDA guidelines**, with enough for everyone
+- **An explanation** of how it meets the group's needs for what they'll be doing. A sentence or two: a long hike needs more, and a hot day needs water and salt.
+- What anyone **can't eat**
+- **An explanation** of how food stays **cold, safe and separate** in camp
 - A list of **equipment and utensils**
 {{< /mbc/expect >}}
 
@@ -90,6 +92,7 @@ Lighter fluid to start the charcoal | The same policy bars liquid fuel for start
 ### 5a to 5h: Plans, meals and clean-up
 
 {{< mbc/qa >}}
+5a: A good menu, and no word on why | Not met yet. Ask "What are you doing that day? Is this enough for it?"
 5a: Only four Scouts are going | Fine. "Up to eight" is a limit, and the text gives no smallest number. This guide's reading of "a group of youth" is at least two besides the Scout. If the Scout planned for a group and only one other youth could be there to eat, you can reasonably accept it.
 5b: The troop buys the food | The Scout still makes the list and works out the cost per person.
 5c: They cooked before showing you the plan | It counts if the plan came first and you now talk it through.
