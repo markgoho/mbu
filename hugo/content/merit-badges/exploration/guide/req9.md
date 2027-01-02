@@ -17,7 +17,7 @@ You must choose exactly one option from this requirement. Both options ask you t
 ## Your Options
 
 - **[Req 9a — Research an Exploration Career](/merit-badges/exploration/guide/req9a/)**: Study a profession connected to exploration, including training, cost, job duties, salary, and advancement. This option is best if you want to think about long-term work.
-- **[Req 9b — Turn Curiosity into a Hobby](/merit-badges/exploration/guide/req9b/)**: Explore how the skills from this badge could become a hobby such as astronomy, scuba, caving, paddling, wildlife observation, or orienteering. This option is best if you want a practical next step you can start sooner.
+- **[Req 9b — Turn Curiosity into a Hobby](/merit-badges/exploration/guide/req9b/)**: Explore how the skills from this badge could become a hobby such as astronomy, scuba, caving, paddling, wildlife observation, or orienteering. A volunteer activity or a healthy lifestyle counts too. This option is best if you want a practical next step you can start sooner.
 
 ## How to Choose
 

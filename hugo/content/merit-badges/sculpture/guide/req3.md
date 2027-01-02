@@ -17,7 +17,7 @@ This requirement asks you to choose one future-facing path. You can investigate 
 ## Your Options
 
 - **[Req 3a — Research a Sculpture Career](/merit-badges/sculpture/guide/req3a/)**: Investigate one profession connected to sculpture or the visual arts. You will look at education, training, costs, duties, salary, advancement, and why the work might appeal to you.
-- **[Req 3b — Build a Hobby Path](/merit-badges/sculpture/guide/req3b/)**: Explore how sculpture could become a long-term hobby. You will look at training, expenses, support organizations, and your own short-term and long-term goals.
+- **[Req 3b — Build a Hobby Path](/merit-badges/sculpture/guide/req3b/)**: Explore how sculpture could become a long-term hobby, a volunteer activity, or part of a healthy lifestyle. You will look at training, expenses, support organizations, and your own short-term and long-term goals.
 
 ## How to Choose
 

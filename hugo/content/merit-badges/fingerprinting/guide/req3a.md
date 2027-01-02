@@ -4,7 +4,7 @@ layout: guide
 group_title: "3. The Science of Fingerprints"
 req_number: "3a"
 prev: "/merit-badges/fingerprinting/guide/req2b/"
-prev_title: "Authentication in Daily Life"
+prev_title: "Biometrics in Daily Life"
 next: "/merit-badges/fingerprinting/guide/req3b/"
 next_title: "Principles of Fingerprint Science"
 ---

@@ -96,7 +96,7 @@ Before showing your treatment to your counselor, read it out loud and check:
 - Does the ending feel earned?
 - Did you leave room for camera choices from [Req 1](/merit-badges/moviemaking/guide/req1/)?
 
-If the answer to those questions is yes, your treatment is doing its job.
+If the answer to those questions is yes, your treatment is doing its job. Share it with your counselor and discuss it, if you can before you start filming.
 
 {{< drg/next-page
     text="Your story now has a clear shape"

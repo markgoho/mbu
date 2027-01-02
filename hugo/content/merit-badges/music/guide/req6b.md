@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 Not every Scout wants music to become a job, but music can still become a powerful lifelong hobby. A hobby can bring friendship, stress relief, service opportunities, creative challenge, and a reason to keep learning for years.
 
+Your path can be a hobby, a volunteer activity, or part of a healthy lifestyle. You might play for people at a nursing home, or sing in a group because it helps you relax. This page says "hobby," but the same questions fit all three.
+
 ## Decide What Kind of Music Hobby Fits You
 
 A music hobby can look many different ways. You might:

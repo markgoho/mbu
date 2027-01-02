@@ -11,7 +11,7 @@ next_title: "Careers Working With Horses"
 
 {{< drg/requirement number="12" />}}
 
-You must choose exactly one option for this requirement. One path helps you investigate a horse-related career. The other helps you think about horsemanship as a hobby, sport, or healthy part of your life outside merit badge work.
+You must choose exactly one option for this requirement. One path helps you investigate a horse-related career. The other helps you think about horsemanship as a hobby, volunteer activity, or healthy lifestyle outside merit badge work.
 
 ## Your Options
 

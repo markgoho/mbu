@@ -12,12 +12,12 @@ next_title: "Mammal-Related Careers"
 
 {{< drg/requirement number="7" />}}
 
-This final requirement asks you to look ahead. You will choose exactly one path: explore a career connected to Mammal Study or explore a hobby or healthy lifestyle that uses the same skills.
+This final requirement asks you to look ahead. You will choose exactly one path: explore a career connected to Mammal Study or explore a hobby, healthy lifestyle, or volunteer activity that uses the same skills.
 
 ## Your Options
 
 - **[Req 7a — Mammal-Related Careers](/merit-badges/mammal-study/guide/req7a/)**: Research one career, including training, education, costs, job duties, salary, job prospects, and advancement. This option helps you see how mammal knowledge becomes real work.
-- **[Req 7b — Hobbies and Healthy Living](/merit-badges/mammal-study/guide/req7b/)**: Research a hobby or healthy lifestyle that uses mammal-study skills, along with training, costs, organizations, and personal goals. This option helps you imagine how the badge can shape your life outside of school or work.
+- **[Req 7b — Hobbies and Healthy Living](/merit-badges/mammal-study/guide/req7b/)**: Research a hobby, healthy lifestyle, or volunteer activity that uses mammal-study skills, along with training, costs, organizations, and personal goals. This option helps you imagine how the badge can shape your life outside of school or work.
 
 ## How to Choose
 

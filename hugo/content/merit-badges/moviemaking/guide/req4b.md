@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 Moviemaking does not have to become a job to matter. It can be a hobby that gets you outdoors, helps you serve your troop, records family stories, or gives you a creative way to solve problems. This option is about building a realistic plan for continuing after the badge.
 
+Your path can be a hobby, a volunteer activity, or part of a healthy lifestyle. You might film events for a local charity or a place of worship, with a parent's okay.
+
 ## Ways moviemaking can become a healthy hobby
 
 Moviemaking can support a healthy lifestyle because it combines creativity, observation, planning, and collaboration. You might use it to:

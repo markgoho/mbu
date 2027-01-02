@@ -13,6 +13,8 @@ next_title: "Extended Learning"
 
 Not every Scout who loves horses wants a horse career. Some want riding lessons, trail miles, volunteer work, or a healthy activity that builds confidence and responsibility for years. This option helps you think about how horsemanship could fit into your real life after the badge is done.
 
+Your path can be a hobby, a volunteer activity, or a healthy lifestyle. Pick one.
+
 ## Horsemanship Can Be a Long-Term Lifestyle
 
 Horse involvement can support physical fitness, patience, emotional control, and outdoor time. It can also become a social activity through clubs, riding programs, camps, and volunteer opportunities.

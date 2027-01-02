@@ -13,6 +13,8 @@ next_title: "Extended Learning"
 
 Not every Scout who enjoys home repairs wants a construction job, but many Scouts do want the confidence that comes from being able to fix real problems. That is what makes this option so practical. Repair skills can become a hobby, a family contribution, and a lifelong habit of taking care of the places where you live.
 
+Your path can be a hobby, a volunteer activity, or a healthy lifestyle. Helping a neighbor or a community group with small repairs, with an adult, counts as volunteering.
+
 {{< drg/video
     title="Mastering DIY Home Repairs (video)"
     url="https://www.youtube.com/shorts/Nj_S3xl2GYg" >}}
