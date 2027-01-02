@@ -400,6 +400,11 @@
     "eagleRequired": false
   },
   {
+    "slug": "military-service-veterans",
+    "title": "Military Service and Veterans",
+    "eagleRequired": false
+  },
+  {
     "slug": "mining-in-society",
     "title": "Mining in Society",
     "eagleRequired": false

@@ -1,0 +1,518 @@
+{
+  "$schema": "../../static/schemas/merit-badge.schema.json",
+  "title": "Climbing",
+  "slug": "climbing",
+  "url": "https://www.scouting.org/merit-badges/climbing/",
+  "eagle_required": false,
+  "category": "Sports",
+  "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Climbing.pdf",
+  "last_updated": "2026-12-21",
+  "requirements": [
+    {
+      "req_id": "1",
+      "path": "1",
+      "text": "Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "1.a",
+          "text": "Explain to your counselor the most likely hazards you may encounter while participating in climbing and rappelling activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
+          "resources": [
+            {
+              "title": "Risk Management in Rock Climbing (video)",
+              "url": "https://youtu.be/7YqZkQRSMRw"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "1.b",
+          "text": "Show that you know first aid for and how to prevent injuries or illnesses that could occur during climbing activities, including heat and cold reactions, dehydration, stopped breathing, sprains, abrasions, fractures, rope burns, blisters, snakebite, concussions, and insect bites or stings.",
+          "resources": [
+            {
+              "title": "Treatment of Rope Burns (website)",
+              "url": "https://www.healthline.com/health/rope-burn"
+            },
+            {
+              "title": "Head, Neck, and Spine Injuries (video)",
+              "url": "https://youtu.be/x-YYjkokQ6U"
+            },
+            {
+              "title": "First Aid for Concussions (video)",
+              "url": "https://youtu.be/mlWaByoT24s"
+            },
+            {
+              "title": "Fracture and Dislocation (video)",
+              "url": "https://youtu.be/sPzXAVNVJr0"
+            },
+            {
+              "title": "How To Treat A Blister Correctly (First, Look At Your Blister Roof) (video)",
+              "url": "https://youtu.be/tGqXa3wujiM"
+            },
+            {
+              "title": "What Is Dehydration? Causes, Signs and Symptoms, Diagnosis and Treatment. (video)",
+              "url": "https://youtu.be/KahsIEbFROI"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "1.c",
+          "text": "Identify the conditions that must exist before performing CPR on a person.",
+          "resources": [
+            {
+              "title": "What To Do Before Starting Hands-Only CPR (video)",
+              "url": "https://youtu.be/khJ40b2TuHg"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "2",
+      "path": "2",
+      "text": "Learn the Leave No Trace Seven Principles and the Outdoor Code and explain what they mean.",
+      "resources": [
+        {
+          "title": "Leave No Trace (video)",
+          "url": "https://vimeo.com/1115216743/63b20c0b33?share=copy"
+        }
+      ]
+    },
+    {
+      "req_id": "3",
+      "path": "3",
+      "text": "Present yourself properly dressed for belaying, climbing, and rappelling. Explain why you are wearing each piece of gear and discuss qualities of easy movement, entanglement-free, and good weather protection and comfort.",
+      "resources": [
+        {
+          "title": "Sport Climbing Gear Checklist (video)",
+          "url": "https://youtu.be/xBS6SxlC64s"
+        },
+        {
+          "title": "How To Choose Climbing Shoes (video)",
+          "url": "https://youtu.be/jBa5TuXjHOE"
+        },
+        {
+          "title": "How To Pick Top 10 Sport Climbing Essentials (video)",
+          "url": "https://youtu.be/llSukbWw5kQ"
+        },
+        {
+          "title": "Sport Climbing Gear Checklist (PDF)",
+          "url": "https://www.rei.com/dam/sport_climbing_checklist.pdf"
+        },
+        {
+          "title": "What Gear Do You Need for Winter Climbing (video)",
+          "url": "https://youtu.be/KpxCQgL5oZw"
+        }
+      ]
+    },
+    {
+      "req_id": "4",
+      "path": "4",
+      "text": "Location. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "4.a",
+          "text": "Explain how the difficulty of climbs is classified, and apply classifications to the rock faces or walls where you will demonstrate your climbing skills.",
+          "resources": [
+            {
+              "title": "Climbing Grades Explained (video)",
+              "url": "https://youtu.be/cD4XHKBwe3I"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "4.b",
+          "text": "Explain the following: top-rope climbing, lead climbing, and bouldering.",
+          "resources": [
+            {
+              "title": "Top Roping vs Lead Climbing vs Bouldering (video)",
+              "url": "https://youtu.be/1Wri-kqrX80"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "4.c",
+          "text": "Evaluate the safety of a particular climbing area. Consider weather, visibility, the condition of the climbing surface, and any other environmental hazards."
+        },
+        {
+          "req_id": "d",
+          "path": "4.d",
+          "text": "Determine how to summon aid to the climbing area in case of an emergency. Discuss what medical training is needed for your group when climbing and rappelling in remote areas."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "5",
+      "path": "5",
+      "text": "Verbal signals. Explain the importance of using verbal signals during every climb and rappel, and while bouldering. With the help of the counselor or another Scout, demonstrate the verbal signals used by each of the following:",
+      "resources": [
+        {
+          "title": "Climber Communication (website)",
+          "url": "https://americanalpineclub.org/news/2017/1/19/4xm1fcsag6b7xqf1p1w1qp7vdpp1ha"
+        }
+      ],
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "5.a",
+          "text": "Climbers",
+          "resources": [
+            {
+              "title": "Rock Climbing Commands (video)",
+              "url": "https://youtu.be/gxfGI0AGEMA"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "5.b",
+          "text": "Rappellers"
+        },
+        {
+          "req_id": "c",
+          "path": "5.c",
+          "text": "Belayers",
+          "resources": [
+            {
+              "title": "Gym Top Rope Climbing: Verbal Commands (video)",
+              "url": "https://youtu.be/GRLUYDGHIEI"
+            },
+            {
+              "title": "SL Climb Series: Rock Climbers Communicate How? (video)",
+              "url": "https://youtu.be/Ilmv4bsWSXc"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "5.d",
+          "text": "Boulderers and their spotters",
+          "resources": [
+            {
+              "title": "ABCDs of Spotting (video)",
+              "url": "https://youtu.be/YZbzT5ijJd8"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "6",
+      "path": "6",
+      "text": "Rope. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Describe the kinds of rope acceptable for use in climbing and rappelling.",
+          "resources": [
+            {
+              "title": "The Essential Guide for Every Climber (Dynamic vs Static Ropes) (video)",
+              "url": "https://youtu.be/1AxF_0S7BTY"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Show how to examine a rope for signs of wear or damage.",
+          "resources": [
+            {
+              "title": "Rope Inspection 101: One of the Most Important Safety Steps (video)",
+              "url": "https://youtu.be/p3xFDP9G0ow"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "6.c",
+          "text": "Discuss ways to prevent a rope from being damaged.",
+          "resources": [
+            {
+              "title": "Safety First: Preventing Rope Failures and Ensuring Longevity (website)",
+              "url": "https://www.namahropes.com/rope-safety-tips-for-reliable-use/"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "6.d",
+          "text": "Explain when and how a rope should be retired.",
+          "resources": [
+            {
+              "title": "When To Retire a Climbing Rope (video)",
+              "url": "https://youtu.be/0MD83ewJFMA"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "6.e",
+          "text": "Properly coil a rope.",
+          "resources": [
+            {
+              "title": "How To Coil a Climbing Rope (video)",
+              "url": "https://youtu.be/Aqt1ntSVjJA"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "7",
+      "path": "7",
+      "text": "Knots. Demonstrate the ability to tie each of the following knots. Give at least one example of how each knot is used in belaying, climbing, or rappelling.",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "7.a",
+          "text": "Figure eight on a bight",
+          "resources": [
+            {
+              "title": "How To Tie a Figure 8 Knot on a Bight (video)",
+              "url": "https://youtu.be/kbB85p_uJsE"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "7.b",
+          "text": "Figure eight follow-through",
+          "resources": [
+            {
+              "title": "How To Tie a Figure 8 Knot for Climbing - Everything You Need To Know (video)",
+              "url": "https://youtu.be/GFlwrvggas0"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "7.c",
+          "text": "Water knot",
+          "resources": [
+            {
+              "title": "Rock Climbing: How To Tie a Water Knot (video)",
+              "url": "https://youtu.be/mWKfGmA3M48"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "7.d",
+          "text": "Double fisherman's knot (grapevine knot)",
+          "resources": [
+            {
+              "title": "How To Tie a Double Fisherman's Knot (Grapevine Knot) (video)",
+              "url": "https://youtu.be/iZuqOkTumSQ"
+            },
+            {
+              "title": "Rock Climbing: How To Tie a Double Fisherman's Knot (video)",
+              "url": "https://youtu.be/YHUv-oOMwRA"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "7.e",
+          "text": "Prusik hitch applied to rope",
+          "resources": [
+            {
+              "title": "Rock Climbing: How To Tie a Prusik Knot (video)",
+              "url": "https://youtu.be/EFHxQ5fiUvI"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "8",
+      "path": "8",
+      "text": "Harness, Helmet and Gloves. Explain the purpose of each of the following and demonstrate how to put them on correctly.",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "8.a",
+          "text": "Commercially made climbing harness",
+          "resources": [
+            {
+              "title": "How to Choose a Climbing Harness (video)",
+              "url": "https://youtu.be/aRrLfR7rnw0"
+            },
+            {
+              "title": "How To Put On a Climbing Harness (video)",
+              "url": "https://youtu.be/v5WpeMStpf0"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "8.b",
+          "text": "Climbing helmet",
+          "resources": [
+            {
+              "title": "How To Choose Climbing Helmets (video)",
+              "url": "https://youtu.be/NFzGftaJOvM"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "8.c",
+          "text": "Climbing or rappelling gloves",
+          "resources": [
+            {
+              "title": "Things You Should Know Before Choosing Gloves for Climbing (website)",
+              "url": "https://www.gearinstant.com/things-you-should-know-before-choosing-gloves-for-climbing"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "9",
+      "path": "9",
+      "text": "Identify the elements of the CHECK system and describe the meaning of each one to your counselor.",
+      "resources": [
+        {
+          "title": "Climbing Partner Checks—Check or Deck (video)",
+          "url": "https://youtu.be/5YC-t0cwVr0"
+        }
+      ]
+    },
+    {
+      "req_id": "10",
+      "path": "10",
+      "text": "Belaying. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "10.a",
+          "text": "Explain the importance of belaying climbers and rappellers and when it is necessary.",
+          "resources": [
+            {
+              "title": "How To Top-Rope Belay (video)",
+              "url": "https://youtu.be/CFIz4cBFVro"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "10.b",
+          "text": "Belay three different climbers on three different routes."
+        },
+        {
+          "req_id": "c",
+          "path": "10.c",
+          "text": "Serve as a backup belayer on three different climbs.",
+          "resources": [
+            {
+              "title": "How To Back Up a Beginner's Belay (video)",
+              "url": "https://youtu.be/Uuv1B-C1Ziw"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "10.d",
+          "text": "Belay three different rappellers on three different routes."
+        },
+        {
+          "req_id": "e",
+          "path": "10.e",
+          "text": "Serve as a backup belayer on three different rappels."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "11",
+      "path": "11",
+      "text": "Climbing. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "11.a",
+          "text": "Show the correct way to directly tie a belay rope to your harness.",
+          "resources": [
+            {
+              "title": "How To Tie Into a Climbing Harness (With a Figure 8 Knot) (video)",
+              "url": "https://youtu.be/XQ1r7iddc1w"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "11.b",
+          "text": "Climb at least three different routes on a rock face or climbing wall, demonstrating good technique and using verbal signals with a belayer."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "12",
+      "path": "12",
+      "text": "Rappelling. Do the following:",
+      "resources": [
+        {
+          "title": "Rock Climbing: How to Rappel (video)",
+          "url": "https://youtu.be/7U6tdEevJgs"
+        }
+      ],
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "12.a",
+          "text": "Show the correct way to directly tie a belay rope to your harness."
+        },
+        {
+          "req_id": "b",
+          "path": "12.b",
+          "text": "Using a carabiner and a rappel device, attach a rappel rope to your harness."
+        },
+        {
+          "req_id": "c",
+          "path": "12.c",
+          "text": "Rappel down three different rock faces or three rappel routes on a climbing wall. Use verbal signals to communicate with a belayer, and demonstrate good rappelling technique."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "13",
+      "path": "13",
+      "text": "Demonstrate ways to store rope, hardware, and other gear used for climbing, rappelling, and belaying."
+    }
+  ],
+  "edition": {
+    "year": "2026",
+    "next": "2027"
+  }
+}

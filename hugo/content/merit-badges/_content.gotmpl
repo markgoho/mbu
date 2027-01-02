@@ -1,0 +1,32 @@
+{{/* A page for each earlier edition of a badge's requirements
+  (hugo/data/requirement-editions/<year>/<slug>.json), and one for what has
+  changed since (hugo/data/requirement-changes/, built before the site). */}}
+{{ $changes := index hugo.Data "requirement-changes" | default dict }}
+{{ range $year, $badges := index hugo.Data "requirement-editions" | default dict }}
+  {{ range $slug, $badge := $badges }}
+    {{ $url := printf "/merit-badges/%s/requirements/%s/" $slug $year }}
+    {{/* The current requirements are the page for search engines to show. */}}
+    {{ $.AddPage (dict
+      "path" (printf "%s/requirements-%s" $slug $year)
+      "title" (printf "%s Merit Badge Requirements (%s)" $badge.title $year)
+      "url" $url
+      "layout" "requirements"
+      "params" (dict
+        "crumb" (printf "%s requirements" $year)
+        "edition" $year
+        "description" (printf "The %s requirements for the %s merit badge, for Scouts who started it before January 1, %s." $year $badge.title $badge.edition.next)
+        "canonical_override" (printf "/merit-badges/%s/requirements/" $slug))
+      "sitemap" (dict "disable" true)) }}
+    {{ if index $changes $year $slug }}
+      {{ $.AddPage (dict
+        "path" (printf "%s/requirements-%s-changes" $slug $year)
+        "title" (printf "%s Merit Badge: What Changed Since %s" $badge.title $year)
+        "url" (printf "%schanges/" $url)
+        "layout" "requirement-changes"
+        "params" (dict
+          "crumb" (printf "What changed since %s" $year)
+          "edition" $year
+          "description" (printf "What changed in the %s merit badge requirements since %s, word by word." $badge.title $year))) }}
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -8,6 +8,7 @@
   Params (dict):
   json          - the badge's data/merit-badges/<slug>.json
   guide         - the badge's guide section Page, or nil
+  edition       - the year, when json is an earlier edition; "" by default
   preview_count - how many leading requirements carry a preview
                   view-transition (requirement-node.html's
                   preview_transition); 0 by default. Only the HTML page
@@ -22,8 +23,19 @@
 {{/* A guide for an earlier edition gives no title or link to a requirement
   that has changed since: its page covers another requirement. */}}
 {{ $changed := partial "merit-badges/edition.html" (dict "slug" $json.slug) }}
+{{ $unlinked := $changed.ids }}
+{{/* On an earlier edition's page it is the other way around: a guide for that
+  edition fits it all, an updated one only what has not changed. */}}
+{{ with .edition }}
+  {{ $unlinked = slice }}
+  {{ if not (and $changed.held (eq $changed.edition .)) }}
+    {{ range (index (index hugo.Data "requirement-changes" | default dict) . $json.slug).rows }}
+      {{ if or .has_change (ne .path .from) }}{{ $unlinked = $unlinked | append .from }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 {{ range $i, $req := $json.requirements }}
-  {{ $guide := cond (in $changed.ids (string $req.req_id)) nil $guide }}
+  {{ $guide := cond (in $unlinked (string $req.req_id)) nil $guide }}
   {{ $nodes = $nodes | append (partial "merit-badges/requirement-node.html" (dict "req" $req "depth" 1 "index" (add $i 1) "badge_name" $json.title "hide_resources" true "guide" $guide "preview_transition" (lt $i $previewCount))) }}
 {{ end }}
 {{ return $nodes }}

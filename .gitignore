@@ -68,3 +68,6 @@ docs/research/persona-reviews/raw/
 
 # The built paywall sandbox (scripts/build-paywall-sandbox.sh)
 /sandbox/
+
+# Built from hugo/data/requirement-editions/ before each site build.
+hugo/data/requirement-changes

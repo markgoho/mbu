@@ -1,0 +1,18 @@
+{{- /* merit-badges/versions.html -- the editions of a badge's requirements
+  the site keeps: the current one and those in
+  hugo/data/requirement-editions/<year>/<slug>.json.
+
+  Params (dict): slug. Returns: dict
+    current - the current edition's year ("2027"), or "" when no earlier one
+              is kept
+    earlier - slice of earlier years, latest first */ -}}
+{{- $slug := .slug -}}
+{{- $current := "" -}}
+{{- $earlier := slice -}}
+{{- range $year, $badges := index hugo.Data "requirement-editions" | default dict -}}
+  {{- with index $badges $slug -}}
+    {{- $earlier = $earlier | append $year -}}
+    {{- $current = .edition.next -}}{{- /* years come in order, so the last wins */ -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "current" $current "earlier" ($earlier | collections.Reverse) -}}
