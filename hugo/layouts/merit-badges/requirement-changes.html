@@ -1,0 +1,71 @@
+{{/* /merit-badges/<slug>/requirements/<year>/changes/: what changed in the
+  requirements since that year. Pages come from
+  content/merit-badges/_content.gotmpl. */}}
+{{ define "html-class" }}theme-v2{{ end }}
+
+{{ define "main-class" }}req-page-main{{ end }}
+
+{{ define "main" }}
+  {{ $badge := .Parent }}
+  {{ $slug := path.Base $badge.File.Dir }}
+  {{ $year := .Params.edition }}
+  {{ $json := index hugo.Data "merit-badges" $slug }}
+  {{ $changes := index hugo.Data "requirement-changes" $year $slug }}
+  {{ $url := ($badge.GetPage "requirements").RelPermalink }}
+  {{ $rows := partial "merit-badges/change-rows.html" (dict "rows" $changes.rows "url" $url) }}
+
+  {{/* Requirements that read the same go in one line at the end, unless only
+    their number changed. */}}
+  {{ $changed := slice }}
+  {{ $same := slice }}
+  {{ $jump := slice }}
+  {{ range $i, $row := $rows }}
+    {{ if or (index $changes.rows $i).has_change (ne $row.label $row.from) }}
+      {{ $changed = $changed | append $row }}
+      {{ $what := "Changed" }}
+      {{ if eq $row.status "added" }}{{ $what = "New" }}
+      {{ else if eq $row.status "removed" }}{{ $what = "Removed" }}
+      {{ else if not (index $changes.rows $i).has_change }}{{ $what = printf "Was %s" $row.from }}{{ end }}
+      {{ $jump = $jump | append (dict "marker" ($row.label | default $row.from) "label" $what "href" (printf "#%s" $row.id)) }}
+    {{ else }}
+      {{ $same = $same | append $row.label }}
+    {{ end }}
+  {{ end }}
+
+  {{ $isNoteGone := false }}
+  {{ with $changes.notes }}
+    {{ $isNoteGone = and (eq (len .) 1) (eq (index . 0).op "-") }}
+    {{ $note := dict "status" (cond $isNoteGone "removed" "changed") "label" "" "from" "" "parts" . "children" slice "heading" "Official note" }}
+    {{ $changed = slice $note | append $changed }}
+  {{ end }}
+
+  {{ partial "page-head.html" (dict
+    "page" .
+    "title" $json.title
+    "accent" "Requirements"
+    "flag" (cond (eq $json.eagle_required true) "Eagle required" "")
+    "tabs" (partial "award-tabs.html" (dict "award" $badge "active" "requirements"))
+    "tabs_label" $json.title)
+  }}
+
+  <div class="req-page">
+    {{ partial "req-jump.html" (dict "items" $jump "label" "Jump to a change") }}
+
+    <div class="req-main">
+      {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $year "compare" true) }}
+
+      {{ if $isNoteGone }}
+        <p class="req-versions__text">Scouting America's page for this badge no longer shows the official note below. The Guide to Safe Scouting still applies to every activity.</p>
+      {{ end }}
+      {{ partial "req-changes.html" (dict "rows" $changed) }}
+
+      {{ with $same }}
+        <p class="req-versions__text">{{ cond (eq (len .) 1) "Requirement" "Requirements" }} {{ delimit . ", " " and " }} ask for the same as in {{ $year }}.</p>
+      {{ end }}
+    </div>
+  </div>
+{{ end }}
+
+{{ define "footer-scripts" }}
+  {{ partial "json-ld/breadcrumb-auto.html" . }}
+{{ end }}

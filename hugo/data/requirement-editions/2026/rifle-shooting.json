@@ -1,0 +1,423 @@
+{
+  "$schema": "../../static/schemas/merit-badge.schema.json",
+  "title": "Rifle Shooting",
+  "slug": "rifle-shooting",
+  "url": "https://www.scouting.org/merit-badges/rifle-shooting/",
+  "eagle_required": false,
+  "category": "Sports",
+  "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rifle%20Shooting.pdf",
+  "last_updated": "2026-12-21",
+  "requirements": [
+    {
+      "req_id": "1",
+      "path": "1",
+      "text": "Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "1.a",
+          "text": "Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations.",
+          "resources": [
+            {
+              "title": "High-Speed Collisions in Space—Experiments with a Carrot Gun (video)",
+              "url": "https://youtu.be/kStpU1bU-oc"
+            },
+            {
+              "title": "NRA Women—How Ammo Works (video)",
+              "url": "https://youtu.be/ExeuiLXSNTU"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "1.b",
+          "text": "Explain the basic rules of safe gun handling that apply to all firearms.",
+          "resources": [
+            {
+              "title": "NRA Gun Safety Rules (website)",
+              "url": "https://gunsafetyrules.nra.org/"
+            },
+            {
+              "title": "Mechanical Safety (photo)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/mechanical_safety.png"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "1.c",
+          "text": "Describe how you would react if a friend visiting your home asked to see your or your family's firearm."
+        },
+        {
+          "req_id": "d",
+          "path": "1.d",
+          "text": "Explain the need for, types, and use of eye protection and hearing protection."
+        },
+        {
+          "req_id": "e",
+          "path": "1.e",
+          "text": "Explain the main points of the laws for owning and using guns in your community and state.",
+          "resources": [
+            {
+              "title": "State Laws for Gun Ownership and Use (website)",
+              "url": "https://www.atf.gov/firearms/tools-and-services-firearms-industry/state-laws-and-published-ordinances-firearms"
+            }
+          ]
+        },
+        {
+          "req_id": "f",
+          "path": "1.f",
+          "text": "Explain how hunting is related to the wise use of renewable wildlife resources."
+        },
+        {
+          "req_id": "g",
+          "path": "1.g",
+          "text": "Successfully complete a state hunter education course, or obtain a copy of the hunting laws for your state, then do the following:",
+          "resources": [
+            {
+              "title": "NRA Hunter Education (website)",
+              "url": "https://nra.yourlearningportal.com/Course/HuntersEdActivityInfoPage"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "1.g.1",
+              "text": "Explain the main points of hunting laws in your state, and any special laws on the use of guns and ammunition, AND"
+            },
+            {
+              "req_id": "2",
+              "path": "1.g.2",
+              "text": "List the kinds of wildlife that can be legally hunted in your state."
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "h",
+          "path": "1.h",
+          "text": "Explain to your counselor the proper hygienic guidelines followed while shooting."
+        },
+        {
+          "req_id": "i",
+          "path": "1.i",
+          "text": "Identify places in your community where you can join or be a part of range and target activities."
+        },
+        {
+          "req_id": "j",
+          "path": "1.j",
+          "text": "Discuss with your counselor a list of sources you could contact for information on firearms and their use."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "2",
+      "path": "2",
+      "text": "Working under the supervision of a certified National Rifle Association (NRA) rifle instructor and a certified range safety officer, at a nationally authorized camp property or at a commercial firearm range (as defined in the Scouting America National Range and Target Activities Manual), do ONE of the following options:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "2.a",
+          "text": "Option A—Rifle Shooting (Modern Cartridge Type). Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "a",
+              "path": "2.a.a",
+              "text": "Identify the three main parts of a rifle, and tell how they function.",
+              "resources": [
+                {
+                  "title": "Common Types of Rifle Actions (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/common_types_rifle_action.png"
+                },
+                {
+                  "title": "Parts of a Rifle (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/parts_of_a_rifle.jpg"
+                },
+                {
+                  "title": "Sight Recticles (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/sight_reticles.jpg"
+                },
+                {
+                  "title": "Firing Sequence (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/firing_sequence.jpg"
+                }
+              ]
+            },
+            {
+              "req_id": "b",
+              "path": "2.a.b",
+              "text": "Identify and demonstrate the rules for safely storing and handling a rifle.",
+              "resources": [
+                {
+                  "title": "Rules for Using or Storing a Gun (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/Rules%20for%20Using%20or%20Storing%20a%20Gun.pdf"
+                }
+              ]
+            },
+            {
+              "req_id": "c",
+              "path": "2.a.c",
+              "text": "Identify the two types of cartridges, their parts, and how they function.",
+              "resources": [
+                {
+                  "title": "Rimfire Cartridge (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/rimfire_cartridge.jpg"
+                },
+                {
+                  "title": "Centerfire Cartridge (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/centerfire_cartridge.jpg"
+                }
+              ]
+            },
+            {
+              "req_id": "d",
+              "path": "2.a.d",
+              "text": "Explain to your counselor what a misfire, hangfire, and squib fire are, and explain the procedures to follow in response to each."
+            },
+            {
+              "req_id": "e",
+              "path": "2.a.e",
+              "text": "Explain and demonstrate the five fundamentals of shooting a rifle: aiming, breath control, hold control, trigger control, and follow-through."
+            },
+            {
+              "req_id": "f",
+              "path": "2.a.f",
+              "text": "Demonstrate the knowledge, skills, and attitude necessary to safely shoot a rifle on a range, including understanding and following range procedures and commands."
+            },
+            {
+              "req_id": "g",
+              "path": "2.a.g",
+              "text": "Explain the basic safety rules for cleaning a rifle, and identify the materials needed."
+            },
+            {
+              "req_id": "h",
+              "path": "2.a.h",
+              "text": "Demonstrate how to clean a rifle properly and safely."
+            },
+            {
+              "req_id": "i",
+              "path": "2.a.i",
+              "text": "Discuss what points you would consider in selecting a rifle."
+            },
+            {
+              "req_id": "j",
+              "path": "2.a.j",
+              "text": "Using a bolt-action .22 caliber rimfire rifle, and shooting from a benchrest or supported prone position at 50 feet, fire five groups (three shots per group) that can be touched by a quarter. Using these targets, explain how to adjust sights to zero a rifle."
+            },
+            {
+              "req_id": "k",
+              "path": "2.a.k",
+              "text": "Adjust sights to center the group on the target and fire five groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed rifle—you may explain (rather than doing) how to adjust the sights, and then fire five groups (five shots per group) in which all shots can be touched by a quarter. According to the target used, each shot in the group must meet the following minimum score: A-32 targets: 9; A-17 or TQ-1 targets: 7; A-36 targets: 5. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "b",
+          "path": "2.b",
+          "text": "Option B—Air Rifle Shooting (BB or Pellet). Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "a",
+              "path": "2.b.a",
+              "text": "Identify the three main parts of an air rifle, and explain how they function."
+            },
+            {
+              "req_id": "b",
+              "path": "2.b.b",
+              "text": "Identify and demonstrate the rules for safely storing and handling an air rifle.",
+              "resources": [
+                {
+                  "title": "Rules for Using or Storing a Gun (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/Rules%20for%20Using%20or%20Storing%20a%20Gun.pdf"
+                }
+              ]
+            },
+            {
+              "req_id": "c",
+              "path": "2.b.c",
+              "text": "Identify the two most common types of air rifle ammunition.",
+              "resources": [
+                {
+                  "title": "Types of Air Rifle Ammunition (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/types_of_air_rifle_ammunition.jpg"
+                }
+              ]
+            },
+            {
+              "req_id": "d",
+              "path": "2.b.d",
+              "text": "Explain and demonstrate the five fundamentals of shooting an air rifle: aiming, breath control, hold control, trigger control, and follow-through."
+            },
+            {
+              "req_id": "e",
+              "path": "2.b.e",
+              "text": "Demonstrate the knowledge, skills, and attitude necessary to safely shoot on a range, including understanding and following range procedures and commands."
+            },
+            {
+              "req_id": "f",
+              "path": "2.b.f",
+              "text": "Explain the basic safety rules for cleaning an air rifle, and identify the materials needed."
+            },
+            {
+              "req_id": "g",
+              "path": "2.b.g",
+              "text": "Demonstrate how to clean an air rifle properly and safely."
+            },
+            {
+              "req_id": "h",
+              "path": "2.b.h",
+              "text": "Discuss what points you would consider in selecting an air rifle."
+            },
+            {
+              "req_id": "i",
+              "path": "2.b.i",
+              "text": "Using a BB gun or pellet rifle and shooting from a benchrest or supported prone position at 15 feet for BB guns or 33 feet for pellet rifles, fire five groups (three shots per group) that can be touched by a quarter."
+            },
+            {
+              "req_id": "j",
+              "path": "2.b.j",
+              "text": "Adjust sights to center the group on the target and fire five groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed air rifle—you may explain (rather than doing) how to adjust the sights, and then fire five groups (five shots per group) in which all shots can be touched by a quarter. According to the target used, each shot in the group must meet the following minimum score: BB rifle at 15 feet (or 5 meters) using TQ-5 targets: 8; Pellet rifle at 25 feet using TQ-5 targets: 8; Pellet rifle at 33 feet (or 10 meters) using AR-1 targets: 6. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "2.c",
+          "text": "Option C—Muzzleloading Rifle Shooting. Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "a",
+              "path": "2.c.a",
+              "text": "Discuss with your counselor a brief history of the development of muzzleloading rifles.",
+              "resources": [
+                {
+                  "title": "A Quick History of Muzzleloading Rifles (video)",
+                  "url": "https://www.youtube.com/shorts/E1SE_f9tSmk"
+                }
+              ]
+            },
+            {
+              "req_id": "b",
+              "path": "2.c.b",
+              "text": "Identify principal parts of muzzleloading rifles and discuss how they function.",
+              "resources": [
+                {
+                  "title": "Cap Lock Action (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/cap_lock_action.jpg"
+                },
+                {
+                  "title": "Flintlock Action (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/flintlock_action.jpg"
+                },
+                {
+                  "title": "Matchlock Action (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/matchlock_action.jpg"
+                },
+                {
+                  "title": "Wheel Lock Action (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/wheel_lock_action.jpg"
+                }
+              ]
+            },
+            {
+              "req_id": "c",
+              "path": "2.c.c",
+              "text": "Identify and demonstrate the rules for safely storing and handling a muzzleloading rifle.",
+              "resources": [
+                {
+                  "title": "Rules for Using and Storing a Gun (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Rifle%20Shooting/Rules%20for%20Using%20or%20Storing%20a%20Gun.pdf"
+                }
+              ]
+            },
+            {
+              "req_id": "d",
+              "path": "2.c.d",
+              "text": "Identify the various grades of black powder and explain their proper and safe use."
+            },
+            {
+              "req_id": "e",
+              "path": "2.c.e",
+              "text": "Discuss proper safety procedures pertaining to black powder storage."
+            },
+            {
+              "req_id": "f",
+              "path": "2.c.f",
+              "text": "Discuss proper components of a load."
+            },
+            {
+              "req_id": "g",
+              "path": "2.c.g",
+              "text": "Identify proper procedures and accessories used for safely loading a muzzleloading rifle."
+            },
+            {
+              "req_id": "h",
+              "path": "2.c.h",
+              "text": "Identify the causes of a muzzleloading rifle's failure to fire, and explain what a misfire, hangfire, and squib fire are. Explain and demonstrate proper preventive measures, and the procedures to follow in response to each."
+            },
+            {
+              "req_id": "i",
+              "path": "2.c.i",
+              "text": "Demonstrate the knowledge, skills, and attitude necessary to safely shoot a muzzleloading rifle on a range, including understanding and following range procedures and commands."
+            },
+            {
+              "req_id": "j",
+              "path": "2.c.j",
+              "text": "Explain the basic safety rules for cleaning a muzzleloading rifle, and identify the materials needed."
+            },
+            {
+              "req_id": "k",
+              "path": "2.c.k",
+              "text": "Demonstrate how to clean a muzzleloading rifle properly and safely."
+            },
+            {
+              "req_id": "l",
+              "path": "2.c.l",
+              "text": "Discuss what points you would consider in selecting a muzzleloading rifle."
+            },
+            {
+              "req_id": "m",
+              "path": "2.c.m",
+              "text": "Using a muzzleloading rifle of .45 or .50 caliber and shooting from a benchrest or supported prone position, fire three groups (three shots per group) at 50 feet that can be covered by the base of a standard-size soft drink can."
+            },
+            {
+              "req_id": "n",
+              "path": "2.c.n",
+              "text": "Adjust the sights to center the group on the target and fire three groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed muzzleloading rifle—you may explain (rather than doing) how to adjust the sights, and then fire three groups (five shots per group) in which all shots can be covered by the base of a standard-size soft drink can. According to the target used, each shot in the group must meet the following minimum score: at 25 yards using NRA A-23 or NMLRA 50-yard targets: 7; at 50 yards using NRA A-25 or NMLRA 100-yard targets: 7. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
+    },
+    {
+      "req_id": "3",
+      "path": "3",
+      "text": "Identify how you could apply the skills and knowledge of safe and responsible use of firearms you learned in this merit badge to pursue a career or personal hobby. Research the additional training and experience you would need, expenses you may incur, and the affiliation with organizations that could help you maximize the positive impact and enjoyment you gain from it. Discuss what you learned with your counselor, and share what short-term and long-term goals you might have if you pursued this."
+    }
+  ],
+  "edition": {
+    "year": "2026",
+    "next": "2027"
+  }
+}

@@ -1,5 +1,5 @@
 {{/* merit-badges/edition-notice.html -- says which edition of the
-  requirements a page covers, while a badge's guides wait for an update.
+  requirements a guide page covers, while the guide waits for an update.
   Renders nothing for other badges, and nothing on a guide page whose
   requirement did not change.
 
@@ -23,13 +23,8 @@
           <strong>This page covers requirement {{ $number }} as it was in {{ $e.edition }}</strong>
           It changed for {{ $e.next }}.
         {{ end }}
-        Scouts who start this badge in {{ $e.next }} use the <a href="{{ $requirements.RelPermalink }}">current requirements</a>. Scouts who started earlier may finish with the {{ $e.edition }} ones.
+        Scouts who start this badge in {{ $e.next }} use the <a href="{{ $requirements.RelPermalink }}">current requirements</a>. Scouts who started earlier may finish with the <a href="{{ $requirements.RelPermalink }}{{ $e.edition }}/">{{ $e.edition }} ones</a>.
       </aside>
     {{ end }}
-  {{ else }}
-    <aside class="edition-notice" role="note">
-      <strong>These are the {{ $e.next }} requirements</strong>
-      Scouts who started this badge before January 1, {{ $e.next }} may finish with the {{ $e.edition }} requirements or switch to these.
-    </aside>
   {{ end }}
 {{ end }}

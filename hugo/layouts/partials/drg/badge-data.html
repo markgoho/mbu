@@ -1,15 +1,17 @@
 {{- /* drg/badge-data.html -- mbu override of the uni-theme hook: the
   requirement data a badge's guides (Scout and counselor) read.
 
-  A guide written for an earlier edition of the requirements keeps reading
-  that edition from hugo/data/guide-requirements/<slug>.json until the guide
-  is updated; every other guide reads the current data. See
+  A guide written for an earlier edition of the requirements has a file
+  hugo/data/guide-requirements/<slug>.json naming that edition, and reads it
+  from hugo/data/requirement-editions/<year>/ until the guide is updated;
+  every other guide reads the current data. See
   docs/agents/guide-requirements.md.
 
   Params: the badge slug. Returns: the badge's data, or "". */ -}}
-{{- $data := index (index hugo.Data "merit-badges") . -}}
-{{- with index (index hugo.Data "guide-requirements" | default dict) . -}}
-  {{- $data = . -}}
+{{- $slug := . -}}
+{{- $data := index (index hugo.Data "merit-badges") $slug -}}
+{{- with index (index hugo.Data "guide-requirements" | default dict) $slug -}}
+  {{- $data = index (index hugo.Data "requirement-editions") .edition.covers $slug -}}
 {{- end -}}
 {{- if not $data }}{{ $data = "" }}{{ end -}}
 {{- return $data -}}

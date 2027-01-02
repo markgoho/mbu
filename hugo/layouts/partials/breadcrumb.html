@@ -1,6 +1,6 @@
 {{- /* mbu override of uni-theme's breadcrumb.html: a guide section's `crumb`
   front matter (the counselor guide's "Counselor guide") replaces the
-  Digital Resource Guide label. Drop once uni-theme#45 lands. */ -}}
+  Digital Resource Guide label, and an edition page's `crumb` its title. Drop once uni-theme#45 lands. */ -}}
 {{- if not .IsHome -}}
 {{- $guideLabel := site.Params.theme.guideLabel | default "Digital Resource Guide" -}}
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -33,6 +33,7 @@
     {{- /* Current page (no link) — use short labels where parent provides context */ -}}
     <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">
       {{- if and (eq .Layout "guide") .IsSection -}}{{ .Params.crumb | default $guideLabel }}
+      {{- else if .Params.crumb -}}{{ .Params.crumb }}
       {{- else if eq .Layout "requirements" -}}Requirements
       {{- else -}}{{ .Title }}
       {{- end -}}

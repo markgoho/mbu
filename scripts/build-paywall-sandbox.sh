@@ -38,6 +38,7 @@ cat >"$work/sandbox.toml" <<'TOML'
 clarity_id = ""
 pirsch_code = ""
 TOML
+bun run build:changes
 cd hugo
 "${HUGO:-hugo}" --config "hugo.toml,$work/sandbox.toml" --minify --quiet --destination "$out/site"
 

@@ -5,7 +5,13 @@
 {{ define "main" }}
   {{/* Access parent page to get badge data */}}
   {{ $badge := .Parent }}
+  {{/* An earlier edition of the requirements (content/merit-badges/
+    _content.gotmpl) is this same page with that edition's text. */}}
+  {{ $edition := .Params.edition | default "" }}
   {{ $json := index hugo.Data "merit-badges" (path.Base $badge.File.Dir) }}
+  {{ if $edition }}
+    {{ $json = index hugo.Data "requirement-editions" $edition (path.Base $badge.File.Dir) }}
+  {{ end }}
   {{/* Get badge image for Pagefind search results */}}
   {{ $slug := path.Base $badge.File.Dir }}
   {{ $emblemMeta := index (index hugo.Data "badge-images").badges $slug }}
@@ -15,7 +21,7 @@
   {{ end }}
   {{ $guide := $badge.GetPage "guide" }}
 
-  {{ $nodes := partial "merit-badges/requirement-nodes.html" (dict "json" $json "guide" $guide "preview_count" 4) }}
+  {{ $nodes := partial "merit-badges/requirement-nodes.html" (dict "json" $json "guide" $guide "edition" $edition "preview_count" (cond (eq $edition "") 4 0)) }}
 
   {{/* Jump-list labels: the tile's own title (requirement-node.html),
     else "Requirement N". */}}
@@ -27,12 +33,16 @@
   {{/* The page head stays the same on all three tabs: title, Eagle tag,
     tabs. What is particular to this page (how to read it, the count,
     the date, the official links) sits under the jump list. */}}
-  {{ $links := slice (dict "url" $json.url "label" "View Official Page" "external" true) }}
-  {{ with $json.pamphlet_url }}
+  {{ $links := slice }}
+  {{ if not $edition }}
+    {{ $links = $links | append (dict "url" $json.url "label" "View Official Page" "external" true) }}
+  {{ end }}
+  {{ with cond (eq $edition "") $json.pamphlet_url "" }}
     {{ $links = $links | append (dict "url" . "label" "Download Free Pamphlet" "icon" "download-simple" "external" true) }}
   {{ end }}
   {{ $worksheets := index hugo.Data "worksheets" }}
-  {{ if and $worksheets (in $worksheets.slugs $slug) }}
+  {{/* The worksheet and the official page cover the current edition. */}}
+  {{ if and (not $edition) $worksheets (in $worksheets.slugs $slug) }}
     {{ $links = $links | append (dict
       "url" (printf "/merit-badges/%s/%s-merit-badge-worksheet.pdf" $slug $slug)
       "label" (cond (isset ($worksheets.options | default dict) $slug) "Download Fillable Worksheet (all options)" "Download Fillable Worksheet")
@@ -61,14 +71,15 @@
 
     <div class="req-main">
       {{ partial "discontinued-notice.html" $json }}
-      {{ partial "merit-badges/edition-notice.html" (dict "slug" $slug "badge" $badge) }}
+      {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $edition) }}
       {{ partial "req-key.html" (dict "brief" true) }}
-      {{ partial "merit-badges/worksheet-options.html" (dict "slug" $slug) }}
+      {{ if not $edition }}{{ partial "merit-badges/worksheet-options.html" (dict "slug" $slug) }}{{ end }}
 
       {{/* Search results name the award from this, not the page's h1
         ("Camping Requirements"); search.ts adds "Merit Badge". */}}
       <span data-pagefind-meta="title" hidden>{{ $json.title }}</span>
-      <div class="requirements" data-pagefind-body>
+      {{/* Search finds the current requirements only. */}}
+      <div class="requirements"{{ if not $edition }} data-pagefind-body{{ end }}>
         {{/* Hidden image for Pagefind search results */}}
         {{ with $badgeImageURL }}
           <img src="{{ . }}" alt="" data-pagefind-meta="image[src]" hidden />
@@ -78,7 +89,7 @@
             Eagle Required Merit Badge
           </span>
         {{ end }}
-        <h2 class="req-main__heading">Requirements</h2>
+        <h2 class="req-main__heading">{{ with $edition }}{{ . }} requirements{{ else }}Requirements{{ end }}</h2>
 
         {{ partial "merit-badges/badge-notes.html" (dict "notes" $json.notes) }}
 
@@ -109,7 +120,7 @@
 {{ end }}
 
 {{ define "footer-scripts" }}
-  {{ partial "json-ld/merit-badge-requirements.html" . }}
+  {{ if not .Params.edition }}{{ partial "json-ld/merit-badge-requirements.html" . }}{{ end }}
   {{ partial "json-ld/breadcrumb-auto.html" . }}
   {{ $deepLinkTS := resources.Get "ts/deep-link.ts" | js.Build (dict "minify" true) }}
   <script>{{ $deepLinkTS.Content | safeJS }}</script>
