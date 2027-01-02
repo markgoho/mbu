@@ -2,4 +2,4 @@ module github.com/markgoho/mbu/hugo
 
 go 1.26.5
 
-require github.com/markgoho/uni-theme v0.1.1-0.20270102030224-fd2088aadfe0 // indirect
+require github.com/markgoho/uni-theme v0.1.1-0.20270102030807-650ccb8dca41 // indirect

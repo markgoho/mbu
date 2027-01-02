@@ -677,6 +677,14 @@ export const MERIT_BADGES: MeritBadge[] = [
     category: "Arts and Crafts",
   },
   {
+    id: 161,
+    title: "Military Service and Veterans",
+    slug: "military-service-veterans",
+    url: "https://www.scouting.org/merit-badges/military-service-veterans/",
+    eagle_required: false,
+    category: "Public Service",
+  },
+  {
     id: 81,
     title: "Mining in Society",
     slug: "mining-in-society",

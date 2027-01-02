@@ -7,7 +7,7 @@ A site that renders Scouting America merit badge requirements, scraped from scou
 ### Badges
 
 **Merit Badge**:
-A Scouting America achievement specification defined by an official set of requirements. The canonical list of 143 badges lives in `scripts/merit-badges.ts`. A Merit Badge is a specification, not a completion record — it does not model whether a Scout has earned it.
+A Scouting America achievement specification defined by an official set of requirements. The canonical list of badges lives in `scripts/merit-badges.ts`. A Merit Badge is a specification, not a completion record — it does not model whether a Scout has earned it.
 _Avoid_: Achievement, certification, badge (unqualified)
 
 **Eagle-Required Badge**:
