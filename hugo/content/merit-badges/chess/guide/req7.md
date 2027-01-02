@@ -5,8 +5,8 @@ group_title: "6. Competition"
 req_number: "7"
 prev: "/merit-badges/chess/guide/req6/"
 prev_title: "Chess Tournaments"
-next: "/merit-badges/chess/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/chess/guide/req8/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7" />}}
@@ -130,9 +130,9 @@ Whichever option you choose, the review with your counselor is where the deepest
 - What opening principles or tactical patterns from this guide showed up in your games?
 - What would you do differently next time?
 
-Congratulations — you have covered every requirement for the Chess merit badge. But the game does not stop here.
+Only one requirement is left for the Chess merit badge, and it looks at where the game could take you.
 
 {{< drg/next-page
-    text="Now that you've completed all the requirements"
-    teaser="Explore advanced topics, find chess communities, and continue your chess journey."
-    url="/merit-badges/chess/guide/extended-learning/" >}}
+    text="You have played and reviewed your games."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/chess/guide/req8/" >}}

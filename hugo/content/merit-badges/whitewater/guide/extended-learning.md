@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/whitewater/guide/req12/"
-prev_title: "Plan and Paddle a Real Trip"
+prev: "/merit-badges/whitewater/guide/req13/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/whitewater/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

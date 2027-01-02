@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/railroading/guide/req7b4/"
-prev_title: "Req 7b4 — Plan and Take a Rail Trip"
+prev: "/merit-badges/railroading/guide/req8/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/railroading/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

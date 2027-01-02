@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/fishing/guide/req10/"
-prev_title: "Req 10 — Cleaning and Cooking Your Catch"
+prev: "/merit-badges/fishing/guide/req11/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

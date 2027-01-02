@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/canoeing/guide/req9/"
-prev_title: "Req 9 — Tandem Maneuvers"
+prev: "/merit-badges/canoeing/guide/req10/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations, Paddler

@@ -6,8 +6,8 @@ req_number: "6"
 req_path: "6"
 prev: "/merit-badges/water-sports/guide/req5/"
 prev_title: "Starts, Wakes, and Falls"
-next: "/merit-badges/water-sports/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/water-sports/guide/req7/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="6" />}}
@@ -86,9 +86,9 @@ Scouts often do better in this requirement when they narrate what they are doing
 Never put your body in a dangerous position just to recover gear quickly. Stay clear of the stern and propeller area, and wait for the boat crew to secure the situation before moving close to the boat.
 {{< /drg/safety-first >}}
 
-This finishes the badge's required on-the-water skill set. From here, extended learning can show you where the sport goes next — from better technique to real-world places and organizations.
+This finishes the badge's required on-the-water skill set. One requirement is left: where the sport could take you next.
 
 {{< drg/next-page
-    text="You have finished the core skills of safe starts, control, signaling, and gear management."
-    teaser="Continue to Extended Learning for next-step skills, places to ride, and organizations to explore."
-    url="/merit-badges/water-sports/guide/extended-learning/" >}}
+    text="You have the core skills of safe starts, control, and signaling."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/water-sports/guide/req7/" >}}

@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/geocaching/guide/req9/"
-prev_title: "Plan and Run a Geohunt"
+prev: "/merit-badges/geocaching/guide/req10/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations

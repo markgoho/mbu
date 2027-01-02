@@ -6,8 +6,8 @@ req_number: "7b4"
 req_path: "7.b.4"
 prev: "/merit-badges/railroading/guide/req7b3/"
 prev_title: "Rail Preservation Groups"
-next: "/merit-badges/railroading/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/railroading/guide/req8/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7b4" />}}
@@ -76,6 +76,6 @@ Amtrak's long-distance trains do not own their own tracks — they run on freigh
 {{< /drg/checklist >}}
 
 {{< drg/next-page
-    text="Your rail trip is planned, taken, and you are ready to debrief."
-    teaser="The final section of this guide celebrates your achievement and points you toward what is next in the world of railroading."
-    url="/merit-badges/railroading/guide/extended-learning/" >}}
+    text="Your rail trip is planned, taken, and ready to talk about."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/railroading/guide/req8/" >}}

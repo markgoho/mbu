@@ -5,13 +5,13 @@ group_title: "10. On-the-Water Skills"
 req_number: "11"
 prev: "/merit-badges/fly-fishing/guide/req10/"
 prev_title: "Catch and Identify a Fish"
-next: "/merit-badges/fly-fishing/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/fly-fishing/guide/req12/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="11" />}}
 
-This final requirement connects fishing to responsibility. If a fish is going to become food, the angler should handle it lawfully, humanely, and cleanly. If local advisories, seasons, or regulations make that a bad idea, the requirement wisely allows you to work with an acquired fish instead.
+This requirement connects fishing to responsibility. If a fish is going to become food, the angler should handle it lawfully, humanely, and cleanly. If local advisories, seasons, or regulations make that a bad idea, the requirement wisely allows you to work with an acquired fish instead.
 
 ## First Question: Should This Fish Be Kept?
 
@@ -84,6 +84,6 @@ You have now worked through safety, gear, observation, ethics, and practical fis
 You are ready to go beyond the badge and explore where fly fishing can lead next.
 
 {{< drg/next-page
-    text="You now understand how to approach cleaning and cooking a fish lawfully, safely, and responsibly."
-    teaser="Finish with ideas for deeper learning, real-world experiences, and organizations connected to fly fishing."
-    url="/merit-badges/fly-fishing/guide/extended-learning/" >}}
+    text="You know how to clean and cook a fish lawfully, safely, and responsibly."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/fly-fishing/guide/req12/" >}}

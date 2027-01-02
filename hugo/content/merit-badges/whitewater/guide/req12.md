@@ -6,13 +6,13 @@ req_number: "12"
 req_path: "12"
 prev: "/merit-badges/whitewater/guide/req11/"
 prev_title: "Rescue and Recovery Skills"
-next: "/merit-badges/whitewater/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/whitewater/guide/req13/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="12" />}}
 
-This final requirement is the real-world test of the badge. You are no longer practicing isolated pieces. You are planning, paddling, protecting gear, following safety systems, and then honestly evaluating how the trip went.
+This requirement is the real-world test of the badge. You are no longer practicing isolated pieces. You are planning, paddling, protecting gear, following safety systems, and then honestly evaluating how the trip went.
 
 ## Requirement 12a
 
@@ -85,6 +85,6 @@ Counselors usually learn the most from your mistakes, provided you can explain t
 After a Scout can plan and complete a real trip safely, the badge is doing what it was meant to do. The final page looks beyond the requirements and into the bigger world of whitewater learning.
 
 {{< drg/next-page
-    text="You have finished the badge path. Now look past the requirements and into the larger whitewater world."
-    teaser="Explore deeper skills, river stewardship ideas, events, and organizations that can keep you paddling safely long after the badge is complete."
-    url="/merit-badges/whitewater/guide/extended-learning/" >}}
+    text="You have planned and paddled a real trip."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/whitewater/guide/req13/" >}}

@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/fly-fishing/guide/req11/"
-prev_title: "Req 11 — Clean and Cook Your Catch"
+prev: "/merit-badges/fly-fishing/guide/req12/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Keep Exploring the Water

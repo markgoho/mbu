@@ -5,8 +5,8 @@ group_title: "5. Exploring Leather Beyond the Bench"
 req_number: "5d"
 prev: "/merit-badges/leatherwork/guide/req5c/"
 prev_title: "Care, Repair, and Comparison"
-next: "/merit-badges/leatherwork/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/leatherwork/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="5d" />}}
@@ -43,9 +43,9 @@ A good report explains what kind of business you visited, what you observed, wha
 Bring a notebook. You will remember much more if you jot down names of tools, processes, and advice while you are there.
 {{< /drg/tip >}}
 
-You have now completed the main guide. The extended learning page will show where leatherwork can take you next.
+Next, think about where leatherwork can take you.
 
 {{< drg/next-page
-    text="You have explored how a real leather business works and what professionals notice every day."
-    teaser="Finish with deeper ideas, real-world experiences, and organizations for continuing your leatherwork journey."
-    url="/merit-badges/leatherwork/guide/extended-learning/" >}}
+    text="You have explored leather beyond the bench."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/leatherwork/guide/req6/" >}}

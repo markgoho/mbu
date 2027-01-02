@@ -5,8 +5,8 @@ group_title: "9. Tandem Paddling Strokes"
 req_number: "9"
 prev: "/merit-badges/canoeing/guide/req8f/"
 prev_title: "Throw Bag Rescue"
-next: "/merit-badges/canoeing/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/canoeing/guide/req10/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="9" />}}
@@ -171,6 +171,6 @@ If your J-stroke is not keeping the canoe straight:
 You have mastered the strokes, the maneuvers, and the rescues. You are a canoeist. But there is always more to explore — read on for ways to take your paddling further.
 
 {{< drg/next-page
-    text="You have demonstrated all eight tandem maneuvers and mastered your paddle strokes."
-    teaser="Explore advanced canoeing topics, real-world paddling experiences, and organizations that can take your skills even further."
-    url="/merit-badges/canoeing/guide/extended-learning/" >}}
+    text="You have mastered your paddle strokes."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/canoeing/guide/req10/" >}}

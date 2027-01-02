@@ -6,8 +6,8 @@ req_number: "9"
 req_path: "9"
 prev: "/merit-badges/rowing/guide/req8/"
 prev_title: "Craft, Materials & Oarlocks"
-next: "/merit-badges/rowing/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/rowing/guide/req10/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="9" />}}
@@ -105,6 +105,6 @@ It also rewards discipline. Regular rowing improves more than muscles. It trains
 By this point, you can talk about rowing as a skill, a safety activity, a team sport, and a piece of equipment knowledge all at once. That is what turns a badge requirement into real understanding.
 
 {{< drg/next-page
-    text="You have finished the core rowing requirements and can now discuss the sport with real depth."
-    teaser="Go beyond the badge with racing culture, adventure paths, and organizations that can keep you rowing."
-    url="/merit-badges/rowing/guide/extended-learning/" >}}
+    text="You have finished the core rowing skills."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/rowing/guide/req10/" >}}

@@ -6,8 +6,8 @@ req_number: "7"
 req_path: "7"
 prev: "/merit-badges/wood-carving/guide/req6/"
 prev_title: "Carving in the Round"
-next: "/merit-badges/wood-carving/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/wood-carving/guide/req8/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7" />}}
@@ -83,6 +83,6 @@ For your first chip carving project, a crisp border or small repeating pattern i
 {{< /drg/tip >}}
 
 {{< drg/next-page
-    text="You have completed the core projects of the Wood Carving merit badge."
-    teaser="Go beyond the requirements with more carving styles, real-world experiences, and organizations to explore next."
-    url="/merit-badges/wood-carving/guide/extended-learning/" >}}
+    text="You have completed your carving projects."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/wood-carving/guide/req8/" >}}

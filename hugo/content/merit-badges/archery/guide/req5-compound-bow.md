@@ -5,8 +5,8 @@ group_title: "5. On the Shooting Line"
 req_number: "5"
 prev: "/merit-badges/archery/guide/req5-recurve-bow-or-longbow/"
 prev_title: "Recurve Bow or Longbow"
-next: "/merit-badges/archery/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/archery/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="5" option="Option B—Compound Bow" />}}
@@ -152,6 +152,6 @@ The compound bow's let-off gives you more time to aim, but it also demands patie
     description="Beginner-friendly resources for compound bow archers from the Archery Trade Association, including how to choose your first bow." >}}
 
 {{< drg/next-page
-    text="You have completed the requirements for the Archery merit badge."
-    teaser="Explore extended learning opportunities to take your archery skills even further."
-    url="/merit-badges/archery/guide/extended-learning/" >}}
+    text="You have shot your rounds and know your equipment."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/archery/guide/req6/" >}}

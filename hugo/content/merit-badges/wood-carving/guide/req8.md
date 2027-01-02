@@ -1,0 +1,86 @@
+---
+title: "Careers & Hobbies"
+layout: guide
+group_title: "8. Careers & Hobbies"
+req_number: "8"
+prev: "/merit-badges/wood-carving/guide/req7/"
+prev_title: "Relief or Chip Carving"
+next: "/merit-badges/wood-carving/guide/extended-learning/"
+next_title: "Extended Learning"
+---
+
+{{< drg/requirement number="8" />}}
+
+You choose **one** of these two options. Read both before you decide. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="8a" />}}
+
+Start by looking at several careers. Here are some that use what you learned in this badge:
+
+- **Furniture maker:** builds and decorates chairs, tables, and cabinets
+- **Instrument maker:** carves violins, guitars, and other instruments
+- **Sign carver:** makes signs for businesses and parks
+- **Sculptor:** creates art to show and sell
+- **Model or prop maker:** carves pieces for film, theater, and design
+- **Restoration carpenter:** repairs carved wood in old buildings
+
+Then choose **one** to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+### What to Cover
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="8b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** whittling, chip carving, decoys, spoons, or walking sticks
+- **Volunteer activity:** carving gifts for hospital patients or veterans, or helping teach a carving class with an adult in charge
+- **Healthy lifestyle:** quiet handwork that gives you a break from screens
+
+You only need one.
+
+{{< drg/safety-first >}}
+Keep following the carving safety checklist: a sharp knife, a clear blood circle, and a cut-resistant glove. Teach others only with a qualified adult there.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Carve one small figure a month this year."
+- **Long-term:** "Enter my work in a carving show before I finish high school."
+
+### Explore More Resources
+
+{{< drg/external-link title="Occupational Outlook Handbook" url="https://www.bls.gov/ooh/" description="The U.S. government's guide to hundreds of jobs: what people do, how they train, and what they earn." >}}
+
+{{< drg/external-link title="National Wood Carvers Association" url="https://www.chipchats.org/" description="A national group for carvers and whittlers." >}}
+
+{{< drg/next-page
+    text="You have now covered all 8 requirements for the Wood Carving merit badge."
+    teaser="Ready to go further? Explore ideas and organizations that can take you beyond the badge."
+    url="/merit-badges/wood-carving/guide/extended-learning/" >}}

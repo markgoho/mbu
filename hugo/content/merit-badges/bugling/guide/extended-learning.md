@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/bugling/guide/req6/"
-prev_title: "Req 6 — Three Months of Service"
+prev: "/merit-badges/bugling/guide/req7/"
+prev_title: "Keep Playing"
 ---
 
 ## A. Congratulations, Bugler

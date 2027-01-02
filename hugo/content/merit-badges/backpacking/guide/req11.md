@@ -5,8 +5,8 @@ group_title: "11. The Big Trek"
 req_number: "11"
 prev: "/merit-badges/backpacking/guide/req10/"
 prev_title: "Three-Day Treks"
-next: "/merit-badges/backpacking/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/backpacking/guide/req12/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="11" />}}
@@ -134,5 +134,5 @@ Bring a small, lightweight notebook and a pencil (pens can freeze or leak). Writ
 
 {{< drg/next-page
     text="You have planned and completed the ultimate backpacking challenge."
-    teaser="Explore additional resources, experiences, and organizations to continue your backpacking journey."
-    url="/merit-badges/backpacking/guide/extended-learning/" >}}
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/backpacking/guide/req12/" >}}

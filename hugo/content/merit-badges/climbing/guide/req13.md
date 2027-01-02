@@ -5,8 +5,8 @@ group_title: "13. Gear Storage"
 req_number: "13"
 prev: "/merit-badges/climbing/guide/req12/"
 prev_title: "Rappelling Technique"
-next: "/merit-badges/climbing/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/climbing/guide/req14/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="13" />}}
@@ -109,6 +109,6 @@ Your counselor will ask you to show how you would store each major piece of gear
     description="Detailed care instructions from one of the world's leading climbing gear manufacturers." >}}
 
 {{< drg/next-page
-    text="You know how to care for every piece of climbing equipment"
-    teaser="Explore what lies beyond the badge — deeper skills, real-world experiences, and organizations that can fuel a lifetime of climbing."
-    url="/merit-badges/climbing/guide/extended-learning/" >}}
+    text="You know how to care for every piece of climbing equipment."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/climbing/guide/req14/" >}}

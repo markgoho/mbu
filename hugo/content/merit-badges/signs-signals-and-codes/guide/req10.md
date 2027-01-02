@@ -6,8 +6,8 @@ req_number: "10"
 req_path: "10"
 prev: "/merit-badges/signs-signals-and-codes/guide/req9/"
 prev_title: "Symbols in Daily Life"
-next: "/merit-badges/signs-signals-and-codes/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/signs-signals-and-codes/guide/req11/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="10" />}}
@@ -106,6 +106,6 @@ When you discuss effectiveness with your counselor, think about: How hard is it 
 {{< /drg/checklist >}}
 
 {{< drg/next-page
-    text="You've earned it. The Extended Learning page has ideas for going deeper into this subject—from amateur radio to professional cryptography."
-    teaser="Extended Learning"
-    url="/merit-badges/signs-signals-and-codes/guide/extended-learning/" >}}
+    text="You have made your own secret code."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/signs-signals-and-codes/guide/req11/" >}}

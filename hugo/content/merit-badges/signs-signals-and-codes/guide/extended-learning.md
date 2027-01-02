@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/signs-signals-and-codes/guide/req10/"
-prev_title: "Req 10 — Secret Codes and Cryptography"
+prev: "/merit-badges/signs-signals-and-codes/guide/req11/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/signs-signals-and-codes/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

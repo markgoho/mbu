@@ -5,8 +5,8 @@ group_title: "5. Leading a Meeting"
 req_number: "5"
 prev: "/merit-badges/public-speaking/guide/req4/"
 prev_title: "Researched Speech"
-next: "/merit-badges/public-speaking/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/public-speaking/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="5" />}}
@@ -128,6 +128,6 @@ Parliamentary procedure exists to protect fairness. Avoid these common errors th
     description="An organization dedicated to teaching and promoting parliamentary procedure. Includes educational resources and youth programs." >}}
 
 {{< drg/next-page
-    text="You now know how to lead a meeting with confidence and fairness."
-    teaser="Explore additional resources, real-world speaking opportunities, and organizations that can take your skills even further."
-    url="/merit-badges/public-speaking/guide/extended-learning/" >}}
+    text="You know how to lead a meeting with confidence and fairness."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/public-speaking/guide/req6/" >}}

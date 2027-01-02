@@ -6,8 +6,8 @@ req_number: "8e"
 req_path: "8.e"
 prev: "/merit-badges/stamp-collecting/guide/req8d/"
 prev_title: "A Thematic Collection"
-next: "/merit-badges/stamp-collecting/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/stamp-collecting/guide/req9/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="8e" />}}
@@ -40,6 +40,6 @@ Keep a simple log with:
 This is one of the most realistic postal-history style options because it comes from actual mail use, not just loose stamps.
 
 {{< drg/next-page
-    text="You know how to turn one month of household mail into a meaningful collection."
-    teaser="Next, go beyond the badge and explore where stamp collecting can take you after the requirements are finished."
-    url="/merit-badges/stamp-collecting/guide/extended-learning/" >}}
+    text="You have built and shown your collection."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/stamp-collecting/guide/req9/" >}}

@@ -5,8 +5,8 @@ group_title: "4. Celebrating Contributions"
 req_number: "5"
 prev: "/merit-badges/american-cultures/guide/req4/"
 prev_title: "Contributions to America"
-next: "/merit-badges/american-cultures/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/american-cultures/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="5" />}}
@@ -109,6 +109,6 @@ This requirement brings your entire American Cultures journey full circle. You s
 The ability to talk about culture respectfully, listen to different perspectives, and help people find common ground is one of the most valuable skills you can develop — not just for Scouting, but for life.
 
 {{< drg/next-page
-    text="You have completed the final requirement — congratulations!"
-    teaser="Explore additional resources, experiences, and organizations that will keep your cultural learning going long after the badge is earned."
-    url="/merit-badges/american-cultures/guide/extended-learning/" >}}
+    text="You have led a discussion about the groups that make up our country."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/american-cultures/guide/req6/" >}}

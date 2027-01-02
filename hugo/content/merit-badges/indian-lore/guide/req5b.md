@@ -5,8 +5,8 @@ group_title: "5. Choose Your Experience"
 req_number: "5b"
 prev: "/merit-badges/indian-lore/guide/req5a/"
 prev_title: "Museum Visit"
-next: "/merit-badges/indian-lore/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/indian-lore/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="5b" />}}
@@ -67,6 +67,6 @@ Before you go:
 A live event can challenge stereotypes faster than any textbook because you see people leading, creating, honoring, teaching, and celebrating in the present tense. That is a strong way to end the badge.
 
 {{< drg/next-page
-    text="You are ready to attend a contemporary gathering with respect and curiosity."
-    teaser="Finish the guide by exploring deeper ways to keep learning beyond the badge."
-    url="/merit-badges/indian-lore/guide/extended-learning/" >}}
+    text="You have learned how to take part with respect and curiosity."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/indian-lore/guide/req6/" >}}
