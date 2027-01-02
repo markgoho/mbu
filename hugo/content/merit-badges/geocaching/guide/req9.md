@@ -5,8 +5,8 @@ group_title: "9. Leading a Geohunt"
 req_number: "9"
 prev: "/merit-badges/geocaching/guide/req8d/"
 prev_title: "Cache In Trash Out Leadership"
-next: "/merit-badges/geocaching/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/geocaching/guide/req10/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="9" />}}
@@ -93,6 +93,6 @@ That reflection shows leadership. Good leaders do not just complete an event. Th
 Geocaching started with a simple find, but this requirement shows how far the badge can go. You are now planning, teaching, leading, and evaluating — all with navigation as the core skill.
 
 {{< drg/next-page
-    text="You know how to build a safe, fun, teachable geohunt and how to reflect on the experience afterward."
-    teaser="Finish the guide with a look beyond the badge: advanced geocaching ideas, real-world experiences, and organizations that can keep you exploring."
-    url="/merit-badges/geocaching/guide/extended-learning/" >}}
+    text="You know how to plan and run a safe, fun geohunt."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/geocaching/guide/req10/" >}}

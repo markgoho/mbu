@@ -11,9 +11,17 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="5" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="5a" />}}
+
 ## Career Paths in Animation
 
-Animation is a massive industry with roles for artists, technicians, storytellers, and everything in between. Below are several career paths to explore. You need to learn about **three** and go deep on **one**. The U.S. Bureau of Labor Statistics does not track most of these job titles one by one. The closest job it tracks is special effects artists and animators. Their median pay was $102,030 a year in May 2025, which means half earned more and half earned less. It expects little or no job growth from 2025 to 2035.
+Animation is a massive industry with roles for artists, technicians, storytellers, and everything in between. Below are several career paths to explore. Look at several, then research **one**. The U.S. Bureau of Labor Statistics does not track most of these job titles one by one. The closest job it tracks is special effects artists and animators. Their median pay was $102,030 a year in May 2025, which means half earned more and half earned less. It expects little or no job growth from 2025 to 2035.
 
 ### Character Animator
 
@@ -67,21 +75,20 @@ Game animators create the movement for characters and objects in video games. Un
 - **Skills needed:** Understanding of game engines (Unity, Unreal Engine), animation principles, rigging basics, ability to create animations that work in a real-time interactive environment.
 - **Education:** A degree in game design, animation, or computer science. Many game animators build skills through game jams (short game-building competitions) and personal projects.
 
-## How to Research Your Chosen Career
+### Research One Career
 
-{{< drg/checklist title="Career Research Checklist" subtitle="For the career you choose to go deep on" >}}
-- What is the typical education path? (Degree type, schools known for this specialty)
-- What software or tools does this role use?
-- What does a typical day look like?
-- What is the job outlook? Is demand growing?
-- What entry-level positions lead into this career?
-- What does a strong portfolio for this role include?
-- Why does this career interest you personally?
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-When discussing your chosen career with your counselor, connect it to your own interests and experiences. If you loved creating your [flipbook or stop-motion animation](/merit-badges/animation/guide/req3/), explain how that experience relates to the career path you picked.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/video title="Animation as a Career Choice" url="https://youtu.be/t8zUTh1wYM4?si=-IUsEDT5mck_ttAd" >}}
 
@@ -92,9 +99,32 @@ When discussing your chosen career with your counselor, connect it to your own i
 
 ---
 
-You have explored careers in animation and researched one in depth. Now let's go beyond the badge and discover ways to keep growing as an animator.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="5b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** make flip books, stop-motion films, or digital shorts for fun, or enter a youth film festival.
+- **Volunteer activity:** teach a flip-book session at a Cub Scout den meeting, or make a short animation for your unit or a local charity.
+- **Healthy lifestyle:** use drawing and animating as a quiet way to unwind away from games and feeds, with regular breaks for your eyes and hands.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Finish one ten-second stop-motion film this month."
+- **Long-term:** "Make a two-minute film with sound and enter it in a youth festival."
 
 {{< drg/next-page
-    text="You have researched animation careers and found one that interests you."
+    text="You have explored where animation could take you."
     teaser="Explore advanced resources, real-world experiences, and organizations to continue your animation journey."
     url="/merit-badges/animation/guide/extended-learning/" >}}

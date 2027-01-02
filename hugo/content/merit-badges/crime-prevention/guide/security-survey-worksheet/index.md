@@ -36,7 +36,7 @@ group_title: "Printable Worksheet"
   </div>
 
   <div class="req-worksheet__field">
-    <span class="req-worksheet__label">Type (home / neighborhood / park / camp building)</span>
+    <span class="req-worksheet__label">Type (home / similar building / camp)</span>
     <span class="req-worksheet__line"></span>
   </div>
 
@@ -118,7 +118,7 @@ group_title: "Printable Worksheet"
 </div>
 
 <div class="req-worksheet__section">
-  <h3 class="req-worksheet__section-title">Neighborhood / Park Features (if applicable)</h3>
+  <h3 class="req-worksheet__section-title">Camp Grounds (if applicable)</h3>
 
   <table class="req-worksheet__table">
     <thead>

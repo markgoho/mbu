@@ -5,13 +5,13 @@ group_title: "9. On-the-Water Skills"
 req_number: "10"
 prev: "/merit-badges/fishing/guide/req9/"
 prev_title: "Catching and Identifying a Fish"
-next: "/merit-badges/fishing/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/fishing/guide/req11/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="10" />}}
 
-This final requirement brings fishing full circle. Catching a fish is exciting, but using it responsibly for food teaches another level of outdoor skill and respect. It reminds you that fish are not just trophies. They are a natural resource that should be handled carefully and never wasted.
+This requirement brings fishing full circle. Catching a fish is exciting, but using it responsibly for food teaches another level of outdoor skill and respect. It reminds you that fish are not just trophies. They are a natural resource that should be handled carefully and never wasted.
 
 ### First Question: Is It Legal and Safe?
 
@@ -98,6 +98,6 @@ The flavor and texture of fish often depend as much on handling as on species. A
 You have reached the end of the Fishing badge requirements. The next page looks beyond the badge to deeper skills, experiences, and organizations that can keep you learning.
 
 {{< drg/next-page
-    text="You now understand how to clean and cook fish responsibly when regulations and health guidance allow it."
-    teaser="Continue beyond the badge with deeper fishing skills, real-world experiences, and organizations to explore."
-    url="/merit-badges/fishing/guide/extended-learning/" >}}
+    text="You understand how to clean and cook fish responsibly."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/fishing/guide/req11/" >}}

@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/orienteering/guide/req10/"
-prev_title: "Req 10 — Teaching Orienteering"
+prev: "/merit-badges/orienteering/guide/req11/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Congratulations

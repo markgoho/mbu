@@ -1,5 +1,5 @@
 ---
-title: "Bees, Crops, and Pest Control"
+title: "Bees, Crops, and Disease"
 layout: guide
 group_title: "7. Agriculture and Human Impact"
 req_number: "7"
@@ -11,7 +11,7 @@ next_title: "Migration and Conservation"
 
 {{< drg/requirement number="7" />}}
 
-This requirement looks at two big connections between insects and human life. First, bees and people depend on each other in important ways. Second, farmers and gardeners need ways to protect crops without relying only on insecticides.
+This requirement looks at three connections between insects and human life. Bees and people depend on each other. Farmers and gardeners need ways to protect crops without relying only on insecticides. And some insects carry diseases that make people sick.
 
 ## Requirement 7a
 
@@ -89,6 +89,44 @@ This means changing how crops are grown so pests have a harder time succeeding. 
 {{< drg/tip >}}
 If your counselor asks for pros and cons, do not just say one method is “good” or “bad.” Explain what it costs, how quickly it works, what scale it fits, and whether it protects helpful insects such as pollinators and predators.
 {{< /drg/tip >}}
+
+## Requirement 7c
+
+{{< drg/requirement number="7c" />}}
+
+An insect that carries a germ from one living thing to another is called a **vector**. The insect usually isn't the cause of the disease. It picks up the germ in one meal of blood and passes it on in a later one. Mosquitoes spread all three diseases named in this requirement.
+
+| Disease | What causes it | How it spreads | What it does |
+| --- | --- | --- | --- |
+| **Malaria** | A parasite | *Anopheles* mosquitoes carry it from person to person | Fever, chills, headache, and tiredness. It can kill, but medicine can cure it. Most U.S. cases are in people who caught it while traveling. |
+| **West Nile** | A virus | Mosquitoes catch it from infected birds | Most people never feel sick. Some get a fever, and a few get a serious illness of the brain and nerves. |
+| **Eastern equine encephalitis (EEE)** | A virus | Mosquitoes, mostly near swamps in the eastern and Gulf Coast states | Only a few U.S. cases a year, but about 3 in 10 people with severe illness die. |
+
+No medicine cures West Nile or EEE, and people have no vaccine for either one. That makes preventing mosquito bites the best protection.
+
+- **Cover up** with long sleeves and long pants.
+- **Use insect repellent** registered with the EPA, and follow the label.
+- **Keep mosquitoes out** with screens on windows, doors, and tents.
+- **Empty standing water** from buckets, tarps, and old tires, because mosquitoes lay their eggs there.
+
+{{< drg/did-you-know >}}
+Ticks spread Lyme disease, but ticks are arachnids, not insects. Fleas are insects, and they can spread plague.
+{{< /drg/did-you-know >}}
+
+{{< drg/external-link
+    title="CDC: About West Nile"
+    url="https://www.cdc.gov/west-nile-virus/about/index.html"
+    description="How the virus spreads, what it feels like, and how to lower your risk." >}}
+
+{{< drg/external-link
+    title="CDC: About Malaria"
+    url="https://www.cdc.gov/malaria/about/index.html"
+    description="What malaria is, where it happens, and how travelers protect themselves." >}}
+
+{{< drg/external-link
+    title="CDC: About Eastern Equine Encephalitis"
+    url="https://www.cdc.gov/eastern-equine-encephalitis/about/index.html"
+    description="Where this rare but serious disease happens and how to avoid it." >}}
 
 Req 7 is really about balance. People need healthy crops, but they also need healthy pollinator populations and functioning ecosystems. The best pest-control plans protect food production without treating every insect as the enemy.
 

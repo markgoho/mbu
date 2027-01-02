@@ -29,7 +29,7 @@ This option is about understanding the **financial side** of owning a vehicle. Y
    - **Comprehensive** — Covers non-collision damage (theft, hail, flood, vandalism)
    - **Towing and rental car** — Optional coverage for roadside assistance and a rental while your car is being repaired
 
-3. **Calculate operating costs per mile** using the pamphlet's chart. Factor in:
+3. **Calculate operating costs per mile** using the chart linked in the official requirements. Factor in:
    - Fuel cost (annual miles ÷ MPG × price per gallon)
    - Insurance (annual premium)
    - Maintenance (oil changes, tires, brakes, etc.)

@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/stamp-collecting/guide/req8e/"
-prev_title: "Req 8e — A 30-Day Mail Study"
+prev: "/merit-badges/stamp-collecting/guide/req9/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/stamp-collecting/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

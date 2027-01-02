@@ -13,9 +13,9 @@ next_title: "Binary & Decimal Conversion"
 
 This requirement asks you to understand and discuss three topics:
 
-- **4a1** — How to use electronics for a control purpose.
+- **4a1** — The use of electronics for a control purpose.
 - **4a2** — The basic principles of digital logic.
-- **4a3** — How to use electronics for three different analog applications.
+- **4a3** — The use of electronics for three different analog applications.
 
 These three topics represent the major ways electronic circuits interact with the real world. Control circuits make decisions and take action. Digital logic processes information in the language of ones and zeros. Analog circuits handle the continuously varying signals that come from the physical world around us.
 

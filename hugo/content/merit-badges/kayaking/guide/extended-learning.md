@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/kayaking/guide/req8/"
-prev_title: "Req 8 — Maneuvering with Control"
+prev: "/merit-badges/kayaking/guide/req9/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations

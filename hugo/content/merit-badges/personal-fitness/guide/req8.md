@@ -11,7 +11,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
-You have spent 12 weeks building your fitness and learning about your body. Now it is time to look ahead. This final requirement asks you to explore how personal fitness can shape your future — either through a career or through a lifelong hobby. **Choose ONE** of the two options below.
+You have spent 12 weeks building your fitness and learning about your body. Now it is time to look ahead. This final requirement asks you to explore how personal fitness can shape your future — either through a career or through a hobby, a volunteer activity, or a healthy lifestyle. **Choose ONE** of the two options below.
 
 ---
 
@@ -19,7 +19,7 @@ You have spent 12 weeks building your fitness and learning about your body. Now 
 
 {{< drg/requirement number="8a" />}}
 
-The fitness and health industry is one of the fastest-growing sectors in the economy. If you enjoy helping people get healthier and stronger, there are many career paths to explore. Here are some to consider:
+The fitness and health industry is one of the fastest-growing sectors in the economy. If you enjoy helping people get healthier and stronger, there are many career paths to explore. Look at several, then choose **one** to research. Here are some to consider:
 
 **Personal trainer / Fitness coach.** Personal trainers design exercise programs for clients and guide them through workouts. They work in gyms, studios, homes, or online. Personal trainers usually must be certified (by a group like ACE, NASM, or ACSM) before they work with clients, and many trainers have a degree in exercise science or kinesiology.
 
@@ -39,13 +39,26 @@ The fitness and health industry is one of the fastest-growing sectors in the eco
 When researching a career, try to interview someone who actually does the job. Ask them what a typical day looks like, what they love about it, and what they would change. Real conversations give you insights that websites cannot.
 {{< /drg/tip >}}
 
+You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
+
 ---
 
-### Option B — Explore Fitness as a Lifestyle
+### Option B — A Hobby, Volunteer Activity, or Healthy Lifestyle
 
 {{< drg/requirement number="8b" />}}
 
-Not everyone will pursue a fitness career — but everyone benefits from making fitness part of their lifestyle. This option asks you to explore a specific activity that could become a lifelong source of health and enjoyment.
+Not everyone will pursue a fitness career — but everyone benefits from making fitness part of their lifestyle. This option asks you to explore how you could use what you learned for a hobby, a volunteer activity, or a healthy lifestyle.
 
 Think about what you enjoyed most during your 12-week program and explore how to take it further:
 
@@ -61,6 +74,8 @@ Think about what you enjoyed most during your 12-week program and explore how to
 
 **Yoga.** Yoga combines flexibility, strength, balance, and mindfulness in a single practice. Classes are available at studios, community centers, and online. It is adaptable to any fitness level and can be practiced for a lifetime.
 
+**Volunteering.** Help coach a younger team, hand out water at a charity run, or help at an adaptive sports day. Ask about the youngest age and any training.
+
 **Adaptive sports and fitness.** For Scouts with physical disabilities, there is a growing world of adaptive sports — wheelchair basketball, sit-skiing, handcycling, adaptive yoga, and more. Organizations like the Adaptive Sports Center and Move United connect people with resources and opportunities.
 
 {{< drg/did-you-know >}}
@@ -75,6 +90,19 @@ Not sure which activity is right for you? Try this approach:
 - **Look for community.** The activities that stick are the ones that connect you with other people. A running club, a climbing crew, or a martial arts dojo gives you built-in accountability and friendships.
 - **Think long-term.** Choose something you can imagine doing at age 30, 50, or 70. Activities like swimming, cycling, yoga, and hiking are popular with people of all ages because they are sustainable for life.
 {{< /drg/be-prepared >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a coach?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local club, a YMCA, or a national group.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Finish a 5K this fall."
+- **Long-term:** "Run a half-marathon before I turn 21."
 
 ### Explore More
 

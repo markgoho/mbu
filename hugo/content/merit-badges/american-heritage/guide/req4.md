@@ -3,7 +3,7 @@ title: "Local History & Landmarks"
 layout: guide
 group_title: "4. History in Your Backyard"
 req_number: "4"
-prev: "/merit-badges/american-heritage/guide/req3c/"
+prev: "/merit-badges/american-heritage/guide/req3d/"
 prev_title: "Your Family's Story"
 next: "/merit-badges/american-heritage/guide/req5/"
 next_title: "Heritage Through Media"
@@ -11,7 +11,7 @@ next_title: "Heritage Through Media"
 
 {{< drg/requirement number="4" />}}
 
-**Choose TWO of the five options below.** Each one helps you explore history right where you live. No matter where you are in America, there is history within walking — or at least driving — distance.
+**Choose TWO of the six options below.** Each one helps you explore history right where you live. No matter where you are in America, there is history within walking — or at least driving — distance.
 
 ---
 
@@ -158,6 +158,46 @@ Pay attention to:
 After your visit, think about whether the trail could qualify for the National Register. Remember the four criteria: association with significant events, association with significant people, distinctive design, or potential to yield important information. Make your case to your counselor using specific observations from your visit.
 
 {{< drg/image src="images/historic-trail-marker.avif" alt="A Scout standing next to a historic trail marker, reading the information on the plaque with a notepad in hand" >}}
+
+---
+
+## Option F: How Heritage Is Preserved
+
+{{< drg/requirement number="4f" />}}
+
+History survives because somebody takes care of it. Some of it is **physical**: buildings, battlefields, letters, tools, and flags. Some of it is **digital**: scanned letters, recorded interviews, and photographs of objects that are too fragile to handle.
+
+### Choosing a Site or Archive
+
+You need one. You can visit a place in person, or explore a digital archive online.
+
+- **A site:** a museum, a historic house, a battlefield, a county historical society, or a library's local history room
+- **A digital archive:** a large collection of scanned or recorded history, such as the two linked below
+
+{{< drg/external-link
+    title="Library of Congress: Digital Collections"
+    url="https://www.loc.gov/collections/"
+    description="Millions of scanned photographs, maps, newspapers, letters, and recordings, free to explore." >}}
+
+{{< drg/external-link
+    title="National Archives Catalog"
+    url="https://catalog.archives.gov/"
+    description="Search records of the United States government, from military files to famous documents." >}}
+
+### Physical and Digital: What Each One Does
+
+| | Physical preservation | Digital preservation |
+|---|---|---|
+| **What it protects** | The real object or place | A copy, and the information in it |
+| **How it works** | Repairs, careful storage, and control of light, heat, and damp | Scanning, recording, and keeping copies in more than one place |
+| **Good at** | Showing size, texture, and the feel of a place | Letting anyone see it, without wearing out the original |
+| **Weak at** | Fires, floods, and time can still destroy it | Files get lost, and old formats stop opening |
+
+Be ready to discuss **both** kinds with your counselor, even though you visit only one place. If you visit a museum, ask what it has scanned. If you explore an online archive, ask where the originals are kept.
+
+{{< drg/tip >}}
+Pick one item and follow it. What is it? Who keeps the original? Is there a digital copy? What would be lost if only one of the two survived?
+{{< /drg/tip >}}
 
 ---
 

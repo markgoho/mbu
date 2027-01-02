@@ -49,7 +49,7 @@ Imagine looking straight at the threaded end as you wrap. Ask your supervising a
 
 {{< drg/image src="images/thread-tape-direction.avif" alt="Left: a pipe seen from its threaded end, with the roll of tape moving around it clockwise. Right: the same pipe from the side, with the threads at the right. The tape covers the threads but leaves the first one bare." caption="This is the direction for ordinary threads, which tighten when you turn them clockwise." >}}
 
-With the hands-on options complete, the final badge requirement looks ahead to the people who turn these skills into full-time careers.
+With the hands-on options complete, the final badge requirement looks ahead to where these skills could take you, as a job or as part of your life.
 
 {{< drg/next-page
     text="You have learned a small but essential detail that helps threaded plumbing joints seal correctly."

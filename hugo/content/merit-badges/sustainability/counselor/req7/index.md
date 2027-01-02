@@ -25,7 +25,7 @@ The hardest reading in the badge. Suggest that the Scout look at all six before 
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.b" >}}
-- **All eight systems,** and how each one helps keep things alive. A sentence each is enough.
+- **All six systems,** and how each one helps keep things alive. A sentence each is enough.
 - **How they affect one another:** several links between them
 - **What happens when they're disrupted,** by nature **or** by people. One good example that runs through several systems does it.
 
@@ -65,17 +65,15 @@ The hardest reading in the badge. Suggest that the Scout look at all six before 
 
 ## What to listen for
 
-For 7b, all eight systems are required. What's under each one, and the lists for 7d–7f, are only examples.
+For 7b, all six systems are required. What's under each one, and the lists for 7d–7f, are only examples.
 
 {{< mbc/terms >}}
 7b: Soil | Grows food, filters water, stores carbon.
 7b: Climate | The usual weather in a place over many years. It decides what can live and grow there.
 7b: Freshwater | Drinking water, crops, rivers and wetlands.
 7b: Atmospheric | Air to breathe, a shield from harmful rays, a blanket that holds heat.
-7b: Nutrient | Carbon, nitrogen and phosphorus cycle among air, water, soil and living things. Plants take carbon from the air, and most of their nitrogen and phosphorus from the soil.
 7b: Oceanic | Takes in heat and carbon, makes oxygen, feeds people.
-7b: Ecosystems | Living things and their surroundings working together: a wetland cleans water and slows floods.
-7b: Species | Each has a part to play: bees pollinate, fungi break things down.
+7b: Ecosystems | Living things and their surroundings working together: a wetland cleans water and slows floods, bees pollinate, fungi break things down.
 7d: Human activities | Burning fossil fuels, clearing forests, overfishing, some farming practices, pollution, waste.
 7e: Causes of decline | Lost habitat, overhunting and overfishing, invasive species, pollution, disease, a changing climate.
 7f: Factors | Greenhouse gases, the sun's output, volcanoes, tiny particles in the air, ocean patterns such as El Niño, changes in land and ice.
@@ -94,7 +92,8 @@ The family doesn't like the UN | The other five options don't mention it. The Sc
 ### 7b: Life-support systems
 
 {{< mbc/qa >}}
-Five of the eight | Not met yet. Hand over the list and ask about the ones they missed.
+Four of the six | Not met yet. Hand over the list and ask about the ones they missed.
+They brought nutrients and species too | Good. Those were on the 2026 list. You can't require them now.
 Climate and atmosphere sound the same | Fair. Ask "Which one could you put in a jar?" The atmosphere is the air itself. Climate is the usual weather over many years.
 A list with no links | Not met yet. Take one: "A forest burns. What happens to the soil? Then to the stream?"
 Only natural events, or only human ones | Fine. The text says "or".

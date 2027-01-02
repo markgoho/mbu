@@ -11,9 +11,17 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="6a" />}}
+
 The skills you have built in this badge — reading schematics, soldering, understanding circuits, and troubleshooting — are the same foundational skills used by professionals in some of the fastest-growing and highest-paying career fields in the world. Electronics knowledge opens doors in industries as diverse as aerospace, medicine, entertainment, and renewable energy.
 
-## Three Career Paths in Electronics
+## Career Paths in Electronics
 
 ### 1. Electrical / Electronics Engineer
 
@@ -63,26 +71,20 @@ Robotics engineers and embedded systems developers design the electronic brains 
 According to the Bureau of Labor Statistics, the median annual salary for electrical and electronics engineers was $125,040 in May 2025, more than double the median for all occupations in the United States. And the field is projected to add thousands of new jobs each year as demand for electronic devices, renewable energy systems, and autonomous technology continues to grow.
 {{< /drg/did-you-know >}}
 
-## Researching Your Chosen Career
+### Research One Career
 
-When you pick one of these careers (or another electronics-related career you are interested in), use this framework to organize your research:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Framework" subtitle="Gather this information for your counselor discussion" >}}
-- Training & education: What degree or program is required? How long does it take? What subjects are studied?
-- Certifications: Are there professional licenses or industry certifications? What are the requirements to earn them?
-- Experience: What kind of entry-level positions are available? Is an internship or apprenticeship expected?
-- Expenses: What is the cost of education? Are scholarships, grants, or employer-funded training available?
-- Employment prospects: How many job openings exist? Is the field growing or shrinking?
-- Starting salary: What can a new graduate or newly certified professional expect to earn?
-- Advancement: What does a typical career progression look like? What positions can you advance to?
-- Career goals: Where could this career take you in 10-20 years?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-The best career research goes beyond websites. If possible, interview someone who actually works in the field. Ask your counselor, parents, or troop leaders if they know an engineer or technician who would be willing to talk with you for 15 minutes. A real conversation reveals things that no website can — like what the day-to-day work actually feels like.
-{{< /drg/tip >}}
-
-### Useful Research Sources
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Occupational Outlook Handbook"
@@ -93,6 +95,33 @@ The best career research goes beyond websites. If possible, interview someone wh
     title="IEEE — Institute of Electrical and Electronics Engineers"
     url="https://www.ieee.org/"
     description="The world's largest professional organization for electrical and electronics engineers. Offers student memberships, career resources, and information about the profession." >}}
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="6b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** build kits, get an amateur radio license, or program small boards such as an Arduino.
+- **Volunteer activity:** help at a repair café, or run a simple circuit station for Cub Scouts.
+- **Healthy lifestyle:** build something that gets you moving, such as a step counter or bike lights.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Build one new kit each month this spring."
+- **Long-term:** "Earn an amateur radio license and help with a Jamboree on the Air station."
 
 {{< drg/next-page
     text="You have explored the career landscape"

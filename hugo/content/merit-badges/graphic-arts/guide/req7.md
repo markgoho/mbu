@@ -11,11 +11,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
 Graphic arts is not one job. It is a network of creative, technical, and production careers. Some people focus on visual communication. Some run equipment. Some prepare files. Some manage clients, schedules, or packaging systems. This requirement helps you see that the badge is not only about making one project. It can also introduce you to a future path.
 
-## Three Career Paths to Explore
+## Career Paths to Explore
 
-You can choose any three careers to discuss, but here are examples that show the field's range.
+Here are examples that show the field's range.
 
 ### Graphic Designer
 
@@ -29,7 +37,7 @@ Prepress technicians prepare digital files so they will print correctly. They ch
 
 Press operators run printing equipment, watch quality, adjust settings, solve mechanical issues, and keep production moving. This role combines technical skill, consistency, safety awareness, and attention to detail.
 
-Of course, those are only three possibilities. Packaging designer, illustrator, bookbinder, sign specialist, creative director, production manager, and many other roles also fit under the graphic arts umbrella.
+Those are only a few possibilities. Packaging designer, illustrator, bookbinder, sign specialist, creative director, production manager, and many other roles also fit under the graphic arts umbrella.
 
 {{< drg/video
     title="Desktop Publishing as a Career (video)"
@@ -48,36 +56,51 @@ This video is useful if you want to understand the more technical and machine-ce
     url="https://www.khake.com/page27.html"
     description="This career guide introduces multiple print and design jobs so you can compare roles, duties, and preparation paths." >}}
 
-## What to Research for One Career
+### Research One Career
 
-Once you pick one profession, go deeper. Your counselor will want more than a job title.
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Checklist" subtitle="Gather these details for the profession you choose" >}}
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-- **Education**: Does the job usually require high school courses, a certificate, technical training, college, or a portfolio?
-- **Training**: What do people need to learn on the job or in specialized classes?
-- **Experience**: Do beginners start with internships, entry-level shop work, school projects, or apprenticeships?
-- **Skills**: Does success depend more on creativity, software, machinery, communication, or quality control?
-- **Personal fit**: What about the job matches your interests or strengths?
-  {{< /drg/checklist >}}
-
-## Explaining Why a Career Interests You
-
-This part matters. Your counselor is not asking whether the job sounds impressive. They want to know whether you can connect the work to your own interests.
-
-Maybe you enjoy combining art and technology. Maybe you like solving practical problems instead of making purely decorative work. Maybe you prefer machines and production to drawing. Maybe you like seeing a project become something real that people can hold.
-
-Those are all valid reasons. Be honest and specific.
-
-{{< drg/tip >}}
-A strong answer sounds like this: "I am interested in prepress because I like catching mistakes and making systems work correctly. I also enjoyed learning how design files affect the final printed result." Specific reasons are stronger than "It seems fun."
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Looking Back at the Badge
 
-By this point, you have already sampled many parts of the field: printing processes, image handling, design, production, finishing, visits, and research. Use those experiences to guide your career choice. If you liked [Req 3 — Design Choices and Production Planning](/merit-badges/graphic-arts/guide/req3/) most, design-centered careers may appeal to you. If you loved [Req 4 — Pick Your Production Path](/merit-badges/graphic-arts/guide/req4/), technical production roles might be a better fit.
+By this point, you have already sampled many parts of the field: printing processes, image handling, design, production, finishing, visits, and research. Use those experiences to guide your choice. If you liked [Req 3 — Design Choices and Production Planning](/merit-badges/graphic-arts/guide/req3/) most, design-centered careers may appeal to you. If you loved [Req 4 — Pick Your Production Path](/merit-badges/graphic-arts/guide/req4/), technical production roles might be a better fit.
 
-You have finished the badge requirements. The last page goes beyond the badge and shows where graphic arts can lead next.
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** print your own cards, stickers, or T-shirts, bind journals, or learn lettering.
+- **Volunteer activity:** design flyers, programs, or T-shirts for your unit, school, or a local charity.
+- **Healthy lifestyle:** design and print a log or poster that helps you keep a good habit.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Design and print a poster for our next troop event."
+- **Long-term:** "Sell my own printed cards at a craft fair."
 
 {{< drg/next-page
     text="You now have a clearer picture of how graphic arts careers match different interests, strengths, and training paths."

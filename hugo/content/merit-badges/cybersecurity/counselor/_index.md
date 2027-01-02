@@ -41,13 +41,12 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 5c | Three of nine, with a parent's or guardian's permission. Ask which three early. On a phone: 5c1, 5c2, 5c3, 5c7, 5c8. On a Chromebook, also 5c5. 5c6 needs a computer with a command line. An iPhone has no virus scan to run, and a Mac needs a free scanner (5c4).
 6c | One of four cryptography tasks.
 8 | One of three. 8b and 8c need a group.
-9 | Research a career, or visit an organization.
 {{< /mbc/qa >}}
 
 ## A plan that works
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Safety, ethics, fundamentals | Requirements 1–3. Ask which 5c tasks, 6c option, 8 activity and 9 option the Scout plans, and what device they'll use.
+First session | Safety, ethics, fundamentals | Requirements 1–3. Ask which 5c tasks, 6c option, and 8 activity the Scout plans, and what device they'll use.
 Second session | Threats and defenses | 4 and 5. The 5b2 update, and the 5c tasks that say demonstrate or show (5c2, 5c3, 5c4, 5c7), are shown on the Scout's device, in person or by screen share.
 Third session | Cryptography and beyond | 6, 7, and the 8 and 9 the Scout chose. 8b and 8c happen with a group, so plan them ahead.
 {{< /mbc/timeline >}}

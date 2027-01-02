@@ -109,16 +109,16 @@ The badge pamphlet describes these signals. Practice them until each motion is c
 
 You need to demonstrate six of these. Choose six that feel natural together—for example, Attention, Follow Me, Stop, Line Up, Get Down, and Gather covers common patrol maneuver situations well.
 
-### Demonstrating With Your Patrol
+### Demonstrating With a Group of Scouts
 
-For the counselor demonstration, you'll use the signals to direct real movement of your patrol or troop. Here's how to prepare:
+For the counselor demonstration, you'll use the signals to direct real movement of a group of Scouts, such as your patrol. Here's how to prepare:
 
 1. Practice each signal until it's smooth and confident—hesitation confuses the group.
-2. Run through a short scenario with your patrol: give the attention signal, then lead them through a sequence of movements using only silent signals.
-3. Make sure everyone in your patrol knows the signals before the demonstration—they need to respond correctly for it to work.
+2. Run through a short scenario with your group: give the attention signal, then lead them through a sequence of movements using only silent signals.
+3. Make sure everyone in the group knows the signals before the demonstration—they need to respond correctly for it to work.
 
 {{< drg/tip >}}
-Agree on the signals in advance with your patrol. Silent Scout signals only work when everyone understands them the same way. Run a quick drill at your next patrol meeting so the whole group is ready.
+Agree on the signals in advance with your group. Silent Scout signals only work when everyone understands them the same way. Run a quick drill at your next patrol meeting so the whole group is ready.
 {{< /drg/tip >}}
 
 {{< drg/checklist title="Req 6b Readiness" >}}

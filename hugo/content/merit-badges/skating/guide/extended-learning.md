@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/skating/guide/req2d-14e/"
-prev_title: "Footplant Tricks"
+prev: "/merit-badges/skating/guide/req3/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/skating/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

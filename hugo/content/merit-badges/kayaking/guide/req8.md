@@ -5,8 +5,8 @@ group_title: "8. Boat Control"
 req_number: "8"
 prev: "/merit-badges/kayaking/guide/req7/"
 prev_title: "Essential Kayak Strokes"
-next: "/merit-badges/kayaking/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/kayaking/guide/req9/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="8" />}}
@@ -106,6 +106,6 @@ Boat-control practice should happen in water and conditions that let you focus o
 You have now covered the full kayaking badge progression: safety, swim readiness, gear, boat design, paddle use, rescues, strokes, and boat control. The next page looks beyond the badge at ways to keep growing as a paddler.
 
 {{< drg/next-page
-    text="You now know how to turn basic strokes into real boat control on the water."
-    teaser="Go beyond the badge with touring ideas, trip planning, cold-water judgment, and organizations that can help you keep paddling."
-    url="/merit-badges/kayaking/guide/extended-learning/" >}}
+    text="You know how to turn basic strokes into real boat control."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/kayaking/guide/req9/" >}}

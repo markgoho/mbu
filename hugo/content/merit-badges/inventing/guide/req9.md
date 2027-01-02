@@ -11,6 +11,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="9a" />}}
+
 Inventors are not all the same kind of person. Some are engineers. Some are designers. Some are mechanics, coders, medical researchers, teachers, or entrepreneurs. What connects them is not one job title. It is a set of habits: curiosity, observation, persistence, problem-solving, and the willingness to improve an idea instead of quitting when the first version fails.
 
 ## Skills inventors use
@@ -29,11 +37,11 @@ Strong inventors often build a mix of technical and personal skills.
 
 You have already practiced many of these in this badge. In [Req 2](/merit-badges/inventing/guide/req2/), you learned from inventors. In [Req 6](/merit-badges/inventing/guide/req6/) and [Req 7](/merit-badges/inventing/guide/req7/), you went through the real inventing cycle yourself.
 
-## Education, training, and experience
+## Training and education
 
 There is no single school path that creates inventors. Some inventors study engineering, science, industrial design, computer science, or business. Others learn through trades, apprenticeships, military service, maker projects, or years of work in a field where they notice problems firsthand.
 
-That is why the requirement says **diverse** skills, education, training, and experience. Inventors can come from many backgrounds.
+Inventors can come from many backgrounds.
 
 ### How you can prepare now
 
@@ -54,9 +62,9 @@ One of the best ways to become more inventive is to start keeping an "idea list.
     title="What to do FIRST With Your Invention Idea — Patents Demystified"
     url="https://www.youtube.com/watch?v=9F-GXB-XAIs" >}}
 
-## Three career fields that use inventor skills
+## Careers that use inventor skills
 
-Here are three examples you could discuss with your counselor:
+Here are three fields to start with:
 
 ### Product Design and Industrial Design
 
@@ -72,17 +80,52 @@ Entrepreneurs often identify a need, build a solution, and bring it to market. T
 
 Other strong career examples include medical technology, robotics, software development, manufacturing, accessibility design, and outdoor gear design.
 
+### Research One Career
 
-{{< drg/be-prepared title="If you are not sure what careers to discuss" >}}
-Choose careers connected to problems you actually care about. If you enjoy camping, outdoor gear design could be a strong example. If you like coding, software development or robotics may fit better. Your discussion will be stronger if the fields feel real to you.
-{{< /drg/be-prepared >}}
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Occupational Outlook Handbook"
     url="https://www.bls.gov/ooh/"
     description="Reliable career information you can use to explore jobs that depend on design, engineering, creativity, and problem-solving." >}}
 
-You have now finished the main badge requirements. The next page goes beyond the badge with deeper ideas, places to explore, and organizations connected to inventing.
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="9b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** invent and build things at home, or join a maker space, robotics team, or invention contest.
+- **Volunteer activity:** fix things at a repair café, or build a gadget that helps someone with a disability or an older neighbor.
+- **Healthy lifestyle:** design gear that gets you or others moving, or build something outdoors every month.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Keep an idea list, and build one idea from it this month."
+- **Long-term:** "Enter an invention contest before I finish high school."
 
 {{< drg/next-page
     text="You understand the skills, preparation, and career paths that support inventive thinking."

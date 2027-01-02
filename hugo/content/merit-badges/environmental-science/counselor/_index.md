@@ -22,7 +22,7 @@ cascade:
   badge: environmental-science
 ---
 
-Eagle takes either Environmental Science **or** Sustainability (7.0.4.5). This one is mostly research followed by conversation. The Scout also spends two days watching one place, and gives a report to their patrol or troop. Six of the eleven requirements let the Scout pick one of three options, so no two Scouts bring you quite the same badge.
+Eagle takes either Environmental Science **or** Sustainability (7.0.4.5). This one is mostly research followed by conversation. The Scout also spends two days watching one place, and may give a short report at a Scouting activity (6). Six of the eleven requirements let the Scout pick one of three options, so no two Scouts bring you quite the same badge.
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Environmental Science guide](/merit-badges/environmental-science/guide/) and the official [*Environmental Science* pamphlet](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Environmental_Science.pdf). Where these pages say "the pamphlet", they mean that one.
 
@@ -53,7 +53,7 @@ Requirements 3 to 8 each say "Do ONE of the following and discuss with your coun
 3: Air | **3a**&nbsp;particulates, with an experiment that may take a few days. **3b**&nbsp;transportation. **3c**&nbsp;the Clean Air Act.
 4: Water | **4a**&nbsp;local water and a report on it. **4b**&nbsp;floods and droughts. **4c**&nbsp;the Clean Water Act.
 5: Land | **5a**&nbsp;yard and farm chemicals. **5b**&nbsp;erosion. **5c**&nbsp;a Superfund site.
-6: Species | **6a**&nbsp;an endangered species. **6b**&nbsp;a recovered one. **6c**&nbsp;a visit to a habitat project. All three are reported to the patrol or troop.
+6: Species | **6a**&nbsp;an endangered species. **6b**&nbsp;a recovered one. **6c**&nbsp;a visit to a habitat project. All three are reported during a Scouting activity, or an event you approve.
 7: Waste | **7a**&nbsp;at least a week of conserving. **7b**&nbsp;ten items for the three R's. **7c**&nbsp;five hazardous items at home.
 8: Pollination | **8a**&nbsp;five pollinators. **8b**&nbsp;an hour of watching, while plants are in bloom. **8c**&nbsp;pollination on farms.
 {{< /mbc/qa >}}
@@ -63,8 +63,8 @@ Requirements 3 to 8 each say "Do ONE of the following and discuss with your coun
 First, ask whether the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Talk and choose | Start with a place outdoors they already know, and what's changed there. That leads into requirement 1. Go through the choices in 3 to 8, give the approvals, and ask when their next troop meeting is. If they've picked a species (6a, 6b) or a Superfund site (5c), check that it fits before they start.
-Weeks between | Two days, then research | The two-day visit (2). If they chose them, the experiment (3a), the week of conserving (7a) and the hour with the flowers (8b). The report to the patrol or troop (6).
+First session | Talk and choose | Start with a place outdoors they already know, and what's changed there. That leads into requirement 1. Go through the choices in 3 to 8, give the approvals, and ask which Scouting activity could hear the report for 6. If they've picked a species (6a, 6b) or a Superfund site (5c), check that it fits before they start.
+Weeks between | Two days, then research | The two-day visit (2). If they chose them, the experiment (3a), the week of conserving (7a) and the hour with the flowers (8b). The report at a Scouting activity (6).
 Next sessions | Bring notes and talk | Two or three requirements at a time. Start with 2: what they saw there helps with 8, 9 and 10.
 Last session | Finish and look back | Often 10 and 11, and a report that was waiting for a troop meeting. Then go back to 1: "What would you add now?" That's for them, not for the sign-off.
 {{< /mbc/timeline >}}
@@ -99,11 +99,11 @@ A partial from another counselor | Accept what's signed off. Declining should be
 ### Events and timing
 
 {{< mbc/qa >}}
-A one-day merit badge university | Requirement 2a takes two days, and the report in 6 goes to the Scout's own patrol or troop. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). For work done beforehand, look for some evidence (7.0.3.2). Notes, a photo or a leader's word are best. If there's only the Scout's own account, talking it through usually settles it.
+A one-day merit badge university | Requirement 2a takes two days, so it can't all be done there. The report in 6 can be given at the event. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). For work done beforehand, look for some evidence (7.0.3.2). Notes, a photo or a leader's word are best. If there's only the Scout's own account, talking it through usually settles it.
 Summer camp | A good place for 2, 8b, 9 and 10. The pamphlet suggests having the camp's water and air reports ready. Read the words, though: 4a asks about the Scout's **own community**, 6a about **their state**, 7c about **their household**. If camp is in another state, those wait or use home's information.
 A group class | Fine for teaching. Ask one open question and have each Scout jot down an answer before anyone speaks, then compare in pairs. Once they've chosen, Scouts with different options can teach each other. After that, each Scout discusses each requirement with you personally (7.0.3.2). Being in the room doesn't meet it.
 The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise. Ask which version they're using, and work from that one. The older one is quite different, and these pages cover only the current one.
-The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Do 2a this week and get a date for the troop report. Then talk about time: 7a takes at least a week, 8b needs flowers, and 6c needs a professional and a visit. The other options can be done in days. The choice is still theirs.
+The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Do 2a this week and get a date for the report in 6. Then talk about time: 7a takes at least a week, 8b needs flowers, and 6c needs a professional and a visit. The other options can be done in days. The choice is still theirs.
 They've also earned Sustainability | Both count. One fills the Eagle requirement and the other counts toward the 21 badges Eagle takes in all (7.0.4.5).
 {{< /mbc/qa >}}
 

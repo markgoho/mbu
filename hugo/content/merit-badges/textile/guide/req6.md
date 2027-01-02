@@ -12,11 +12,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="6a" />}}
+
 Many Scouts hear "textiles" and think only about fashion design. The industry is much bigger than that. Textile work includes chemistry, machinery, safety gear, sports equipment, interiors, manufacturing, testing, sales, sourcing, sustainability, and research.
 
-## Five Career Possibilities to Consider
+## Careers to Consider
 
-Here are five strong examples you could discuss with your counselor.
+Here are some strong examples.
 
 ### 1. Textile Engineer
 
@@ -38,9 +46,7 @@ A production manager helps keep textile manufacturing on schedule, solves workfl
 
 This role focuses on sourcing, waste reduction, recycling, environmental impact, and smarter material choices.
 
-## Two Positions You Might Explore More Deeply
-
-Pick the two that genuinely interest you. Then explain three things for each one: education, training cost, and daily duties.
+## Two Examples in More Detail
 
 ### Example: Textile Engineer
 
@@ -72,23 +78,49 @@ Pick the two that genuinely interest you. Then explain three things for each one
 
 These official resources are most useful for hearing how people describe their own paths into the field.
 
-## How to Give a Strong Explanation
+### Research One Career
 
-{{< drg/checklist title="Career Report Framework" subtitle="Use this structure for each job you discuss" >}}
-- What does this person actually do?
-- What kind of workplace are they in?
-- What education or training is common?
-- What might the cost of that path look like?
-- Why does this career interest you personally?
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-If you do a written report, compare the two careers directly. For example: one may require more science and math, while the other depends more on design sense, communication, or hands-on production experience.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
-You have finished the badge requirements. The final page takes you beyond the badge into deeper topics, real-world experiences, and organizations worth exploring.
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="6b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** sew, knit, weave, or dye your own fabric.
+- **Volunteer activity:** knit hats or sew blankets for a shelter or hospital, or mend uniforms for your unit.
+- **Healthy lifestyle:** make or repair your own gear for hiking or camping.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Sew a stuff sack for my sleeping bag this month."
+- **Long-term:** "Design and make my own backpack."
 
 {{< drg/next-page
-    text="You have completed the Textile merit badge guide"
+    text="You have covered every requirement for the Textile merit badge"
     teaser="Go beyond the requirements with deeper ideas, places to explore, and organizations in the textile world."
     url="/merit-badges/textile/guide/extended-learning/" >}}

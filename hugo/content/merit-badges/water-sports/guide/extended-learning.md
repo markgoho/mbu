@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/water-sports/guide/req6/"
-prev_title: "Fit and Recover Your Gear"
+prev: "/merit-badges/water-sports/guide/req7/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/water-sports/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

@@ -55,14 +55,6 @@ About half of American teenagers have four or more hours of screen time a day, a
 
 {{< drg/requirement number="1b" />}}
 
-{{< drg/requirement number="1b.1" req_path="1.b.1" />}}
-
-{{< drg/requirement number="1b.2" req_path="1.b.2" />}}
-
-{{< drg/requirement number="1b.3" req_path="1.b.3" />}}
-
-{{< drg/requirement number="1b.4" req_path="1.b.4" />}}
-
 This option focuses on the **listening** side of communication. Over three days, you will pay close attention to the different reasons you listen.
 
 ### The Four Purposes of Listening

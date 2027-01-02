@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/signs-signals-and-codes/guide/req10/"
-prev_title: "Req 10 — Secret Codes and Cryptography"
+prev: "/merit-badges/signs-signals-and-codes/guide/req11/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/signs-signals-and-codes/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
@@ -42,7 +42,7 @@ The story of Bletchley Park in WWII—where Alan Turing and hundreds of codebrea
 
 ### Navigation and Cartography
 
-Topographic maps and map legends connect to the [Orienteering merit badge](/merit-badges/orienteering/), [Hiking merit badge](/merit-badges/hiking/), and [Navigation merit badge](/merit-badges/navigation/). If you enjoyed the map symbols section of Req 9, pursue map and compass navigation skills—it's one of the most practically useful outdoor skills you can develop.
+Topographic maps and map legends connect to the [Orienteering merit badge](/merit-badges/orienteering/) and the [Hiking merit badge](/merit-badges/hiking/). If you enjoyed the map symbols section of Req 9, pursue map and compass navigation skills—it's one of the most practically useful outdoor skills you can develop.
 
 ## Try This Next
 

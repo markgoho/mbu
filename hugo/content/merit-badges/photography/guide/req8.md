@@ -14,7 +14,7 @@ next_title: "Extended Learning"
 
 Photography careers are broader than many Scouts realize. Some photographers create art, but many others solve practical problems: documenting events, explaining products, reporting news, recording scientific evidence, or helping businesses communicate visually.
 
-### Three example career paths
+### Example career paths
 
 **Photojournalist** — Tells real-world stories through images for newspapers, magazines, or websites. This role requires strong ethics, fast decision-making, and the ability to work under pressure.
 
@@ -26,7 +26,7 @@ Other paths include wildlife photography, sports photography, forensic photograp
 
 ### How to prepare
 
-No matter which career you choose to discuss, good preparation often includes:
+Good preparation often includes:
 
 - practicing regularly with real subjects
 - building a small portfolio of your best work
@@ -35,11 +35,22 @@ No matter which career you choose to discuss, good preparation often includes:
 - taking classes, workshops, or school media opportunities
 - learning how to work well with people and deadlines
 
-Some jobs may require a college degree, while others care more about portfolio quality, internships, apprenticeships, certifications, or hands-on experience. That is part of what you should discuss with your counselor.
+Some jobs may require a college degree, while others care more about portfolio quality, internships, apprenticeships, certifications, or hands-on experience.
 
-{{< drg/tip >}}
-If one career interests you, research what a normal workday looks like. Loving photography is important, but it also helps to know whether you enjoy the pace, clients, travel, deadlines, or technical demands of that specific job.
-{{< /drg/tip >}}
+### Research One Career
+
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Official Resources
 
@@ -51,8 +62,6 @@ If one career interests you, research what a normal workday looks like. Loving p
     title="Indeed Career Guide (website)"
     url="https://www.indeed.com/career-advice/finding-a-job/list-of-careers-in-photography"
     description="A broad overview of photography-related careers, including what the work involves and where the jobs appear." >}}
-
-You have now covered the full badge. The next page goes beyond the requirements and suggests ways to keep growing as a photographer.
 
 {{< drg/next-page
     text="You finished the badge requirements."

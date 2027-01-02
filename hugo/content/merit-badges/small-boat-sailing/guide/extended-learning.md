@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/small-boat-sailing/guide/req9/"
-prev_title: "Sailing Terms and Sailboat Types"
+prev: "/merit-badges/small-boat-sailing/guide/req10/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/small-boat-sailing/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

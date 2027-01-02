@@ -11,11 +11,11 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
-Drafting skills open doors to careers that most people do not even know exist. The ability to read, create, and modify technical drawings is valuable across dozens of industries — from designing skyscrapers to engineering spacecraft. This requirement asks you to explore three career paths and dive deep into one.
+Drafting skills open doors to careers that most people do not even know exist. The ability to read, create, and modify technical drawings is valuable across dozens of industries — from designing skyscrapers to engineering spacecraft. This requirement asks you to explore careers and research one.
 
-## Step 1: Identify Three Career Opportunities
+## Explore Careers
 
-Here are careers that directly use drafting skills and knowledge. Choose three that interest you:
+Here are careers that directly use drafting skills and knowledge. Look for ones that catch your eye:
 
 ### Design and Drafting Careers
 
@@ -51,45 +51,20 @@ Here are careers that directly use drafting skills and knowledge. Choose three t
 According to the U.S. Bureau of Labor Statistics, the median pay for drafters in May 2025 was $68,090 a year. That means half earned more and half earned less. Beginners usually start lower. Many drafting careers require only a two-year associate degree to get started — not a four-year bachelor's degree.
 {{< /drg/did-you-know >}}
 
-## Step 2: Research One Career in Depth
+### Research One Career
 
-Pick the career that interests you most and dig into the details. Your counselor will want you to address each of these areas:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-### Training and Education
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-- What degree or certificate is required? (Associate degree, bachelor's degree, trade school certificate)
-- What subjects should you study in high school to prepare? (Math, physics, computer science, art)
-- Are there specific college programs or technical schools known for this field?
-
-### Certifications
-
-- Are professional certifications required or recommended?
-- Examples: **ADDA (American Design Drafting Association)** offers the Certified Drafter (CD) credential. Engineers typically need a **PE (Professional Engineer)** license. Architects need to pass the **ARE (Architect Registration Examination)**.
-- What does certification involve — exams, experience requirements, continuing education?
-
-### Experience
-
-- How do people typically enter this career — internships, apprenticeships, entry-level positions?
-- How many years of experience are needed to become fully proficient?
-- Is a portfolio of work important for getting hired?
-
-### Expenses
-
-- What does the education cost? (Tuition for a 2-year vs. 4-year program)
-- Are there software costs? (Some employers provide software; freelancers must purchase their own)
-- Are there professional membership or certification exam fees?
-
-### Employment Prospects
-
-- Is this career growing, stable, or declining?
-- Where are the jobs concentrated geographically?
-- Are remote work opportunities available?
-
-### Salary and Advancement
-
-- What is the typical starting salary?
-- What can experienced professionals earn?
-- What are the advancement paths? (Senior drafter, lead designer, project manager, engineering manager)
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="U.S. Bureau of Labor Statistics — Drafters"
@@ -100,19 +75,6 @@ Pick the career that interests you most and dig into the details. Your counselor
     title="U.S. Bureau of Labor Statistics — Architects"
     url="https://www.bls.gov/ooh/architecture-and-engineering/architects.htm"
     description="Career information for architecture, including education requirements, licensing, salary data, and job outlook." >}}
-
-{{< drg/checklist title="Career Research Checklist" subtitle="What to cover in your discussion with your counselor" >}}
-- Three career opportunities identified that use drafting skills.
-- One career researched in depth.
-- Education and training requirements described.
-- Certification or licensing requirements identified.
-- Typical entry path and experience needs explained.
-- Education and startup costs estimated.
-- Employment outlook assessed (growing, stable, or declining).
-- Starting and experienced salary ranges found.
-- Advancement opportunities and career goals described.
-- Your personal interest level — would you consider this career?
-{{< /drg/checklist >}}
 
 {{< drg/tip >}}
 The Bureau of Labor Statistics Occupational Outlook Handbook (bls.gov/ooh) is the gold standard for career research. It has reliable, up-to-date data on every career area — salary, education, job outlook, and more. Start your research there.

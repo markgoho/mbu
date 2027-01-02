@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/indian-lore/guide/req5b/"
-prev_title: "Req 5b — Contemporary Gathering"
+prev: "/merit-badges/indian-lore/guide/req6/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations

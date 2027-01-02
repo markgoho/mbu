@@ -6,8 +6,8 @@ req_number: "7f"
 req_path: "7.f"
 prev: "/merit-badges/soil-and-water-conservation/guide/req7e/"
 prev_title: "Find and Fix Local Problems"
-next: "/merit-badges/soil-and-water-conservation/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/soil-and-water-conservation/guide/req8/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7f" />}}
@@ -48,6 +48,6 @@ Many strong Req 7f projects grow out of Req 7e. If you identify a local erosion 
 You have reached the end of the main guide. The next page looks beyond the requirements to long-term stewardship, restoration careers, and places to keep learning.
 
 {{< drg/next-page
-    text="You have finished the requirement path"
-    teaser="Continue into Extended Learning for bigger-picture conservation ideas, projects, and organizations."
-    url="/merit-badges/soil-and-water-conservation/guide/extended-learning/" >}}
+    text="You have finished your conservation projects."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/soil-and-water-conservation/guide/req8/" >}}

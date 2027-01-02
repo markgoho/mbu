@@ -14,9 +14,9 @@ next_title: "Extended Learning"
 
 The pulp and paper industry is broad enough that two people can both work "in paper" and have completely different jobs. One person may manage forests. Another may tune a paper machine. Another may test coatings in a lab. This requirement is really about fit: which jobs match your interests, and what would it take to prepare for one of them?
 
-## Three Careers to Explore
+## Careers to Explore
 
-Here are three strong examples to compare. You can choose others, but these show the range of the industry.
+Here are some strong examples to compare. You can choose others, but these show the range of the industry.
 
 ### Forester or forest manager
 
@@ -36,25 +36,20 @@ This role helps create containers, cartons, and corrugated products that protect
 
 **Good fit if you like:** design, prototypes, testing, shipping systems, and real-world product problem-solving.
 
-## Pick One and Go Deeper
+### Research One Career
 
-Once you choose a career, look for these four things:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- **Education:** high school courses, certificates, college majors, or trade programs.
-- **Training:** on-the-job learning, internships, apprenticeships, or safety training.
-- **Experience:** entry-level roles, lab experience, field time, or plant experience.
-- **Why it fits you:** what parts of the work sound interesting or satisfying.
-
-## Questions to Guide Your Research
-
-{{< drg/checklist title="Career Research Questions" subtitle="Bring answers to these when you meet with your counselor" >}}
-- **What does this person actually do during a normal week?**
-- **What subjects should I study now to prepare for it?**
-- **What kind of workplace does this job involve?** Forest, office, lab, plant, or travel?
-- **What skills matter most?** Communication, math, troubleshooting, design, teamwork, or safety awareness?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-## Official resources to help you compare roles
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/video
     title="Why a Career in Pulp and Paper Pays Off (video)"
@@ -80,17 +75,6 @@ Once you choose a career, look for these four things:
 {{< drg/tip >}}
 Your final explanation should be personal. It is not enough to say a job "looks interesting." Say what part of the work attracts you — outdoor management, machine problem-solving, design work, sustainability, or something else.
 {{< /drg/tip >}}
-
-{{< drg/be-prepared title="A simple way to organize your career talk" >}}
-Use this structure with your counselor:
-
-1. The three careers you researched.
-2. The one you chose to study more closely.
-3. The education, training, and experience it requires.
-4. Why that path matches your interests.
-{{< /drg/be-prepared >}}
-
-Req 7 showed how the industry works. This final requirement shows who does the work. After that, you can go beyond the badge and explore where pulp, paper, packaging, and forest products may be heading next.
 
 {{< drg/next-page
     text="You have explored several ways people build careers in the pulp and paper industry."

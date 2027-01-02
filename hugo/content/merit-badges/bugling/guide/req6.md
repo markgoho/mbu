@@ -5,8 +5,8 @@ group_title: "6. Serving as Troop Bugler"
 req_number: "6"
 prev: "/merit-badges/bugling/guide/req5/"
 prev_title: "Caring for Your Bugle"
-next: "/merit-badges/bugling/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/bugling/guide/req7/"
+next_title: "Keep Playing"
 ---
 
 {{< drg/requirement number="6" />}}
@@ -102,9 +102,9 @@ Serving as bugler can count as your position of responsibility for Star and Life
 
 ---
 
-Congratulations — you have worked through every requirement for the Bugling merit badge. But the music does not have to stop here.
+You are almost done with the Bugling merit badge. And the music does not have to stop here.
 
 {{< drg/next-page
-    text="You have served as your troop's bugler and completed all the requirements."
-    teaser="Explore what comes next — drum corps, advanced brass, and ways to keep bugling in your life."
-    url="/merit-badges/bugling/guide/extended-learning/" >}}
+    text="You have served as your troop's bugler."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/bugling/guide/req7/" >}}

@@ -44,16 +44,6 @@ The atmosphere is the thin layer of gases surrounding Earth. It provides oxygen 
 
 **When disrupted:** Air pollution from vehicles, factories, and fires degrades air quality. Excessive greenhouse gases cause the atmosphere to trap too much heat. Ozone-depleting chemicals (largely banned now) thinned the protective ozone layer.
 
-### Nutrient Cycles
-
-Elements like carbon, nitrogen, and phosphorus cycle continuously through air, water, soil, and living organisms. These **nutrient cycles** are the chemical engines of life:
-
-- The **carbon cycle** moves carbon through the atmosphere, oceans, soil, and living things
-- The **nitrogen cycle** converts atmospheric nitrogen into forms plants can use
-- The **phosphorus cycle** moves this essential nutrient through rocks, soil, water, and organisms
-
-**When disrupted:** Burning fossil fuels floods the carbon cycle with excess CO2. Agricultural fertilizers overload waterways with nitrogen and phosphorus, causing algal blooms and dead zones.
-
 ### Oceanic
 
 Oceans cover 71% of Earth's surface and play a critical role in regulating climate, absorbing CO2, producing oxygen, and supporting food chains.
@@ -64,13 +54,9 @@ Oceans cover 71% of Earth's surface and play a critical role in regulating clima
 
 An **ecosystem** is a community of living organisms interacting with their physical environment — a coral reef, a prairie, a rainforest, a wetland. Each ecosystem provides specific services: pollination, water filtration, flood control, carbon storage, and habitat.
 
-**When disrupted:** Habitat destruction, pollution, and invasive species can collapse entire ecosystems. When a wetland is drained, the community loses flood protection and water filtration.
+Every species has a part to play. Pollinators enable food production, predators control prey populations, and decomposers recycle nutrients. **Biodiversity**, the variety of life, helps an ecosystem recover from trouble.
 
-### Species
-
-Every species plays a role in its ecosystem. Pollinators enable food production. Predators control prey populations. Decomposers recycle nutrients. **Biodiversity** — the variety of life — is the foundation of ecosystem resilience.
-
-**When disrupted:** When species go extinct, the ecosystem loses functions that may not be replaceable. The decline of bee populations, for example, threatens the pollination of crops worldwide.
+**When disrupted:** Habitat destruction, pollution, and invasive species can collapse entire ecosystems. When species go extinct, the ecosystem loses functions that may not be replaceable. When a wetland is drained, the community loses flood protection and water filtration.
 
 {{< drg/did-you-know >}}
 Earth's systems are so interconnected that scientists use the term "planetary boundaries" to describe nine critical thresholds. If we push past these boundaries, Earth may shift into a state that is fundamentally different — and potentially hostile to human civilization. A 2025 report found that seven of the nine boundaries have been crossed.
@@ -83,8 +69,8 @@ None of these systems operate in isolation. Here are key interactions:
 - **Climate affects freshwater** — Warming temperatures melt glaciers, change rainfall patterns, and intensify droughts and floods
 - **Oceans regulate climate** — Oceans absorb heat and CO2, acting as a buffer — but their capacity has limits
 - **Soil supports ecosystems** — Healthy soil grows healthy plants, which support animals, which support other animals
-- **Nutrient cycles connect everything** — Carbon, nitrogen, and water move through atmosphere, ocean, soil, and living things in continuous loops
-- **Species maintain ecosystems** — Remove a keystone species and the entire ecosystem can unravel
+- **Water and air connect everything** — Carbon, nitrogen, and water move through atmosphere, ocean, soil, and living things in continuous loops
+- **Ecosystems protect soil and water** — Forests hold soil in place, and wetlands filter the water that flows through them
 
 {{< drg/be-prepared title="Explaining System Disruption" >}}
 When your counselor asks what happens when these systems are disrupted, use a specific example:

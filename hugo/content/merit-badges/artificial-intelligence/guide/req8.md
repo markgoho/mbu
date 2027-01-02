@@ -11,17 +11,21 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
 {{< drg/requirement number="8a" />}}
 
-{{< drg/requirement number="8b" />}}
-
-The final requirement asks you to explore what a career in AI or automation looks like. Whether you research a career on your own (8A) or interview a professional (8B), you will discover a field that is growing and changing fast. Many of them did not even exist ten years ago.
+You can research a career in AI or automation, or plan how to use what you learned in your own life. Either way, you will discover a field that is growing and changing fast. Many of its jobs did not even exist ten years ago.
 
 ---
 
 ## AI Career Landscape
 
-Before you choose your option, take a look at the broad landscape of AI and automation careers. These are not all "computer programmer" jobs — the field is remarkably diverse.
+Take a look at the broad landscape of AI and automation careers. These are not all "computer programmer" jobs — the field is remarkably diverse.
 
 ### Technical Careers
 
@@ -65,34 +69,22 @@ The U.S. Bureau of Labor Statistics projects that computer and information techn
 
 ---
 
-## Option A: Career Research
+### Research One Career
 
-If you choose this option, you will identify three AI or automation careers and then do a deep dive on one of them. Here is a framework to guide your research:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-### Step 1: Pick Three Careers
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-Choose three careers from the lists above (or find others that interest you). For each one, write a brief description of what the role involves and why it caught your attention.
-
-### Step 2: Select One for Deep Research
-
-Pick the career that interests you most and research the following:
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/image src="images/professional-interview.avif" alt="A Scout in uniform sitting across from a professional in a modern office or video call setup, notebook open, taking notes during an interview about AI careers." >}}
-
-{{< drg/checklist title="Career Research Checklist" subtitle="Gather information on each of these:" >}}
-
-- **Education required:** What degree(s) do you need? What should you major in?
-- **Certifications:** Are there professional certifications that help? (e.g., AWS Machine Learning, Google TensorFlow, CompTIA)
-- **Training and experience:** Do you need internships, apprenticeships, or prior work experience?
-- **Expenses:** What does the education cost? Are scholarships available?
-- **Employment prospects:** How many jobs are available? Is demand growing or shrinking?
-- **Starting salary:** What can you expect to earn in your first job?
-- **Advancement opportunities:** What does the career ladder look like? Where can you go from the entry-level position?
-- **Day-to-day work:** What does a typical workday look like?
-- **Skills needed:** What technical and soft skills are most important?
-  {{< /drg/checklist >}}
-
-### Where to Research
 
 {{< drg/image src="images/ai-career-research.avif" alt="A Scout at a library or study space with books and a laptop, researching AI careers. The laptop screen shows a career website. Focused, studious atmosphere." >}}
 
@@ -102,62 +94,42 @@ Pick the career that interests you most and research the following:
 
 {{< drg/external-link title="Coursera — Artificial Intelligence Salary Guide" url="https://www.coursera.org/articles/artificial-intelligence-salary" description="A detailed breakdown of AI career salaries by role, experience level, and location." >}}
 
----
+### The Path Forward
 
-## Option B: Interview a Professional
-
-If you choose this option, you will find and interview someone who works in AI or automation. This can be incredibly valuable — hearing directly from someone in the field gives you insights that no website can provide.
-
-### Finding Someone to Interview
-
-- **Ask your counselor** — They may know AI professionals or can connect you with someone
-- **Ask family and friends** — Someone's parent, neighbor, or coworker may work in tech
-- **Contact local companies** — Many tech professionals are happy to talk to students, especially Scouts
-- **Reach out to universities** — Computer science professors or graduate students working on AI research
-- **LinkedIn** — With a parent's help, you can search for AI professionals in your area and send a polite message
-
-{{< drg/tip >}}
-When reaching out to a potential interviewee, introduce yourself, explain that you are working on the Artificial Intelligence merit badge, and ask if they would be willing to spend 20-30 minutes answering some questions. Most people are flattered to be asked and happy to help. Be flexible about format — in-person, phone, or video call all work.
-{{< /drg/tip >}}
-
-### Interview Questions
-
-Here are questions to guide your conversation. You do not need to ask all of them — pick the ones most relevant to the person's role:
-
-{{< drg/checklist title="Interview Question Guide" subtitle="Choose 8-10 questions from this list:" >}}
-
-- What is your job title and what does your company do?
-- What does a typical day or week look like in your role?
-- How did you get into this field? What was your career path?
-- What education and training did you complete?
-- Are there certifications that helped you in your career?
-- What skills are most important for success in your role?
-- What is the most challenging part of your job?
-- What is the most rewarding part?
-- How has the field changed since you started?
-- Where do you see AI or automation heading in the next 5-10 years?
-- What advice would you give to a young person interested in this field?
-- What should students focus on now to prepare for AI careers?
-- Are there ethical concerns in your work? How do you handle them?
-  {{< /drg/checklist >}}
-
-{{< drg/be-prepared title="Interview Best Practices" >}}
-
-1. **Prepare your questions in advance** and share them with the interviewee beforehand so they can think about their answers.
-2. **Take notes during the interview** — or ask permission to record it.
-3. **Listen more than you talk.** This is their time to share their experience.
-4. **Ask follow-up questions.** If something interests you, dig deeper: "Can you tell me more about that?"
-5. **Send a thank-you note** afterward. This is good manners and good networking.
-6. **Be on time** and dress appropriately (business casual for in-person).
-   {{< /drg/be-prepared >}}
-
----
-
-## The Path Forward
-
-No matter which option you choose, the key takeaway from this requirement is that AI careers are not just about coding. They require creativity, ethics, communication, problem-solving, and the ability to work with people. The skills you have been building throughout this entire merit badge — critical thinking, ethical reasoning, clear communication, and hands-on experimentation — are exactly the skills that AI employers are looking for.
+AI careers are not just about coding. They require creativity, ethics, communication, problem-solving, and the ability to work with people. The skills you have been building throughout this entire merit badge — critical thinking, ethical reasoning, clear communication, and hands-on experimentation — are exactly the skills that AI employers are looking for.
 
 And here is the exciting part: the AI field is still young. Many of the most important AI careers of 2035 probably do not exist yet. By learning about AI now, you are preparing yourself for opportunities that have not even been invented.
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="8b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** build a small bot or game, train a simple image model, or join a coding or robotics club.
+- **Volunteer activity:** show family or older neighbors how to spot AI scams, or help at a library coding club.
+- **Healthy lifestyle:** use automation for good habits, such as reminders to move, drink water, or put your phone away.
+
+You only need one.
+
+{{< drg/safety-first >}}
+Never put private information, such as your full name, address, school, or health details, into an AI tool. Ask a parent or guardian before you sign up for anything. Many tools have a minimum age.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Build one small automation that saves me time this month."
+- **Long-term:** "Help start a coding or robotics club at my school."
 
 {{< drg/next-page
     text="You have explored the world of AI careers."

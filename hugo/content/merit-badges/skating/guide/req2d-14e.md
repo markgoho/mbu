@@ -6,8 +6,8 @@ req_number: "2d14e"
 req_path: "2.d.14.e"
 prev: "/merit-badges/skating/guide/req2d-14d/"
 prev_title: "Air & Grab Tricks"
-next: "/merit-badges/skating/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/skating/guide/req3/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="2d14e" />}}
@@ -50,6 +50,6 @@ Practice the boneless motion slowly at first — stop on your planted foot and h
     url="https://youtu.be/wUZpFX0CS1g" >}}
 
 {{< drg/next-page
-    text="You have completed all five trick categories and chosen your three."
-    teaser="Congratulations on finishing Option D — proceed to Extended Learning for more skating resources."
-    url="/merit-badges/skating/guide/extended-learning/" >}}
+    text="You have shown the skills for your skating option."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/skating/guide/req3/" >}}

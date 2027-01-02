@@ -29,7 +29,7 @@ This method is excellent for brochures, newsletters, flyers, and other paper pro
 - **Create the plate**: Use the approved process your counselor provides.
 - **Mount and align**: Help position the plate and check that the image lands where it should.
 - **Run test sheets**: Examine early copies for registration, coverage, and clarity.
-- **Print the full run**: Once everything looks right, complete at least 50 copies.
+- **Print the full run**: Once everything looks right, complete at least two good copies. You may print more.
   {{< /drg/checklist >}}
 
 ## What to Watch During Setup

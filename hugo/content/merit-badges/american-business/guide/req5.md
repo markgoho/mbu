@@ -110,9 +110,9 @@ You have chosen a local pizza restaurant to research. Here is how to prepare:
 
 ---
 
-Your research skills are ready. For the final requirement, you will explore business careers or interview a business leader.
+Your research skills are ready. For the final requirement, you will explore business careers and research one.
 
 {{< drg/next-page
     text="You have researched a real business across all five areas."
-    teaser="Explore career paths in business — or interview a business leader to learn from their experience."
+    teaser="Explore career paths in business, and research one of them."
     url="/merit-badges/american-business/guide/req6/" >}}

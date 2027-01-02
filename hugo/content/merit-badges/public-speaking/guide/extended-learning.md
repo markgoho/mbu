@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/public-speaking/guide/req5/"
-prev_title: "Req 5 — Parliamentary Procedure"
+prev: "/merit-badges/public-speaking/guide/req6/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

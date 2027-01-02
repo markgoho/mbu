@@ -20,17 +20,22 @@ A security survey is a systematic walkthrough where you evaluate a location for 
 You can survey any one of these:
 
 - **A home** (yours or a family member's, with their permission)
-- **A neighborhood** (a block or two around your home)
-- **A park** (a local public park or recreation area)
-- **A camp building** (your Scout camp's dining hall, shower house, or meeting lodge)
+- **A similar building** (such as an apartment, a clubhouse, or the place your unit meets, with the owner's permission)
+- **A camp** (your Scout camp, or buildings there such as the dining hall, shower house, or lodge, with the camp director's permission)
 
 {{< drg/safety-first >}}
-You must have **adult supervision** throughout your survey. Follow Scouting's safeguarding rules — never go alone, stay with your group, and don't enter any area that feels unsafe. If you're surveying a neighborhood, stay on public sidewalks and don't enter private property without permission. This is an observation exercise, not an investigation.
+You must have **adult supervision** throughout your survey. Follow Scouting's safeguarding rules — never go alone, stay with your group, and don't enter any area that feels unsafe. Don't enter private property without permission. This is an observation exercise, not an investigation.
 {{< /drg/safety-first >}}
 
 ### Get Your Checklist
 
-The requirement says to use a security checklist from the merit badge pamphlet or one approved by your counselor. Use our printable worksheet below, or ask your counselor if they have a preferred checklist.
+Use a security checklist linked in the official requirements, or one your counselor approves. Scouting America has one set for homes and one for camps:
+
+{{< drg/external-link title="Home Security Checklists (PDF)" url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Crime%20Prevention/Home%20Security%20Checklists%20%231%20%232.pdf" description="Scouting America's checklist for a home or similar building." >}}
+
+{{< drg/external-link title="Camp Security Checklists (PDF)" url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Crime%20Prevention/Camp%20Security%20Checklists%20%231%20%232%2001%202026.pdf" description="Scouting America's checklist for a camp." >}}
+
+If you would like to use our printable worksheet instead, ask your counselor to approve it first.
 
 {{< drg/download
     title="Security Survey Worksheet"
@@ -64,9 +69,9 @@ Walk through your chosen location with your checklist and adult supervisor. Take
 - **Emergency exits:** Are emergency exits clearly marked and unobstructed?
 - **Key control:** Who has keys? Are spare keys hidden in obvious places (under doormats, in fake rocks)?
 
-### Neighborhood or Park Features
+### Camp Grounds
 
-- **Street lighting:** Are streetlights working? Are any streets or paths dark?
+- **Lighting:** Are the lights working? Are any roads or paths dark?
 - **Sightlines:** Can you see clearly along walking paths, or do blind corners and dense vegetation create hiding spots?
 - **Activity level:** Are there people using the space? Active spaces are safer spaces.
 - **Signs of disorder:** Graffiti, broken equipment, litter, or abandoned vehicles can signal that a space isn't being cared for.

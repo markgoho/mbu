@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/wood-carving/guide/req7/"
-prev_title: "Req 7 — Relief or Chip Carving"
+prev: "/merit-badges/wood-carving/guide/req8/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/wood-carving/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

@@ -76,13 +76,13 @@ People to rescue | Good swimmers about the Scout's size who want to do it: anoth
 The pamphlet suggests about six sessions of 90 minutes. Several short ones work better than one long day, because towing people is tiring. Each card here is a stage, not one session.
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First meeting | On dry land | Check the Swimming badge (2a) and review Safe Swim Defense (1). Start 17. Find a CPR class (16b).
+First meeting | On dry land | Check the Swimming badge (2a) and review Safe Swim Defense (1). Start 17, and let the Scout pick an option for 18. Find a CPR class (16b).
 First swims | From the edge, then with aids | Allow two or more sessions. **First:** the swimmer test if it's due, the 400 yards (2b), choosing a rescue (3), then reaches and throws (4, 5). **Next:** aids (7), rescues with a float (8) and a shirt (9), and lead-and-wait (10). Pick a boat rescue to watch (6).
 Rescues by hand | Tow, escape, lift out | Tows (11), escapes (12) and the unconscious rescues (13). Practice each hold standing in shallow water first. This is the tiring one, so split it if you can.
 Last swim | Dives and spine | The weight (14), the spinal skills (15), and anything still open.
 {{< /mbc/timeline >}}
 
-Do 16 and 17 whenever you like.
+Do 16, 17 and 18 whenever you like.
 
 This is a suggestion, not a rule. The only order the text sets is 1 and 2 before 3 to 15.
 
@@ -109,7 +109,7 @@ A different technique from the pamphlet's | The pamphlet calls its own technique
 
 {{< mbc/qa >}}
 They did some of 3 to 15 before finishing 1 and 2 | Your call. The text expects 1 and 2 first. If the work was good, you can accept it now, once 1 and 2 are done.
-They want to start the rescues now and finish Swimming later | Start with 16 and 17, which don't have to wait. The text puts the badge and the 400 yards before the rescues for a reason: a tired rescuer is a second victim. This guide suggests holding 3 to 15 until both are done. A Scout who hasn't passed the swimmer test this year can't go in deep water at all.
+They want to start the rescues now and finish Swimming later | Start with 16, 17 and 18, which don't have to wait. The text puts the badge and the 400 yards before the rescues for a reason: a tired rescuer is a second victim. This guide suggests holding 3 to 15 until both are done. A Scout who hasn't passed the swimmer test this year can't go in deep water at all.
 A partial from camp or another counselor | A partial is a record of requirements already finished. Accept what's signed off. Declining should be rare (7.0.3.3). If something plainly couldn't have happened, such as deep-water rescues at a camp with no deep water, ask the camp or the unit leader before you decide. If it's signed but the Scout has forgotten it, accept it and offer a practice turn.
 Rescues learned for a rank, for Swimming or in a lifeguard class | A good start, but these look alike more than they match. The Scout shows you what this badge asks for. It goes quickly if they remember it (4.2.3.6).
 {{< /mbc/qa >}}

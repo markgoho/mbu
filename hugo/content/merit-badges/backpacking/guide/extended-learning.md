@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/backpacking/guide/req11/"
-prev_title: "The Big Trek"
+prev: "/merit-badges/backpacking/guide/req12/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

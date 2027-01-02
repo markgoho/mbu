@@ -11,9 +11,17 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="8a" />}}
+
 The skills you've been building throughout this badge — field observation, data collection, habitat assessment, ecological analysis — are exactly the skills that fish and wildlife professionals use every day. These careers range from outdoor fieldwork to laboratory science to policy writing to education, and they exist at local, state, federal, tribal, and nonprofit levels. There may be more options than you expect.
 
-## Three Career Areas to Consider
+## Careers to Consider
 
 ### 1. Wildlife Biologist / Wildlife Manager
 
@@ -66,22 +74,20 @@ The skills you've been building throughout this badge — field observation, dat
 - **Wildlife damage specialist**: Works for USDA Wildlife Services or state agencies managing human-wildlife conflict — crop damage, livestock predation, airport bird strikes. Combines field biology with problem-solving.
 {{< /drg/checklist >}}
 
-## Researching Your Chosen Career
+### Research One Career
 
-For the career you pick, your research should answer all of the following:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/be-prepared title="Career Research Framework" >}}
-Use this framework to structure your research:
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-- **Entry requirements**: What degree(s) are needed? What certifications? Any physical requirements?
-- **How to build experience**: What internships, volunteer opportunities, or starting positions lead into this career? Many state agencies have student internship programs.
-- **Cost of education**: What does the necessary degree cost at in-state universities? Are scholarships available? (Many conservation organizations offer scholarships for students entering wildlife fields.)
-- **Starting salary and advancement**: What does an entry-level position pay? What does a senior position pay? What are typical advancement timelines?
-- **Job market**: Is the field growing or contracting? What states or regions have the most positions? Are there geographic limitations you should know about?
-- **Day in the life**: What does a typical work week actually look like? Field time vs. office time? Travel? Irregular hours?
-{{< /drg/be-prepared >}}
-
-## Finding Career Information
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="The Wildlife Society — Career Development"
@@ -106,11 +112,32 @@ Use this framework to structure your research:
     title="Careers in Fish & Wildlife Law Enforcement — Kentucky Department of Fish & Wildlife Resources"
     url="https://www.youtube.com/watch?v=k0lWtspbdGo" >}}
 
-{{< drg/tip >}}
-An informational interview — a 20–30 minute conversation with an actual wildlife biologist or conservation officer asking about their career path — is one of the most valuable things you can do for this requirement. Your merit badge counselor, a local hatchery, your state fish and wildlife agency, or a nearby nature center are all places to find professionals willing to talk with a Scout.
-{{< /drg/tip >}}
+---
 
-Congratulations — you've worked through every requirement of the Fish and Wildlife Management merit badge. One more step: exploring what lies beyond the badge.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="8b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** watch birds, fish, photograph wildlife, or keep a nature journal.
+- **Volunteer activity:** count birds for a community science project, help stock a stream, or build nest boxes for a park.
+- **Healthy lifestyle:** hike or paddle regularly to places where you can watch wildlife.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Record the birds at one pond every week this spring."
+- **Long-term:** "Help run a yearly wildlife count in my county."
 
 {{< drg/next-page
     text="You've completed all eight requirements"

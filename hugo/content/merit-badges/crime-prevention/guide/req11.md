@@ -13,9 +13,9 @@ next_title: "Extended Learning"
 
 Crime prevention careers go far beyond "police officer." There is a wide range of fields where the skills and knowledge from this badge directly apply — from technology to law, social work to environmental science.
 
-## Three Career Categories to Explore
+## Careers to Explore
 
-The requirement asks you to identify three career opportunities. Here are several options organized by category to help you choose three that interest you:
+Here are several careers, in three groups:
 
 ### Law Enforcement and Public Safety
 
@@ -42,12 +42,23 @@ The requirement asks you to identify three career opportunities. Here are severa
 - **School Counselor** — Support students' mental health and well-being, preventing problems before they escalate
 
 {{< drg/tip >}}
-Choose three careers that genuinely interest you, not just the most obvious ones. If you're into computers, cybersecurity analyst might be fascinating. If you love science, forensic science could be your path. If you care about helping people directly, victim advocacy or social work might call to you.
+Look past the most obvious choices. If you're into computers, cybersecurity analyst might be fascinating. If you love science, forensic science could be your path. If you care about helping people directly, victim advocacy or social work might call to you.
 {{< /drg/tip >}}
 
-## Researching Your Chosen Career
+### Research One Career
 
-After identifying three careers, pick the one that interests you most and dig deep. Here's what to research:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Training and Education
 
@@ -87,31 +98,6 @@ For each career, the BLS provides:
 - **Entry-level education** — The minimum education most employers require
 - **Work environment** — What daily work looks like
 - **Similar occupations** — Related careers you might also consider
-
-### Key Research Questions
-
-{{< drg/checklist title="Career Research Guide" subtitle="Answer these questions for your chosen career" >}}
-- What education or degree do I need?
-- Are there certifications or licenses required?
-- How long does the training take from start to entry-level job?
-- What does it cost? (tuition, academy fees, certification exams)
-- What is the starting salary in my state?
-- What is the salary range for experienced professionals?
-- Is this field growing? What's the projected job growth over the next 10 years?
-- What career goals could you reach in this field?
-- What are the advancement opportunities? (e.g., patrol officer → detective → sergeant → lieutenant)
-- What does a typical day look like?
-- What skills from Scouting would help in this career?
-{{< /drg/checklist >}}
-
-## Connecting This to Your Counselor Discussion
-
-When you meet with your counselor, be ready to share:
-
-1. **Your three career choices** and why you selected them
-2. **Detailed research** on your chosen career — education, training, costs, salary, and job outlook
-3. **Your honest assessment** — Does this career interest you? Why or why not?
-4. **Connections to this badge** — How does what you learned in the Crime Prevention merit badge apply to this career?
 
 {{< drg/did-you-know >}}
 Many crime prevention professionals say their career path wasn't a straight line. A cybersecurity analyst might have started in IT support. A victim advocate might have begun as a social worker. A crime analyst might have majored in math before discovering that criminal justice needed data experts. Keeping your options open and building transferable skills is often the best career strategy.

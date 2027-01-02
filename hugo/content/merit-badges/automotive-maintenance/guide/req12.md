@@ -11,11 +11,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="12" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="12a" />}}
+
 The automotive industry is one of the largest employers in the United States, supporting millions of jobs — and it is not just about turning wrenches. From designing the next generation of electric vehicles to developing self-driving software, from running a repair shop to crash-testing new safety features, the automotive world offers career paths for almost every interest and skill set.
 
 ### Career Categories
 
-Here are some of the many career areas within the automotive industry. As you research, try to find three that interest you from different categories.
+Here are some of the many career areas within the automotive industry. Look at a few from different groups.
 
 **Hands-On / Technical Careers:**
 
@@ -42,19 +50,20 @@ Here are some of the many career areas within the automotive industry. As you re
 - **Emissions specialist** — Works on technologies and regulations related to vehicle emissions and environmental compliance.
 - **Insurance claims adjuster** — Evaluates vehicle damage after accidents and determines repair costs for insurance companies.
 
-### Researching Your Career
+### Research One Career
 
-When you choose one career to explore in depth for your counselor, find out:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Questions" subtitle="Prepare answers for your counselor discussion" >}}
-- What does a typical day look like in this job?
-- What education is required? (High school diploma, trade school, associate degree, bachelor's degree, or more?)
-- What certifications or training are needed? (ASE certification, manufacturer training, engineering license?)
-- How much experience is typically needed for entry-level positions?
-- What is the salary range? (Entry-level, mid-career, and experienced)
-- What is the job outlook — is demand growing, shrinking, or stable?
-- Why does this career interest you personally?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Pathways into Automotive Careers
 
@@ -83,5 +92,32 @@ If you are interested in an automotive career, talk to a local mechanic, service
 {{< drg/external-link title="Bureau of Labor Statistics — Automotive Service Technicians" url="https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm" description="Official salary data, job outlook, and educational requirements for automotive technicians." >}}
 
 {{< drg/external-link title="ASE — Automotive Service Excellence" url="https://www.ase.com/" description="The industry standard for automotive technician certification. Learn about certification areas, exam preparation, and career paths." >}}
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="12b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** help restore an old car, join a car club, or learn kart racing.
+- **Volunteer activity:** help an adult check tires and fluids for neighbors, or help at a community car-care day.
+- **Healthy lifestyle:** join a walking or cycling club with other car fans, or take up the stretching and lifting habits that keep mechanics fit.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Help an adult with every oil change on our family car this year."
+- **Long-term:** "Restore an old car with my family by the time I finish high school."
 
 {{< drg/next-page text="You have explored career opportunities in the automotive industry." teaser="Keep learning beyond the badge with deep dives, real-world experiences, and organizations to join." url="/merit-badges/automotive-maintenance/guide/extended-learning/" >}}

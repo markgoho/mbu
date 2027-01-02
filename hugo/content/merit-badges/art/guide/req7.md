@@ -11,11 +11,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
 Art is not just a hobby — it is a career path that millions of people follow every day. Chances are, almost everything you have touched, worn, or looked at today was shaped by someone with art skills. Your phone was designed by an industrial designer. The app icons were drawn by a graphic designer. The movie you watched was created by animators, set designers, and visual effects artists. Art careers are everywhere. Pay and demand vary a lot from one to the next, so look up the numbers for the careers you choose.
 
 ### Career Fields in Art
 
-Here is a look at some of the many career paths available to people with art skills. For this requirement, you need to research **three** of these (or others you discover), then do a deep dive into **one**.
+Here is a look at some of the many career paths available to people with art skills. Look at several of these (or others you discover), then research **one**.
 
 {{< drg/image src="images/art-careers-montage.avif" alt="A montage showing different art professionals at work: a graphic designer at a computer, an architect reviewing blueprints, a muralist painting a wall, and an animator working on a tablet" >}}
 
@@ -82,21 +90,20 @@ Uses art as a therapeutic tool to help people deal with stress, trauma, and ment
 The Bureau of Labor Statistics says the median pay for graphic designers was $62,960 in May 2025. For web and digital interface designers it was $104,000. It expects jobs for graphic designers to shrink 2 percent from 2025 to 2035, while jobs for web and digital interface designers grow 6 percent.
 {{< /drg/did-you-know >}}
 
-### Researching Your Chosen Career
+### Research One Career
 
-Once you have identified three careers that interest you, pick one for a deeper investigation. Here is what to find out:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Guide" subtitle="What to learn about your chosen art career" >}}
-- Education: What degree or training is typically required? (High school diploma, associate's degree, bachelor's degree, master's degree?)
-- Training: Are there specific skills, software, or certifications you need? (For example, architects need licensure in most states.)
-- Experience: How do people typically break into this field? (Internships, apprenticeships, portfolio development, freelance work?)
-- Day-to-day work: What does a typical workday look like?
-- Work environment: Do they work in a studio, office, outdoors, or remotely?
-- Salary range: What can someone expect to earn at entry level and with experience?
-- Job outlook: Is demand for this career growing, stable, or declining?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-### Where to Research
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Arts and Design Occupations"
@@ -108,22 +115,32 @@ Once you have identified three careers that interest you, pick one for a deeper 
     url="https://www.mynextmove.org/"
     description="An interactive tool that helps you explore careers based on your interests. Search for art-related careers and see what skills and education they require." >}}
 
-{{< drg/tip >}}
-If possible, try to talk to someone who actually works in the career you are researching. Ask your counselor, parents, or teachers if they know anyone in the field. A five-minute conversation with a working professional will teach you more than an hour of reading. Prepare two or three specific questions before reaching out. Have a parent or guardian join any call, message, or visit with someone you do not know.
-{{< /drg/tip >}}
+---
 
-### Discussing with Your Counselor
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
-When you meet with your counselor, be ready to share:
+{{< drg/requirement number="7b" />}}
 
-- The **three careers** you researched and a brief summary of each
-- The **one career** you chose for your deep dive
-- The **education and training** path for that career
-- **Why this career interests you** — connect it to your own skills, passions, and experiences from working on this merit badge
+Think about how your skills could be part of your life after this badge.
 
-{{< drg/be-prepared title="Not Sure Which Career to Pick?" >}}
-Think about what you enjoyed most during this merit badge. Did you love the hands-on painting in Requirement 4? Look at fine artist or illustrator careers. Did you enjoy the design challenge in Requirement 5? Consider graphic design or product design. Did the museum visit in Requirement 6 excite you? Museum curator or art teacher might be your path.
-{{< /drg/be-prepared >}}
+- **Hobby:** draw, paint, sculpt, or design for fun, on your own or in a class.
+- **Volunteer activity:** help with a community mural, a school set, or an art table at a Cub Scout event.
+- **Healthy lifestyle:** keep a daily sketchbook. Many people find that drawing helps them slow down and relax.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Fill one sketchbook page a day for a month."
+- **Long-term:** "Show my work in a community art show."
 
 {{< drg/next-page
     text="You have explored the many career paths that art skills can open."

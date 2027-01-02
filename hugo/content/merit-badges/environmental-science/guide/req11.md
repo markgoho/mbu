@@ -15,7 +15,7 @@ next_title: "Extended Learning"
 
 Jobs in environmental science are growing faster than average. As communities, businesses, and governments work to address pollution, climate change, and resource management, the demand for people with environmental skills continues to rise.
 
-Here are career paths to consider when identifying your three options. Each uses the same skills you have been developing throughout this merit badge — observation, research, data analysis, and problem-solving.
+Here are careers to explore before you choose one to research. Each uses the same skills you have been developing throughout this merit badge — observation, research, data analysis, and problem-solving.
 
 ### Environmental Scientist
 
@@ -71,18 +71,18 @@ The Bureau of Labor Statistics expects jobs for environmental scientists and spe
 
 ## Researching Your Chosen Career
 
-After identifying three careers, pick one and dig deeper. Here is how to structure your research:
+Pick **one** career and dig deeper. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Checklist" subtitle="What to investigate for your chosen career" >}}
-- Education required: What degree do you need? What should you major in?
-- Certifications or licenses: Are any special credentials required (like a PE license or GIS certification)?
-- Experience: What kind of entry-level experience is expected? Internships? Fieldwork?
-- Cost of education: What does the degree program cost? Are scholarships available for environmental fields?
-- Starting salary: What can you expect to earn in your first position? (Check the Bureau of Labor Statistics at bls.gov.)
-- Advancement: Where can you go after your first job? Management? Specialization? Starting your own consulting firm?
-- Job outlook: Is the field growing? Are there geographic areas with more opportunities?
-- Day-to-day work: What does a typical day look like? Office, field, lab, or a mix?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Where to Research
 

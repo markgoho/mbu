@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/climbing/guide/req13/"
-prev_title: "Req 13 — Storing Your Gear"
+prev: "/merit-badges/climbing/guide/req14/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations

@@ -52,7 +52,7 @@ If the Scout wants to put a webpage or blog on the internet (7b), you **and** a 
 
 {{< mbc/timeline label="Suggested session plan" >}}
 First session | Choose and approve | Open with "When did you last get through to someone? When didn't you?" Let the Scout pick an option for 1, 2 and 7. Approve a meeting for 5 and a topic for 6. Ask which troop program is coming up for 8, and which group could hear the speech for 3.
-On their own | Log, write, go, teach | The work for 1 and 2, the speech (3), the interview (4), the meeting (5), the lesson (6), the writing (7) and three careers to talk about (9).
+On their own | Log, write, go, teach | The work for 1 and 2, the speech (3), the interview (4), the meeting (5), the lesson (6), the writing (7) and one career to research (9).
 Next two or three | Present and talk | First 1, 2 and 4, with the piece for 7. Then the written speech and how it went (3), the report (5), the lesson (6) and careers (9).
 Last session | The program | How 8 went, with the script, and anything still open. A good way to finish, though no requirement asks it: "What can you do now that you couldn't when you started?"
 {{< /mbc/timeline >}}

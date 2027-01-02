@@ -48,7 +48,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 {{< mbc/timeline label="Suggested session plan" >}}
 First session | Talk and plan | Discuss 1. Go over which meeting, issue, movie and organization the Scout has in mind, and settle the approvals. Look up meeting dates together, and suggest checking the agenda a few days ahead for something people will disagree about.
 Weeks between | Out in the community | The meeting (3a), the interview (4b), the movie (5) and the eight hours (7c), in any order. The map and chart (2) and the list of services (6) fit anywhere.
-Later sessions | Look and listen | The map and chart, then the conversations for 3b, 4c, 5, 6 and 7c, as each is ready.
+Later sessions | Look and listen | The map and chart, then the conversations for 3b, 4b, 5, 6 and 7c, as each is ready.
 Last session | The presentation | Requirement 8, to you or to a group the Scout picks. What they learned in 2–7 gives them material.
 {{< /mbc/timeline >}}
 

@@ -15,7 +15,7 @@ next_title: "Extended Learning"
 
 Everything you have learned in this merit badge — worker concerns, union mechanics, bargaining styles, history, globalization, stakeholder interests — these are not just academic topics. They are the foundation of real careers. People who work in labor relations help shape the relationship between workers and employers, and their work affects millions of lives.
 
-This requirement asks you to explore those career opportunities, pick one that interests you, and learn what it takes to get there.
+This requirement asks you to explore those careers, research one, and learn what it takes to get there.
 
 {{< drg/image src="images/career-paths-labor.avif" alt="An illustrated career map showing different labor relations career paths branching out from a central point, with icons representing roles like mediator, HR manager, union organizer, labor lawyer, and government official" >}}
 
@@ -75,22 +75,20 @@ Federal and state agencies employ people to enforce labor laws, investigate comp
 - **Education:** Bachelor's degree in labor relations, political science, public administration, or a related field; some positions require specialized training
 - **Skills:** Investigation, public speaking, writing, knowledge of labor law and regulations
 
-### Choosing Your Career
+### Research One Career
 
-The requirement asks you to pick one career and discuss it in depth with your counselor. Here is how to prepare:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Steps" subtitle="Preparing for your counselor discussion" >}}
-- Choose a career: Pick the one that genuinely interests you — not just the easiest one to research.
-- Find a job description: Search for real job postings for that career on sites like the Bureau of Labor Statistics Occupational Outlook Handbook.
-- Note the responsibilities: What would you actually do on a typical day?
-- Check education requirements: What degree(s) or certifications do you need?
-- Look at salary range: What can you expect to earn?
-- Find a path: What steps would you take from where you are now to get to that career?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-If you can, talk to someone who actually works in the career you choose. Ask your merit badge counselor, the organization you visited for Requirement 2, or a school guidance counselor to help you connect with a professional. A 10-minute conversation with someone who does the job will teach you more than an hour of online research.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Related Fields Worth Exploring
 

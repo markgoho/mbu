@@ -2,18 +2,21 @@
 title: "Careers in communication"
 group_title: "Careers"
 req_number: "9"
-description: "Three careers in communication, what one of them takes, and why it might interest the Scout."
-glance: "Find three careers, discuss what one of them takes, and say why it might interest them."
+description: "One career in communication, with every listed item covered, and what might make it interesting."
+glance: "Look at careers, research one with every listed item covered, then talk about it."
 weight: 9
 ---
 You may know someone in one of these jobs. Offer an introduction, with a parent or guardian included, but don't require it.
 
-**You can't ask for:** a career you suggest, a report, salary figures, or a promise to pursue it.
+**You can't ask for:** a career you suggest, three careers, a written report, an interview, or an interest in the career.
 
 {{< mbc/expect path="9" >}}
-- **Three careers** in communication, named
-- **For one of them,** the education, the training and the experience it takes
-- **A discussion with you** about that, and why the job **might** interest them
+A look at careers in communication, then **one** researched. Every item in the list:
+
+- training and education needed, and what they cost
+- job prospects, salary, job duties and career advancement
+
+Then a talk with you about what they found **and** what might make it an interesting career. The ways of researching are only examples; a parent or guardian gives permission.
 
 **Ask:** "What would you be doing on an ordinary Tuesday in that job? Which part sounds like you?"
 {{< /mbc/expect >}}
@@ -37,11 +40,11 @@ Interpreters, speech-language pathologists, technical writers and speechwriters 
 {{< mbc/qa >}}
 YouTuber, streamer or podcaster | Fine. Ask what they'd need to learn: filming, editing, building an audience, running a business. Many people do it alongside another job.
 Doctor, lawyer or police officer | They all communicate, but by this guide's reading it has to be the main work. Ask what the communication job next door is: a health reporter, a police spokesperson. If the Scout can explain how getting a message across is a central part of that job, you can reasonably accept it.
-Three versions of one job | A TV reporter, a newspaper reporter and a radio reporter still count as three. Ask how the jobs differ, and mention one from further away.
-"You need a degree", and that's all | Not met yet. That's education. Ask about training and experience: an internship, a portfolio, a first job. The text names all three.
-The job doesn't need a degree | Fine. Then the training and experience are the longer part of the answer.
-None of them interests the Scout | The text says why it **might**. Ask what someone who loves that job would say, and whether any of it fits them.
-They can name only two | Not met yet. Ask for one more. It's quick: the federal [Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/) lists many.
+They looked at only one career | The text says "explore careers", so look at another together. Then it's done. The federal [Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/) lists many.
+"You need a degree", and that's all | Not met yet. Go through the list: cost, job prospects, salary, duties and advancement too.
+The job doesn't need a degree | Fine. Then the training is the longer part of the answer.
+The Scout isn't interested in the career | An honest "no" is fine. They still say what might make it interesting, even to someone else.
+Salary figures don't match yours | They vary by place and year. Ask where they looked.
 They brought a printout | Fine as notes. The discussion is still with you (7.0.4.8).
 You work in the field, and they have it slightly wrong | Tell them what it's really like. That's why they have you. Don't hold the sign-off for it.
 {{< /mbc/qa >}}

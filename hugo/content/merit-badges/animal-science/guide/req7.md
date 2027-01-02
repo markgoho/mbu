@@ -11,6 +11,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
 Animal science opens the door to a wide range of careers — far more than most people realize. You do not have to grow up on a farm to build a career in this field. Here is a look at some of the many career paths available, organized by area of focus.
 
 ## Career Categories in Animal Science
@@ -74,20 +82,20 @@ Animal science opens the door to a wide range of careers — far more than most 
 The United States has a significant shortage of large-animal veterinarians, especially in rural areas. The USDA offers a loan repayment program that will pay up to $40,000 per year toward a veterinarian's student loans if they agree to work for three years in an area with a shortage.
 {{< /drg/did-you-know >}}
 
-## Preparing for Your Discussion
+### Research One Career
 
-{{< drg/checklist title="For Your Counselor Meeting" subtitle="Research one career in depth" >}}
-- What does a typical day look like in this career?
-- What education is required (degree type, major, years)?
-- What training or certifications are needed beyond the degree?
-- What experience helps prepare for this career (internships, 4-H, FFA)?
-- What is the salary range?
-- Why does this career interest you personally?
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-One of the best ways to research a career is to talk to someone who does it. Ask your counselor, a local extension agent, or a veterinarian if they would be willing to answer a few questions about their career path. People in animal science love to share their experiences with young people.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Getting Started Now
 
@@ -107,7 +115,30 @@ You do not have to wait until college to build experience in animal science. Her
 
 ---
 
-Congratulations — you have worked through all seven requirements! Now head to the Extended Learning section for deeper dives and resources that go beyond the badge.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** raise chickens, rabbits, or goats, or show animals with 4-H or FFA.
+- **Volunteer activity:** help at a therapy riding stable, a farm open to the public, or a county fair.
+- **Healthy lifestyle:** ride horses, do daily barn chores, or grow and cook more of your own food.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Visit a 4-H meeting this month."
+- **Long-term:** "Raise an animal and show it at the county fair."
 
 {{< drg/next-page
     text="You have explored career paths in animal science."

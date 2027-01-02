@@ -6,13 +6,13 @@ req_number: "9"
 req_path: "9"
 prev: "/merit-badges/small-boat-sailing/guide/req8/"
 prev_title: "Care for Boat and Gear"
-next: "/merit-badges/small-boat-sailing/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/small-boat-sailing/guide/req10/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="9" />}}
 
-This final requirement ties the badge together. By now, you have worked through safety, boat parts, weather, wind, maneuvers, and seamanship. Here, you prove that you can speak the language of sailing and compare different kinds of boats in a way that shows real understanding.
+This requirement ties the badge together. By now, you have worked through safety, boat parts, weather, wind, maneuvers, and seamanship. Here, you prove that you can speak the language of sailing and compare different kinds of boats in a way that shows real understanding.
 
 ## Sailing terms worth knowing well
 
@@ -92,6 +92,6 @@ When comparing sailboats with your counselor, talk about tradeoffs. A lighter bo
 You have finished the core badge flow. The next page looks beyond the requirements and shows where sailing can take you after the badge is done.
 
 {{< drg/next-page
-    text="You can now talk about sailboats with the vocabulary and concepts sailors actually use."
-    teaser="Next, go beyond the badge with deeper sailing paths, experiences, and organizations to explore."
-    url="/merit-badges/small-boat-sailing/guide/extended-learning/" >}}
+    text="You can talk about sailboats the way sailors do."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/small-boat-sailing/guide/req10/" >}}

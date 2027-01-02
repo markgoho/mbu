@@ -22,11 +22,12 @@ Let's be clear about what qualifies and what does not:
 - Nights under the open sky (cowboy camping)
 - Nights in a hammock safely strung outdoors
 - Nights in a lean-to or three-sided shelter with an open front
+- Nights in a natural wilderness survival shelter, such as a debris shelter you build from branches and leaves
 - If a tent is already set up and provided for you, you do not need to pitch your own — those nights still count
 
 **Does NOT count:**
 - Cabin camping
-- Snow caves and igloos (they can still be used for snow camping in 9b)
+- Sleeping in a car, truck, van, RV, or any kind of trailer, including a pop-up camper
 - Hotel or lodge stays
 - Indoor lock-in events
 - Sleeping in a fully enclosed permanent structure
@@ -40,8 +41,10 @@ The requirement has special rules for long-term camping:
 
 This means most of your 20 nights will come from regular troop and patrol campouts — weekend trips, camporees, and other Scouting events.
 
+**What about a snow cave or an igloo?** The requirement doesn't name them. Ask your counselor before the trip whether yours would count as a survival shelter. Either one can be used for snow camping in 9b.
+
 {{< drg/tip >}}
-Start a camping log early in your Scouting career. Record the date, location, what you slept in (tent, hammock, under the stars), and what you learned or experienced. This log will be invaluable when you sit down with your counselor for this requirement.
+Start a camping log early in your Scouting career. Record the date, location, what you slept in (tent, hammock, under the stars), and what you learned or experienced. The requirement tells you to put the date and any details of each campout in your *Scouts BSA Handbook* or Scoutbook. This log will be invaluable when you sit down with your counselor for this requirement.
 {{< /drg/tip >}}
 
 ### Tracking Your Nights
@@ -50,7 +53,7 @@ Start a camping log early in your Scouting career. Record the date, location, wh
 - Date(s) of the campout.
 - Location (campground name, park, event name).
 - Scouting event or activity (troop campout, camporee, summer camp, etc.).
-- Shelter type (tent I pitched, hammock, lean-to, under the sky).
+- Shelter type (tent I pitched, hammock, lean-to, survival shelter, under the sky).
 - Weather conditions.
 - Notable skills practiced or experiences.
 - Signature or verification from a leader.

@@ -16,9 +16,11 @@ This one takes the longest, and most of the hard questions about this badge are 
 Twenty nights that each pass two tests:
 
 - **The event:** a designated Scouting activity or event, not a family trip
-- **The shelter:** under the sky, in a tent they pitched (or one that was already set up for them), in a hammock, or in a lean-to or other three-sided shelter
+- **The shelter:** under the sky, in a tent they pitched (or one that was already set up for them), in a hammock, in a lean-to or other three-sided shelter, or in a **natural wilderness survival shelter**
 
 Nights at long-term camps are capped: up to **six** in a row from one, and **two** from each of the others. Other campouts count night for night.
+
+The text also has a note: the Scout adds the date and any details of each campout to their Handbook or Scoutbook.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="9.b" >}}
@@ -58,10 +60,12 @@ Nights before the Scout started the badge | They count, back to the day the Scou
 Canvas tents and cots already set up at summer camp | They count. The requirement says so.
 A tent that Dad or a leader pitched | Doesn't count, unless it was provided and already set up. Two Scouts who share a tent and pitch it together both count.
 A tarp, or a sleeping bag under the stars | Both count. The pamphlet lists a tarp as a kind of tent, and the Scout pitches it.
-A cabin, a lodge, a lock-in, a museum or a car | Doesn't count.
-A snow cave or an igloo | Doesn't count toward the 20, because it isn't on the list. It can still serve 9b5.
+A cabin, a lodge, a hotel, a lock-in or a museum | Doesn't count.
+A car, a van, an RV or a pop-up camper | Doesn't count. The text rules out vehicles and trailers of any type.
+A debris shelter they built from branches and leaves | Counts. That's a natural wilderness survival shelter.
+A snow cave or an igloo | The text doesn't name it. This guide's reading: it's a survival shelter made from what nature provides, so it counts. It can serve 9b5 too.
 A storm sent everyone into the lodge | That night doesn't count. The other nights on the trip do.
-No log, only memories | Rebuild it from the troop calendar, Scoutbook, photos or a leader's memory. You may check with a leader (7.0.3.1). You can't require a certain form.
+No log, only memories | Rebuild it from the troop calendar, Scoutbook, photos or a leader's memory. You may check with a leader (7.0.3.1). Then the Scout adds the dates to the Handbook or Scoutbook, as the note says. You can't require any other form.
 {{< /mbc/qa >}}
 
 ### 9a: Long-term camps
@@ -82,8 +86,9 @@ One hike for both 9b1 and 9b2 | One hike can serve both if the Scout does everyt
 9b2: Two miles in on Saturday, two miles out on Sunday | Four miles of backpacking. The text doesn't say one way or one day.
 9b2: Four miles with a daypack | That's a hike, not backpacking.
 9b3, 9b4: Fifteen miles took two hours | Enough. It's the distance **or** the time.
+9b3: An e-bike | Not met. The text says **nonmotorized**. If someone in the group needs one, that's fine, but the Scout's own trip is by pedal.
 9b4: A sailboat, a raft or a kayak | All fine, if nothing is run by a motor.
-9b5: A night in a snow cave or an igloo | Fine. It asks for "an overnight snow camping experience" and names no shelter. The night just doesn't count toward the 20.
+9b5: A night in a snow cave or an igloo | Fine. It asks for "an overnight snow camping experience" and names no shelter. See [which nights count](#9a-which-nights-count) for the 20.
 9b5: Cold, but no snow | Not met. It says **snow** camping. The Scout also has a hand in planning it.
 9b6: A tower or a climbing wall | Fine, if the route is 30 feet or more. Two short ones don't add up.
 {{< /mbc/qa >}}

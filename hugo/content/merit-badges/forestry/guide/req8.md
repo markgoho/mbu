@@ -11,9 +11,13 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
-{{< drg/safety-first >}}
-Get your parent or guardian's permission first, and have them with you for the visit, call, or interview. Don't meet or message someone you don't know by yourself.
-{{< /drg/safety-first >}}
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="8a" />}}
 
 By this point in the badge, you have already been thinking like a forester: observing species, reading sites, noticing damage, thinking about wildfire, and asking how forests should be managed. This requirement helps you connect those skills to real people and real jobs.
 
@@ -62,13 +66,20 @@ Forest scientists, extension specialists, and educators study how forests respon
 
 {{< drg/image src="images/forestry-career-paths-grid.avif" alt="Illustrated overview of six forestry career paths in field, urban, fire, research, consulting, and wood-products settings" >}}
 
-{{< drg/checklist title="Questions to Ask a Forester" subtitle="Use these if you interview someone for the report option" >}}
-- **What does a normal week look like for you?**
-- **What kind of training or degree helped most?**
-- **What is the hardest part of the job?**
-- **What do you enjoy most about working in forestry?**
-- **What advice would you give a Scout interested in this field?**
+### Research One Career
+
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Why This Career Matters
 
@@ -88,6 +99,33 @@ Even if you do not plan to become a forester, learning how foresters think will 
     title="Society of American Foresters"
     url="https://www.eforester.org/"
     description="Professional information about forestry education, certification, careers, and the many specialties within the field." >}}
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="8b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** identify trees wherever you go, carve or turn wood, or photograph forests through the seasons.
+- **Volunteer activity:** plant trees, clear invasive plants, or help on trail days in a local forest.
+- **Healthy lifestyle:** hike in a different forest each month.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Help at one tree-planting day this year."
+- **Long-term:** "Learn to name every tree in our county park."
 
 {{< drg/next-page
     text="You now have a clearer picture of what foresters do and how people enter the profession."

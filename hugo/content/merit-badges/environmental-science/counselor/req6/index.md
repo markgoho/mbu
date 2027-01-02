@@ -2,16 +2,16 @@
 title: "A species in trouble, or one that recovered"
 group_title: "Species and resources"
 req_number: "6"
-description: "One of three: a report on an endangered species, a report on a recovered one, or a visit to a finished habitat project. All are presented to the patrol or troop."
-glance: "**One** of three: an endangered species, a recovered one, or a habitat visit. Report to the patrol or troop, then discuss it."
+description: "One of three: a report on an endangered species, a report on a recovered one, or a visit to a finished habitat project. All are presented during a Scouting activity or an approved event."
+glance: "**One** of three: an endangered species, a recovered one, or a habitat visit. Report during a Scouting activity or an approved event, then discuss it."
 weight: 6
 ---
 Check the species before the Scout writes anything. Picking one that doesn't fit is the most common trouble here.
 
-**You can't ask for:** more than one option, a report to you instead of the patrol or troop, a longer report, a slideshow, or a drawing by hand.
+**You can't ask for:** more than one option, a certain audience, a longer report, a slideshow, or a drawing by hand.
 
 {{< mbc/expect path="6" children="false" >}}
-One option, reported to the Scout's own patrol or troop, **and** a conversation with you. You don't have to be there for the report. The Scout's word, or a leader's, tells you it happened.
+One option, reported during a **Scouting activity,** or at an event you approve, **and** a conversation with you. You don't have to be there for the report. The Scout's word, or a leader's, tells you it happened.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.a" >}}
@@ -65,7 +65,7 @@ Nobody knows how many are left | "Fewer than 200, in three rivers" or "not known
 
 {{< mbc/qa >}}
 The California condor or the whooping crane | Not recovered yet. The Fish and Wildlife Service still calls both endangered, and the text says "has now recovered". Catch it early, because the videos on the official requirements page are called "Condor Saved!" and "Whooping Cranes Saved!"
-The condor or crane report is already done | See whether it fits 6a. If the bird is found in their state, go through all four 6a items: habitat, why it's endangered, what's being done, and how many are left in the wild. They learn what's missing and tell you about it, and it's 6a. If the patrol has already heard the report, this guide doesn't ask them to present again: the text says to *learn* those things, not that each is in the report. If the bird isn't found in their state, they need another species and a new report.
+The condor or crane report is already done | See whether it fits 6a. If the bird is found in their state, go through all four 6a items: habitat, why it's endangered, what's being done, and how many are left in the wild. They learn what's missing and tell you about it, and it's 6a. If the report has already been given, this guide doesn't ask them to present again: the text says to *learn* those things, not that each is in the report. If the bird isn't found in their state, they need another species and a new report.
 Doing better, but still "threatened" | The text counts *threatened* as part of the trouble, and this guide's reading of "recovered" is off the list. Suggest one that is. If the species was endangered and was moved down to threatened because its numbers came back, you can reasonably accept it: the text asks for its "new status".
 The American alligator | It fits. It recovered in the 1980s. It still appears on the federal list, but only because it looks like crocodilians that are in danger.
 The gray wolf | It depends which wolves. The Northern Rocky Mountain population came off the list as recovered. A court put protection back for most of the others in 2022. Have the Scout name the population and look up its status today.
@@ -76,9 +76,11 @@ The gray wolf | It depends which wolves. The Northern Rocky Mountain population 
 {{< mbc/qa >}}
 85 words, or 160 | Fine. This guide reads 100 as "about 100". Forty words isn't there yet.
 A photo from the internet | Fine. The text says a drawing or photo, not one they took.
-They did the report but haven't presented it | Not met yet. Leave it open and sign off the rest. Five minutes at the next patrol or troop meeting finishes it.
-They're nervous about presenting | Ask "What do you want your patrol to remember?" Afterward, ask what the patrol wanted to know. That's coaching, not part of the requirement.
-They read it to the merit badge class | That isn't their patrol or troop, unless the class is. A video call with the patrol works.
+They did the report but haven't presented it | Not met yet. Leave it open and sign off the rest. Five minutes at the next troop meeting or campout finishes it.
+They're nervous about presenting | Ask "What do you want people to remember?" Afterward, ask what the listeners wanted to know. That's coaching, not part of the requirement.
+They read it to the merit badge class | Counts. By this guide's reading the class is a Scouting activity, and you could approve it as an event anyway. A video call with the patrol works too.
+They gave it at school, a library or a nature center | It counts if you approve the event. The text doesn't say *in advance*, so you can approve it afterward.
+They told only you | Not met yet. It's presented at an activity or an event, and the talk with you comes on top.
 They presented it but haven't talked with you | Hold the conversation now. The stem asks for both.
 Two Scouts, one report | Each prepares and presents their own (7.0.3.2). They can do it on the same night, and even choose the same species.
 {{< /mbc/qa >}}

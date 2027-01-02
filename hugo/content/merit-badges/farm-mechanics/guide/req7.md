@@ -11,13 +11,21 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-Farm mechanics is not just a skill — it is the foundation for real careers with good pay, job security, and advancement opportunities. This requirement asks you to explore three different paths and then dive deep into one that excites you.
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
+Farm mechanics is not just a skill — it is the foundation for real careers with good pay, job security, and advancement opportunities. You can explore those careers, or plan how to keep using these skills in your own life.
 
 {{< drg/video
     title="Introduction to Ag Careers: Agricultural Engineer — Farmamerica"
     url="https://www.youtube.com/watch?v=etOu2zu3i2I" >}}
 
-## Three Major Career Paths in Farm Mechanics
+## Career Paths in Farm Mechanics
 
 ### Path 1: Equipment Service Technician (Dealership)
 
@@ -140,142 +148,53 @@ Manage dealership parts inventory, help customers find the right parts, order su
 
 Specialize in hydraulic system diagnosis and repair. High skill, high demand, good pay.
 
-## Exploring Your Chosen Career
+### Research One Career
 
-Pick one of the three main paths (or another farm mechanics career) and research it thoroughly. Find answers to these questions:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-### Education Required
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-- What is the minimum education level?
-- What certifications or licenses are needed?
-- Where can you get training? (Community college, manufacturer program, employer apprenticeship?)
-- How long does training typically take?
-- What does it cost?
-
-### Experience Required
-
-- Do employers require prior experience, or will they hire entry-level?
-- What skills do employers look for?
-- How long does it typically take to become fully competent in the role?
-
-### Working Conditions
-
-- Indoor or outdoor? (or both?)
-- Regular schedule or seasonal?
-- Travel required?
-- Physical demands?
-- Safety hazards?
-
-### Earning Potential
-
-- Starting salary range?
-- Typical salary after 5–10 years?
-- Opportunities for income growth?
-- Overtime or seasonal bonus potential?
-
-### Job Market
-
-- How many positions exist in your state or region?
-- Is demand growing or declining?
-- Are there seasonal or cyclical employment patterns?
-- What are employers looking for?
-
-## How to Research Your Career Choice
-
-### Talk to Professionals
-
-Visit local dealers or farms and ask:
-
-- Service technicians: "How did you get started in this field? What training helped you most?"
-- Sales representatives: "What drew you to equipment sales? What does a typical day look like?"
-- Custom equipment operators: "How do you keep up with equipment technology?"
-
-### Explore Educational Programs
-
-Contact local community colleges and ask about:
-- Farm equipment technology programs
-- Diesel mechanics programs
-- Agricultural technology programs
-- Internship or apprenticeship opportunities
-
-### Research Online
-
-- Bureau of Labor Statistics (bls.gov): Search "agricultural equipment technicians" or "farm equipment mechanics"
-- Manufacturer websites: John Deere, AGCO, CNH have career pages explaining job opportunities and training
-- Trade associations: The Association of Equipment Manufacturers (aem.org) represents companies that make farm equipment
-
-### Attend Agricultural Events
-
-- County fairs
-- Equipment dealer open houses
-- Agricultural conferences or trade shows
-- Farm expos
-
-Professionals at these events are often happy to talk about their work.
-
-## Write Your Career Exploration
-
-In your report or discussion with your counselor, cover:
-
-1. **Three careers you explored:** Give a brief description of each and why you looked into them
-2. **Your chosen career:** Name it and explain why it interests you
-3. **Education and training required:** Be specific
-4. **Experience required:** Entry-level expectations and advancement path
-5. **Working conditions:** What a typical day looks like, physical environment, challenges
-6. **Earning potential:** Starting salary, growth potential, any notable perks
-7. **Why this career interests you:** What aspects appeal to you? How does it align with your skills and interests?
-8. **Next steps:** If you wanted to pursue this path, what would you do now? (Finish high school, research community colleges, talk to local professionals?)
-
-## Example: Equipment Service Technician Deep-Dive
-
-Let's say you choose equipment service technician:
-
-**Three careers explored:**
-1. Service technician at an equipment dealer
-2. Custom equipment operator
-3. Equipment sales representative
-
-**Why I chose technician work:**
-Problem-solving appeals to me. I like diagnosing what is wrong with something and fixing it. I also prefer working on my own without constant customer interaction, and I like having a stable, year-round job rather than seasonal work.
-
-**Education and training required:**
-- High school diploma (I have this)
-- Dealer training program (1–2 years) offered by John Deere and others
-- OR community college associate degree in farm equipment technology (2 years)
-- Some dealers also offer on-the-job apprenticeships while you earn a paycheck
-
-**Experience required:**
-- Entry-level position: high school diploma plus willingness to learn
-- Build experience over 3–5 years to become a qualified technician
-- Can advance to lead technician or service manager roles
-
-**Working conditions:**
-- Mostly indoor work in a climate-controlled shop
-- 40–50 hour weeks, potentially overtime during harvest season
-- Can be physically demanding (crawling under equipment, lifting parts)
-- Direct customer interaction (discussing problems and solutions)
-- Problem-solving every day — never the same issue twice
-
-**Earning potential:**
-- Starting pay: the figure I found, and where I found it
-- Pay for an experienced technician
-- Pay for a lead technician or manager
-- No typical seasonal unemployment
-
-**Why this interests me:**
-I enjoy working with my hands and solving mechanical problems. I like being able to see the result of my work immediately. Farmers depend on their equipment to earn a living, so there is real satisfaction in getting their equipment running again. The job also offers stability and good income.
-
-**Next steps:**
-- Research nearby community colleges for farm equipment technology programs
-- Talk to technicians at local John Deere dealers
-- Attend a summer camp or technical program if available
-- Consider a part-time farm job to build foundational knowledge
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Summary
 
 The skills you are learning in this merit badge are foundational to real careers. Farm mechanics professionals are in demand, earn respectable salaries, and contribute meaningfully to agriculture and rural communities. Take time to explore careers carefully, talk to professionals, and choose a path that aligns with your interests and strengths.
 
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** restore an old tractor or small engine, or join an antique tractor club.
+- **Volunteer activity:** help fix and sharpen tools for a community garden or a neighbor.
+- **Healthy lifestyle:** stay active with outdoor work such as gardening, fencing, or stacking wood.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Take apart and clean one small engine with an adult this month."
+- **Long-term:** "Restore an old tractor and drive it in a parade."
+
 {{< drg/next-page
-    text="You have explored the career possibilities and identified a path that interests you."
+    text="You have explored where farm mechanics could take you."
     teaser="Discover how to continue learning beyond this badge — master advanced skills and build expertise."
     url="/merit-badges/farm-mechanics/guide/extended-learning/" >}}

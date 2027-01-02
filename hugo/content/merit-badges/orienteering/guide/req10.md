@@ -5,13 +5,13 @@ group_title: "9. Officiating & Teaching"
 req_number: "10"
 prev: "/merit-badges/orienteering/guide/req9/"
 prev_title: "Acting as an Official"
-next: "/merit-badges/orienteering/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/orienteering/guide/req11/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="10" />}}
 
-Teaching is the ultimate test of understanding. If you can explain magnetic declination to a Scout who has never held a compass, you truly know it. This final requirement asks you to pass your orienteering knowledge forward — and in the process, solidify your own mastery.
+Teaching is the ultimate test of understanding. If you can explain magnetic declination to a Scout who has never held a compass, you truly know it. This requirement asks you to pass your orienteering knowledge forward — and in the process, solidify your own mastery.
 
 ## Planning Your Teaching Session
 
@@ -82,6 +82,6 @@ You set up a mini-course and a pair of Scouts cannot find the second control. Th
     description="Lesson plans, beginner course templates, and instructional materials from the national governing body." >}}
 
 {{< drg/next-page
-    text="You have completed all 10 requirements for the Orienteering merit badge"
-    teaser="explore ways to continue developing your navigation skills beyond the badge."
-    url="/merit-badges/orienteering/guide/extended-learning/" >}}
+    text="You have taught orienteering to others."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/orienteering/guide/req11/" >}}

@@ -11,11 +11,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-Millions of professionals dedicate their careers to helping people with disabilities live fuller, more independent lives. Some work one-on-one with individuals. Others design the technology, build the policies, or create the programs that make inclusion possible. This requirement asks you to explore five of these professions and dig deeper into one that catches your interest.
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
+Millions of professionals dedicate their careers to helping people with disabilities live fuller, more independent lives. Some work one-on-one with individuals. Others design the technology, build the policies, or create the programs that make inclusion possible. You can research one of these careers, or plan how to use what you learned in your own life.
 
 ## Professions That Serve People with Disabilities
 
-Here are well over five professions to consider. Choose the five that interest you most to discuss with your counselor, then pick one for your in-depth research.
+Here are several professions to consider. Later you will choose one to research.
 
 ### Occupational Therapist (OT)
 
@@ -77,24 +85,20 @@ These professionals evaluate, recommend, and train people to use assistive techn
 The Bureau of Labor Statistics projects that demand for occupational therapists, physical therapists, and speech-language pathologists will grow much faster than average. An aging population and advances in medical treatment mean more people than ever will need rehabilitation and assistive services.
 {{< /drg/did-you-know >}}
 
-## Researching Your Chosen Profession
+### Research One Career
 
-Once you pick the profession that interests you most, dig into the details. Here is what to find out:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Guide" subtitle="Questions to answer about your chosen profession" >}}
-- Education required: What degree do you need? How many years of school after high school?
-- Licensure or certification: Is a license required? What certifications are available?
-- Typical work settings: Where do people in this profession work (hospitals, schools, private practice, government)?
-- Day-to-day responsibilities: What does a typical day look like?
-- Salary range: What can you expect to earn at the beginning and middle of your career?
-- Job outlook: Is demand for this profession growing?
-- Personal qualities: What traits make someone successful in this role?
-- Why it interests you: What drew you to this profession? Connect it to something you experienced during this badge.
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-If you visited an agency for [Req 2](/merit-badges/disabilities-awareness/guide/req2/), think about the professionals you met there. Asking someone who does the job every day is one of the best ways to learn what a career is really like — including the parts that do not show up in a job description.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="O*NET Online — Disability Services Careers"
@@ -108,9 +112,32 @@ If you visited an agency for [Req 2](/merit-badges/disabilities-awareness/guide/
 
 ---
 
-You have explored the professions that make disability services possible and found one that sparks your interest. Congratulations — you have completed all seven requirements for the Disabilities Awareness merit badge. Head to Extended Learning for deeper dives and resources to continue your journey.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** learn American Sign Language or braille, or try an adaptive sport such as sled hockey or goalball.
+- **Volunteer activity:** help with Special Olympics, an adaptive sports program, or a buddy program at school.
+- **Healthy lifestyle:** train and play on a unified team, where people with and without disabilities play together.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Learn to sign the alphabet and 50 words by summer."
+- **Long-term:** "Volunteer every season with an adaptive sports team."
 
 {{< drg/next-page
-    text="You have completed all seven requirements for the Disabilities Awareness merit badge."
+    text="You have now covered all seven requirements for the Disabilities Awareness merit badge."
     teaser="Go deeper with extended learning — from universal design to disability in media to real-world experiences and organizations."
     url="/merit-badges/disabilities-awareness/guide/extended-learning/" >}}

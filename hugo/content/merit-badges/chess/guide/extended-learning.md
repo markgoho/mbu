@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/chess/guide/req7/"
-prev_title: "Req 7 — Play & Review Games"
+prev: "/merit-badges/chess/guide/req8/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations, Chess Player

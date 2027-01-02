@@ -25,30 +25,20 @@ Here are a few strong choices:
 - **Food inspector or sanitarian** — checks facilities for food-safety problems
 - **Emergency preparedness coordinator** — plans for disasters and recovery
 
-## What to research
+### Research One Career
 
-No matter which profession you choose, answer the same core questions.
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-### Education
-
-What degree is typical? Some roles start with a bachelor's degree in biology, public health, environmental science, nursing, or a related field. Others may require graduate study, certifications, or professional licensure.
-
-### Training
-
-What job-specific training is needed? This might include field investigation methods, lab methods, inspection training, emergency management courses, or data analysis skills.
-
-### Experience
-
-How do people get started? Internships, volunteer work, local health-department opportunities, research assistant roles, and college field experiences can all build a path into the field.
-
-{{< drg/checklist title="What to bring to your counselor discussion" subtitle="Show that you researched the profession like a real possibility" >}}
-
-- **What the job does each day**
-- **What education is required**
-- **What training or certifications matter**
-- **What experience helps someone get hired**
-- **Why the career interests you**
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/tip >}}
 Pick a career that connects to the part of the badge you liked most. If you liked outbreaks, choose epidemiology. If you liked safe water and waste systems, look at environmental health. If you liked outreach and prevention, consider health education or public health nursing.
@@ -63,8 +53,6 @@ Pick a career that connects to the part of the badge you liked most. If you like
 {{< drg/external-link title="Bureau of Labor Statistics — Occupational Outlook Handbook" url="https://www.bls.gov/ooh/" description="The best starting point for researching job duties, education, pay, and outlook for many public health careers." >}}
 
 {{< drg/external-link title="Bureau of Labor Statistics — Epidemiologists" url="https://www.bls.gov/ooh/life-physical-and-social-science/epidemiologists.htm" description="A detailed example of how to research one public health profession using official career data." >}}
-
-You have completed the badge requirements. The Extended Learning page goes beyond the minimum and shows where public health can lead next.
 
 {{< drg/next-page
     text="You have finished the badge requirements"

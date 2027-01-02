@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/american-cultures/guide/req5/"
-prev_title: "Req 5 — Leading a Discussion"
+prev: "/merit-badges/american-cultures/guide/req6/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

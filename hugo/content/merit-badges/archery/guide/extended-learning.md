@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/archery/guide/req5-compound-bow/"
-prev_title: "Req 5 — Compound Bow"
+prev: "/merit-badges/archery/guide/req6/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

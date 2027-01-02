@@ -7,7 +7,7 @@ req_path: "9.c"
 prev: "/merit-badges/reptile-and-amphibian-study/guide/req9b/"
 prev_title: "Identify Eight Species by Sight"
 next: "/merit-badges/reptile-and-amphibian-study/guide/req10/"
-next_title: "Myths, Legends, and True Stories"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="9c" />}}
@@ -90,5 +90,5 @@ This requirement also strengthens everything else in the badge. When you explain
 
 {{< drg/next-page
     text="You are ready to turn your field knowledge into a short, clear teaching talk."
-    teaser="Next, tackle myths and strange true facts that show why reptiles and amphibians are so often misunderstood."
+    teaser="One requirement is left: explore where these skills could take you."
     url="/merit-badges/reptile-and-amphibian-study/guide/req10/" >}}
