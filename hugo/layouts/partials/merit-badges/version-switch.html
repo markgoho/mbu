@@ -1,12 +1,14 @@
-{{/* merit-badges/version-switch.html -- the switch between editions at the top
-  of a badge's requirements page, its earlier editions and its "what changed"
-  pages (uni-theme's req-versions.html). Nothing for a badge with one edition.
+{{/* merit-badges/version-switch.html -- which edition a badge's requirements page
+  (or an earlier edition's page, or a "what changed" page) shows: one small
+  line for its top with `line`, else the switch for its end (uni-theme's
+  req-version-line.html and req-versions.html). Nothing for a badge with one
+  edition.
 
   Who may use which edition: Guide to Advancement 7.0.4.3.
 
   Params (dict): slug, badge (the badge Page), edition (the year of the earlier
   edition this page is about, "" on the current one), compare (bool: this is the
-  "what changed" page). */}}
+  "what changed" page), line (bool). */}}
 {{ $v := partial "merit-badges/versions.html" (dict "slug" .slug) }}
 {{ $edition := .edition | default "" }}
 {{ $compare := .compare | default false }}
@@ -21,14 +23,19 @@
   {{ if index (index hugo.Data "requirement-changes" | default dict) $from $.slug }}
     {{ $link = dict "label" (printf "What changed since %s" $from) "url" (printf "%s%s/changes/" $requirements $from) "active" $compare }}
   {{ end }}
-  {{ $text := "" }}
-  {{ if $compare }}
-    {{ $text = printf "How the %s requirements differ from the %s ones: <ins>underlined words</ins> are new and <del>crossed-out words</del> are gone." $v.current $from }}
-  {{ else if $edition }}
-    {{ $until := index (index hugo.Data "requirement-editions") $edition $.slug }}
-    {{ $text = printf `<strong>These are the earlier, %s requirements.</strong> Only Scouts who started this badge before January 1, %s may finish with them. Everyone else uses the <a href="%s">current requirements</a>.` $edition $until.edition.next $requirements }}
+  {{ if $.line }}
+    {{ $label := printf "Viewing %s version" ($edition | default $v.current) }}
+    {{ $text := "" }}
+    {{ if $compare }}
+      {{ $label = printf "Viewing changes from %s to %s" $from $v.current }}
+      {{ $text = "<ins>new</ins> <del>removed</del>" }}
+    {{ else if $edition }}
+      {{ $until := index (index hugo.Data "requirement-editions") $edition $.slug }}
+      {{ $text = printf `For Scouts who started before January 1, %s. <a href="%s">See the %s version</a>` $until.edition.next $requirements $v.current }}
+    {{ end }}
+    {{ partial "req-version-line.html" (dict "label" $label "text" $text) }}
   {{ else }}
-    {{ $text = printf `Scouts who started this badge before January 1, %s may finish with the <a href="%s%s/">%s requirements</a> or switch to these.` $v.current $requirements $from $from }}
+    {{ $text := printf `Scouts who started this badge before January 1, %s may finish with the %s requirements or switch to the %s ones. Everyone else uses the %s ones.` $v.current $from $v.current $v.current }}
+    {{ partial "req-versions.html" (dict "versions" $versions "compare" $link "text" $text) }}
   {{ end }}
-  {{ partial "req-versions.html" (dict "versions" $versions "compare" $link "text" $text) }}
 {{ end }}

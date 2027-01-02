@@ -71,7 +71,7 @@
 
     <div class="req-main">
       {{ partial "discontinued-notice.html" $json }}
-      {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $edition) }}
+      {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $edition "line" true) }}
       {{ partial "req-key.html" (dict "brief" true) }}
       {{ if not $edition }}{{ partial "merit-badges/worksheet-options.html" (dict "slug" $slug) }}{{ end }}
 
@@ -108,6 +108,7 @@
         </ol>
 
       </div>
+      {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $edition) }}
     </div>
   </div>
 

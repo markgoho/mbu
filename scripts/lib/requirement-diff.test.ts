@@ -36,6 +36,13 @@ describe("diffText", () => {
     expect(parts.map(part => part.op)).toEqual(["="]);
   });
 
+  test("ignores a number written out and a new hyphen", () => {
+    const after = "Hike four miles with a land-managing agency.";
+    expect(
+      diffText("Hike 4 miles with a land managing agency.", after),
+    ).toEqual([{ op: "=", text: after }]);
+  });
+
   test("shows a rewrite as the whole old and the whole new text", () => {
     const parts = diffText(
       "Identify three careers in cooking.",
