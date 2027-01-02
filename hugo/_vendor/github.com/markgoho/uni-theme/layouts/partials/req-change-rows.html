@@ -1,5 +1,5 @@
-{{- /* merit-badges/change-rows.html -- maps rows of
-  hugo/data/requirement-changes/ to uni-theme's req-changes.html rows.
+{{- /* req-change-rows.html -- maps the rows that ts/requirement-diff.ts
+  builds (toPageRows) to req-changes.html rows.
 
   Params (dict): rows, url (the current requirements page). Returns: slice. */ -}}
 {{- $url := .url -}}
@@ -16,11 +16,11 @@
       {{- $children = slice (merge (index $children 0) (dict "parts" (slice (dict "op" "+" "text" (delimit $texts ", "))) "through" (index (last 1 $children) 0))) -}}
     {{- end -}}
   {{- end -}}
-  {{- $label := partial "merit-badges/req-number.html" (.path | default "") -}}
-  {{- $from := partial "merit-badges/req-number.html" (.from | default "") -}}
+  {{- $label := partial "text/requirement-number.html" (.path | default "") -}}
+  {{- $from := partial "text/requirement-number.html" (.from | default "") -}}
   {{- with .through -}}
-    {{- $label = printf "%s to %s" $label (partial "merit-badges/req-number.html" .path) -}}
-    {{- $from = printf "%s to %s" $from (partial "merit-badges/req-number.html" .from) -}}
+    {{- $label = printf "%s to %s" $label (partial "text/requirement-number.html" .path) -}}
+    {{- $from = printf "%s to %s" $from (partial "text/requirement-number.html" .from) -}}
   {{- end -}}
   {{- $out = $out | append (dict
     "id" (printf "change-%s" (.path | default (printf "was-%s" .from)))
@@ -29,6 +29,6 @@
     "from" $from
     "url" (cond (ne $label "") (printf "%s#%s" $url .path) "")
     "parts" .parts
-    "children" (partial "merit-badges/change-rows.html" (dict "rows" $children "url" $url))) -}}
+    "children" (partial "req-change-rows.html" (dict "rows" $children "url" $url))) -}}
 {{- end -}}
 {{- return $out -}}

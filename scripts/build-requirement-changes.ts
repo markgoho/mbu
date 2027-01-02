@@ -5,13 +5,13 @@
  */
 import { mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
+import { toPageRows } from "../hugo/_vendor/github.com/markgoho/uni-theme/assets/ts/requirement-diff.ts";
 import {
   CHANGES_DIR,
   compareBadges,
   CURRENT_DIR,
   EDITIONS_DIR,
   listEditions,
-  toPageRows,
 } from "./lib/requirement-editions.ts";
 
 rmSync(CHANGES_DIR, { recursive: true, force: true });

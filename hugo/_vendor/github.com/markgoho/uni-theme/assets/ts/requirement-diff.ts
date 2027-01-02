@@ -2,6 +2,9 @@
  * Compares two editions of an award's requirements: which requirement became
  * which, and how its words changed. It only needs a tree of {path, text,
  * children}, so a badge and a rank can both use it.
+ *
+ * For a consumer's own build scripts, not for the browser: import it from
+ * hugo/_vendor/github.com/markgoho/uni-theme/assets/ts/requirement-diff.ts.
  */
 export type RequirementNode = {
   path: string;
@@ -104,8 +107,8 @@ export function diffText(before: string, after: string): DiffPart[] {
     READABLE_DIFF_THRESHOLD
   ) {
     return parts([
-      ...a.map(text => ({ op: "-" as const, text })),
-      ...b.map(text => ({ op: "+" as const, text })),
+      ...a.map((text) => ({ op: "-" as const, text })),
+      ...b.map((text) => ({ op: "+" as const, text })),
     ]);
   }
 
@@ -217,7 +220,7 @@ function pairSiblings(
 }
 
 const flatten = (nodes: RequirementNode[]): RequirementNode[] =>
-  nodes.flatMap(node => [node, ...flatten(node.children)]);
+  nodes.flatMap((node) => [node, ...flatten(node.children)]);
 
 function pairMoved(
   before: RequirementNode[],
@@ -227,11 +230,13 @@ function pairMoved(
   const taken = new Set(toLater.values());
   const isLongEnough = (node: RequirementNode): boolean =>
     keys(node.text).length >= MOVED_MIN_WORDS;
-  const olds = flatten(before).filter(n => !toLater.has(n) && isLongEnough(n));
-  const nows = flatten(after).filter(n => !taken.has(n) && isLongEnough(n));
+  const olds = flatten(before).filter(
+    (n) => !toLater.has(n) && isLongEnough(n),
+  );
+  const nows = flatten(after).filter((n) => !taken.has(n) && isLongEnough(n));
   const candidates = olds
-    .flatMap(old =>
-      nows.map(now => ({
+    .flatMap((old) =>
+      nows.map((now) => ({
         old,
         now,
         score: similarity(keys(old.text), keys(now.text)),
@@ -245,8 +250,8 @@ function pairMoved(
     taken.add(now);
     // Its children moved with it.
     pairSiblings(
-      old.children.filter(child => !toLater.has(child)),
-      now.children.filter(child => !taken.has(child)),
+      old.children.filter((child) => !toLater.has(child)),
+      now.children.filter((child) => !taken.has(child)),
       toLater,
     );
     for (const later of toLater.values()) taken.add(later);
@@ -266,14 +271,14 @@ export function compareRequirements(
     status: "removed",
     from: old.path,
     parts: [{ op: "-", text: plainText(old.text) }],
-    children: old.children.filter(c => !toLater.has(c)).map(removedRow),
+    children: old.children.filter((c) => !toLater.has(c)).map(removedRow),
   });
 
   const laterRows = (
     nodes: RequirementNode[],
     oldSiblings: RequirementNode[],
   ): ChangeRow[] => {
-    const entries = nodes.map(now => {
+    const entries = nodes.map((now) => {
       const old = toEarlier.get(now);
       const diff: DiffPart[] = old
         ? diffText(old.text, now.text)
@@ -293,7 +298,7 @@ export function compareRequirements(
     for (const old of oldSiblings) {
       const now = toLater.get(old);
       if (now) {
-        anchor = entries.find(entry => entry.now === now)?.row ?? anchor;
+        anchor = entries.find((entry) => entry.now === now)?.row ?? anchor;
         continue;
       }
       const row = removedRow(old);
@@ -306,7 +311,7 @@ export function compareRequirements(
 }
 
 function wordingStatus(diff: DiffPart[]): ChangeStatus {
-  if (diff.every(part => part.op === "=")) return "same";
+  if (diff.every((part) => part.op === "=")) return "same";
   const [first, second] = diff;
   const isTitle =
     diff.length === 2 &&
@@ -323,4 +328,48 @@ export function hasTextChange(row: ChangeRow): boolean {
     (row.status !== "same" && row.status !== "titled") ||
     row.children.some(hasTextChange)
   );
+}
+
+/** A row as the site's templates read it. */
+export type PageRow = Omit<ChangeRow, "children"> & {
+  has_change: boolean;
+  /** Set when the row stands for several unchanged siblings. */
+  through?: { path: string; from: string };
+  children: PageRow[];
+};
+
+const lastSegment = (path = ""): string => path.split(".").at(-1) ?? "";
+
+/**
+ * Shortens a comparison for reading: neighboring subrequirements that did not
+ * change become one row, unless one of them moved to another letter.
+ */
+export function toPageRows(rows: ChangeRow[], depth = 1): PageRow[] {
+  const out: PageRow[] = [];
+  let canExtend = false;
+  for (const row of rows) {
+    const has_change = hasTextChange(row);
+    const isQuiet =
+      depth > 1 &&
+      !has_change &&
+      lastSegment(row.path) === lastSegment(row.from);
+    const last = out.at(-1);
+    if (isQuiet && canExtend && last) {
+      last.through = { path: row.path ?? "", from: row.from ?? "" };
+      continue;
+    }
+    out.push({
+      ...row,
+      has_change,
+      ...(isQuiet
+        ? {
+            status: "same",
+            parts: [{ op: "=", text: "Unchanged." }],
+            children: [],
+          }
+        : { children: toPageRows(row.children, depth + 1) }),
+    });
+    canExtend = isQuiet;
+  }
+  return out;
 }

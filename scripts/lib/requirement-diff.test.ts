@@ -2,9 +2,10 @@ import { describe, expect, test } from "bun:test";
 import {
   compareRequirements,
   diffText,
+  toPageRows,
   type RequirementNode,
-} from "./requirement-diff.ts";
-import { compareBadges, toPageRows } from "./requirement-editions.ts";
+} from "../../hugo/_vendor/github.com/markgoho/uni-theme/assets/ts/requirement-diff.ts";
+import { compareBadges } from "./requirement-editions.ts";
 
 const node = (
   path: string,

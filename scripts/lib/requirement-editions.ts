@@ -7,7 +7,7 @@ import {
   type ChangeRow,
   type DiffPart,
   type RequirementNode,
-} from "./requirement-diff.ts";
+} from "../../hugo/_vendor/github.com/markgoho/uni-theme/assets/ts/requirement-diff.ts";
 
 const DATA = join(import.meta.dir, "../../hugo/data");
 export const CURRENT_DIR = join(DATA, "merit-badges");
@@ -31,50 +31,6 @@ export type BadgeChanges = {
   notes: DiffPart[];
   rows: ChangeRow[];
 };
-
-/** A row as the site's templates read it. */
-export type PageRow = Omit<ChangeRow, "children"> & {
-  has_change: boolean;
-  /** Set when the row stands for several unchanged siblings. */
-  through?: { path: string; from: string };
-  children: PageRow[];
-};
-
-const lastSegment = (path = ""): string => path.split(".").at(-1) ?? "";
-
-/**
- * Shortens a comparison for reading: neighboring subrequirements that did not
- * change become one row, unless one of them moved to another letter.
- */
-export function toPageRows(rows: ChangeRow[], depth = 1): PageRow[] {
-  const out: PageRow[] = [];
-  let canExtend = false;
-  for (const row of rows) {
-    const has_change = hasTextChange(row);
-    const isQuiet =
-      depth > 1 &&
-      !has_change &&
-      lastSegment(row.path) === lastSegment(row.from);
-    const last = out.at(-1);
-    if (isQuiet && canExtend && last) {
-      last.through = { path: row.path ?? "", from: row.from ?? "" };
-      continue;
-    }
-    out.push({
-      ...row,
-      has_change,
-      ...(isQuiet
-        ? {
-            status: "same",
-            parts: [{ op: "=", text: "Unchanged." }],
-            children: [],
-          }
-        : { children: toPageRows(row.children, depth + 1) }),
-    });
-    canExtend = isQuiet;
-  }
-  return out;
-}
 
 const toNode = (req: BadgeRequirement): RequirementNode => ({
   path: req.path,

@@ -12,7 +12,7 @@
   {{ $json := index hugo.Data "merit-badges" $slug }}
   {{ $changes := index hugo.Data "requirement-changes" $year $slug }}
   {{ $url := ($badge.GetPage "requirements").RelPermalink }}
-  {{ $rows := partial "merit-badges/change-rows.html" (dict "rows" $changes.rows "url" $url) }}
+  {{ $rows := partial "req-change-rows.html" (dict "rows" $changes.rows "url" $url) }}
 
   {{/* Requirements that read the same go in one line at the end, unless only
     their number changed. */}}
