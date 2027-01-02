@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/plant-science/guide/req9/"
-prev_title: "Outdoor Ethics in Plant Science"
+prev: "/merit-badges/plant-science/guide/req9b/"
+prev_title: "Plant Science as a Hobby"
 next: "/merit-badges/plant-science/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

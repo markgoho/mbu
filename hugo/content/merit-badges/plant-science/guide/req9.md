@@ -1,57 +1,68 @@
 ---
-title: "Outdoor Ethics in Plant Science"
+title: "Careers or Hobbies"
 layout: "guide"
-group_title: "9. Leave No Trace"
+group_title: "9. Careers & Hobbies"
 req_number: "9"
 req_path: "9"
-prev: "/merit-badges/plant-science/guide/req8c6e/"
-prev_title: "Visiting a Plant Conservation Organization"
-next: "/merit-badges/plant-science/guide/extended-learning/"
-next_title: "Extended Learning"
+prev: "/merit-badges/plant-science/guide/req8/"
+prev_title: "Outdoor Ethics in Plant Science"
+next: "/merit-badges/plant-science/guide/req9a/"
+next_title: "Exploring Plant Science Careers"
 ---
 
 {{< drg/requirement number="9" />}}
 
-Plant science puts you in places where a careless step can crush seedlings, spread invasive seeds, or damage habitat that took years to grow. Outdoor ethics matter here because the plants you study are often rooted in one place. They cannot move away from your impact.
+Requirement 9 asks you to connect what you have learned to life beyond this badge — either by exploring a plant science career or by developing a plant-based hobby. **You only complete one option.** Read both descriptions below, pick the one that genuinely interests you, and tell your counselor your choice before you start researching.
 
-## Leave No Trace and Plant Science
+---
 
-The requirement covers all seven Leave No Trace principles. Here is how each one fits this badge:
+## Option 9a — Exploring Plant Science Careers
 
-- **Plan ahead and prepare** so you know where collecting is allowed and where sensitive areas should be avoided.
-- **Travel and camp on durable surfaces** so you do not trample rare plants or compact fragile soil.
-- **Dispose of waste properly** by packing out all trash, string, and plastic bags.
-- **Leave what you find** except where you have permission to collect common specimens for the badge.
-- **Minimize campfire impacts** because fires scorch soil, roots, and seeds.
-- **Respect wildlife** because plants and animals are connected through food webs, pollination, and habitat.
-- **Be considerate of others** so everyone can enjoy and study natural places.
+Research **one career** related to plant science. You will need to find out:
 
-The Outdoor Code adds the Scout attitude behind those actions: be clean in your outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded.
+- What the job involves day to day
+- Required education and training (and what it costs)
+- Typical salary and job outlook
+- Opportunities for advancement
+- What makes the career personally interesting to you
 
-## What This Looks Like in Real Life
+Then discuss your findings with your counselor.
 
-During field observation, good ethics can mean staying on trail when a site is fragile, brushing seeds off your boots before leaving, or taking photos instead of specimens when a plant is uncommon.
+**Best choice if you:** are curious about working with plants professionally, are drawn to agriculture, environmental science, forestry, or landscape architecture, or want to explore what a degree in plant science could lead to.
 
-During specimen collection, it means getting permission first, collecting only common plants, taking only what you need, and leaving the population healthy.
+→ [Go to Req 9a — Exploring Plant Science Careers](/merit-badges/plant-science/guide/req9a/)
 
-During identification, it means handling living plants gently and not breaking branches or digging plants up just to get a better look.
+---
 
-{{< drg/tip >}}
-When you talk with your counselor, use real examples from your own work on this badge. Specific choices you made are more convincing than general statements about being careful.
-{{< /drg/tip >}}
+## Option 9b — Plant Science as a Hobby
 
-## Official Resources
+Explore how the knowledge and skills from this badge could become a **hobby, volunteer activity, or healthy lifestyle** — think home gardening, beekeeping, bonsai, foraging, or helping restore native plants at a park. You will research:
 
-{{< drg/external-link
-    title="Leave No Trace Basics (video)"
-    url="https://vimeo.com/1115216743/63b20c0b33?share=copy"
-    description="Short overview of the core Leave No Trace ideas that help you protect habitats while observing and studying plants outdoors." >}}
+- Any training or skills you would need
+- Costs to get started
+- Organizations that support the hobby
+- Your short-term and long-term goals in this pursuit
 
-{{< drg/video
-    title="Leave No Trace Outdoor Ethics (video)"
-    url="https://www.youtube.com/watch?v=jXO1uY0MvmQ" >}}
+Then discuss your ideas with your counselor.
+
+**Best choice if you:** enjoy growing things for the pleasure of it, want to grow your own food, are interested in beekeeping or bonsai, or see plant science as something you want to do on weekends for the rest of your life.
+
+→ [Go to Req 9b — Plant Science as a Hobby](/merit-badges/plant-science/guide/req9b/)
+
+---
+
+### Still not sure?
+
+| Question | If yes → |
+|---|---|
+| Do you picture yourself working outdoors with plants for a living? | 9a — Careers |
+| Are you more excited about growing a garden at home than about a job? | 9b — Hobbies |
+| Do you want to learn what degree you would need to become a botanist? | 9a — Careers |
+| Do you want to start beekeeping, grow bonsai, or build a native plant garden? | 9b — Hobbies |
+
+Both options require real research and a genuine conversation with your counselor — not just a quick web search. Choose the one that excites you most.
 
 {{< drg/next-page
-    text="You have reached the end of the main guide."
-    teaser="Go beyond the badge with deeper plant-science topics, experiences, and organizations."
-    url="/merit-badges/plant-science/guide/extended-learning/" >}}
+    text="You have chosen your option and are ready to dig in."
+    teaser="Research a plant science career — training, salary, job duties, and what makes it worth pursuing."
+    url="/merit-badges/plant-science/guide/req9a/" >}}

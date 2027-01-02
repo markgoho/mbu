@@ -1,66 +1,58 @@
 ---
-title: "Interview a Game Developer"
+title: "Explore a Game Career"
 layout: guide
-group_title: "8. Exploring the Industry"
+group_title: "8. Careers & Hobbies"
 req_number: "8a"
 prev: "/merit-badges/game-design/guide/req8/"
-prev_title: "Choose a Professional Path"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/game-design/guide/req8b/"
-next_title: "Meet a Game Design Educator"
+next_title: "Keep Making and Playing Games"
 ---
 
 {{< drg/requirement number="8a" />}}
 
-A finished game may look like one smooth product, but it is usually the result of many specialists working together. Designers, writers, artists, programmers, producers, audio teams, quality assurance testers, community managers, and marketers all contribute in different ways.
+A finished game may look like one smooth product, but it is usually the work of many specialists. Look at several of their jobs first. Then pick one.
 
-This requirement helps you see the real people behind the games. Your goal is not only to learn what one person does all day. It is to understand how their role connects to the larger development process.
+### Jobs to Look At
 
-### Get Permission and Prepare
+- **Game designer or level designer:** plans the rules, goals, and spaces of a game
+- **Programmer:** makes the game run
+- **Artist or animator:** creates the characters, worlds, and movement
+- **Writer or narrative designer:** builds the story and the dialogue
+- **Audio designer:** creates the music and the sound effects
+- **Producer:** keeps the team, the schedule, and the budget on track
+- **Quality assurance tester:** finds the problems before the players do
+- **User experience designer:** makes the game easy to learn and use
+- **Game design teacher:** helps others learn to make games
 
-Because the requirement says you need parent or guardian permission and counselor approval, take care of both before the visit or interview. Bring a parent or guardian, or another adult they approve, and never meet or video chat alone with an adult you do not know. Then prepare questions that help you learn about both the job itself and its place in the pipeline.
+Board and card games need designers, artists, editors, and publishers too.
 
-### Roles You Might Meet
+### Research One Career
 
-A “professional in the game development industry” could be many kinds of people, including:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- game designer
-- programmer
-- technical artist
-- animator
-- level designer
-- producer
-- writer or narrative designer
-- quality assurance tester
-- audio designer
-- user experience or interface designer
-
-Each role sees the game from a different angle.
-
-{{< drg/checklist title="Strong interview questions" subtitle="Questions that reveal both the job and the process" >}}
-- **What does a normal day in your role look like?**
-- **What part of the game do you work on most directly?**
-- **Who do you collaborate with most often?**
-- **At what stage of development does your work matter most?**
-- **What skills are most important for your job?**
-- **What is something people misunderstand about your role?**
-- **How does feedback or playtesting affect your work?**
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Understand the Pipeline
 
 {{< drg/image src="images/game-development-role-pipeline.avif" alt="Pipeline diagram showing game development roles like designer, programmer, artist, writer, producer, audio, QA, and UX across project stages." >}}
 
-The overall development process usually includes concept development, prototyping, production, testing, revision, polishing, and release. Ask your interviewee where their role is strongest. Some jobs are central early in development. Others become especially important during production or testing.
+The overall development process usually includes concept development, prototyping, production, testing, revision, polishing, and release. Find out where the job you picked fits. Some jobs are central early in development. Others become especially important during production or testing.
 
-That big-picture view can help you understand why game development is so collaborative. Even a great idea needs many people to turn it into a finished experience.
+That big-picture view shows why game development is so collaborative. Even a great idea needs many people to turn it into a finished experience.
 
-{{< drg/tip >}}
-Listen for verbs when the person talks about their job. Words like “prototype,” “coordinate,” “debug,” “review,” “revise,” and “communicate” often reveal the true shape of the role.
-{{< /drg/tip >}}
-
-### Take Notes for the Counselor Discussion
-
-Write down specific examples, not just general statements. If the professional says they spend a lot of time rewriting features after testing, that is more useful than just writing “they improve the game.” Try to capture the role, the responsibilities, the collaborators, and how the person helps move the project forward.
+{{< drg/safety-first >}}
+If you interview someone, get your parent or guardian's permission first, and have them or another adult they approve with you. Never meet, call, or message an adult alone, and that includes chat servers and game sites.
+{{< /drg/safety-first >}}
 
 {{< drg/external-link
     title="International Game Developers Association"
@@ -72,9 +64,9 @@ Write down specific examples, not just general statements. If the professional s
     url="https://www.theesa.com/"
     description="Industry information about how the video game industry works and the many people involved in making games." >}}
 
-If you would rather focus on learning and teaching skills than on a studio role, the next option may fit you better.
+{{< drg/external-link title="Occupational Outlook Handbook" url="https://www.bls.gov/ooh/" description="The U.S. government's guide to hundreds of jobs: what people do, how they train, and what they earn." >}}
 
 {{< drg/next-page
-    text="You know how to prepare for a conversation with a real game industry professional and what to listen for."
-    teaser="Next, explore the classroom side of game development and the skills educators emphasize most."
+    text="You have researched a game career and are ready to talk about it with your counselor."
+    teaser="Or look at Option B: games as a hobby, a volunteer activity, or part of a healthy lifestyle."
     url="/merit-badges/game-design/guide/req8b/" >}}

@@ -12,7 +12,7 @@ next_title: "Radon at Home"
 
 {{< drg/requirement number="5a" />}}
 
-This requirement puts ALARA into action. Instead of talking about safety in theory, you measure how the setup changes the reading. That makes the three main protection tools feel real.
+This requirement puts your safety plan from requirement 1b into action. Instead of talking about safety in theory, you measure how the setup changes the reading. That makes the three main protection tools feel real.
 
 ## What counts per minute tells you
 

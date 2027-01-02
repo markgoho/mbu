@@ -14,9 +14,9 @@ next_title: "Design a Sample Return"
 
 This option is about storytelling with evidence. Your final product should help someone else understand a mission that is happening now or very recently, not just dump facts onto a page. Good mission storytelling answers three questions: what is the mission trying to do, how is it doing it, and why should anyone care?
 
-## Pick a current planetary mission
+## Pick a current mission
 
-A planetary mission studies another world, such as Mars, Jupiter, Europa, an asteroid, or a comet. Choose something current enough that you can find recent updates, images, or progress reports.
+A scrapbook can cover any current space exploration mission. A blog, website, or slideshow is about a planetary mission. A planetary mission studies another world, such as Mars, Jupiter, Europa, an asteroid, or a comet. Choose something current enough that you can find recent updates, images, or progress reports.
 
 Possible examples include missions studying Mars, Jupiter's moons, asteroids, or the outer planets. Once you choose, stick with one mission so your project stays focused.
 

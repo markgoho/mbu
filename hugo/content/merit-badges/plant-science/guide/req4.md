@@ -12,7 +12,7 @@ next_title: "Propagation in Practice"
 
 {{< drg/requirement number="4" />}}
 
-This requirement covers the environmental factors every plant needs — and the soil that ties them all together. Understanding these factors is the foundation for everything in Requirements 5 through 8.
+This requirement covers the environmental factors every plant needs — and the soil that ties them all together. Understanding these factors is the foundation for everything in Requirements 5 through 7.
 
 ## How Environmental Factors Affect Plants
 

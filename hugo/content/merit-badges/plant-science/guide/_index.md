@@ -37,7 +37,7 @@ Before your first meeting with your counselor, look around your yard or neighbor
 
 ### Agronomy
 
-Agronomy focuses on field crops — the corn, wheat, soybeans, and cotton that feed and clothe the world. If you choose Option A in Requirement 8, you will learn about seedbed preparation, germination testing, crop pests, and the geography of American agriculture.
+Agronomy focuses on field crops — the corn, wheat, soybeans, and cotton that feed and clothe the world. If you choose Option A in Requirement 7, you will learn about seedbed preparation, germination testing, crop pests, and the geography of American agriculture.
 
 ### Horticulture
 

@@ -53,11 +53,15 @@ Visible light from a flashlight and gamma rays from radioactive material are bot
 
 {{< drg/requirement number="1b" />}}
 
-**ALARA** means **As Low As Reasonably Achievable**. It does not mean "be fearless" and it does not mean "panic about every tiny dose." It means planning your activity so you receive as little radiation as practical while still doing the job.
+You receive less radiation when you do three things: spend **less time** near a source, keep **more distance** from it, and put the right **shielding** in between. Be ready to explain why each one works:
 
-The three main ALARA tools are simple:
+- **Time:** A source gives off radiation every second. Half the time near it means half the dose.
+- **Distance:** Radiation spreads out as it travels. Twice as far from a small source means about one-fourth of the dose.
+- **Shielding:** Material between you and the source can stop or weaken the radiation. Paper stops alpha particles, aluminum stops most beta particles, and gamma rays take thick lead or concrete.
 
-{{< drg/checklist title="Your ALARA game plan" subtitle="Use this before any activity involving a source or detector" >}}
+Then describe the steps **you** will take during this badge. Think about the experiments and visits you plan to do. Scientists call this idea **ALARA**, for *as low as reasonably achievable*.
+
+{{< drg/checklist title="Your safety plan" subtitle="Use this before any activity involving a source or detector" >}}
 - **Time**: spend only the amount of time needed near the source.
 - **Distance**: stay as far away as you can while still making the observation or measurement.
 - **Shielding**: put the right material between you and the source when the setup allows it.
@@ -68,7 +72,7 @@ The three main ALARA tools are simple:
 A strong counselor answer sounds like a plan: "First I would understand the setup. Then I would gather materials, decide where everyone stands, make measurements efficiently, and step back when I am done."
 
 {{< drg/safety-first >}}
-ALARA is about control, not luck. Adults must handle all radioactive materials for this badge. Do not touch sources or X-ray equipment yourself. If you are unsure where to stand or what to handle, stop and ask before continuing.
+Safety is about control, not luck. Let adults handle all radioactive materials for this badge. Do not touch sources or X-ray equipment yourself. If you are unsure where to stand or what to handle, stop and ask before continuing.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link

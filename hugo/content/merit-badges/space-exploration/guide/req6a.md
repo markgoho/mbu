@@ -14,9 +14,13 @@ next_title: "International Space Station"
 
 This page asks you to describe three things about a crewed orbital vehicle: its purpose, how it operates, and its major components. A strong answer should show how all three connect. The vehicle exists to carry people and cargo safely, it operates through launch-orbit-reentry stages, and each major component supports one of those stages.
 
+## Pick a program
+
+You can choose **Artemis**, NASA's program to return people to the moon with the Orion spacecraft, or any other program that carries people in orbit. It can be American or foreign, and run by a government or a company.
+
 ## Purpose
 
-A crewed orbital vehicle is built to transport humans to orbit, keep them alive there for a period of time, and return them safely to Earth. Some vehicles are reusable spaceplanes, like the Space Shuttle orbiter. Others are capsules, like Soyuz or Crew Dragon.
+A crewed orbital vehicle is built to transport humans to orbit, keep them alive there for a period of time, and return them safely to Earth. Some vehicles are reusable spaceplanes, like the Space Shuttle orbiter. Others are capsules, like Orion, Soyuz, or Crew Dragon.
 
 ## Operation
 

@@ -1,62 +1,36 @@
 ---
-title: "Exploring Plant Science Careers"
+title: "Agronomy Roadmap"
 layout: "guide"
-group_title: "7. Careers & Hobbies"
+group_title: "7. Option A — Agronomy"
 req_number: "7a"
 req_path: "7.a"
 prev: "/merit-badges/plant-science/guide/req7/"
-prev_title: "Careers or Hobbies"
-next: "/merit-badges/plant-science/guide/req7b/"
-next_title: "Plant Science as a Hobby"
+prev_title: "Choose a Plant Science Track"
+next: "/merit-badges/plant-science/guide/req7a1/"
+next_title: "Preparing a Seedbed"
 ---
 
-{{< drg/requirement number="7a" />}}
+{{< drg/requirement number="7" req_path="7.a" option="Agronomy" />}}
 
-Plant science offers a wide range of career paths. Your job is to pick one, research it thoroughly, and discuss your findings with your counselor.
+Agronomy is the science of growing field crops and managing the land they depend on. This branch takes you from the basics of getting seeds started to the larger questions of pests, climate, harvest, and where major crops are grown.
 
-## Careers to Consider
+## What You'll Complete
 
-**Agronomist** — Works with farmers to improve crop production through soil management, plant breeding, and pest control. Typically requires a bachelor's degree in agronomy or crop science.
+- **[Req 7a1 — Preparing a Seedbed](/merit-badges/plant-science/guide/req7a1/)**: Learn how to turn soil into a place where seeds can sprout evenly and grow well.
+- **[Req 7a2 — Seed Germination Testing](/merit-badges/plant-science/guide/req7a2/)**: Build a simple germination tester, test four kinds of seeds, and calculate the percentage that are alive.
+- **[Req 7a3 — Crop Pests and Weeds](/merit-badges/plant-science/guide/req7a3/)**: Study major insect pests, crop diseases, and weed control that protects people and useful species.
+- **[Req 7a4 — Major Crop Regions](/merit-badges/plant-science/guide/req7a4/)**: Map where important U.S. crops are grown and explain why those regions lead production.
+- **[Req 7a5 — Choose a Crop Study](/merit-badges/plant-science/guide/req7a5/)**: Pick one crop area—corn, cotton, forage crops, small grains, or oil crops—and complete the full set of project requirements.
 
-**Horticulturist** — Grows and manages ornamental plants, fruits, vegetables, and landscapes. Many positions require a bachelor's degree, though hands-on nursery and greenhouse roles may accept associate degrees or certifications.
+## How to Approach the Branch
 
-**Botanist / Plant Biologist** — Studies plant life in laboratories, universities, or the field. Research positions typically require a master's degree or PhD.
-
-**Landscape Architect** — Designs outdoor spaces including parks, gardens, and campuses. Requires a bachelor's or master's degree and state licensure.
-
-**Forester** — Manages forests for timber production, wildlife habitat, recreation, and conservation. Requires a bachelor's degree in forestry or a related field.
-
-**Extension Agent** — Works for a university extension service, helping farmers, gardeners, and communities apply the latest agricultural research. Requires at least a bachelor's degree.
-
-**Arborist** — Specializes in the care and maintenance of trees. Certification through the International Society of Arboriculture (ISA) is common.
-
-**Plant Pathologist** — Studies plant diseases and develops control strategies. Typically requires a graduate degree.
-
-{{< drg/checklist title="Research Checklist" subtitle="Cover these topics for your counselor discussion" >}}
-- What does a person in this career do day to day?
-- What education or training is required? How long does it take?
-- What does the education cost, and are scholarships available?
-- What is the typical starting salary? What about experienced professionals?
-- Are jobs in this field growing, shrinking, or stable?
-- What career advancement opportunities exist?
-- What about this career appeals to you personally?
-{{< /drg/checklist >}}
+Do the first four requirements in order. They build a strong base for your crop study. Then choose the 7a5 track that best matches what you can actually observe or grow where you live.
 
 {{< drg/tip >}}
-If you can arrange an interview with someone working in plant science — a local farmer, nursery owner, park ranger, or university professor — that conversation will give you far richer material than a website alone. Prepare questions in advance.
+Start your crop-study project early. If you need to grow a plot or make observations over time, the season will matter just as much as your effort.
 {{< /drg/tip >}}
 
-{{< drg/video
-    title="A Day in the Life of an Agronomist"
-    url="https://youtu.be/sbyuwd1nDVo" >}}
-
-{{< drg/video
-    title="What's the Difference Between Horticulture and Agronomy"
-    url="https://youtu.be/d1HGz04SA9U?si=zGMuF_gt8Tm5s368" >}}
-
----
-
 {{< drg/next-page
-    text="You have researched a plant science career and are ready to discuss it with your counselor."
-    teaser="Or explore how plant science knowledge can become a rewarding lifelong hobby."
-    url="/merit-badges/plant-science/guide/req7b/" >}}
+    text="Start with the ground itself."
+    teaser="Before agronomists worry about yield, they make sure seeds have the right seedbed."
+    url="/merit-badges/plant-science/guide/req7a1/" >}}

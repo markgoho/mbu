@@ -34,7 +34,7 @@ Your drawing does not need to be artistic. It needs to communicate where people 
 
 In many X-ray rooms, the operator stands behind a protective barrier or outside the room during exposure. The room may use lead-lined walls, lead glass, controlled distances, collimation to limit the beam, and shielding devices when appropriate.
 
-These precautions matter because the operator may work around X-ray equipment every day. Even if each exposure is small, repeated unnecessary exposure is not acceptable. That is another real-world example of ALARA from Req 1b.
+These precautions matter because the operator may work around X-ray equipment every day. Even if each exposure is small, repeated unnecessary exposure is not acceptable. That is a real-world example of the time, distance, and shielding you explained in Req 1b.
 
 {{< drg/video
     title="X-Ray Room Tour || Ask the Rad Tech (video)"

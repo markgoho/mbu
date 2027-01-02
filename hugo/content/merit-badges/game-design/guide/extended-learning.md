@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/game-design/guide/req8b/"
-prev_title: "Req 8b — Meet a Game Design Educator"
+prev_title: "Keep Making and Playing Games"
 ---
 
 ### A. Introduction

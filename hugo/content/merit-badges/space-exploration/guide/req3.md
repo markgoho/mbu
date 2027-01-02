@@ -12,7 +12,24 @@ next_title: "Rockets, Orbits, and Images"
 
 {{< drg/requirement number="3" />}}
 
-This is a hybrid requirement. You are not only naming rocket parts — you are building or modeling a rocket, launching and recovering it when allowed, and showing that you understand how every major piece contributes to safe flight. Think of the rocket as a team: each part has a job, and the flight only works when those jobs fit together.
+Start with the rules where you live. Then choose **one** of two projects: a model rocket that flies, or a scale model of a real rocket that has gone to space.
+
+## Start with the Local Rules
+
+Do this part **with your counselor**, whichever project you choose. States, towns, and parks have different rules about model rockets. Find out:
+
+- **Who can launch:** Is there a minimum age to buy or use rocket engines? Does an adult have to be in charge?
+- **What you can launch:** Are some engine sizes not allowed?
+- **Where you can launch:** Which fields are allowed? Do you need permission from the landowner, the town, or the fire department?
+- **When you cannot launch:** Is there a burn ban or a dry season rule?
+
+Your state fire marshal's website, your town's website, and the local fire department are good places to ask.
+
+---
+
+## Option A: Build and Launch a Model Rocket
+
+{{< drg/requirement number="3a" />}}
 
 {{< drg/safety-first >}}
 Follow the National Association of Rocketry safety code and all local rules every time. Launch only in an approved area, use the recommended engine for the kit, keep spectators back, and never try to modify motors or igniters. Everyone at the launch wears eye protection, because exhaust and small bits can fly through the air. The code also says:
@@ -30,14 +47,6 @@ Follow the National Association of Rocketry safety code and all local rules ever
     url="https://www.scouting.org/health-and-safety/safety-moments/rocket-safety/"
     description="The rocket safety rules that Scout launches should follow. Read them before launch day." >}}
 
-## If local laws do not allow launches
-
-The alternative is only for places where local laws prohibit launching model rockets. Bad weather or a missing field does not count, so check with your counselor first. The alternative has three parts:
-
-1. **Make a model of a NASA rocket.** Pick a real one, such as the Saturn V, the Mercury-Redstone, or the Space Launch System. You can use a kit, cardboard tubes, or other materials.
-2. **Explain what its parts do.** Talk about the parts of the real rocket, such as its stages, engines, fuel tanks, and the place where the crew or cargo rides.
-3. **Give its history.** Tell why NASA built it, when it flew, and what it did.
-
 {{< drg/checklist title="What makes a successful second launch" subtitle="Pick one clear objective before you fly again" >}}
 
 - **Higher altitude**: Try a different approved engine if your kit allows it.
@@ -46,115 +55,43 @@ The alternative is only for places where local laws prohibit launching model roc
 - **Better data**: Time the flight, record wind, or compare two launch conditions.
   {{< /drg/checklist >}}
 
-## Requirement 3a
+### Know Your Rocket's Main Parts
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
+Use your own rocket to show each part and explain its job. Most model rockets have these:
 
-### Function of the body tube
+#### Body Tube
 
-The body tube is the main barrel of the rocket. It holds many other parts in alignment, including the engine mount, recovery system, and often the payload. A strong, straight body tube helps the rocket stay stable in flight.
+The body tube is the main barrel of the rocket. It holds many other parts in alignment, including the engine mount, recovery system, and often the payload. A strong, straight body tube helps the rocket stay stable in flight. If the body tube is bent, crushed, or poorly glued, the rocket may wobble or fly off course. It also protects the inside of the rocket from handling damage.
 
-### Why it matters in flight
+#### Engine Mount
 
-If the body tube is bent, crushed, or poorly glued, the rocket may wobble or fly off course. It also protects the inside of the rocket from handling damage.
+The engine mount holds the rocket motor in the correct position inside the body tube. It keeps the engine from sliding forward or backward when thrust begins. The motor produces strong force in a very short time. If the engine mount is loose, the rocket can fail before it ever leaves the pad properly.
 
-## Requirement 3b
+#### Fins
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
-
-### Function of the engine mount
-
-The engine mount holds the rocket motor in the correct position inside the body tube. It keeps the engine from sliding forward or backward when thrust begins.
-
-### Why it matters in flight
-
-The motor produces strong force in a very short time. If the engine mount is loose, the rocket can fail before it ever leaves the pad properly.
-
-## Requirement 3c
-
-{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
-
-### Function of the fins
-
-Fins keep the rocket flying straight. They help the rocket point nose-first by adding stability as air moves past the rocket body.
-
-### Why it matters in flight
-
-Crooked fins can make a rocket spin, arc, or tumble. Matching fin shape and careful alignment matter more than flashy decoration.
+Fins keep the rocket flying straight. They help the rocket point nose-first by adding stability as air moves past the rocket body. Crooked fins can make a rocket spin, arc, or tumble. Matching fin shape and careful alignment matter more than flashy decoration.
 
 {{< drg/image src="images/rocket-fins-straight-or-crooked.avif" alt="Two model rockets. On the straight one, the fins line up with the body and, seen from below, are evenly spaced 120 degrees apart. It flies true. On the crooked one, the fins tilt and are unevenly spaced. It spins and veers" caption="For four fins, space them 90 degrees apart. Look along the body from the bottom to check before the glue sets." >}}
 
-## Requirement 3d
+#### Igniter
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
+The igniter starts the rocket engine. Electric current heats the igniter so it lights the propellant inside the motor. A rocket launch should begin from a safe distance using the electrical system. That lets the launcher count down, clear the pad, and avoid placing a flame directly under the rocket by hand.
 
-### Function of the igniter
+#### Launch Lug
 
-The igniter starts the rocket engine. Electric current heats the igniter so it lights the propellant inside the motor.
+The launch lug is a small tube attached to the side of the rocket. It slides along the launch rod or rail during liftoff. For the first moment of flight, the rocket is still moving too slowly for the fins to stabilize it fully. The launch lug keeps the rocket guided straight until it has enough speed for the fins to take over.
 
-### Why it matters in flight
+#### Nose Cone
 
-A rocket launch should begin from a safe distance using the electrical system. That lets the launcher count down, clear the pad, and avoid placing a flame directly under the rocket by hand.
+The nose cone gives the rocket a streamlined front end. It helps reduce drag and often houses or protects the payload area. A smooth, properly fitted nose cone helps the rocket move through the air cleanly. It also must separate correctly during recovery so the parachute or streamer can deploy.
 
-## Requirement 3e
+#### Recovery System
 
-{{< drg/inherited-requirement number="3e" req_path="3.e" />}}
+The recovery system brings the rocket back safely. It may use a parachute, streamer, or other device to slow descent. Without recovery, a successful launch turns into a broken rocket. Good packing, flame protection, and line attachment all help the recovery system open at the right moment.
 
-### Function of the launch lug
+#### Rocket Engine
 
-The launch lug is a small tube attached to the side of the rocket. It slides along the launch rod or rail during liftoff.
-
-### Why it matters in flight
-
-For the first moment of flight, the rocket is still moving too slowly for the fins to stabilize it fully. The launch lug keeps the rocket guided straight until it has enough speed for the fins to take over.
-
-## Requirement 3f
-
-{{< drg/inherited-requirement number="3f" req_path="3.f" />}}
-
-### Function of the nose cone
-
-The nose cone gives the rocket a streamlined front end. It helps reduce drag and often houses or protects the payload area.
-
-### Why it matters in flight
-
-A smooth, properly fitted nose cone helps the rocket move through the air cleanly. It also must separate correctly during recovery so the parachute or streamer can deploy.
-
-## Requirement 3g
-
-{{< drg/inherited-requirement number="3g" req_path="3.g" />}}
-
-### Function of the payload
-
-The payload is whatever the rocket carries besides the equipment needed simply to fly. In a model rocket, that might be a small object, an altimeter, or another demonstration item.
-
-### Why it matters in flight
-
-Payload changes the rocket's mass and balance. Even a small extra load can affect stability, altitude, and recovery, so it has to be planned, not just stuffed in.
-
-## Requirement 3h
-
-{{< drg/inherited-requirement number="3h" req_path="3.h" />}}
-
-### Function of the recovery system
-
-The recovery system brings the rocket back safely. It may use a parachute, streamer, or other device to slow descent.
-
-### Why it matters in flight
-
-Without recovery, a successful launch turns into a broken rocket. Good packing, flame protection, and line attachment all help the recovery system open at the right moment.
-
-## Requirement 3i
-
-{{< drg/inherited-requirement number="3i" req_path="3.i" />}}
-
-### Function of the rocket engine
-
-The rocket engine provides thrust. In model rocketry, a solid-fuel motor burns rapidly and forces hot gas out the back, pushing the rocket upward.
-
-### Why it matters in flight
-
-The engine choice affects altitude, acceleration, and total flight time. Use only the engine sizes recommended for your kit and launch setup.
+The rocket engine provides thrust. In model rocketry, a solid-fuel motor burns rapidly and forces hot gas out the back, pushing the rocket upward. The engine choice affects altitude, acceleration, and total flight time. Use only the engine sizes recommended for your kit and launch setup.
 
 {{< drg/external-link
     title="NASA \"Rocket Parts\" - Beginner's Guide (website)"
@@ -164,9 +101,20 @@ The engine choice affects altitude, acceleration, and total flight time. Use onl
 {{< drg/external-link
     title="National Association of Rocketry Educational Video Series on Model Rocketry (website)"
     url="https://www.nar.org/content.aspx?page_id=22&club_id=114127&module_id=669619"
-    description="Launch safety, building basics, and rocketry lessons from the organization whose safety code this requirement references." >}}
+    description="Launch safety, building basics, and rocketry lessons from the organization whose safety code launches follow." >}}
 
 When you talk with your counselor, do not memorize definitions like a glossary. Instead, explain the flight from start to finish: the igniter starts the engine, the engine pushes the rocket up, the launch lug guides it, the fins stabilize it, the body tube holds everything together, and the recovery system brings it home.
+
+---
+
+## Option B: Make a Scale Model of a Real Rocket
+
+{{< drg/requirement number="3b" />}}
+
+1. **Pick a real rocket that has been used in spaceflight.** It can come from any country or company, such as the Saturn V, the Mercury-Redstone, the Soyuz, the Falcon 9, or the Space Launch System.
+2. **Make it to scale.** Every part of the model shrinks by the same amount. A Saturn V was 363 feet tall and 33 feet wide. At 1/100 scale, your model would be about 43.5 inches tall and 4 inches wide. You can use a kit, cardboard tubes, or other materials.
+3. **Give its history.** Tell why it was built, when it flew, and what it did.
+4. **Describe its main parts and explain what each one does.** Talk about its stages, engines, fuel tanks, and the place where the crew or cargo rides.
 
 {{< drg/next-page
     text="You have looked inside a rocket and seen how its parts work together."

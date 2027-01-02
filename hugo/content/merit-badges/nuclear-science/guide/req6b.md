@@ -41,7 +41,7 @@ That means nuclear plants are not magic machines that produce electricity direct
 
 ## Making the graph
 
-Your graph should help your counselor compare sources quickly. A bar graph is often the easiest choice if you are comparing nuclear, natural gas, coal, hydro, wind, solar, and other sources between your state and the nation.
+Your graph should help your counselor compare sources quickly. A bar graph is often the easiest choice for showing what share of the electricity in the United States comes from nuclear, natural gas, coal, hydro, wind, solar, and other sources. You also need to find the percentages for your state. Adding them to the graph is a good extra.
 
 {{< drg/tip >}}
 Label your graph clearly and include the year of the data. Energy percentages change over time, so a graph without a date is incomplete.
