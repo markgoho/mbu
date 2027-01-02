@@ -12,7 +12,7 @@ next_title: "Crime Awareness and Home Security"
 
 {{< drg/requirement number="2" />}}
 
-This requirement is about turning your home into a safer place on purpose. You will look at the injuries and fires that happen most often, then build two plans families actually need: how to get out of a burning building and how to leave or shelter during a disaster.
+This requirement is about turning your home into a safer place on purpose. You will look at the injuries and fires that happen most often, then prepare for two things families actually need: getting out of a burning building, and staying in or leaving during a disaster.
 
 ## Requirement 2a
 
@@ -125,7 +125,12 @@ Cooking is one of the leading causes of home fires. A single distracted phone ca
 ## Official Resources
 
 {{< drg/external-link
-    title="5 Causes of Home Fires (website)"
+    title="5 Most Common Causes of House Fires (website)"
+    url="https://www.injurylawyers.com/blog/5-leading-causes-of-house-fires/"
+    description="A short list of the most common causes of house fires, with a prevention tip for each." >}}
+
+{{< drg/external-link
+    title="Top Causes of Home Fires (website)"
     url="https://www.nfpa.org/news-blogs-and-articles/blogs/2020/12/17/most-home-fires-result-from-five-general-causes"
     description="The National Fire Protection Association explains the main causes of home fires and how to reduce them." >}}
 
@@ -149,17 +154,14 @@ Take notes as you go. A strong checklist review does more than say "looks good."
 Bring examples to your counselor discussion. Saying "we found a loose rug at the top of the stairs and moved it" shows much better observation than saying "we checked the stairs."
 {{< /drg/tip >}}
 
-## Official Resources
+### Which checklist?
+
+Scouting America's PDF holds two versions. **Checklist #1** is long and explains why each question matters. Read it before you start. **Checklist #2** has the same questions without the explanations, on 7 pages. Print that one, and carry it with you.
 
 {{< drg/external-link
     title="Home Safety Checklist (PDF)"
-    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklists%20Home%20Safety%20%231%20%23%202.docx.pdf"
-    description="A checklist you can use with an adult to inspect each area of a home for hazards." >}}
-
-{{< drg/external-link
-    title="Home Safety Checklist (PDF)"
-    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Home%20Safety%20Checklists%20%231%20%23%202%2001%202026.pdf"
-    description="An updated home safety inspection checklist with practical categories to review together." >}}
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Home%20Safety%20Checklists%20%231%20%23%202_OCT2026.pdf"
+    description="The official checklist for this requirement. Mark Yes, No, or NA as you and an adult check each part of the home." >}}
 
 ## Requirement 2e
 
@@ -205,68 +207,80 @@ A plan is only useful if people can follow it quickly. Practice moving out witho
 
 ## Requirement 2f
 
-{{< drg/inherited-requirement number="2f" req_path="2.f" />}}
+{{< drg/requirement number="2f" />}}
 
-### Build the plan around your real local hazards
+There are two ways to stay safe in a disaster: **stay inside** or **leave**. Picking the wrong one can put a family in more danger. The question to ask is, "Is it safer in here, or somewhere else, and do we have time to get there?"
 
-A good family emergency plan fits where you live. Families in wildfire areas may need fast evacuation and smoke protection. Families in tornado country need shelter locations. Coastal families may need hurricane plans. Flood-prone neighborhoods need routes that avoid low roads.
+| Shelter in place | Evacuate |
+|---|---|
+| A tornado warning: lowest floor, inside room, no windows | A wildfire moving toward your area |
+| A chemical spill or smoke outside, when officials say to stay in: close windows and vents | A flood or storm surge that could reach your home |
+| A blizzard or ice storm, when the roads are dangerous | A hurricane, when officials tell your area to go |
+| Police activity nearby, when officials tell you to lock the doors | A house fire or a gas leak: get out now, then call for help |
 
-Your plan should answer:
+Three things help a family decide:
 
-- **When do we leave or shelter?**
-- **Who gets notified first?**
-- **Where do we meet if separated?**
-- **What route do we take?**
-- **What if phones do not work?**
-- **Who grabs pets, medication, and important documents?**
+- **What officials say.** If they tell you to evacuate, go right away. If they tell you to stay, stay.
+- **How much time there is.** A tornado gives you minutes, so you shelter. A hurricane gives you days, so you can leave early.
+- **Whether the way out is safe.** Never drive through floodwater to get away.
 
-### Assemble or inspect the kit
+Some emergencies change. A family may shelter from a storm, then leave when the water starts to rise. That is why the kit in 2g should work for both.
 
-An emergency supplies kit is not random camping gear thrown in a bin. It should support your family for the first stage of the emergency.
+### Talk about your own area
 
-Common items include:
-
-- water (one gallon per person per day, for several days)
-- nonperishable food for several days
-- flashlight and extra batteries
-- first-aid supplies
-- medications
-- weather radio or phone chargers/power banks
-- copies of key documents
-- hygiene supplies
-- pet supplies if needed
-
-{{< drg/checklist title="What makes a useful family emergency kit" subtitle="Think about what your family would actually need for several days on your own" >}}
-
-- **Basic survival**: Water, food, light, and warmth.
-- **Medical needs**: Prescriptions, glasses, inhalers, or other essential items.
-- **Communication**: Chargers, battery packs, emergency contacts, and a written meeting plan.
-- **Local conditions**: Masks for smoke, warm clothes for winter, rain gear for storms, or sturdy shoes for debris.
-  {{< /drg/checklist >}}
-
-### Be ready to explain how the plan and kit work together
-
-Your counselor may ask, "How would your family actually use this?" Be ready with a clear example. If wildfire threatens your area, who grabs the kit, who loads pets, which route you take, and where you regroup? If a tornado warning is issued, where do you shelter and what supplies are already there?
-
-## Official Resources
-
-{{< drg/external-link
-    title="Checklist for a Family Emergency Evacuation Kit (PDF)"
-    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Family%20Emergency%20Kit%20Checklist%2001%202026.pdf"
-    description="A checklist for building or inspecting the supplies your family would need during an evacuation." >}}
+What could really happen where you live? Pick one emergency where your family would stay and one where your family would go. Know where you would shelter, where you would go, and how you would stay in touch if you got separated.
 
 {{< drg/video
     title="Wildfire Evacuation Planning (video)"
-    url="https://youtu.be/EOXSpBkH6zE?si=TgfY5UUhvGwcB8SP" >}}
+    url="https://youtu.be/EOXSpBkH6zE" >}}
 
 {{< drg/video
-    title="How to Shelter in Place (video)"
+    title="How To Shelter in Place (video)"
     url="https://youtu.be/4NbejEMQ6cg" >}}
 
 {{< drg/external-link
     title="Evacuation Planning (website)"
     url="https://www.ready.gov/evacuation"
     description="Ready.gov guidance on evacuation routes, meeting places, alerts, and emergency communication plans." >}}
+
+## Requirement 2g
+
+{{< drg/inherited-requirement number="2g" req_path="2.g" />}}
+
+### Use the checklist
+
+The official checklist is three pages. For each item, mark **Yes** if it is right for your family and the emergencies you could face, and **No** or **NA** if it is not. It also marks which items are Scout Essentials, so you will see things you already pack for a campout.
+
+You can **assemble** a new kit or **inspect** one your family already has. You do not need to buy everything. Many items are already in your home, and your job can be to gather them in one place.
+
+Common items include:
+
+- water (one gallon per person per day, for three days)
+- nonperishable food for three days, and a can opener that works by hand
+- flashlights or headlamps, with extra batteries
+- a family first-aid kit and medicines
+- a battery- or crank-powered weather radio
+- phone chargers and power banks
+- N95 masks for smoke or dust
+- blankets or sleeping bags, and clothing for the weather
+- copies of important papers
+- supplies for babies, pets, or anyone with special needs
+
+{{< drg/safety-first >}}
+The checklist includes matches and a camp stove. Let an adult handle them, and use a stove **only outdoors**, away from the garage. Burning fuel inside makes carbon monoxide, which can kill.
+{{< /drg/safety-first >}}
+
+### Explain how your family would use it
+
+Your counselor will ask how the supplies help in an emergency. Pick one emergency from 2f and tell it like a story:
+
+- **If we leave for a wildfire:** I carry the kit to the car. We wear the N95 masks in the smoke. The water and food last until we reach my aunt's house. The chargers keep our phones working.
+- **If we stay in for an ice storm:** The power is out, so we use headlamps, not candles. The radio tells us when the roads open. We share blankets in one room and eat the food that does not need cooking.
+
+{{< drg/external-link
+    title="Family Disaster Kit Checklist (PDF)"
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Family%20Disaster%20Kit%20Checklist_Oct2026.pdf"
+    description="The official three-page checklist for evacuation and shelter-in-place supplies. Scout Essentials are shown in bold." >}}
 
 By now you have practiced the most important home safety habit: looking for problems before they become emergencies. Next, you will shift from accidents to intentional harm by learning about crime prevention and home security.
 

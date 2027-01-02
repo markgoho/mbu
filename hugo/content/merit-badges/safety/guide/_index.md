@@ -53,6 +53,10 @@ Stadiums, hotels, buses, sidewalks, trains, airports, and camps all work differe
 Safety is not the same as panic. Good safety habits should make you calmer, not more afraid. The goal is to notice hazards early, reduce risk, and be ready to act without freezing.
 {{< /drg/safety-first >}}
 
+### Water and Weather Safety
+
+Scouts swim, paddle, and camp outdoors, so two requirements cover the risks that come with it. You will learn how Scouting America's water rules protect people, and what to do about cold, heat, floods, lightning, and tornadoes.
+
 ### Online Safety
 
 Your digital life is part of your real life. Passwords, passkeys, phishing scams, fake online stores, identity theft, bullying, and oversharing can all cause real-world harm. Requirement 7 focuses on the habits that protect your money, privacy, reputation, and future opportunities.

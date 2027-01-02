@@ -1,16 +1,16 @@
 ---
 title: "Safety Careers"
 layout: "guide"
-group_title: "9. Careers and Service"
-req_number: "9a"
-req_path: "9.a"
-prev: "/merit-badges/safety/guide/req9/"
+group_title: "11. Careers and Hobbies"
+req_number: "11a"
+req_path: "11.a"
+prev: "/merit-badges/safety/guide/req11/"
 prev_title: "Choose Your Safety Path"
-next: "/merit-badges/safety/guide/req9b/"
-next_title: "Safety in Service and Lifestyle"
+next: "/merit-badges/safety/guide/req11b/"
+next_title: "Hobbies, Volunteering & Healthy Living"
 ---
 
-{{< drg/requirement number="9a" />}}
+{{< drg/requirement number="11a" />}}
 
 This option is really about learning how a professional solves safety problems for a living. That could mean preventing workplace injuries, inspecting buildings, investigating accidents, training employees, designing safer systems, or helping communities prepare for emergencies.
 
@@ -70,9 +70,9 @@ If you interview someone, ask what surprised them most about the work. Their ans
 When you talk with your counselor, finish with your own judgment: What part of this career sounds interesting to you, and what part would be challenging? That shows real thinking, not just copied facts.
 {{< /drg/tip >}}
 
-If you decide a formal career path is not your favorite route, the next option shows another direction: using safety skills in service, volunteering, and everyday life.
+If you decide a formal career path is not your favorite route, the next option shows another direction: a hobby, a volunteer activity, or a healthy lifestyle.
 
 {{< drg/next-page
     text="You have seen how safety becomes a profession."
     teaser="Next, explore how safety knowledge can shape volunteer service, outdoor lifestyles, and long-term goals."
-    url="/merit-badges/safety/guide/req9b/" >}}
+    url="/merit-badges/safety/guide/req11b/" >}}

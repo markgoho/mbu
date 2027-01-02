@@ -1,16 +1,18 @@
 ---
-title: "Safety in Service and Lifestyle"
+title: "Hobbies, Volunteering & Healthy Living"
 layout: "guide"
-group_title: "9. Careers and Service"
-req_number: "9b"
-req_path: "9.b"
-prev: "/merit-badges/safety/guide/req9a/"
+group_title: "11. Careers and Hobbies"
+req_number: "11b"
+req_path: "11.b"
+prev: "/merit-badges/safety/guide/req11a/"
 prev_title: "Safety Careers"
 next: "/merit-badges/safety/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9b" />}}
+{{< drg/requirement number="11b" />}}
+
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one.
 
 Safety skills are not only for professionals. They also matter to people who volunteer, lead outdoor groups, coach youth, patrol trails, assist at events, or make preparedness part of daily life. This option asks you to picture what safety looks like when it becomes part of who you are, not just what job you do.
 
@@ -24,6 +26,8 @@ You might research paths such as:
 - camp health and safety support roles
 - event safety volunteering
 - outdoor leadership with extra training in first aid, weather, and risk management
+- lifeguarding or ski patrol
+- a healthy lifestyle, such as biking or running with good safety habits
 
 ### What to research
 

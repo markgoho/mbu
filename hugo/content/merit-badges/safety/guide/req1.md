@@ -15,8 +15,8 @@ next_title: "Home Safety Plans"
 This requirement covers the two big ideas that hold the rest of the badge together:
 
 - **What safety is** — not just following rules, but protecting people from harm.
-- **What hazards are** — things or conditions that can cause injury, damage, or loss.
-- **How risk gets managed** — by noticing hazards, reducing exposure, and building safer habits.
+- **How hazards, risks, and harm connect** — a hazard creates a risk, and a risk can turn into harm.
+- **What people do about it** — they eliminate, reduce, or manage the risk.
 
 If you can explain those clearly, the rest of the badge will make a lot more sense.
 
@@ -79,12 +79,48 @@ That answer is short, but it shows you understand the idea instead of just repea
 
 A **hazard** is anything that can cause harm. That harm might be physical, financial, emotional, or digital. A wet floor is a hazard. So is an overloaded extension cord, a phishing email, an unlocked second-floor window, or a crowd pushing toward a narrow exit.
 
-A lot of people mix up **hazard** and **risk**, so keep the difference clear:
+A lot of people mix up **hazard** and **risk**, so keep the three ideas clear:
 
 - **Hazard** = the thing that can cause harm
 - **Risk** = how likely it is that harm will happen, and how serious it could be
+- **Harm** = the injury, damage, or loss that happens if nothing stops it
+
+Read them as a chain: **hazard → risk → harm.** Ice on the cabin steps is the hazard. It creates a risk that someone slips. If someone does slip, the harm is a broken wrist.
 
 A campfire is a hazard. The risk changes depending on whether the fire is attended, how close people stand, how dry the area is, and whether water and tools are nearby.
+
+{{< drg/video
+    title="Hazard and Risk - What's the Difference? (video)"
+    url="https://youtu.be/_GwVTdsnN1E?si=FyaKmgWPC4Hrod-P" >}}
+
+## Requirement 1c
+
+{{< drg/requirement number="1c" />}}
+
+Pick two hazards you have really seen, or could see, with your troop. For each one, fill in all three parts:
+
+| Hazard | Risk it creates | Harm it could cause |
+|---|---|---|
+| A pocketknife | The blade slips or closes on a hand | A deep cut |
+| A lake at a campout | Someone swims alone or gets too tired | Drowning |
+| A hot, humid hiking day | The group gets too warm and runs low on water | Heat exhaustion or heatstroke |
+| A dead limb over a tent site | The limb falls in the wind | Crushing injuries |
+| A camp stove | Fuel leaks, or a pot tips | Burns or a fire |
+| Cars in the unloading area | A driver does not see a Scout | Being hit by a car |
+
+The best examples come from your own troop, because you can explain them without notes.
+
+## Requirement 1d
+
+{{< drg/requirement number="1d" />}}
+
+**Agree on your two examples with your counselor first.** You could use the same two hazards from 1c, if your counselor says yes.
+
+The requirement gives you three different tools:
+
+- **Eliminate** the risk: take the hazard away completely. Pitch the tent somewhere else.
+- **Reduce** the risk: make harm less likely or less serious. Wear a life jacket.
+- **Manage** the risk: keep control of what is left. Use a lookout, a buddy, a rule, or a plan.
 
 ### How people manage hazards
 
@@ -121,19 +157,16 @@ People reduce risk in different ways:
 - **Create a response plan**: Know who to call, where to go, and what to do if the hazard still causes trouble.
   {{< /drg/checklist >}}
 
-## Official Resources
-
-{{< drg/video
-    title="Hazard and Risk - What's the Difference? (video)"
-    url="https://youtu.be/_GwVTdsnN1E?si=FyaKmgWPC4Hrod-P" >}}
-
 ### A Scout-sized example
 
 Imagine your troop is unloading gear in a parking lot before camp.
 
 - The **hazard** is moving vehicles.
 - The **risk** goes up if people are backing trailers, it is dark, and Scouts are weaving between cars.
-- You **manage the hazard** by using lights, keeping everyone in one unloading zone, having one person guide drivers, and keeping people out of blind spots.
+- The **harm** could be a broken leg, or worse.
+- You **eliminate** the risk if Scouts wait on the grass until every vehicle is parked and turned off.
+- If that is not possible, you **reduce** it with lights, a single unloading zone, and one adult guiding drivers.
+- You **manage** what is left by staying with a buddy and out of blind spots.
 
 That is what safety work looks like in real life. It is not magic. It is a chain of smart choices.
 
@@ -149,6 +182,6 @@ If you are the first person to notice a danger, do not assume someone else alrea
 Requirement 2 takes those same ideas into the place where many injuries start: home. Next, you will look at fires, plans, hazards, and emergency checklists where families live every day.
 
 {{< drg/next-page
-    text="You can now explain safety, hazards, and risk."
+    text="You can now explain hazards, risks, and harm."
     teaser="Apply those ideas at home by spotting common injuries, fire risks, and emergency planning gaps."
     url="/merit-badges/safety/guide/req2/" >}}
