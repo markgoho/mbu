@@ -1,41 +1,88 @@
 ---
-title: "Choose a Reporting Project"
+title: "Watching a Coast from Space"
 layout: "guide"
-group_title: "8. Share What You Learned"
+group_title: "8. Geospatial Analysis"
 req_number: "8"
 req_path: "8"
-prev: "/merit-badges/oceanography/guide/req7f/"
-prev_title: "Track Satellite Images"
-next: "/merit-badges/oceanography/guide/req8a/"
-next_title: "Read and Report on a Book"
+prev: "/merit-badges/oceanography/guide/req7e/"
+prev_title: "Build a Wave Tank"
+next: "/merit-badges/oceanography/guide/req9/"
+next_title: "Read or Visit, Then Share"
 ---
 
-{{< drg/requirement number="8" />}}
+{{< drg/requirement number="8" children="false" />}}
 
-You must choose exactly one path for this requirement. Each option asks you to turn oceanography learning into a report or presentation, but the kind of experience is very different.
+A beach you visit once looks permanent. Ten years of satellite pictures tell a different story. In this requirement you are a detective: what changed, and what did it?
 
-## Your Options
+{{< drg/requirement number="8a" />}}
 
-- **[Req 8a — Read and Report on a Book](/merit-badges/oceanography/guide/req8a/)**: Read one counselor-approved oceanography book and write a 500-word report. This option is best if you like research and careful note-taking.
-- **[Req 8b — Visit an Ocean Science Site](/merit-badges/oceanography/guide/req8b/)**: Visit either a research ship or a marine lab, institute, or aquarium, then write a 500-word report. This option is best if you learn well by seeing real places and equipment.
-- **[Req 8c — Give an Oceanography Speech](/merit-badges/oceanography/guide/req8c/)**: Prepare and give a five-minute speech on why oceanography matters or on careers in the field. This option is best if you like speaking and organizing ideas clearly.
+{{< drg/requirement number="8b" />}}
 
-## How to Choose
+{{< drg/requirement number="8c" />}}
 
-{{< drg/checklist title="Choosing Your Reporting Project" subtitle="Think about the kind of evidence and skill each option develops" >}}
-- **Time at home:** 8a is easiest to do mostly at home once your counselor approves the book.
-- **Field experience:** 8b gives you the strongest look at real-world ocean science settings.
-- **Public speaking practice:** 8c builds confidence in preparing and delivering a short talk.
-- **What you will gain:** 8a strengthens reading and summarizing, 8b builds observation and interview-style note-taking, and 8c improves explanation and communication.
-{{< /drg/checklist >}}
+{{< drg/requirement number="8d" />}}
+
+## Before You Start
+
+**Ask your counselor to approve your source of images.** Free ones include:
+
+- **Google Earth Timelapse:** one picture a year since the 1980s, as a video. Easy to use.
+- **NASA Worldview:** a picture every day since 2000. Good for big things such as ice shelves and muddy plumes, but too blurry for a small beach.
+- **NASA Earth Observatory:** before-and-after pictures, with an explanation.
+
+Ask a parent or guardian before you make an account anywhere. You should not need one.
+
+{{< drg/external-link
+    title="World of Change (website)"
+    url="https://science.nasa.gov/earth/earth-observatory/world-of-change/"
+    description="NASA image series, including growing deltas near the Mississippi and the collapse of the Larsen-B Ice Shelf." >}}
+
+{{< drg/external-link
+    title="Google Earth Timelapse (website)"
+    url="https://earthengine.google.com/timelapse/"
+    description="Zoom in on any coast and watch it change, year by year." >}}
+
+{{< drg/external-link
+    title="NASA Worldview (website)"
+    url="https://worldview.earthdata.nasa.gov/"
+    description="Daily satellite images that you can compare side by side." >}}
+
+## Pick a Place, an Event, and Ten Years
+
+Your ten years must include time **before and after** a major event. Here are some ideas:
+
+| Place | A major event | Ten years to try | What to look for |
+|---|---|---|---|
+| **Cape Hatteras, North Carolina** | Hurricane Isabel, September 2003 | 1999 to 2009 | A new inlet cut through Hatteras Island, then filled in. The shape of the point |
+| **Columbia River mouth** | The great storm of December 2007 | 2002 to 2012 | Sand beside the jetties, the spit, and the beaches to the north and south |
+| **Mississippi River delta** | Hurricane Katrina, August 2005, or Ida, August 2021 | 2000 to 2010, or 2014 to 2024 | Marsh that turned to open water, and islands that shrank. New land near the Atchafalaya |
+| **Antarctic ice** | The Larsen B ice shelf broke up in early 2002 | 1995 to 2005 | The edge of the ice, and what the glaciers behind it did next |
+
+You can choose another event, as long as it is in one of the four places.
+
+## Track the Changes
+
+1. Save at least four images: the start, just before the event, just after, and the end. More is better.
+2. Keep the **same place and the same zoom** every time.
+3. Pick a landmark that does not move, such as a road, a lighthouse, or a jetty.
+4. Trace the coastline from each image on clear plastic or thin paper, and stack the tracings.
+5. Measure something. How many widths of the road did the beach lose?
 
 {{< drg/tip >}}
-If you completed Req 7 with lots of notes and examples, 8c may feel easier because you already have material to talk about. If you like seeing real tools and people at work, 8b is hard to beat.
+Check the tide and the season. A beach looks wider at low tide, and sea ice grows every winter. Compare pictures from the same time of year when you can.
 {{< /drg/tip >}}
 
-The overview page for 8b goes one level deeper because it includes a second choice between two kinds of visit. Keep that in mind if you are leaning toward the visit option.
+## Describe What You Learned
+
+Tell it as a story with three parts:
+
+- **Before:** What was the coast like? Was it already changing?
+- **The event:** What did it do, and how fast?
+- **After:** Did it recover, keep changing, or stay different? Did people do anything, such as fill a gap or rebuild a jetty?
+
+Use what you know. Words such as *longshore drift*, *barrier island*, *inlet*, *spit*, and *storm surge* fit here. End with a question you still have.
 
 {{< drg/next-page
-    text="You know the three reporting paths and what each one asks you to do."
-    teaser="Start with the book-report option and learn how to choose a useful oceanography book."
-    url="/merit-badges/oceanography/guide/req8a/" >}}
+    text="You can read the history of a coast from space."
+    teaser="Next, read a book or visit a place where ocean science happens, and share what you learned."
+    url="/merit-badges/oceanography/guide/req9/" >}}

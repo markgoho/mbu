@@ -4,7 +4,7 @@
   "images": [
     {
       "id": "ctd-and-temperature-profile",
-      "file": "req2.md",
+      "file": "req4.md",
       "description": "A ship lowers a frame on a cable. The frame holds water bottles above a set of sensors. Beside it, a graph shows temperature against depth: warm at the top, cooling fast in the middle, then cold and steady below",
       "value": "Shows what a CTD is and what it records",
       "drawn": true,
@@ -14,7 +14,7 @@
     },
     {
       "id": "breaker-builds-and-breaks",
-      "file": "req3.md",
+      "file": "req3a.md",
       "description": "Waves move toward shore over a rising bottom. In deep water they are low and far apart, with the wavelength measured from crest to crest. In shallow water they get closer together and taller, then the last one curls over and breaks",
       "value": "Shows how a breaker forms, step by step",
       "drawn": true,
@@ -24,7 +24,7 @@
     },
     {
       "id": "ocean-floor-cross-section",
-      "file": "req4.md",
+      "file": "req2.md",
       "style": "diagram",
       "verb_family": "identify",
       "description": "Wide side-view diagram of the seafloor from continent to deep ocean, clearly showing continental shelf, continental slope, abyssal plain, submarine canyon, seamount, guyot, oceanic ridge, rift valley, and trench with short horizontal labels and no decorative elements",

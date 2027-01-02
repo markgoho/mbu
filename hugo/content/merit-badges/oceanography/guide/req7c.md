@@ -1,7 +1,7 @@
 ---
 title: "Track Water Conditions"
 layout: "guide"
-group_title: "7. Hands-On Investigation"
+group_title: "7. Oceanographic Studies"
 req_number: "7c"
 req_path: "7.c"
 prev: "/merit-badges/oceanography/guide/req7b/"
@@ -67,7 +67,7 @@ Turbidity can change because of:
 
 ## Graphing Your Results
 
-Make graphs for air temperature, water temperature, and turbidity. You might use:
+Put your findings on a graph. Air temperature, water temperature, and turbidity all work well. You might use:
 
 - one graph with separate lines for surface, midwater, bottom, and air temperature
 - one separate graph for turbidity over time

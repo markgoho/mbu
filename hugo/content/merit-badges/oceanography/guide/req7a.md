@@ -1,7 +1,7 @@
 ---
 title: "Catch & Identify Plankton"
 layout: "guide"
-group_title: "7. Hands-On Investigation"
+group_title: "7. Oceanographic Studies"
 req_number: "7a"
 req_path: "7.a"
 prev: "/merit-badges/oceanography/guide/req7/"
@@ -42,15 +42,15 @@ Good places include:
 - a dock or pier
 - shallow wading access
 - a gentle current in a stream
-- a slow tow from a rowboat
+- a slow tow from a small boat
 
 {{< drg/safety-first >}}
-Collect samples only where you have safe footing, calm conditions, and the permission you need. Always go with a buddy and an adult. Everyone in a rowboat must wear a properly fitted life jacket, and you should wear one on a dock or near deep or moving water too. If you wade, stay in calm water below your knees, wear closed-toe water shoes, and check the tide times first at the coast. Get out of the water if you hear thunder. Skip water with a green, blue, or red scum, which can be toxic.
+Collect samples only where you have safe footing, calm conditions, and the permission you need. Always go with a buddy and an adult. Everyone in a small boat must wear a properly fitted life jacket, and you should wear one on a dock or near deep or moving water too. If you wade, stay in calm water below your knees, wear closed-toe water shoes, and check the tide times first at the coast. Get out of the water if you hear thunder. Skip water with a green, blue, or red scum, which can be toxic.
 {{< /drg/safety-first >}}
 
 ## Examining the Sample
 
-Pour a little of the collected material into a shallow clear container or onto a slide. Use a microscope if possible, but a high-power hand lens may help with larger plankton too.
+Pour a little of the collected material into a shallow clear container or onto a slide. Use a microscope if you can. A magnifying glass also works for the larger plankton.
 
 Look for differences in:
 
