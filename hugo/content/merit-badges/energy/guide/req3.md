@@ -1,92 +1,141 @@
 ---
-title: "Following Energy Through a System"
+title: "Energy & How It Changes"
 layout: "guide"
-group_title: "3. System Efficiency"
+group_title: "3. What Is Energy?"
 req_number: "3"
 req_path: "3"
 prev: "/merit-badges/energy/guide/req2/"
-prev_title: "Forms & Conversions"
+prev_title: "Using Energy Safely"
 next: "/merit-badges/energy/guide/req4/"
-next_title: "Home Energy Audit"
+next_title: "Electricity to Your Home"
 ---
 
 {{< drg/requirement number="3" />}}
 
-This requirement is about seeing the whole chain, not just one device. Pick one common system and follow energy from source to result. Good choices include a refrigerator, a bicycle and rider, a hair dryer, a home heating system, a toaster oven, or a phone charger.
+You cannot hold energy in your hand, but you can see what it does. Here you define it, follow it through three devices, and build something that changes it at least twice.
 
-A strong system for this requirement has clear parts, a clear source, an obvious useful result, and at least one important loss. If you can draw it as boxes with arrows, it is probably a good choice.
-
-## Requirement 3a: Identify the parts of the system
+## Requirement 3a
 
 {{< drg/requirement number="3a" />}}
 
-Suppose you choose a refrigerator. The parts include the electrical cord, compressor, refrigerant, coils, insulated walls, interior air, food inside, and the room air around it. Energy is moving through that whole system, not just one component.
+**Energy is the ability to do work or make a change.** It can move something, warm it, light it up, or make a sound. Energy is never created or used up. It only changes form.
 
-If you choose a bicycle and rider, the system parts might include your muscles, lungs, food, chain, gears, tires, road surface, and the bike frame. Even your body is part of the system because it provides the original energy.
+You need at least five types. Here are seven, with something you could point to:
 
-### A good test
+| Type | Where you find it |
+|---|---|
+| **Chemical** | Food, wood, gasoline, and batteries |
+| **Electrical** | Wires, lightning, and a charged phone at work |
+| **Thermal (heat)** | A campfire, soup, and your own body |
+| **Mechanical (motion, or stored by position)** | A rolling bike, a stretched rubber band, and water behind a dam |
+| **Radiant (light and other waves)** | Sunlight, radio waves, and a microwave |
+| **Nuclear** | The center of a uranium atom, and the Sun |
+| **Sound** | A drum or a whistle |
 
-Ask yourself, “If I removed this part, would the system behave differently?” If the answer is yes, it probably belongs on your list.
+Some books sort types another way, such as **kinetic** (moving) and **potential** (stored). That is fine, as long as you can explain the ones you name.
 
-## Requirement 3b: Name the primary source of energy
+{{< drg/tip >}}
+A *type* of energy is not the same as a *source*. Wind and coal are sources. Motion and chemical energy are the types you find in them.
+{{< /drg/tip >}}
+
+{{< drg/video
+    title="World's Most Asked Questions: What Is Energy? (video)"
+    url="https://youtu.be/CW0_S5YpYVo" >}}
+
+{{< drg/video
+    title="Every Type of Energy Explained in 6 Minutes (video)"
+    url="https://youtu.be/IFh710R9TXQ" >}}
+
+## Requirement 3b
 
 {{< drg/requirement number="3b" />}}
 
-The primary source is where the chain begins. A plugged-in appliance runs on electricity, but trace it back one more step to the fuel, wind, water, or sunlight that made the electricity. In a bicycle, it is chemical energy from food in your body. In a gasoline lawn mower, it is chemical energy in the fuel. In a solar-powered device, it is radiant energy from the Sun.
+The easiest way to explain a device is to track three things: the **input energy**, the **useful output**, and the **losses**. If you can name those clearly, you usually understand the conversion.
 
-Be careful not to confuse the **carrier** with the **source**. Electricity often carries energy, but the deeper source might be coal, natural gas, wind, water, nuclear fuel, or sunlight used to generate that electricity.
+Here are the devices on the list. Choose **three**:
 
-## Requirement 3c: Identify the useful outcomes
+- **Toaster**: electrical energy becomes thermal energy in the heating elements. The useful output is heat that browns bread. Some energy is also lost by warming the surrounding air.
+- **Lightbulb**: electrical energy becomes radiant energy and thermal energy. In older incandescent bulbs, a lot of the energy becomes unwanted heat.
+- **Bow drill**: chemical energy in your body becomes mechanical energy in your arms, then thermal energy from friction, which heats tinder until it can catch.
+- **Cell phone**: chemical energy stored in the battery becomes electrical energy, then turns into light, sound, radio signals, and heat.
+- **Electric vehicle**: chemical energy in the battery becomes electrical energy, then mechanical energy in the motor and wheels. Some energy is lost as heat in the battery, wiring, and tires.
+
+- **Nuclear reactor**: splitting atoms releases nuclear energy as heat. In the rest of the plant, the heat makes steam, the steam spins a turbine, and a generator turns motion into electricity.
+- **Sauna**: electrical energy, or chemical energy in wood, becomes heat in the stones and the air.
+
+A greenhouse is especially interesting because it reminds you that not every system uses electricity or fuel directly. Sunlight enters as radiant energy, warms surfaces and air inside, and helps keep the greenhouse warmer than the outside environment.
+
+{{< drg/checklist title="How to explain any device" subtitle="Use this pattern with your counselor" >}}
+- **Name the main input**: electricity, fuel, sunlight, food, uranium, or something else.
+- **Name the useful output**: heat, motion, light, sound, communication, or stored energy.
+- **Mention at least one loss**: heat, sound, friction, resistance, or wasted motion.
+- **Use arrows if helpful**: for example, chemical → electrical → light + heat.
+{{< /drg/checklist >}}
+
+### What makes a strong answer?
+
+A strong answer sounds like an explanation, not a label. Do not stop at “A toaster uses electricity.” Go one step farther: “A toaster uses electrical energy in resistive heating wires. Those wires get hot and transfer thermal energy to the bread. Some energy also warms the surrounding air, which is a loss.”
+
+{{< drg/video
+    title="How Does a Toaster Work? (video)"
+    url="https://youtu.be/s5gufMXDg9M" >}}
+
+{{< drg/video
+    title="How Do Greenhouses Work? (video)"
+    url="https://youtu.be/KI-Wf2odCqM" >}}
+
+{{< drg/video
+    title="How Modern Light Bulbs Work (video)"
+    url="https://youtu.be/oCEKMEeZXug" >}}
+
+{{< drg/video
+    title="ICE vs EV: The Future of Driving Compared (video)"
+    url="https://youtu.be/734-EmRGYPI" >}}
+
+## Requirement 3c
 
 {{< drg/requirement number="3c" />}}
 
-The useful outcome is the job you actually wanted done. In a refrigerator, the useful result is keeping food cold. In a hair dryer, it is warm moving air that dries hair. In a bicycle, it is motion that gets you somewhere. In a phone charger, it is stored energy in the battery.
+You do not need a huge engineering project to complete this part. You need a safe, clear system that lets you point to the conversions. The more visible the conversions are, the easier your explanation will be.
 
-This matters because efficiency is judged against the useful outcome, not just against motion or heat happening somewhere in the system.
+Good project ideas include:
 
-## Requirement 3d: Identify the energy losses
+- a **rubber-band car**: chemical energy in your body winds the band, elastic potential energy is stored, then becomes motion and heat from friction
+- a **solar toy or solar fan**: radiant energy from sunlight becomes electrical energy, then motion
+- a **battery-LED buzzer system**: chemical energy in the battery becomes electrical energy, then light and sound
+- a **small water wheel model**: gravitational potential energy of water becomes motion, then maybe electricity if attached to a generator kit
 
-{{< drg/requirement number="3d" />}}
+{{< drg/safety-first >}}
+Build only simple, age-appropriate systems with your counselor's and parent or guardian's guidance. Do not work with household wiring, open flames, or pressurized fuels for this requirement unless a qualified adult has set up a safe environment for you. Leave large power tools, such as table saws and band saws, to an adult.
+{{< /drg/safety-first >}}
 
-No real system is perfect. Some energy always ends up where you do not want it. Losses often appear as heat, sound, vibration, friction, air resistance, or wasted light.
+{{< drg/image src="images/led-buzzer-energy-chain.avif" alt="A circuit over its energy chain. Current flows from the battery's plus side through a closed switch, then splits: one path goes through a resistor and an LED, the other through a buzzer. The paths join and return to the battery's minus side. The chain reads: chemical energy in the battery, electrical energy in the wires, then light from the LED plus sound from the buzzer." caption="The parts also get a little warm. That heat is the loss to point out." >}}
 
-A refrigerator keeps the inside cool, but the compressor and coils warm the surrounding room. A bicycle gets you down the street, but friction in the chain and tires produces heat. A phone charger warms up because some electrical energy is lost before it all reaches the battery.
+### How to present your build
 
-{{< drg/did-you-know >}}
-Efficiency does not mean “no losses.” It means a larger share of the input energy becomes the result you want. Even a very efficient machine still wastes some energy.
-{{< /drg/did-you-know >}}
+When you show your system, tell the story in order:
 
-## Putting the whole explanation together
-
-Here is a simple pattern you can use with your counselor:
-
-{{< drg/checklist title="Explain your system clearly" subtitle="One sentence for each part of the story" >}}
-- **System**: Name the system and what it is supposed to do.
-- **Parts**: List the major parts that the energy moves through.
-- **Primary source**: Name where the energy starts.
-- **Useful outcome**: Say what useful job gets done.
-- **Losses**: Explain where energy escapes into less useful forms.
-{{< /drg/checklist >}}
-
-{{< drg/be-prepared title="If your counselor asks, “How could this system be more efficient?”" >}}
-Think about:
-
-- reducing friction
-- adding insulation
-- improving controls so the system runs only when needed
-- maintaining parts so they do not waste energy
-- upgrading to designs that produce the same useful result with less input energy
-{{< /drg/be-prepared >}}
+1. Where does the energy start?
+2. What stores or carries it?
+3. What conversions happen next?
+4. What useful result do you get?
+5. Where is energy lost along the way?
 
 {{< drg/tip >}}
-Draw a picture with arrows before you talk. Energy systems become much easier to explain when you can point from source to parts to outcome.
+Bring a sketch or photo with arrows and labels. If your actual model is small or quick, the visual can make your explanation much easier to follow.
 {{< /drg/tip >}}
 
-{{< drg/external-link title="Energy Saver Guide (PDF)" url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" description="The Department of Energy's practical guide to how systems in homes use energy and where efficiency improvements matter most." >}}
+{{< drg/video
+    title="Solar Motor (video)"
+    url="https://youtu.be/VQqpnAKf9cM" >}}
 
-You have mapped energy through a system. Next, you will apply that way of thinking at home by measuring real use and tracking changes over two weeks.
+{{< drg/video
+    title="Solar Powered Toy Bell Ringer (video)"
+    url="https://youtu.be/DcZkmj1afZs" >}}
+
+Some videos promise "free energy." No machine can make energy. Something always supplies it, such as the Sun, moving water, or your arm.
 
 {{< drg/next-page
-    text="You have learned how to follow energy from source to result"
-    teaser="Now conduct a real home energy audit and keep a 14-day log of smarter choices."
+    text="You can follow energy from one form to the next."
+    teaser="Next, find out what makes the electricity in your home and draw the path it takes to get there."
     url="/merit-badges/energy/guide/req4/" >}}

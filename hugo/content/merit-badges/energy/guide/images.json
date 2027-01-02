@@ -15,7 +15,7 @@
     },
     {
       "id": "led-buzzer-energy-chain",
-      "file": "req2.md",
+      "file": "req3.md",
       "style": "diagram",
       "drawn": true,
       "description": "A circuit over its energy chain. Current flows from the battery's plus side through a closed switch, then splits: one path goes through a resistor and an LED, the other through a buzzer. The paths join and return to the battery's minus side. The chain reads: chemical energy in the battery, electrical energy in the wires, then light from the LED plus sound from the buzzer.",
