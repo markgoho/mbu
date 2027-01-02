@@ -1,5 +1,5 @@
 ---
-title: "Six-Week Journal Worksheet"
+title: "Three-Week Journal Worksheet"
 layout: printable
 group_title: "Printable Worksheet"
 ---
@@ -14,9 +14,9 @@ group_title: "Printable Worksheet"
   Print This Worksheet
 </button>
 
-<h2 class="req-worksheet__title">Six-Week Journal Worksheet</h2>
+<h2 class="req-worksheet__title">Three-Week Journal Worksheet</h2>
 <p class="req-worksheet__subtitle">Genealogy Merit Badge — Requirement 2b</p>
-<p class="req-worksheet__subtitle" style="font-style: italic; margin-top: 0.25rem;">Use one section each week. Add more pages if you need extra room.</p>
+<p class="req-worksheet__subtitle" style="font-style: italic; margin-top: 0.25rem;">Write on three different days each week, with at least two sentences in each entry. Add more pages if you need extra room.</p>
 
 <div class="req-worksheet__section">
   <h3 class="req-worksheet__section-title">Journal Setup</h3>
@@ -32,44 +32,50 @@ group_title: "Printable Worksheet"
   </div>
 
   <div class="req-worksheet__field">
-    <span class="req-worksheet__label">Planned writing day each week</span>
+    <span class="req-worksheet__label">My three writing days each week</span>
     <span class="req-worksheet__line"></span>
   </div>
 </div>
 
 <div class="req-worksheet__section">
-  <h3 class="req-worksheet__section-title">Weekly Entries</h3>
+  <h3 class="req-worksheet__section-title">My Nine Entries</h3>
 
   <table class="req-worksheet__table">
     <thead>
       <tr>
-        <th style="width: 12%">Week</th>
+        <th style="width: 12%">Week and entry</th>
         <th style="width: 20%">Date</th>
-        <th style="width: 28%">Main event or topic</th>
+        <th style="width: 28%">Memorable event</th>
         <th style="width: 20%">People involved</th>
         <th style="width: 20%">Mood / lesson</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>1, entry 1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>1, entry 2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>1, entry 3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>2, entry 1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>2, entry 2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>2, entry 3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>3, entry 1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>3, entry 2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>3, entry 3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
     </tbody>
   </table>
 </div>
 
 <div class="req-worksheet__section">
-  <h3 class="req-worksheet__section-title">Entry Planner</h3>
+  <h3 class="req-worksheet__section-title">Write Your Entries</h3>
 
-  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 1 notes</div>
-  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 2 notes</div>
-  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 3 notes</div>
-  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 4 notes</div>
-  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 5 notes</div>
-  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 6 notes</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 1, entry 1</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 1, entry 2</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 1, entry 3</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 2, entry 1</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 2, entry 2</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 2, entry 3</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 3, entry 1</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 3, entry 2</div>
+  <div class="req-worksheet__writing-area" style="min-height: 8rem;">Week 3, entry 3</div>
 </div>
 
 <div class="req-worksheet__section">

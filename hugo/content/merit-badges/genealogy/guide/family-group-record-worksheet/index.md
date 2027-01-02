@@ -1,12 +1,12 @@
 ---
-title: "Family Group Record Worksheet"
+title: "Family Group Sheet Worksheet"
 layout: printable
 group_title: "Printable Worksheet"
 ---
 
-<a href="/merit-badges/genealogy/guide/req7/" class="req-worksheet__back-link">
+<a href="/merit-badges/genealogy/guide/req6b/" class="req-worksheet__back-link">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-  Back to Requirement 7
+  Back to Requirement 6b
 </a>
 
 <button class="req-worksheet__print-btn" onclick="window.print()">
@@ -14,9 +14,9 @@ group_title: "Printable Worksheet"
   Print This Worksheet
 </button>
 
-<h2 class="req-worksheet__title">Family Group Record Worksheet</h2>
-<p class="req-worksheet__subtitle">Genealogy Merit Badge — Requirement 7</p>
-<p class="req-worksheet__subtitle" style="font-style: italic; margin-top: 0.25rem;">Print two copies: one for your immediate family, one for your parent's sibling group.</p>
+<h2 class="req-worksheet__title">Family Group Sheet Worksheet</h2>
+<p class="req-worksheet__subtitle">Genealogy Merit Badge — Requirement 6b</p>
+<p class="req-worksheet__subtitle" style="font-style: italic; margin-top: 0.25rem;">Print two copies for one person: one where they are a parent, and one where they are a child.</p>
 
 <div class="req-worksheet__section">
   <h3 class="req-worksheet__section-title">Parents</h3>

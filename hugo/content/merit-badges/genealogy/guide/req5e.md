@@ -6,7 +6,7 @@ req_number: "5e"
 prev: "/merit-badges/genealogy/guide/req5d/"
 prev_title: "Educational Facility"
 next: "/merit-badges/genealogy/guide/req6/"
-next_title: "Build a Pedigree Chart"
+next_title: "Choose Two Projects"
 ---
 
 {{< drg/requirement number="5e" />}}
@@ -37,7 +37,7 @@ Repositories do not all hold the same materials. A county courthouse may focus o
 
 A repository is not just a storage room. It is a system for preserving evidence so it can still be used decades or centuries later. That means repositories care about cataloging, climate control, access rules, and long-term preservation.
 
-This option ties directly to [Req 4e](/merit-badges/genealogy/guide/req4e/), where you learned likely places to find marriage, census, birth, and burial records. Repositories are often those places.
+This option ties directly to [Req 4e](/merit-badges/genealogy/guide/req4a/), where you learned likely places to find marriage, census, birth, and burial records. Repositories are often those places.
 
 It also teaches an important genealogy habit: respect the institution. Read the rules. Bring the right information. Follow staff guidance. A well-prepared researcher is easier to help.
 
@@ -61,6 +61,6 @@ Before contacting a repository, gather the names, dates, and places you already 
 You now understand how repositories preserve records and make serious genealogical research possible. Next, you will start building your own pedigree chart.
 
 {{< drg/next-page
-    text="You can now explain what a genealogical repository does and why it matters."
-    teaser="Use what you have learned so far to begin your own family tree across at least two additional generations."
+    text="You have seen the kinds of places that keep the records"
+    teaser="Choose two of seven projects, from a pedigree chart to a family recipe."
     url="/merit-badges/genealogy/guide/req6/" >}}

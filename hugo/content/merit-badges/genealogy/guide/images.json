@@ -14,7 +14,7 @@
     },
     {
       "id": "census-page-and-index",
-      "file": "req4cd.md",
+      "file": "req4b.md",
       "style": "diagram",
       "drawn": true,
       "description": "A handwritten census page lists Sorensen, Wm., head, 42, then Clara, wife, 39; Otto, son, 10; and Ida, daughter, 8, each with a dash for the same last name. The typed index line below has only William Sorenson, age 42, 1920",
@@ -25,7 +25,7 @@
     },
     {
       "id": "pedigree-three-generations",
-      "file": "req6.md",
+      "file": "req6a.md",
       "style": "diagram",
       "drawn": true,
       "description": "A pedigree chart that starts with you, then your father and mother, then four grandparents. One grandfather has a dashed box with a question mark because his name is not known",
@@ -36,7 +36,7 @@
     },
     {
       "id": "family-group-form",
-      "file": "req7.md",
+      "file": "req6b.md",
       "style": "diagram",
       "drawn": true,
       "description": "A family group record. The father, Otto, and the mother, Ruth, each have rows for birth, marriage or death with a date and place. Their children Helen, Carl and June are listed below with birth dates and places",
@@ -47,7 +47,7 @@
     },
     {
       "id": "genealogy-workflow-then-and-now",
-      "file": "req8abc.md",
+      "file": "req7.md",
       "style": "comparison",
       "description": "Split-frame comparison of genealogy research across time. Left panel shows an earlier-era researcher at a library microfilm reader with paper notes, folders, and a reel machine. Right panel shows a modern researcher at a computer viewing scanned records and a digital family tree, with organized digital notes nearby. Both scenes feel like serious research work, emphasizing differences in tools while keeping the same research purpose. No visible logos or brand names.",
       "value": "Shows the contrast between microfilm-and-paper genealogy workflows and modern computer-based research, making the technology shift immediately visible in a way text cannot fully convey",

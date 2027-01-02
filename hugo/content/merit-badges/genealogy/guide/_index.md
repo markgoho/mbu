@@ -55,15 +55,15 @@ This is the part many people picture first. Documentary research uses records su
 
 ### Family Tree Building
 
-A family tree, sometimes called a pedigree chart, is the visual map of how people in your family connect across generations. It helps you spot missing information, keep names organized, and see patterns such as where relatives lived or how families moved over time. A chart is not the whole story, but it is the framework that holds your research together.
+A pedigree chart, the most common kind of family tree, is the visual map of how people in your family connect across generations. It helps you spot missing information, keep names organized, and see patterns such as where relatives lived or how families moved over time. A chart is not the whole story, but it is the framework that holds your research together.
 
 ### Record Organization
 
-Genealogy creates a lot of information quickly. You may gather interviews, photographs, forms, dates, and copies of records from several branches of a family. Good organization matters just as much as finding information. That is why genealogists use tools like family group records, research logs, labeled folders, and source notes.
+Genealogy creates a lot of information quickly. You may gather interviews, photographs, forms, dates, and copies of records from several branches of a family. Good organization matters just as much as finding information. That is why genealogists use tools like family group sheets, research logs, labeled folders, and source notes.
 
 ### Genetic Genealogy
 
-Some genealogists also use DNA testing to study family connections. This badge does not require DNA analysis, but it is part of the modern genealogy world. DNA can suggest biological relationships and migration patterns, but it should be handled carefully because it raises privacy questions and can reveal unexpected information, such as relatives nobody knew about. If you are under 18, only a parent or guardian can set up a test for you with the big testing companies. Never send in a sample on your own.
+Some genealogists also use DNA testing to study family connections. In [Req 7](/merit-badges/genealogy/guide/req7/) you will explain how it has helped researchers, but you do not need to take a test. DNA can suggest biological relationships and migration patterns, but it should be handled carefully because it raises privacy questions and can reveal unexpected information, such as relatives nobody knew about. If you are under 18, only a parent or guardian can set up a test for you with the big testing companies. Never send in a sample on your own.
 
 {{< drg/tip >}}
 Start with what you know for sure. Write down your own information, then your parents, grandparents, and close relatives. Solid facts from the present make it easier to test clues from the past.

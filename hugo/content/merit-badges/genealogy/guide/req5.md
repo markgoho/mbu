@@ -3,8 +3,8 @@ title: "Research Helpers Overview"
 layout: guide
 group_title: "4. Records and Research"
 req_number: "5"
-prev: "/merit-badges/genealogy/guide/req4e/"
-prev_title: "Where Records Live"
+prev: "/merit-badges/genealogy/guide/req4b/"
+prev_title: "Find, Analyze & Verify a Document"
 next: "/merit-badges/genealogy/guide/req5a/"
 next_title: "Genealogical or Lineage Society"
 ---

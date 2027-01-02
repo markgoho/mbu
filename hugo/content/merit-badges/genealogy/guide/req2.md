@@ -13,21 +13,21 @@ next_title: "Timeline & Biography"
 
 For this requirement, you choose exactly **one** path. Both options teach an important genealogy lesson: family history is not just names and dates. It is also the story of real people's lives.
 
-**[Req 2a — Timeline & Biography](/merit-badges/genealogy/guide/req2a/)** helps you organize life events in order and then turn those events into a short written story. You might make the timeline about yourself or about a relative. This option builds skills in sequencing, summarizing, and noticing how one event can lead to another.
+**[Req 2a — Timeline & Biography](/merit-badges/genealogy/guide/req2a/)** helps you organize life events in order and then turn those events into a short written story. The timeline is about **your own life**, with at least five important events. This option builds skills in sequencing, summarizing, and noticing how one event can lead to another.
 
-**[Req 2b — Six-Week Journal](/merit-badges/genealogy/guide/req2b/)** asks you to record your own life as it happens. Instead of looking backward, you become the primary source. This option teaches you how everyday details become valuable family history later.
+**[Req 2b — Three-Week Journal](/merit-badges/genealogy/guide/req2b/)** asks you to record your own life as it happens. Instead of looking backward, you become the primary source. This option teaches you how everyday details become valuable family history later.
 
-A good genealogist learns to value both kinds of evidence. Timelines and biographies help you reconstruct the past from known events. Journals preserve the present so future family members can understand what life was like for you.
+A good genealogist learns to value both kinds of evidence. Timelines and biographies help you put events in order and explain why they matter. Journals preserve the present so future family members can understand what life was like for you.
 
 {{< drg/checklist title="How to Choose Your Option" subtitle="Pick the one that best matches your interests and schedule" >}}
-- **Time available:** Req 2a can often be completed in a shorter burst of work; Req 2b takes six weeks of steady writing.
+- **Time available:** Req 2a can often be completed in a shorter burst of work; Req 2b takes three weeks, with three entries each week.
 - **Writing style:** Req 2a works well if you like organizing facts into a finished story; Req 2b fits you if you like short reflections over time.
-- **Who it focuses on:** Req 2a can spotlight a relative as well as yourself; Req 2b focuses on your own current experiences.
+- **What it looks at:** Req 2a looks back over your whole life so far; Req 2b records what is happening now.
 - **What you will gain:** Req 2a builds biography and timeline skills; Req 2b teaches the value of keeping a primary-source record.
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-If you already have a relative in mind and want to practice storytelling, start with Req 2a. If you want a simple habit that creates a record of your own life, Req 2b is a great choice.
+If you want to practice storytelling and finish in a day or two, start with Req 2a. If you want a simple habit that creates a record of your own life, Req 2b is a great choice.
 {{< /drg/tip >}}
 
 {{< drg/external-link
