@@ -2,18 +2,20 @@
 title: "Careers"
 group_title: "Devices, activities and careers"
 req_number: "9"
-description: "Three cybersecurity careers and one researched in depth, or a visit to an organization that does cybersecurity work."
-glance: "Three careers and one researched in depth, or a visit and what the Scout learned."
+description: "One cybersecurity career researched, with every listed item covered, and what might make it interesting."
+glance: "Look at careers, research one with every listed item covered, then talk about it."
 weight: 9
 ---
 
 {{< mbc/expect path="9" >}}
-One option, the Scout's choice.
+A look at careers that use this badge, then **one** researched. Every item in the list:
 
-- **9a** three careers named; for one, the training, education, certifications, experience, costs, job prospects, starting pay and advancement; and a conversation about whether it appeals
-- **9b** a visit, the different roles there, and how people got their knowledge, shared with you
+- training and education needed, and what they cost
+- job prospects, salary, job duties and career advancement
 
-Interest isn't required. "I learned I don't want to do this" meets it.
+Then a talk with you about what they found **and** what might make it an interesting career. The ways of researching are only examples; a parent or guardian gives permission.
+
+Interest isn't required. "I learned I don't want to do this" can still meet it, if they say what might make the work interesting.
 
 **Ask:** "What surprised you about how people get into this work?"
 {{< /mbc/expect >}}
@@ -21,7 +23,9 @@ Interest isn't required. "I learned I don't want to do this" meets it.
 ## Situations
 
 {{< mbc/qa >}}
-9a: Only some of the list is covered | Ask about what's missing. 9a lists what to research, so each part needs an answer, even a rough one.
-9a: The figures are guesses | Ask where they came from. A job site, a government career page or a person in the job is fine.
-9b: A video call instead of a visit | 9b says visit. If the Scout can't get to one, 9a is the other option.
+Only some of the list is covered | Ask about what's missing. Each part needs an answer, even a rough one.
+They looked at only one career | Look at another together. Then it's done.
+The figures are guesses | Ask where they came from. A job site, a government career page or a person in the job is fine.
+They visited an organization | Good. A visit is one of the ways to research. They look up whatever the visit didn't cover.
+Who's with the Scout for an interview or a visit | A parent or guardian, in the room or on the call. No one-on-one contact, in person or online.
 {{< /mbc/qa >}}

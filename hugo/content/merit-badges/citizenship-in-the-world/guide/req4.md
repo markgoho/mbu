@@ -11,7 +11,7 @@ next_title: "Types of Government"
 
 {{< drg/requirement number="4" />}}
 
-**You choose TWO of the three options below.** Read through all three to decide which ones interest you the most, then focus your preparation on those two.
+**You choose TWO of the four options below.** Read through all four to decide which ones interest you the most, then focus your preparation on those two.
 
 ---
 
@@ -101,52 +101,60 @@ Search for news stories about trade disputes, tariff changes, or new trade agree
 
 ---
 
-## Option C: Global Organizations
+## Option C: An International Law or Treaty Organization
 
 {{< drg/requirement number="4c" />}}
 
-**Choose TWO of the nine organizations below.** For each one you select, be ready to explain what it does, why it exists, and how it affects people around the world.
+**Choose ONE organization** that countries set up by agreement, or that works with international law. There is no official list. The ones below are good choices, and your counselor can help if you have another in mind. Be ready to explain what it does, why it exists, and how it affects people around the world.
 
-### 1. United Nations and UNICEF
+### United Nations and UNICEF
 
 The **United Nations (UN)** was founded in 1945 after World War II to prevent future wars and promote international cooperation. Today, 193 countries are members. The UN works on peace and security, human rights, humanitarian aid, and sustainable development. Its main bodies include the General Assembly, Security Council, and International Court of Justice.
 
-**UNICEF** (United Nations Children's Fund) is a UN agency focused on children. It provides vaccines, nutrition, education, and emergency relief to children in more than 190 countries. UNICEF is funded entirely by voluntary contributions.
+**UNICEF** (United Nations Children's Fund) is a UN agency focused on children. It provides vaccines, nutrition, education, and emergency relief to children in more than 190 countries. UNICEF is funded entirely by voluntary contributions. You can choose the UN or UNICEF; you don't need both.
 
-### 2. International Court of Justice (The World Court)
+### International Court of Justice (The World Court)
 
 The **ICJ** is the principal judicial body of the United Nations, located in The Hague, Netherlands. It settles legal disputes between countries and gives advisory opinions on international legal questions. Only nations (not individuals or companies) can be parties to cases before the ICJ.
 
-### 3. International Criminal Police Organization (Interpol)
-
-**Interpol** helps police forces in 196 member countries work together to fight international crime. It does not send agents to arrest people — instead, it shares information, coordinates investigations, and issues "Red Notices" to help locate wanted criminals. Interpol deals with crimes like human trafficking, cybercrime, terrorism, and drug smuggling.
-
-### 4. World Organization of the Scout Movement (WOSM)
-
-**WOSM** is the international body that coordinates Scouting around the world. It supports over 57 million Scouts in more than 170 countries. WOSM organizes events like the World Scout Jamboree and promotes peace, community service, and youth development globally. As a Scout, you are already part of this worldwide movement.
-
-### 5. World Health Organization (WHO)
+### World Health Organization (WHO)
 
 The **WHO** is a UN agency that works to promote health, keep the world safe, and serve the vulnerable. It coordinates international responses to disease outbreaks (like COVID-19 and Ebola), sets health guidelines, and supports vaccination campaigns. WHO's goal is the highest possible level of health for all people. The United States left the WHO in January 2026.
 
-### 6. Amnesty International
-
-**Amnesty International** is a non-governmental organization (NGO) that campaigns for human rights worldwide. It investigates abuses, publishes reports, and pressures governments to free political prisoners, stop torture, and protect freedom of expression. Amnesty has more than 10 million supporters in over 150 countries.
-
-### 7. International Federation of Red Cross and Red Crescent Societies (IFRC)
-
-The **IFRC** coordinates the work of 191 national Red Cross and Red Crescent societies around the world. It responds to natural disasters, armed conflicts, and health emergencies. The Red Cross movement is guided by principles of humanity, impartiality, and neutrality — it helps anyone in need, regardless of nationality, race, or politics.
-
-### 8. Cooperative for American Relief Everywhere (CARE)
-
-**CARE** is an international humanitarian organization that fights global poverty. It works in nearly 100 countries, focusing on emergency relief, food security, education, and women's empowerment. CARE is known for its "CARE Packages," which were originally sent to survivors of World War II in Europe.
-
-### 9. European Union (EU)
+### European Union (EU)
 
 The **European Union** is a political and economic union of 27 European countries. Members share a common market, and most use a common currency (the euro). The EU promotes free trade, freedom of movement, and cooperation on issues like security, the environment, and human rights among its member nations.
 
-{{< drg/be-prepared title="Preparing Your Organization Descriptions" >}}
-For each of your two chosen organizations:
+### International Criminal Police Organization (Interpol)
+
+**Interpol** helps police forces in 196 member countries work together to fight international crime. It does not send agents to arrest people — instead, it shares information, coordinates investigations, and issues "Red Notices" to help locate wanted criminals. Interpol deals with crimes like human trafficking, cybercrime, terrorism, and drug smuggling.
+
+---
+
+## Option D: An International Cooperative Organization
+
+{{< drg/requirement number="4d" />}}
+
+**Choose ONE organization** whose members or offices in many countries work together toward a shared goal. Again, there is no official list, and these are good choices.
+
+### International Federation of Red Cross and Red Crescent Societies (IFRC)
+
+The **IFRC** coordinates the work of 191 national Red Cross and Red Crescent societies around the world. It responds to natural disasters, armed conflicts, and health emergencies. The Red Cross movement is guided by principles of humanity, impartiality, and neutrality — it helps anyone in need, regardless of nationality, race, or politics.
+
+### Amnesty International
+
+**Amnesty International** is a non-governmental organization (NGO) that campaigns for human rights worldwide. It investigates abuses, publishes reports, and pressures governments to free political prisoners, stop torture, and protect freedom of expression. Amnesty has more than 10 million supporters in over 150 countries.
+
+### Cooperative for American Relief Everywhere (CARE)
+
+**CARE** is an international humanitarian organization that fights global poverty. It works in nearly 100 countries, focusing on emergency relief, food security, education, and women's empowerment. CARE is known for its "CARE Packages," which were originally sent to survivors of World War II in Europe.
+
+### World Organization of the Scout Movement (WOSM)
+
+**WOSM** is the international body that coordinates Scouting around the world. It supports over 57 million Scouts in more than 170 countries. WOSM organizes events like the World Scout Jamboree and promotes peace, community service, and youth development globally. As a Scout, you are already part of this worldwide movement.
+
+{{< drg/be-prepared title="Preparing Your Organization Description" >}}
+For each organization you describe:
 - **Step one**: Research the organization's history — when and why was it founded?
 - **Step two**: Summarize its main mission in 1–2 sentences.
 - **Step three**: Find a recent example of the organization in action (a news story, a project, a campaign).

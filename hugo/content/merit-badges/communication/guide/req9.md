@@ -11,7 +11,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9" />}}
 
-Communication skills are used in every career, but some professions make communication the entire job. This requirement asks you to explore three communication careers, then dive deep into one that interests you most.
+Communication skills are used in every career, but some professions make communication the entire job. This requirement asks you to explore communication careers, then research one of them.
 
 ## Communication Career Fields
 
@@ -67,16 +67,15 @@ Teachers, corporate trainers, and instructional designers all use communication 
 
 ## Researching Your Chosen Career
 
-After you have identified three careers, pick the one that interests you most and dig deeper. Here is what to find out:
+After you have looked around, pick one career and dig deeper. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Guide" subtitle="Answer these questions about your chosen career" >}}
-- Education: What degree or certification is typically required? How many years of school?
-- Training: Is there on-the-job training, an apprenticeship, or an internship involved?
-- Experience: What kind of entry-level work do people do to build experience in this field?
-- Day-to-day work: What does a typical workday look like?
-- Salary range: What do people in this career typically earn? (The Bureau of Labor Statistics is a great source.)
-- Job outlook: Is this field growing, shrinking, or staying the same?
-- Why it interests you: What about this career appeals to you personally?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
@@ -91,10 +90,10 @@ According to the Bureau of Labor Statistics, the total number of media and commu
 
 When you meet with your counselor, be ready to:
 
-- Briefly describe all three careers you explored
-- Share detailed information about the one you chose
-- Explain why that career interests you — connect it to your skills, interests, and experiences from this merit badge
-- Discuss how the skills you have developed throughout this badge (listening, speaking, writing, teaching, leading) apply to that career
+- Say briefly which careers you looked at
+- Share what you found about the one you chose, covering every item in the checklist
+- Explain what might make it an interesting career. You don't have to want the job. If you do, connect it to your skills, interests, and experiences from this merit badge
+- If you like, say how the skills you have developed throughout this badge (listening, speaking, writing, teaching, leading) apply to that career
 
 {{< drg/external-link title="Bureau of Labor Statistics — Media and Communication Careers" url="https://www.bls.gov/ooh/media-and-communication/home.htm" description="Detailed profiles of communication careers including job descriptions, salary data, education requirements, and job outlook." >}}
 

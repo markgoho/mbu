@@ -1,21 +1,21 @@
 ---
-title: "Two of three: law, trade, organizations"
+title: "Two of four: law, trade, organizations"
 group_title: "How countries connect"
 req_number: "4"
-description: "Two of three: international law, a current trade issue, or the roles of two world organizations from a list of nine."
-glance: "Do **two** of three: explain international law, explain a trade issue, describe two world organizations."
+description: "Two of four: international law, a current trade issue, a law or treaty organization, or a cooperative organization."
+glance: "Do **two** of four: explain international law, explain a trade issue, describe a law or treaty organization, describe a cooperative organization."
 weight: 4
 ---
 **4b** asks the most. If a younger Scout picks it, follow one product, such as a pair of shoes, through the five terms together first.
 
-**You can't ask for:** one option instead of another, treaty names or dates, exchange rates or trade figures, or an opinion on tariffs.
+**You can't ask for:** one option instead of another, treaty names or dates, exchange rates or trade figures, an opinion on tariffs, or an organization you choose.
 
-**Jump to situations:** [4a: Law](#4a-international-law) · [4b: Trade](#4b-a-trade-issue) · [4c: Organizations](#4c-two-organizations)
+**Jump to situations:** [4a: Law](#4a-international-law) · [4b: Trade](#4b-a-trade-issue) · [4c and 4d: Organizations](#4c-and-4d-the-organizations)
 
-**Jump to facts:** [4b: The five terms](#4b-the-five-terms) · [4c: What each organization does](#4c-what-each-organization-does)
+**Jump to facts:** [4b: The five terms](#4b-the-five-terms) · [4c and 4d: What each organization does](#4c-and-4d-what-each-organization-does)
 
 {{< mbc/expect path="4" children="false" >}}
-**Two** of the three. The Scout picks which. 4c counts as one of the two, even though it covers two organizations.
+**Two** of the four. The Scout picks which. 4c and 4d are separate options with one organization each, so a Scout who does both has done two.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.a" >}}
@@ -36,9 +36,15 @@ weight: 4
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.c" >}}
-**Two** of the nine. For each, what it does in the world, in the Scout's own words. The United Nations and UNICEF are listed together, so they're one choice, and the Scout describes both.
+**One** international law or treaty organization, and what it does in the world, in the Scout's own words. This guide's reading: one that countries set up by agreement, or that works with international law. The text gives no list. The official resources for 4c show the European Union, the UN, UNICEF, the International Court of Justice and the World Health Organization.
 
 **Ask:** "If this group shut down tomorrow, who would notice first?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="4.d" >}}
+**One** international cooperative organization, and what it does in the world, in the Scout's own words. This guide's reading: a group whose members or offices in many countries work together toward a goal. The official resources for 4d show Amnesty International, the IFRC (Red Cross and Red Crescent) and CARE.
+
+**Ask:** "Why does this take people from many countries? What could one country not do alone?"
 {{< /mbc/expect >}}
 
 ## 4b: The five terms
@@ -51,18 +57,21 @@ Tariff | A tax on imports. The importer pays it to its own government, and often
 Free trade | Trade with few or no tariffs, limits or other barriers.
 {{< /mbc/terms >}}
 
-## 4c: What each organization does
+## 4c and 4d: What each organization does
+
+These are examples. The Scout may bring another.
 
 {{< mbc/terms >}}
-United Nations and UNICEF | The UN is where nearly every country meets to keep the peace, settle disputes and work on shared problems. UNICEF is its agency for children: vaccines, clean water, food, schooling, emergencies.
-International Court of Justice | The UN's main court. It decides cases between countries that have accepted its authority, and gives legal advice to UN bodies. It doesn't try people.
-Interpol | Helps police in different countries share information and find suspects. It has no officers who make arrests; national police do that.
-World Organization of the Scout Movement | Links national Scout organizations, including Scouting America, and runs world events such as the World Scout Jamboree.
-World Health Organization | The UN's health agency: tracks outbreaks, sets health guidance, helps countries fight disease.
-Amnesty International | A private group that investigates human rights abuses and campaigns to stop them.
-IFRC | Links the national Red Cross and Red Crescent societies, and coordinates their help after disasters and in health emergencies.
-CARE | A private aid group that fights poverty and brings emergency relief, with a focus on women and girls. The requirement prints its older full name.
-European Union | European countries that share a single market and make some laws together. Many use one currency, the euro.
+4c: United Nations | The UN is where nearly every country meets to keep the peace, settle disputes and work on shared problems.
+4c: UNICEF | The UN's agency for children: vaccines, clean water, food, schooling, emergencies.
+4c: International Court of Justice | The UN's main court. It decides cases between countries that have accepted its authority, and gives legal advice to UN bodies. It doesn't try people.
+4c or 4d: Interpol | Helps police in different countries share information and find suspects. It has no officers who make arrests; national police do that.
+4d: World Organization of the Scout Movement | Links national Scout organizations, including Scouting America, and runs world events such as the World Scout Jamboree.
+4c: World Health Organization | The UN's health agency: tracks outbreaks, sets health guidance, helps countries fight disease.
+4d: Amnesty International | A private group that investigates human rights abuses and campaigns to stop them.
+4d: IFRC | Links the national Red Cross and Red Crescent societies, and coordinates their help after disasters and in health emergencies.
+4d: CARE | A private aid group that fights poverty and brings emergency relief, with a focus on women and girls.
+4c: European Union | European countries that share a single market and make some laws together. Many use one currency, the euro.
 {{< /mbc/terms >}}
 
 ## Situations
@@ -88,14 +97,17 @@ They used only one article | Fine. The requirement sets no number.
 A written summary | It can cover what they learned. The part on cooperation belongs in a discussion with you.
 {{< /mbc/qa >}}
 
-### 4c: Two organizations
+### 4c and 4d: The organizations
 
 {{< mbc/qa >}}
-The UN without UNICEF, or the two counted as both choices | Not met yet. They're one item on the list. The Scout describes both, then picks one more.
-An organization that isn't on the list, such as NATO or Doctors Without Borders | Not met. It has to be one of the nine.
+One that isn't in the official resources | Fine. The text has no list. NATO and the World Trade Organization were set up by treaties, so they fit 4c. Doctors Without Borders fits 4d.
+It could go under either, such as Interpol | Accept the one the Scout chose, if they can say why it fits.
+Two organizations from the same group | One of them counts. For a second option they do the other kind, or 4a or 4b.
+The UN and UNICEF | Either one alone is enough for 4c.
+A group that works in one country | Not met yet. The text says **international**.
 The American Red Cross | It's a member of the IFRC. Ask what the IFRC does that one country's Red Cross couldn't.
 Red Cross work in war zones | Mostly the International Committee of the Red Cross, a separate body in the same movement. Ask what the IFRC does.
 "It helps people" | Not met yet. Ask "Which people? What does it actually send or do?"
 The Scout thinks the group does more harm than good | Fine. They still describe its role.
-"The U.S. isn't in the WHO" | True since January 2026. It's still on the list, and its role in the world is what's asked.
+"The U.S. isn't in the WHO" | True since January 2026. It's still a good choice, because its role in the world is what's asked.
 {{< /mbc/qa >}}

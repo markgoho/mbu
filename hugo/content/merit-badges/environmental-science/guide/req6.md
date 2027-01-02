@@ -59,7 +59,7 @@ Your research should cover:
 The requirement asks for 100 words — that is about one short paragraph. Be concise and focus on the most important facts. Include a drawing you make or a photo you take (photos from wildlife agencies are also acceptable if you cite the source).
 
 {{< drg/tip >}}
-Practice presenting your report to a family member before you present to your patrol or troop. A 100-word report takes about 30–45 seconds to read aloud. Make eye contact and speak clearly.
+Practice presenting your report to a family member before you present it. You can present during any Scouting activity, such as a troop meeting or a campout, or at another event your counselor approves. A 100-word report takes about 30–45 seconds to read aloud. Make eye contact and speak clearly.
 {{< /drg/tip >}}
 
 {{< drg/video

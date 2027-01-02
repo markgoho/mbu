@@ -38,7 +38,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 {{< mbc/qa >}}
 2: Two other countries | To compare with the United States on rights, duties and obligations.
 3: An event and a country | A current world event (3a) and a foreign country (3b).
-4: Two of three | International law (4a), a trade issue (4b), or two organizations from a list of nine (4c).
+4: Two of four | International law (4a), a trade issue (4b), a law or treaty organization (4c), or a cooperative organization (4d).
 5: Five types of government | Any five in power today, with countries to point to on a map.
 7: Two of five | The State Department's website, a news story about a human right, a visit with a student or Scout from another country, a World Scouting event, or an international event nearby.
 {{< /mbc/qa >}}

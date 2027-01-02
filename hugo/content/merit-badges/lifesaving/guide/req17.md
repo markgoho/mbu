@@ -5,8 +5,8 @@ group_title: "15. Spinal Injury & Resuscitation"
 req_number: "17"
 prev: "/merit-badges/lifesaving/guide/req16/"
 prev_title: "CPR & Rescue Breathing"
-next: "/merit-badges/lifesaving/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/lifesaving/guide/req18/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="17" />}}
@@ -209,6 +209,6 @@ Shallow-water blackout caused by hyperventilation before breath-hold swimming ki
     description="Comprehensive information about staying healthy and safe while swimming, including injury and illness prevention." >}}
 
 {{< drg/next-page
-    text="You have now covered all 17 requirements for the Lifesaving merit badge."
-    teaser="Ready to go further? Explore career paths, advanced training, and real-world lifesaving opportunities."
-    url="/merit-badges/lifesaving/guide/extended-learning/" >}}
+    text="You know how to prevent and treat the problems that come up around the water."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/lifesaving/guide/req18/" >}}

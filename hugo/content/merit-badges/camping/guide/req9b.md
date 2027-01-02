@@ -15,7 +15,7 @@ next_title: "Conservation Project"
 
 - *(1) Hike up a mountain, gaining at least 1,000 vertical feet.*
 - *(2) Backpack, snowshoe, or cross-country ski for at least 4 miles.*
-- *(3) Take a bike trip of at least 15 miles or at least four hours.*
+- *(3) Take a nonmotorized bike trip of at least 15 miles or at least four hours.*
 - *(4) Take a nonmotorized trip on the water of at least four hours or 5 miles.*
 - *(5) Plan and carry out an overnight snow camping experience.*
 - *(6) Rappel down a rappel route of 30 feet or more.*
@@ -54,9 +54,9 @@ A four-mile trek with a loaded pack (or on snowshoes or skis) tests your enduran
 
 {{< drg/video title="Learn to Snowshoe" url="https://youtu.be/bIylS8VFGcg?si=_C2XoAWrFGsx0bSa" >}}
 
-### Option 3: Bike Trip (15+ Miles or 4+ Hours)
+### Option 3: Nonmotorized Bike Trip (15+ Miles or 4+ Hours)
 
-A 15-mile bike ride is a different kind of adventure. You cover more ground than hiking and see the landscape from a different perspective.
+A 15-mile bike ride is a different kind of adventure. You cover more ground than hiking and see the landscape from a different perspective. The trip has to be **nonmotorized**, so leave the e-bike at home.
 
 **Preparation:**
 - Make sure your bike is in good working order — check brakes, tires, and chain

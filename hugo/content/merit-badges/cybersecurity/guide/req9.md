@@ -11,15 +11,13 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9" />}}
 
-Cybersecurity is growing fast, and employers need people with these skills. Whether you choose Option A or B, you will discover that cybersecurity careers are diverse, well-paying, and in demand.
+Cybersecurity is growing fast, and employers need people with these skills. As you explore, you will discover that cybersecurity careers are diverse, well-paying, and in demand.
 
 ---
 
-### Option A: Research a Career
+### Explore the Careers
 
-{{< drg/requirement number="9a" />}}
-
-Here are cybersecurity career paths to consider. Choose three that interest you, then deep-dive into one.
+Here are some cybersecurity careers to look at. Explore a few, then choose **one** to research.
 
 **Security Analyst** — The front-line defender. Security analysts monitor networks and systems for suspicious activity, investigate alerts, and respond to incidents. This is often the entry point into cybersecurity careers.
 - **Education:** Bachelor's degree in cybersecurity, computer science, or related field (some roles accept certifications in lieu of a degree)
@@ -53,29 +51,30 @@ The U.S. Bureau of Labor Statistics expects jobs for information security analys
 
 ### Research Framework
 
-When researching your chosen career, cover these areas:
+Cover every item for the career you chose. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Guide" subtitle="Answer these questions for your chosen career" >}}
-- Training and education: What degree(s) or training programs are recommended? Are boot camps or self-study paths viable alternatives?
-- Certifications: Which certifications are required or preferred? What do they cost? How long do they take?
-- Experience: What entry-level experience is needed? Are internships, apprenticeships, or lab work available?
-- Starting salary: What can you expect to earn in your first role?
-- Advancement: What does the career ladder look like? What positions can this role grow into?
-- Work environment: Office, remote, government, private sector, military?
-- Day-to-day: What does a typical workday look like? What tools and technologies are used?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+For cybersecurity, also ask which certifications employers want. Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ---
 
-### Option B: Visit a Cybersecurity Organization
+### One Way to Research: Visit or Interview
 
-{{< drg/requirement number="9b" />}}
+You don't have to do this, but it is a great way to learn what a job is really like.
 
 {{< drg/safety-first >}}
 Get your parent or guardian's permission for the visit, and have them go with you. If you go with your troop, two registered adult leaders go along. Don't meet someone you don't know by yourself.
 {{< /drg/safety-first >}}
 
-If you choose this option, look for organizations in your area:
+Look for organizations in your area:
 - **Technology companies** with security teams
 - **Government agencies** (many have public outreach programs)
 - **Military installations** with cybersecurity units

@@ -15,11 +15,12 @@ Being a master of ceremonies (MC) is one of the biggest communication challenges
 
 ## Choosing Your Event
 
-You have three options:
+You have four options:
 
 - **Court of Honor** — A formal ceremony recognizing Scouts who have earned ranks, merit badges, or special awards.
 - **Campfire Program** — An evening program around the campfire featuring skits, songs, stories, and recognitions.
 - **Interfaith Worship Service** — A spiritual gathering that respects the diverse beliefs within your troop or crew.
+- **A Similar Event** — Something like these, such as a crossover ceremony for new Scouts. Ask your counselor to approve it **before** you plan.
 
 Pick the one that best fits your troop's upcoming schedule. Talk to your Scoutmaster or crew advisor about what is coming up.
 
@@ -127,7 +128,7 @@ The tradition of the Scouting campfire program goes back to the very first Scout
 
 - **Thank everyone** who participated — performers, helpers, and your PLC.
 - **Reflect** — What went well? What would you change? Write down your observations while they are fresh.
-- **Discuss with your counselor** — Share what you learned about planning, leading, and communicating under pressure.
+- **Discuss the plan and the result with your counselor** — This is part of the requirement. Say what you planned, what actually happened, and what you learned about planning, leading, and communicating under pressure.
 
 {{< drg/external-link title="Troop Leader Resources — Ceremonies and Campfires" url="https://troopleader.scouting.org/ceremonies/" description="Official Scouting resources for planning ceremonies, courts of honor, and campfire programs." >}}
 

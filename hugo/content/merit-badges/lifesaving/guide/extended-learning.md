@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/lifesaving/guide/req17/"
-prev_title: "Other Injuries & Illnesses"
+prev: "/merit-badges/lifesaving/guide/req18/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

@@ -15,8 +15,6 @@ next_title: "Community on Screen"
 
 {{< drg/requirement number="4b" />}}
 
-{{< drg/requirement number="4c" />}}
-
 ## Choosing Your Issue
 
 This requirement puts you in the role of an investigative citizen. You will pick a real issue in your community, figure out who in the government is responsible for it, and interview someone working on it. This is hands-on civic engagement at its best.
@@ -121,9 +119,9 @@ Here are some strong questions to include — but feel free to add your own:
 Never conduct an interview alone. Have a parent, guardian, or another adult they choose with you — either in person or on the call. This is both a safety precaution and a show of respect.
 {{< /drg/safety-first >}}
 
-## Requirement 4c: Sharing What You Learned
+## Requirement 4b: Sharing What You Learned
 
-When you meet with your counselor, be prepared to share:
+Requirement 4b ends with sharing what you learned. When you meet with your counselor, be prepared to share:
 
 - **The issue** you chose and why it matters to your community
 - **Which branch of government** handles it

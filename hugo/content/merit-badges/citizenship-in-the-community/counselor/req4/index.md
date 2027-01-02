@@ -22,10 +22,7 @@ Who in local government is responsible. Local governments aren't always split in
 - Your approval and a parent's or guardian's
 - One person from the part of government named in 4a. Staff count as much as officials.
 - Both questions asked: what's being done about the issue, and how young people can help
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="4.c" >}}
-What the Scout learned: about the issue, what's being done, and how young people can help.
+- **A talk with you** about what they learned: the issue, what's being done, and how young people can help
 
 **Ask:** "What did you find out that you didn't expect?"
 {{< /mbc/expect >}}

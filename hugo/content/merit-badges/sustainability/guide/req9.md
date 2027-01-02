@@ -86,26 +86,24 @@ Many companies now hire **sustainability managers** to reduce their environmenta
 
 ## Researching a Career
 
-When you pick a career to research, find out:
+Explore several careers, then pick **one** to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Checklist" subtitle="Questions to answer for your chosen career" >}}
-- What does a typical day look like in this job?
-- What education is required (degree, certifications)?
-- What experience is helpful (internships, volunteer work)?
-- What skills are most important (technical, communication, leadership)?
-- What is the job outlook (growing, stable, declining)?
-- What is the typical salary range?
-- Where do people in this career usually work (office, field, lab, outdoors)?
-- What organizations or companies hire for this role?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
 The U.S. Bureau of Labor Statistics Occupational Outlook Handbook is an excellent starting point for career research. It provides detailed information on job duties, education requirements, pay, and growth projections for hundreds of careers. You can search by job title or browse by category.
 {{< /drg/tip >}}
 
-## Why This Career Might Interest You
+## What Might Make It Interesting
 
-Your counselor will want to know what draws you to the career you chose. Think about:
+Your counselor will discuss two things with you: what you found, and what might make this an interesting career. Think about:
 
 - Does it connect to something you already enjoy (being outdoors, working with technology, helping people)?
 - Does it use skills you are building in Scouting?
