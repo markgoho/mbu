@@ -15,7 +15,7 @@
     },
     {
       "id": "three-signal-paths",
-      "file": "req3.md",
+      "file": "req4.md",
       "style": "diagram",
       "drawn": true,
       "description": "A radio tower on the curved Earth and three paths. Ground wave: follows the curve of the ground to a nearby radio. Line of sight: a straight dashed line to a radio with nothing in the way. Sky wave: goes up to the ionosphere and comes back down to a radio far around the curve.",
@@ -26,7 +26,7 @@
     },
     {
       "id": "station-signal-paths",
-      "file": "req5.md",
+      "file": "req6.md",
       "style": "diagram",
       "drawn": true,
       "description": "A radio station as blocks. Sending: mic, transmitter, amplifier, switch, feedline, antenna. Receiving: antenna, feedline, switch, receiver, speaker. The transmitter and the receiver are both inside a box marked transceiver.",
@@ -37,7 +37,7 @@
     },
     {
       "id": "phone-radio-links",
-      "file": "req7.md",
+      "file": "req8.md",
       "style": "diagram",
       "drawn": true,
       "description": "A phone and five radio links. GPS satellites: one-way, and the phone only listens. Cellular: two-way, miles to a tower. Wi-Fi: two-way, around a house. Bluetooth: two-way, across a room. NFC: two-way, an inch or two.",
@@ -48,7 +48,7 @@
     },
     {
       "id": "repeater-over-a-hill",
-      "file": "req8a5.md",
+      "file": "req9a5.md",
       "style": "diagram",
       "drawn": true,
       "description": "Two handheld radios on opposite sides of a hill, with a repeater tower on top. The hill blocks a direct signal. Radio A sends up to the repeater on 146.340 megahertz, and the repeater sends down to radio B on 146.940 megahertz.",
@@ -59,7 +59,7 @@
     },
     {
       "id": "d-layer-day-and-night",
-      "file": "req8c4.md",
+      "file": "req9c4.md",
       "style": "diagram",
       "drawn": true,
       "description": "Two drawings of an AM radio tower. Day: the signal going up is soaked up in the D layer, so a radio hundreds of miles away hears nothing. Night: the D layer is gone, and the signal bounces off the E and F layers down to the far radio. A near radio hears the ground wave both times.",
@@ -70,7 +70,7 @@
     },
     {
       "id": "tape-measure-antenna-plan",
-      "file": "req8d3.md",
+      "file": "req9d3.md",
       "style": "diagram",
       "drawn": true,
       "description": "The antenna from above. The reflector, 41 3/8 inches, is at the back. The driven element, two halves of 17 3/4 inches with a gap between them, is 8 inches in front of it. The director, 35 1/8 inches, is 12 1/2 inches in front of that. The coax and a U-shaped hairpin wire both connect across the gap. The director end points at the signal.",

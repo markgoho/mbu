@@ -1,267 +1,102 @@
 ---
-title: "Wave Propagation"
+title: "The Electromagnetic Spectrum"
 layout: "guide"
-group_title: "3. How Radio Waves Travel"
+group_title: "3. Radio Fundamentals"
 req_number: "3"
 req_path: "3"
-prev: "/merit-badges/radio/guide/req2b/"
+prev: "/merit-badges/radio/guide/req2/"
 prev_title: "Radio Basics"
 next: "/merit-badges/radio/guide/req4/"
-next_title: "Modulation & Data"
-guide_nav:
-  - group_title: "Getting Started"
-    items:
-      - title: "Introduction & Overview"
-        url: "/merit-badges/radio/guide/"
-        is_sub: false
-  - group_title: "Radio Safety"
-    items:
-      - title: "Req 1 — Radio Safety"
-        url: "/merit-badges/radio/guide/req1/"
-        is_sub: false
-  - group_title: "Radio Fundamentals"
-    items:
-      - title: "Req 2a — The Electromagnetic Spectrum"
-        url: "/merit-badges/radio/guide/req2a/"
-        is_sub: true
-      - title: "Req 2b — Radio Basics"
-        url: "/merit-badges/radio/guide/req2b/"
-        is_sub: true
-  - group_title: "How Radio Waves Travel"
-    items:
-      - title: "Req 3 — Wave Propagation"
-        url: "/merit-badges/radio/guide/req3/"
-        is_sub: false
-  - group_title: "Information by Radio"
-    items:
-      - title: "Req 4 — Modulation & Data"
-        url: "/merit-badges/radio/guide/req4/"
-        is_sub: false
-  - group_title: "Radio Hardware & Services"
-    items:
-      - title: "Req 5 — Equipment & Devices"
-        url: "/merit-badges/radio/guide/req5/"
-        is_sub: false
-  - group_title: "Radio Regulation"
-    items:
-      - title: "Req 6 — FCC, ITU & Call Signs"
-        url: "/merit-badges/radio/guide/req6/"
-        is_sub: false
-  - group_title: "Cell Phones"
-    items:
-      - title: "Req 7 — Cellular Technology"
-        url: "/merit-badges/radio/guide/req7/"
-        is_sub: false
-  - group_title: "Amateur & Professional Radio"
-    items:
-      - title: "Req 8 — Choose Your Option"
-        url: "/merit-badges/radio/guide/req8/"
-        is_sub: false
-  - group_title: "Option A: Amateur Radio"
-    items:
-      - title: "Req 8a — Amateur Radio Overview"
-        url: "/merit-badges/radio/guide/req8a/"
-        is_sub: false
-      - title: "Req 8a1 — Why Amateur Radio Exists"
-        url: "/merit-badges/radio/guide/req8a1/"
-        is_sub: true
-      - title: "Req 8a2 — License Classes"
-        url: "/merit-badges/radio/guide/req8a2/"
-        is_sub: true
-      - title: "Req 8a3 — Q Signals & Terms"
-        url: "/merit-badges/radio/guide/req8a3/"
-        is_sub: true
-      - title: "Req 8a4 — Emergency Calls"
-        url: "/merit-badges/radio/guide/req8a4/"
-        is_sub: true
-      - title: "Req 8a5 — Transceivers & Repeaters"
-        url: "/merit-badges/radio/guide/req8a5/"
-        is_sub: true
-      - title: "Req 8a6 — Make a Contact"
-        url: "/merit-badges/radio/guide/req8a6/"
-        is_sub: true
-  - group_title: "Option B: Radio Broadcasting"
-    items:
-      - title: "Req 8b — Broadcasting Overview"
-        url: "/merit-badges/radio/guide/req8b/"
-        is_sub: false
-      - title: "Req 8b1 — Broadcast Regulations"
-        url: "/merit-badges/radio/guide/req8b1/"
-        is_sub: true
-      - title: "Req 8b2 — Produce a Program"
-        url: "/merit-badges/radio/guide/req8b2/"
-        is_sub: true
-      - title: "Req 8b3 — Log Broadcast Stations"
-        url: "/merit-badges/radio/guide/req8b3/"
-        is_sub: true
-      - title: "Req 8b4 — Broadcasting Terms"
-        url: "/merit-badges/radio/guide/req8b4/"
-        is_sub: true
-      - title: "Req 8b5 — Alternative Platforms"
-        url: "/merit-badges/radio/guide/req8b5/"
-        is_sub: true
-  - group_title: "Option C: Shortwave Listening"
-    items:
-      - title: "Req 8c — Shortwave Overview"
-        url: "/merit-badges/radio/guide/req8c/"
-        is_sub: false
-      - title: "Req 8c1 — Shortwave Listening Sessions"
-        url: "/merit-badges/radio/guide/req8c1/"
-        is_sub: true
-      - title: "Req 8c2 — Medium-Wave Listening"
-        url: "/merit-badges/radio/guide/req8c2/"
-        is_sub: true
-      - title: "Req 8c3 — Compare Day & Night Logs"
-        url: "/merit-badges/radio/guide/req8c3/"
-        is_sub: true
-      - title: "Req 8c4 — Why Distant Stations Appear at Night"
-        url: "/merit-badges/radio/guide/req8c4/"
-        is_sub: true
-      - title: "Req 8c5 — Smartphone Listening"
-        url: "/merit-badges/radio/guide/req8c5/"
-        is_sub: true
-  - group_title: "Option D: Direction Finding"
-    items:
-      - title: "Req 8d — Direction Finding Overview"
-        url: "/merit-badges/radio/guide/req8d/"
-        is_sub: false
-      - title: "Req 8d1 — What Is ARDF?"
-        url: "/merit-badges/radio/guide/req8d1/"
-        is_sub: true
-      - title: "Req 8d2 — Frequencies & Equipment"
-        url: "/merit-badges/radio/guide/req8d2/"
-        is_sub: true
-      - title: "Req 8d3 — Build a Directional Antenna"
-        url: "/merit-badges/radio/guide/req8d3/"
-        is_sub: true
-      - title: "Req 8d4 — Participate in a Fox Hunt"
-        url: "/merit-badges/radio/guide/req8d4/"
-        is_sub: true
-      - title: "Req 8d5 — Map Your Hunt"
-        url: "/merit-badges/radio/guide/req8d5/"
-        is_sub: true
-  - group_title: "Option E: FRS & GMRS"
-    items:
-      - title: "Req 8e — FRS & GMRS Overview"
-        url: "/merit-badges/radio/guide/req8e/"
-        is_sub: false
-      - title: "Req 8e1 — FRS vs. GMRS vs. Others"
-        url: "/merit-badges/radio/guide/req8e1/"
-        is_sub: true
-      - title: "Req 8e2 — FRS/GMRS Details"
-        url: "/merit-badges/radio/guide/req8e2/"
-        is_sub: true
-      - title: "Req 8e3 — Use Radios in the Field"
-        url: "/merit-badges/radio/guide/req8e3/"
-        is_sub: true
-  - group_title: "Radio Careers"
-    items:
-      - title: "Req 9 — Choose Career or Hobby"
-        url: "/merit-badges/radio/guide/req9/"
-        is_sub: false
-      - title: "Req 9a — Research a Radio Career"
-        url: "/merit-badges/radio/guide/req9a/"
-        is_sub: true
-      - title: "Req 9b — Radio as Hobby or Service"
-        url: "/merit-badges/radio/guide/req9b/"
-        is_sub: true
-  - group_title: "Beyond the Badge"
-    items:
-      - title: "Extended Learning"
-        url: "/merit-badges/radio/guide/extended-learning/"
-        is_sub: false
+next_title: "Wave Propagation"
 ---
 
 {{< drg/requirement number="3" />}}
 
-Understanding propagation — how radio waves get from point A to point B — is the key to knowing why you can hear a station in Japan on a shortwave radio at midnight but not at noon. This requirement covers the three main propagation modes, the role of time-signal stations WWV and WWVH, and the difference between local and distant (DX) stations.
+This requirement asks you to create a visual map of the radio spectrum — the range of frequencies that carry everything from AM broadcast to Wi-Fi. You'll draw a chart, label the major frequency bands, and place at least eight real radio services on it. By the end, you'll be able to look at any frequency and know roughly what lives there.
 
 ---
 
-## Requirement 3a: Propagation Diagram
+## Requirement 3a: Draw the Spectrum Chart
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
+{{< drg/inherited-requirement number="3a" req_path="4.1" />}}
 
-Your diagram should show three distinct propagation modes:
+Your chart should show frequencies from **300 kHz** (the low end of the medium-frequency band) to **3,000 MHz** (the upper edge of the UHF band). That's a factor of 10,000 in frequency — so you'll want to use a **logarithmic scale** rather than a linear one.
 
-### Ground Wave
+### How to Set Up Your Chart
 
-- **How it works:** The radio wave follows the curve of the Earth's surface, bending along the ground.
-- **Frequencies:** Primarily MF (AM broadcast band, 300 kHz – 3 MHz).
-- **Range:** Up to several hundred miles, depending on power and terrain. Range is greater over saltwater (which conducts well) than over dry land.
-- **On your diagram:** Draw a curved line hugging the Earth's surface from a transmitter tower to a receiver.
-
-### Sky Wave (Ionospheric Propagation)
-
-- **How it works:** HF radio waves travel upward, hit the ionosphere (a layer of electrically charged particles 50–250 miles above the Earth), and are refracted (bent) back down to Earth. They can bounce between the ionosphere and the ground multiple times, crossing thousands of miles.
-- **Frequencies:** Primarily HF (3 – 30 MHz). The exact frequencies that propagate depend on solar activity, time of day, and season.
-- **Range:** Regional to worldwide — a low-power HF transmitter can reach the other side of the planet under the right conditions.
-- **On your diagram:** Draw a wave going up from the transmitter, bouncing off a labeled "ionosphere" layer, and coming back down to a distant receiver. Show at least one "hop."
-
-### Line of Sight
-
-- **How it works:** VHF and UHF waves travel in straight lines. They pass through the atmosphere without bending significantly, so they can only reach receivers that have a clear, unobstructed path to the transmitter.
-- **Frequencies:** VHF (30 – 300 MHz), UHF (300 MHz – 3 GHz), and microwave.
-- **Range:** Typically limited by the horizon — about 30–50 miles for a tower-mounted antenna, much less for a handheld radio on flat ground. Tall buildings, mountains, and the curvature of the Earth itself block these signals.
-- **On your diagram:** Draw a straight dashed line from a transmitter on a hill or tower to a receiver, with the Earth's curve shown below. Optionally show a blocked path where terrain interrupts the signal.
-
-{{< drg/image src="images/three-signal-paths.avif" alt="A radio tower on the curved Earth and three paths. Ground wave: follows the curve of the ground to a nearby radio. Line of sight: a straight dashed line to a radio with nothing in the way. Sky wave: goes up to the ionosphere and comes back down to a radio far around the curve." caption="Not to scale. The ionosphere is much higher and the distances are much longer." >}}
+1. **Draw a horizontal axis** along the bottom of a sheet of paper (landscape orientation works best).
+2. **Mark the following frequency points** spaced roughly equally along the axis: 300 kHz, 1 MHz, 3 MHz, 10 MHz, 30 MHz, 100 MHz, 300 MHz, 1,000 MHz (1 GHz), 3,000 MHz (3 GHz).
+3. Each step is roughly a factor of 3, which keeps the spacing even on a log scale.
+4. **Label the axis** "Frequency" and include units (kHz / MHz / GHz).
 
 {{< drg/tip >}}
-Your diagram should clearly show the Earth's curved surface, the ionosphere as a layer above it, and all three propagation paths labeled. Use different colors or line styles (solid, dashed, dotted) to distinguish the three modes.
+A logarithmic scale means each equal-length section represents multiplication by the same factor, not addition of the same amount. This is how radio engineers think about spectrum — because the physics of propagation changes with each order of magnitude, not with each fixed increment.
 {{< /drg/tip >}}
 
 ---
 
-## Requirement 3b: WWV and WWVH
+## Requirement 3b: Label the Frequency Bands
 
-{{< drg/requirement number="3b" />}}
+{{< drg/inherited-requirement number="3b" req_path="4.2" />}}
 
-**WWV** (Fort Collins, Colorado) and **WWVH** (Kauai, Hawaii) are time-and-frequency stations operated by the National Institute of Standards and Technology (NIST). They broadcast continuously. Both use 2.5, 5, 10, and 15 MHz, and WWV also uses 20 MHz. WWV sends an experimental signal on 25 MHz too, which NIST can turn off without notice.
+The International Telecommunication Union (ITU) divides the radio spectrum into named bands. Here are the five you need to label on your chart:
 
-### What They Broadcast
+| Band | Abbreviation | Frequency Range | Key Characteristic |
+|------|-------------|----------------|--------------------|
+| Medium Frequency | MF | 300 kHz – 3 MHz | AM broadcast, ground-wave propagation |
+| High Frequency | HF | 3 MHz – 30 MHz | Shortwave, long-distance skywave propagation |
+| Very High Frequency | VHF | 30 MHz – 300 MHz | FM broadcast, TV channels 2–13, public safety |
+| Ultra High Frequency | UHF | 300 MHz – 3,000 MHz | TV channels 14+, cellular, Wi-Fi, GPS |
+| Microwave | — | About 1,000 MHz and above, so it overlaps the top part of UHF | GPS, Wi-Fi, satellite links, radar |
 
-- **Precise time announcements** (voice and tones) synchronized to the U.S. atomic clock.
-- **Solar and geophysical alerts** — reports on solar activity, geomagnetic conditions, and radio propagation forecasts, updated every few hours.
-
-### How They Help Shortwave Listeners
-
-1. **Propagation check:** If you can hear WWV clearly on 10 MHz but not on 20 MHz, you know the ionosphere is supporting propagation at 10 MHz but not at the higher frequency right now. This tells you which shortwave bands are likely to be active.
-2. **Solar reports:** The solar flux index and geomagnetic activity numbers broadcast by WWV directly predict HF propagation conditions. High solar flux generally means better long-distance HF conditions; disturbed geomagnetic conditions mean poor propagation.
-3. **Baseline reference:** Because WWV's power and frequency are precisely known, the strength and quality of its signal give you a quick read on current band conditions without needing to search for other stations.
-
-{{< drg/external-link
-    title="WWV and WWVH — NIST Time & Frequency Stations"
-    url="https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv"
-    description="Official NIST page describing the WWV and WWVH broadcast services, frequencies, and format." >}}
-
-{{< drg/video
-    title="Radio Propagation 101 — Dan Vanevenhoven"
-    url="https://www.youtube.com/watch?v=yShlAl2kMZw" >}}
+Color-code or shade each band on your chart so the boundaries are visually clear.
 
 ---
 
-## Requirement 3c: DX vs. Local
+## Requirement 3c: Locate Eight Radio Services
 
-{{< drg/requirement number="3c" />}}
+{{< drg/inherited-requirement number="3c" req_path="4.3" />}}
 
-- **Local station:** A station close enough that its signal reaches you via ground wave or direct line of sight. You can usually hear it reliably any time of day with a strong, clear signal. Your local AM and FM stations are local.
+Place at least **eight** of these services on your chart at their correct frequency ranges. You must include at least **four amateur radio bands**. Here's a reference table:
 
-- **DX (distant) station:** A station far enough away that its signal reaches you via sky wave propagation — bouncing off the ionosphere. "DX" comes from the telegraphic shorthand for "distance." DX signals are often weaker, subject to fading, and may only be receivable under certain conditions (typically at night for MF, and depending on solar conditions for HF).
+| Service | Approximate Frequency | Band |
+|---------|----------------------|------|
+| **AM broadcast** | 535 kHz – 1,705 kHz | MF |
+| **160-meter amateur** | 1.8 – 2.0 MHz | MF |
+| **80-meter amateur** | 3.5 – 4.0 MHz | HF |
+| **40-meter amateur** | 7.0 – 7.3 MHz | HF |
+| **20-meter amateur** | 14.0 – 14.35 MHz | HF |
+| **Citizens Band (CB)** | 26.965 – 27.405 MHz | HF |
+| **10-meter amateur** | 28.0 – 29.7 MHz | HF |
+| **TV channels 2–6** | 54 – 88 MHz | VHF |
+| **FM broadcast** | 88 – 108 MHz | VHF |
+| **2-meter amateur** | 144 – 148 MHz | VHF |
+| **Public safety** | 150 – 174 MHz / 450 – 470 MHz | VHF/UHF |
+| **TV channels 7–13** | 174 – 216 MHz | VHF |
+| **70-cm amateur** | 420 – 450 MHz | UHF |
+| **Cellular (4G/5G)** | 700 – 2,600 MHz | UHF |
+| **GPS** | 1,227 – 1,575 MHz | UHF |
+| **Wi-Fi** | 2,400 – 2,483 MHz | UHF |
+| **Bluetooth** | 2,400 – 2,483 MHz | UHF |
 
-### Why the Distinction Matters
+{{< drg/image src="images/spectrum-log-chart.avif" alt="A frequency scale from 300 kilohertz to 3,000 megahertz, where each step is ten times higher, split into MF, HF, VHF and UHF. Above it: AM radio in MF, CB radio near the top of HF, FM radio in VHF, and GPS and Wi-Fi in UHF. Below it, amateur bands: 160 meters in MF; 80, 40 and 20 meters in HF; 2 meters in VHF; 70 centimeters in UHF." >}}
 
-Hearing a local FM station isn't remarkable — the signal is designed to reach you. Hearing a shortwave broadcast from Australia or a medium-wave AM station from 1,000 miles away is an achievement that depends on understanding propagation, timing, and band conditions. Much of the excitement in radio hobbying comes from "working DX" — making contact with or receiving signals from distant, unexpected sources.
+{{< drg/tip >}}
+Wi-Fi and Bluetooth share the same 2.4 GHz band — that's why your Bluetooth headphones can sometimes interfere with your Wi-Fi. They use different protocols to share the space, but they're neighbors in the same frequency "apartment building."
+{{< /drg/tip >}}
 
-{{< drg/did-you-know >}}
-The term "DX" has been used by radio operators since the earliest days of wireless telegraphy. "DXing" — deliberately hunting for distant stations — is one of the oldest and most popular activities in amateur radio. Some hams have made confirmed contacts with stations in over 300 separate countries and territories.
-{{< /drg/did-you-know >}}
+### Tips for a Good Chart
+
+- Use **arrows or brackets** to show that a service spans a range, not just a single point.
+- **Label clearly** — small text next to each service mark, with a line pointing to its position on the frequency axis.
+- Four amateur bands is the minimum. If you have room, adding all seven listed above shows real depth.
+- Your counselor will want to see that you understand *where* things live in the spectrum and *why* — lower frequencies travel farther but carry less data; higher frequencies carry more data but need line-of-sight.
 
 ---
 
-Now you understand how waves travel and how to predict what you'll hear. Next, you'll learn how those waves actually carry information — from Morse code to 5G.
+With your spectrum chart complete, you have a visual map of the radio world. Next, you'll learn how the waves on it travel from one place to another.
 
 {{< drg/next-page
-    text="You know how radio waves travel"
-    teaser="Learn how information rides on those waves — from Morse code and AM to Wi-Fi, Bluetooth, and 5G."
+    text="Your spectrum chart shows where radio services live."
+    teaser="Discover how radio waves travel, and why distance depends on frequency."
     url="/merit-badges/radio/guide/req4/" >}}
