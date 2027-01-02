@@ -89,7 +89,7 @@ Strike a steel striker down the length of a ferrocerium rod (a mix of iron and s
 3. Strike at a 45° angle, directing sparks into the tinder bundle.
 4. Once a spark catches (glowing coal), blow gently to encourage flame.
 5. Gradually add small kindling as the flame grows.
-6. Once a small flame is established, test that you can extinguish it using one principle of the fire tetrahedron (usually removing oxygen by smothering, or removing heat by cooling with water).
+6. Once a small flame is established, test that you can extinguish it using one element of the fire tetrahedron (usually removing oxygen by smothering, or removing heat by cooling with water).
 
 ## Requirement 8d: Charcoal Fire
 
@@ -176,21 +176,6 @@ Stoves leave less trace than campfires. You must demonstrate one, with an adult 
 - **Never use gas camp stoves inside tents** (carbon monoxide risk).
 - **Cooking stove away from tent.** Set up outside and downwind.
 - **Store fuel safely.** Away from camp, away from heat.
-
-## Requirement 8h: Teaching Fire Skills
-
-Write a lesson plan and review it with your counselor **before** you teach. Then teach one or more Scouts using the EDGE method (Explain, Demonstrate, Guide, Enable):
-
-1. **Explain** why the skill matters.
-2. **Demonstrate** the skill carefully, step-by-step.
-3. **Guide** the Scout as they try it.
-4. **Enable** them to do it independently and teach others.
-
-Example: Teaching "Lighting a Match Safely"
-- Explain: Matches can cause burns; proper technique minimizes risk.
-- Demonstrate: Show the strike motion, flame development, safe extinguishing.
-- Guide: Let the Scout practice with supervision, correct grip and angle.
-- Enable: Have them light several matches successfully, then teach a younger Scout.
 
 ---
 

@@ -94,7 +94,7 @@ Understanding burn severity helps you know when to seek emergency care:
 
 **Third-degree (Full-thickness)** — Charred, white, or leathery appearance. The burn destroys all layers of skin and possibly goes into muscle or bone. Paradoxically, third-degree burns can be less painful at first because nerve endings are destroyed. These are life-threatening and require emergency care immediately. Do not remove stuck clothing—let the medical team handle it.
 
-**Call 911 for any burn larger than a few square inches, any burn to the face, hands, feet, genitals, or joints, or any burn of any size that's second-degree or worse.**
+You will review the signs and treatment of burns in [requirement 3c](/merit-badges/fire-safety/guide/req3cd/).
 
 ---
 

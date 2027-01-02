@@ -15,9 +15,11 @@ next_title: "Fire Origins"
 
 Burns come from many sources, not just direct contact with flames. And carbon monoxide—a gas you cannot see, smell, or taste—kills hundreds of Americans every year. Understanding both helps you stay safe and help others.
 
-## Requirement 3c: Burn Injury Prevention
+## Requirement 3c: Skin Burns
 
-### Most Frequent Causes of Burn Injuries
+Review three things with your counselor: how to **prevent** skin burns, how to **recognize** them, and how to **treat** them.
+
+### Preventing Burns: The Most Common Causes
 
 {{< drg/video
     title="V2020 Preventing Burn Injuries — strategicfire"
@@ -85,6 +87,24 @@ Touching a live electrical wire or faulty appliance. Electrical burns can cause 
 - [ ] Campfire is at least 3 feet away from seating areas
  {{< /drg/checklist >}}
 
+### Signs and Symptoms of Skin Burns
+
+| Burn | What you see | What the person feels |
+|---|---|---|
+| **Superficial** (first degree) | Red, dry skin with no blisters, like a sunburn | Sore |
+| **Partial thickness** (second degree) | Blisters, and skin that is red, wet, or swollen | Very painful |
+| **Full thickness** (third degree) | Skin that is white, brown, or charred, and may look like leather | Little or no pain in the middle, because the nerves are damaged |
+
+### Treatment of Skin Burns
+
+1. **Stop the burning.** Put out flames, and move the person away from the heat. For an electrical burn, make sure the power is off before you touch anyone.
+2. **Cool the burn** with cool running water right away, for at least 10 minutes. Do not use ice, butter, or ointment.
+3. **Take off rings, watches, and loose clothing** near the burn before it swells. Leave anything that is stuck to the skin.
+4. **Cover it loosely** with a clean, dry bandage. Do not pop blisters.
+5. **Get help.** Call 911 if the burn is bigger than the person's palm, looks white or charred, is on the face, hands, feet, or groin, or came from electricity or chemicals. Also call if the person is having trouble breathing, or if you are not sure.
+
+{{< drg/external-link title="Burns — First Aid Steps" url="https://www.redcross.org/take-a-class/resources/learn-first-aid/burns" description="The American Red Cross explains how to recognize and treat burns." >}}
+
 ## Requirement 3d: Airway Burns and Carbon Monoxide
 
 ### Airway Burns
@@ -98,7 +118,7 @@ An airway burn occurs when hot gases or steam damage the inside of your mouth, t
 - Leave right away and never go back in.
 - Keep your face away from steam, and never lean over a fire or a grill while you light it.
 
-**Symptoms & Signs:**
+**Signs & Symptoms:**
 
 - Burns on the face, or soot around the nose or mouth
 
@@ -135,7 +155,7 @@ Carbon monoxide (CO) is a colorless, odorless, tasteless gas produced by incompl
 - Faulty space heaters or portable generators
 - Fireplaces without proper draft
 
-**Symptoms & Signs of CO Poisoning:**
+**Signs & Symptoms of CO Poisoning:**
 
 **Mild exposure:** Headache, dizziness, weakness, chest pain, confusion
 

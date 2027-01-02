@@ -1,107 +1,141 @@
 ---
-title: "Fire Service Careers"
+title: "Fire Station Visit"
 layout: guide
-group_title: "10. Careers & Beyond"
+group_title: "10. Fire Station Visit"
 req_number: "10"
 prev: "/merit-badges/fire-safety/guide/req9/"
 prev_title: "Wildland Fires"
-next: "/merit-badges/fire-safety/guide/req10a/"
-next_title: "Visit a Fire Station"
+next: "/merit-badges/fire-safety/guide/req11/"
+next_title: "Careers & Hobbies"
 ---
 
- {{< drg/requirement number="10" children="true" />}}
+ {{< drg/requirement number="10" />}}
 
-Fire safety creates careers across many fields. You'll choose one of two paths: visit a fire station to learn firsthand, or research a fire-related career in depth.
+A fire station visit is a window into what firefighters actually do. You have four kinds of visit to choose from:
+
+- A **fire station**
+- A **firefighter training center**
+- A **demonstration** of firefighting gear or vehicles, such as a fire department open house or a display at a fair
+- A **similar activity** that your counselor approves. Ask before you go.
+
+Wherever you go, find out about **three things**: what is done to **prevent fires** in your community, the **safety equipment and vehicles**, and how firefighters **train**.
 
 {{< drg/video
-    title="Firefighters Career Video — CareerOneStop"
-    url="https://www.youtube.com/watch?v=DNK5dYGn3Fg" >}}
+    title="Fire Safety Tips for YOUR home! — Fire Department Chronicles"
+    url="https://www.youtube.com/watch?v=wOtPRmg0UeI" >}}
 
-## Why This Matters
+## Planning Your Visit
 
-Throughout this guide, you've learned about fire science, prevention, and response. Some people turn that knowledge into careers. Fire service attracts people who want to help others, solve problems, and work in dynamic environments. It's worth exploring whether this might be for you.
+**Contact the station:**
 
-## Types of Fire Service Professionals
+- **Call ahead.** Most fire departments welcome Scout visits, but don't just show up. Call the station and ask for a tour.
+- **Explain who you are.** "I'm working on the Fire Safety merit badge and would love to visit and learn about fire prevention, your equipment, and how you train."
+- **Schedule a time.** Ask when they have time available (some stations are busier than others; midday is often good).
+- **Ask how many people can come.** Most stations have a limit on tour size.
 
-**Firefighters**
+**Bring an adult:**
 
-Combat fires, rescue people from buildings and vehicles, perform medical first response. Typical day includes equipment maintenance, fire safety education, community outreach, and emergency calls (which can be frequent or infrequent depending on the community).
+- Bring your parent or guardian, or go with your troop and at least two registered leaders. Do not go alone with one adult who is not your parent or guardian, even your counselor.
+- Adults make the experience feel official and give the firefighters confidence.
 
-**Fire Chiefs & Administrators**
+**Prepare questions:**
 
-Manage fire departments, set budgets, oversee training, and represent the department in the community. Typically promoted from firefighter ranks.
+Before you go, write down questions you want to ask:
 
-**Fire Investigators**
+- "What types of calls do you respond to most?"
+- "How did you become a firefighter?"
+- "What's the hardest part of the job?"
+- "What does a typical shift look like?"
+- "What fire prevention programs does this station run?"
+- "What training did you need to get this job?"
+- "Do you like the work? Why?"
 
-Examine fire scenes, determine cause and origin, collect evidence, and work with law enforcement on arson cases. Require forensic knowledge and detective skills.
+## What You'll See
 
-**Wildland Firefighters**
+**Fire Trucks & Engines**
 
-Fight wildfires across forests and grasslands. Seasonal work, physically demanding, often work long hours in remote areas during fire season.
+Different vehicles for different jobs:
+- **Engine company vehicles** (red trucks with hoses and pumps) respond to structure fires, vehicle accidents, and medical calls.
+- **Ladder trucks** (tall vehicles with long ladders) reach upper stories and get people out of windows.
+- **Tanker trucks** carry water in areas without hydrants.
+- **Rescue trucks** carry specialized equipment for extrication, searches, and complex rescues.
+- **Hazmat vehicles** carry equipment for chemical and hazardous material incidents.
+- **Ambulances/Paramedic units** provide medical response.
+- **Command vehicles** serve as mobile incident command centers during large fires.
 
-**Hazmat Specialists**
+Ask firefighters about each vehicle's purpose and equipment.
 
-Respond to chemical spills, gas leaks, and hazardous material incidents. Require specialized training in chemistry and toxicology.
+**Station Layout**
 
-**Fire Prevention Engineers**
+- **Apparatus bay** (garage area where vehicles are parked)
+- **Engine room** (equipment maintenance)
+- **Kitchen** (firefighters prepare meals between calls)
+- **Sleeping quarters** (crews rest during shifts)
+- **Briefing room** (where firefighters gather for meetings and safety briefings)
+- **Training room** (where skills are practiced)
 
-Design fire suppression systems, inspect buildings for code compliance, and develop fire safety programs. Require engineering or technical certification.
+Some stations may not show you sleeping areas, which is normal.
 
-**Fire Safety Educators**
+**Equipment & Gear**
 
-Teach fire safety to schools, organizations, and communities. Develop curriculum and deliver presentations.
+Ask about:
+- **Turnout gear** (protective clothing worn during firefighting)
+- **SCBA (self-contained breathing apparatus)** — air tanks firefighters wear to breathe in smoke
+- **Hoses and nozzles** — for water delivery
+- **Rescue tools** — extrication equipment for vehicle accidents
+- **Ladders** — various types for different situations
 
-**Emergency Dispatchers (911)**
+## Questions About the Community
 
-Receive emergency calls, dispatch fire and rescue, and provide instructions to callers. Require calm communication skills and quick decision-making.
+Ask firefighters:
 
-**Paramedics & EMTs**
+- **"What are the most common fires in our area?"** (Structure? Vehicle? Wildland? Kitchen fires?)
+- **"What fire prevention programs does this station run?"** (School visits? Home inspections? Community education?)
+- **"How does your station fit into the larger community?"** (Is it career or volunteer? How many people?)
+- **"What are the biggest fire hazards in our neighborhood?"** (Dry vegetation? Old houses? Industry?)
+- **"Have there been major fires in our area? What happened?"**
 
-Many modern firefighters are also certified paramedics, providing medical care alongside firefighting.
+These questions help you understand your community's specific fire risks.
 
-## Entry Requirements (General)
+## Questions About Training
 
-Most fire service careers require:
+- **"How did you train before your first fire?"** (Many firefighters go to a fire academy for several weeks.)
+- **"How often do you practice now? What did you practice last?"**
+- **"Is there a building or a tower where you train with real smoke or flames?"**
+- **"What medical training do you have?"**
+- **"What is the hardest skill to learn?"**
 
-- **High school diploma or GED**
-- **Driver's license**
-- **Pass a background check** (criminal history, drug screening)
-- **Pass a medical examination**
-- **Physical fitness test** (pushups, runs, climbing, etc.)
-- **Fire academy training** (typically 12–18 weeks)
+If you like what you see, ask about the job, too. The answers will help you with requirement 11.
 
-Some careers require college degrees or specialized certifications.
+## After Your Visit
 
-## Path 1: Visit a Fire Station
+**Thank them:**
 
-See Req 10a for details. This gives you direct insight into what firefighters do and whether the career interests you.
+- Thank the firefighters for their time. They're busy, and they gave you their attention.
+- Send a thank-you note to the fire chief or station manager.
 
-## Path 2: Career Research
+**Debrief with your counselor:**
 
-Choose a fire-related career and research deeply:
+Discuss what you learned:
 
-1. **Training & certification:** What classes or certifications are needed?
-2. **Education:** High school only, or college degree required?
-3. **Experience:** Do you need to start as a volunteer or in entry-level positions?
-4. **Cost:** How much does training cost? Are there programs that pay for training?
-5. **Job prospects:** How many positions exist? Is the field growing or shrinking?
-6. **Salary:** Starting salary and potential for growth?
-7. **Advancement:** What positions can you move into over a career?
-8. **Personal fit:** Do you have the physical capability, temperament, and interests?
+- What types of vehicles and equipment did you see?
+- What fire prevention programs does the community have?
+- How do firefighters train, and how often?
+- What surprised you about the fire station or the job?
 
-**Research sources:**
+**Documentation:**
 
-- Bureau of Labor Statistics (bls.gov) — salary, job outlook, training requirements
-- Fire department websites — career information, local hiring requirements
-- Professional organizations (IAFF — International Association of Firefighters) — career paths, benefits
-- Fire academies in your area — contact them directly about training
-- Talk to firefighters — ask about their career path and challenges
+You might ask the station if they have any pamphlets or business cards you can keep for your records. Some stations give out Fire Safety merit badge certificates or patches to visiting Scouts.
+
+## A Note on Timing
+
+If a call comes in while you're visiting, firefighters will leave to respond to an emergency. Don't take it personally—that's their job. Many stations have had to interrupt or shorten tours because of emergency calls. If that happens, ask if you can reschedule or if any of them can answer a few more questions before they go.
 
 ---
 
-Choose your path and dive deeper.
+You've seen the people and machines that fight fires. Next, think about where fire safety could take you.
 
  {{< drg/next-page
-    text="Understanding fire service careers,"
-    teaser="you're about to choose your own adventure: visit a station or research a career."
-    url="/merit-badges/fire-safety/guide/req10a/" >}}
+    text="You have met people who keep your community safe from fire."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/fire-safety/guide/req11/" >}}
