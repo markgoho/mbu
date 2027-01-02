@@ -2,10 +2,10 @@ import {
   box,
   careers,
   grid,
+  hobby,
   line,
   log,
   split,
-  talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -216,17 +216,6 @@ const plan: WorksheetPlan = {
     ],
   },
   "9.a": careers(undefined, "9a"),
-  "9.b": {
-    prompt:
-      "Which volunteer has helped you? What would you like to do for other Scouts?",
-    fields: [
-      box(
-        "How you could serve as a unit, district, council, regional or national volunteer (9b)",
-        4,
-      ),
-      split(["Training needed", "Expenses"], 4),
-      talk("short-term and long-term goals", 4, "9b"),
-    ],
-  },
+  "9.b": hobby(),
 };
 export default plan;

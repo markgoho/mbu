@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   split,
@@ -159,7 +161,6 @@ const plan: WorksheetPlan = {
       box("When you should portage your boat", 3),
     ],
   },
-
   "3.a": { fields: [earned("Canoeing"), satisfied] },
   "3.b": { fields: [earned("Kayaking"), satisfied] },
   "4.a.1": {
@@ -282,6 +283,7 @@ const plan: WorksheetPlan = {
       equipment("Personal"),
       equipment("Group"),
       tick("Reviewed with counselor"),
+      box("How to pack and protect these items", 4),
     ],
   },
   "9": {
@@ -447,5 +449,7 @@ const plan: WorksheetPlan = {
     prompt: "What happened that the plan didn't expect?",
     fields: [box("How well your plans worked for each trip", 5)],
   },
+  "13.a": careers(undefined, "13a"),
+  "13.b": hobby(),
 };
 export default plan;

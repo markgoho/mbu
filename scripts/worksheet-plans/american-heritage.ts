@@ -1,11 +1,14 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
   split,
+  talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -124,6 +127,25 @@ const plan: WorksheetPlan = {
     ],
   },
   "3.b": {
+    prompt: "What does one source leave out that the other includes?",
+    fields: [
+      line("Event or issue"),
+      grid(
+        "Two sources",
+        ["First source", "Second source"],
+        [
+          ["Source", 0.8],
+          ["How it describes the event or issue", 2],
+        ],
+        4,
+      ),
+      box("How they compare", 4),
+      talk(
+        "how to verify facts and recognize bias, and how this connects to historical perspectives",
+      ),
+    ],
+  },
+  "3.c": {
     prompt: "Where did you last see or hear each one?",
     fields: [
       log(
@@ -144,7 +166,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "3.c": {
+  "3.d": {
     prompt:
       "Your family can be the people who raise you. What would you like to ask them about the past?",
     fields: [
@@ -260,6 +282,21 @@ const plan: WorksheetPlan = {
       tick("Discussed the importance of this location"),
     ],
   },
+  "4.f": {
+    prompt: "What would be lost if only one copy existed?",
+    fields: [
+      line("Site or digital archive you visited (4f)"),
+      split(
+        [
+          "How physical preservation protects history (optional)",
+          "How digital preservation protects history (optional)",
+        ],
+        5,
+      ),
+      tick("Visited the site or digital archive"),
+      tick("Discussed with counselor"),
+    ],
+  },
   "5.a": {
     prompt: "Where could you check whether something in the film is true?",
     fields: [
@@ -271,7 +308,7 @@ const plan: WorksheetPlan = {
         "Second film, and period it is set in",
       ),
       grid(
-        "Two motion pictures (5a)",
+        "Two movies (5a)",
         [
           "How accurate the historical events are",
           "How accurate the characters are",
@@ -320,20 +357,17 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "6": {
-    prompt: "Who gets paid to find, protect or tell the stories of the past?",
+  "5.d": {
+    prompt: "Which story would your patrol not have heard before?",
     fields: [
-      box("Career opportunities in American heritage (optional)", 3),
-      line("The career you picked (6)"),
-      box("How to prepare for this career", 4),
-      split(
-        ["Education required (optional)", "Training required (optional)"],
-        4,
-      ),
-      tick(
-        "Discussed the career opportunities, and the education and training for the one you picked",
-      ),
+      line("Your project, and the story it tells (5d)"),
+      box("How it connects to American traditions or values", 5),
+      tick("Created the project"),
+      tick("Shared it with your patrol or troop"),
+      tick("Shared it with counselor"),
     ],
   },
+  "6.a": careers(undefined, "6a"),
+  "6.b": hobby(),
 };
 export default plan;

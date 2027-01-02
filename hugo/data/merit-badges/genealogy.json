@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Genealogy.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -16,35 +16,29 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor what the words genealogy, ancestor, and descendant mean.",
+          "text": "Explain to your counselor what the words genealogy, ancestor, and descendant mean. Give an example of each from your family or another family.",
           "resources": [
             {
-              "title": "What Is Genealogy? Terminology (video)",
-              "url": "https://www.youtube.com/watch?v=7V-nmASSPRk"
+              "title": "What is Genealogy? (video)",
+              "url": "https://youtu.be/7V-nmASSPRk"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain what a family tree is and what information would be kept there.",
+          "text": "Explain what a pedigree chart is and what information may be recorded there.",
           "resources": [
             {
-              "title": "The Family Tree (video)",
-              "url": "https://www.youtube.com/watch?v=PM79Epw_cp8"
+              "title": "What are Pedigree Charts and Family Group Sheets (video)",
+              "url": "https://youtu.be/mLJhNZk-BGg"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Explain what a family group record is and what information would be kept there.",
-          "resources": [
-            {
-              "title": "What Are Family Group Sheets and Pedigree Charts? (video)",
-              "url": "https://www.youtube.com/watch?v=mLJhNZk-BGg"
-            }
-          ]
+          "text": "Explain what a family group sheet is and what information may be recorded there."
         }
       ],
       "subrequirement_mode": {
@@ -59,22 +53,22 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Create a timeline for yourself or for a relative. Then write a short biography based on that timeline.",
+          "text": "Create a timeline of your life that includes at least five significant events. Then, write a short biography with at least one complete sentence for each event on your timeline.",
           "resources": [
             {
-              "title": "All About Timelines (video)",
-              "url": "https://youtu.be/_hKMBqEUE1w&t=95"
+              "title": "Timelines for Kids (video)",
+              "url": "https://youtu.be/o50HA6QTxj0"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Keep a journal for six weeks. You must write in it at least once a week.",
+          "text": "Keep a journal for three weeks. Write at least three daily entries (of at least two sentences each) on three different days of each week documenting memorable events during that period.",
           "resources": [
             {
-              "title": "How to Journal (video)",
-              "url": "https://www.youtube.com/watch?v=TKOrVpuvvMA&t=52s"
+              "title": "How To Journal (video)",
+              "url": "https://youtu.be/TKOrVpuvvMA"
             }
           ]
         }
@@ -87,11 +81,11 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "With your parent or guardian's help, choose a relative or a family acquaintance you can interview in person, by telephone, or by email or letter. Record the information you collect so you do not forget it.",
+      "text": "With the help of a trusted adult, choose an older relative or family acquaintance whom you can interview about their life. Ask them what challenges they lived through, how they overcame them, and what lessons you can apply to your life today. Write a paragraph summarizing what you learned about their life and discuss the lessons you learned with your counselor.",
       "resources": [
         {
-          "title": "How to Master the Art of Interviewing With 5 Easy Journalist Techniques (video)",
-          "url": "https://www.youtube.com/watch?v=NWDL_UYMc7Q"
+          "title": "12 Tips for Interviewing Family (video)",
+          "url": "https://youtu.be/NSlAUPepm40"
         }
       ]
     },
@@ -103,45 +97,22 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Name three types of physical genealogical resources and where you can find them, and explain how these resources can help you chart your family tree.",
-          "resources": [
-            {
-              "title": "8 Places to Look for an Ancestor's Birth Record (video)",
-              "url": "https://www.youtube.com/watch?v=vhCBJEAdzkM"
-            }
-          ]
+          "text": "Name five types of resources that could contain evidence of individuals' lives and what information those resources might include."
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Name three types of digital genealogical resources and where you can find them, and explain how these resources can help you chart your family tree.",
-          "resources": [
-            {
-              "title": "7 Free Genealogy Websites (video)",
-              "url": "https://www.youtube.com/watch?v=WQ6ELtmhnyQ"
-            }
-          ]
+          "text": "Obtain at least one historical document that provides genealogical evidence you could record on your multi-generational or pedigree chart or family group sheet."
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Obtain at least one genealogical document that supports an event that is or can be recorded on your pedigree chart or family group record."
+          "text": "Explain to your counselor how to analyze the historical resource above and how to identify the family history information it contains."
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Tell how you found it and how you would evaluate the genealogical information you found for requirement 4(c)."
-        },
-        {
-          "req_id": "e",
-          "path": "4.e",
-          "text": "Tell a likely place to find these type of genealogical records: marriage record, census record, birth record, and burial information.",
-          "resources": [
-            {
-              "title": "Vital Records (video)",
-              "url": "https://www.youtube.com/watch?v=N5NT3-zvRhs"
-            }
-          ]
+          "text": "Discuss with your counselor why it is important to verify information with different sources."
         }
       ],
       "subrequirement_mode": {
@@ -160,7 +131,7 @@
           "resources": [
             {
               "title": "Why Join a Genealogical Society (video)",
-              "url": "https://www.youtube.com/watch?v=bkMS7rfYK4s"
+              "url": "https://youtu.be/bkMS7rfYK4s"
             }
           ]
         },
@@ -170,8 +141,8 @@
           "text": "A professional genealogist (someone who gets paid for doing genealogical research)",
           "resources": [
             {
-              "title": "How to Hire a Professional Genealogist (video)",
-              "url": "https://www.youtube.com/watch?v=qDSXuz8l9es"
+              "title": "How To Hire a Professional Genealogist (video)",
+              "url": "https://youtu.be/qDSXuz8l9es"
             }
           ]
         },
@@ -182,7 +153,7 @@
           "resources": [
             {
               "title": "Facebook Surname Groups (video)",
-              "url": "https://www.youtube.com/watch?v=fv9vpbktRhs"
+              "url": "https://youtu.be/fv9vpbktRhs"
             }
           ]
         },
@@ -193,7 +164,7 @@
           "resources": [
             {
               "title": "Getting Started With the Genealogy Center (video)",
-              "url": "https://www.youtube.com/watch?v=Umga_tVIME8"
+              "url": "https://youtu.be/Umga_tVIME8"
             }
           ]
         },
@@ -203,8 +174,8 @@
           "text": "A genealogical record repository of any type (courthouse, genealogical library, state or national archive, state library, etc.)",
           "resources": [
             {
-              "title": "Where to Find Records for Family History Research (video)",
-              "url": "https://www.youtube.com/watch?v=9HH-dtvTSOw"
+              "title": "Where To Find Records for Family History Research (video)",
+              "url": "https://youtu.be/9HH-dtvTSOw"
             }
           ]
         }
@@ -217,68 +188,121 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Begin your family tree by listing yourself and include at least two additional generations. You may complete this requirement by using the chart provided in the Genealogy merit badge pamphlet or the genealogy software program of your choice.",
-      "resources": [
-        {
-          "title": "How to Make a Family Tree (on Paper, Not Online To Avoid Putting Private Information Online) (video)",
-          "url": "https://www.youtube.com/watch?v=Ci55EXJtlDM"
-        }
-      ]
-    },
-    {
-      "req_id": "7",
-      "path": "7",
-      "text": "Complete a family group record form, listing yourself and your brothers and sisters as the children. On another family group record form, show your parent or guardian and his or her brothers and sisters as the children. This requirement may be completed using the chart provided or the genealogy software program of your choice.",
-      "resources": [
-        {
-          "title": "How To Use Family Group Sheets (video)",
-          "url": "https://youtu.be/nb2C3z7C_R8"
-        }
-      ]
-    },
-    {
-      "req_id": "8",
-      "path": "8",
-      "text": "Do the following:",
+      "text": "Complete TWO of the following projects:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "8.a",
-          "text": "Explain the effect computers and the internet are having on the world of genealogy.",
+          "path": "6.a",
+          "text": "Complete at least three generations on a pedigree chart for yourself or another person. Include the primary person, their parents, and both sets of grandparents, along with dates and places of known life events. You may complete this requirement by using the pedigree chart linked in the Genealogy merit badge or the genealogy software program of your choice.",
           "resources": [
             {
-              "title": "How to Use Internet Archive for Genealogy (video)",
-              "url": "https://www.youtube.com/watch?v=Ltc0EjJzB5k"
+              "title": "Family Group Record (PDF)",
+              "url": "https://www.ancestrycdn.com/legacy/pdf/trees/charts/famgrec.pdf"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "8.b",
-          "text": "Explain how photography (including microfilming) has influenced genealogy.",
+          "path": "6.b",
+          "text": "Complete two family group sheets for one person. The first should have the person listed as a parent with their children. The second should have the person listed as a child with their parents. For example, you can select your parents or grandparents. This may be completed using the family group sheet provided or the genealogy software program of your choice. Discuss your research process with your counselor.",
           "resources": [
             {
-              "title": "Getting Involved: Quick Name Review (video)",
-              "url": "https://www.youtube.com/watch?v=tP-m8IWX6vU&ab_channel=FamilyHistorywithChris"
+              "title": "Step-by-Step Scrapbook Journal Tutorial (video)",
+              "url": "https://youtu.be/iYVbnBGTkTI"
+            },
+            {
+              "title": "Visible Thinking Routine (video)",
+              "url": "https://youtu.be/1DUfNSv0vyo"
             }
           ]
         },
         {
           "req_id": "c",
-          "path": "8.c",
-          "text": "Explain how record indexing works and how that has influenced genealogy.",
+          "path": "6.c",
+          "text": "Create a family scrapbook with at least 10 items about your immediate or extended family. Include photographs, stories, postcards, letters, newspaper clippings, or other items of sentimental value. Discuss what you learned about yourself and your family with your counselor.",
           "resources": [
             {
-              "title": "Getting Involved: Quick Name Review (video)",
-              "url": "https://www.youtube.com/watch?v=tP-m8IWX6vU&ab_channel=FamilyHistorywithChris"
+              "title": "Step-by-Step Scrapbook Journal Tutorial (video)",
+              "url": "https://youtu.be/iYVbnBGTkTI"
             },
             {
-              "title": "How to Get Involved with Family Search on your Phone (video)",
-              "url": "https://www.youtube.com/watch?v=cFjbF7sGNoA"
-            },
+              "title": "Visible Thinking Routine (video)",
+              "url": "https://youtu.be/1DUfNSv0vyo"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "6.d",
+          "text": "Select a favorite family recipe. Prepare the recipe with at least one member of your family. Discuss your experience with your counselor."
+        },
+        {
+          "req_id": "e",
+          "path": "6.e",
+          "text": "Select an ancestor or a person from another family of your choice. Find and analyze at least five historical sources of genealogical information about that person. Record what you see, think, and wonder about each source. Write a summary of what you learned and discuss your research process with your counselor."
+        },
+        {
+          "req_id": "f",
+          "path": "6.f",
+          "text": "Research information about your ancestral homelands. Research its history, heritage, language, and culture. Create a visual display of what you learned and share it with your troop or a member of your family. Discuss your research process with your counselor."
+        },
+        {
+          "req_id": "g",
+          "path": "6.g",
+          "text": "Look around your house or a family member's house for a photo, heirloom, or record connected to your family history. The item can be new or old. Interview a family member about the details, memories, and stories associated with it. Write a summary of what you learned and discuss your research process with your counselor."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 2
+      }
+    },
+    {
+      "req_id": "7",
+      "path": "7",
+      "text": "Explain how the following technological advances have helped genealogy researchers:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "7.a",
+          "text": "Photography (including microfilm and digital images)",
+          "resources": [
             {
-              "title": "Family Search: Get Involved Introduction (video)",
-              "url": "https://www.youtube.com/watch?v=fzd619Xv7N8"
+              "title": "How To Use Microfilm and Microfiche (video)",
+              "url": "https://youtu.be/HxXhLhTHkD0"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "7.b",
+          "text": "Record indexing",
+          "resources": [
+            {
+              "title": "Getting Started with Family Search Indexing (video)",
+              "url": "https://youtu.be/M2uHGFQsX4o"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "7.c",
+          "text": "Computers and the internet",
+          "resources": [
+            {
+              "title": "How To Organize Your Family History Research (video)",
+              "url": "https://youtu.be/ptbeoysBNj4"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "7.d",
+          "text": "DNA testing",
+          "resources": [
+            {
+              "title": "CeCe Moore Explains How Genetic Genealogy Works (video)",
+              "url": "https://youtu.be/8Jr_xAJRh9U"
             }
           ]
         }
@@ -288,9 +312,68 @@
       }
     },
     {
+      "req_id": "8",
+      "path": "8",
+      "text": "Discuss each of the following with your counselor:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "8.a",
+          "text": "The most interesting thing you learned about genealogy research or your personal family history",
+          "resources": [
+            {
+              "title": "The Importance of Knowing Your Family History (video)",
+              "url": "https://youtu.be/s8GJUugkjr8"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "8.b",
+          "text": "What else you wonder about your family history"
+        },
+        {
+          "req_id": "c",
+          "path": "8.c",
+          "text": "How learning about your family history can help you live the Scout Oath and Law"
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
       "req_id": "9",
       "path": "9",
-      "text": "Discuss what you have learned about your family and your family members through your genealogical research."
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "9.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "The Role of a Genetic Genealogist (video)",
+              "url": "https://youtu.be/mcDlVGrz1YY"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "9.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Family History Hobby Helps Preserve Memories, Discover Connections (video)",
+              "url": "https://youtu.be/6RhK59nnd5M"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

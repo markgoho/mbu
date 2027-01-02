@@ -1,4 +1,4 @@
-{{- /* Finds one requirement in hugo/data/merit-badges/<badge>.json by its
+{{- /* Finds one requirement in the badge's guide data (drg/badge-data.html) by its
   dotted path ("2.c", "1.b.1"), so counselor pages quote the synced text
   and never retype it.
 
@@ -8,7 +8,7 @@
   ("2c", "1b1"); a named option is spelled out ("6 Horse, b"). Fails the build when the badge or path is missing. */ -}}
 {{- $badge := .badge | default .page.Params.badge | default .page.CurrentSection.Params.badge -}}
 {{- if not $badge }}{{ errorf "mbc/req: no badge for %s (set `badge` in front matter)" .page.RelPermalink }}{{ end -}}
-{{- $data := index hugo.Data "merit-badges" $badge -}}
+{{- $data := partial "drg/badge-data.html" $badge -}}
 {{- if not $data }}{{ errorf "mbc/req: no data file for badge %q" $badge }}{{ end -}}
 {{- $found := false -}}
 {{- $nodes := $data.requirements -}}

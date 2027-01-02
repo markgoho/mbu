@@ -6,12 +6,12 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Communication.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do ONE of the following:",
+      "text": "Track Communication Activities. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -23,60 +23,39 @@
               "url": "https://youtu.be/BW82k7lwI_U"
             },
             {
-              "title": "Download a Communication Log Template (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Communications/Communication%20Log.docx"
+              "title": "Communication Log Template (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Communications/Communication%20Log.pdf"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "For three days, keep a journal of your listening experiences. Identify one example of each of the following, and discuss with your counselor when you have listened to:",
-          "subrequirements": [
-            {
-              "req_id": "1",
-              "path": "1.b.1",
-              "text": "Obtain information."
-            },
-            {
-              "req_id": "2",
-              "path": "1.b.2",
-              "text": "Be persuaded."
-            },
-            {
-              "req_id": "3",
-              "path": "1.b.3",
-              "text": "Appreciate or enjoy something."
-            },
-            {
-              "req_id": "4",
-              "path": "1.b.4",
-              "text": "Understand someone's feelings."
-            }
-          ],
-          "subrequirement_mode": {
-            "type": "all"
-          },
+          "text": "For three days, keep a journal of your listening experiences. Identify one example of each of the following, and discuss with your counselor when you have listened to each: obtain information, be persuaded, appreciate or enjoy something, and understand someone's feelings.",
           "resources": [
             {
               "title": "Informative Speech (video)",
-              "url": "https://youtu.be/x2dxh8xc68E?si=-npAmT7dc7dImnU8"
+              "url": "https://youtu.be/x2dxh8xc68E"
             },
             {
-              "title": "What is Persuation (video)",
-              "url": "https://youtu.be/lAxMdswA_-s?si=6bkXp98gVYING_RC"
+              "title": "Printable Journal Template (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Communications/Listening_Journal_Template.pdf"
             },
             {
-              "title": "Want to Add More Joy to Your Life? Here's How (video)",
-              "url": "https://youtu.be/Ljlkvmn0RKk?si=OcaZ410bKns19a4r"
+              "title": "What Is Persuation? (video)",
+              "url": "https://youtu.be/lAxMdswA_-s"
+            },
+            {
+              "title": "Want To Add More Joy to Your Life? Here's How (video)",
+              "url": "https://youtu.be/Ljlkvmn0RKk"
             },
             {
               "title": "Listening Skills for Conflict Resolution (video)",
-              "url": "https://youtu.be/_Of_YO0-B4k?si=UmVlPT5mxa25Ud-C"
+              "url": "https://youtu.be/_Of_YO0-B4k"
             },
             {
-              "title": "How to Improve Your Listening Skills (video)",
-              "url": "https://youtu.be/D6-MIeRr1e8?si=y9CaTS-PSqosBVdr"
+              "title": "How To Improve Your Listening Skills (video)",
+              "url": "https://youtu.be/D6-MIeRr1e8"
             }
           ]
         },
@@ -97,16 +76,16 @@
           "text": "List as many ways as you can think of to communicate with others (face-to-face, by telephone, letter, email, text messages, social media, and so on). For each type of communication, discuss with your counselor an instance when that method might not be appropriate or effective.",
           "resources": [
             {
-              "title": "Communication Skills (video)",
-              "url": "https://youtu.be/2JG9AC0ZxuY?si=dDktq_g5tH8UjIHB"
-            },
-            {
               "title": "Communicating While Scuba Diving (website)",
               "url": "https://scoutlife.org/outdoors/181688/how-to-communicate-underwater-when-scuba-diving/"
             },
             {
               "title": "Communicating While Climbing (website)",
               "url": "https://scoutlife.org/outdoors/outdoorarticles/3591/calls-for-climbers-and-belayers/"
+            },
+            {
+              "title": "Communication Skills (video)",
+              "url": "https://youtu.be/2JG9AC0ZxuY"
             }
           ]
         }
@@ -119,7 +98,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do ONE of the following:",
+      "text": "Build Your Presentation. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -160,7 +139,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Write a five-minute speech. Give it at a meeting of a group.",
+      "text": "Five-Minute Speech. Write a five-minute speech. Give it at a meeting of a group.",
       "resources": [
         {
           "title": "Types of Speeches (video)",
@@ -179,7 +158,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Interview someone you know fairly well, like, or respect because of his or her position, talent, career, or life experiences. Listen actively to learn as much as you can about the person. Then prepare and deliver to your counselor an introduction of the person as though this person were to be a guest speaker, and include reasons why the audience would want to hear this person speak. Show how you would call to invite this person to speak.",
+      "text": "Introduction Speech. Interview someone you know fairly well, like, or respect because of his or her position, talent, career, or life experiences. Listen actively to learn as much as you can about the person. Then prepare and deliver to your counselor an introduction of the person as though this person were to be a guest speaker, and include reasons why the audience would want to hear this person speak. Show how you would call to invite this person to speak.",
       "resources": [
         {
           "title": "How to Introduce Your Guest Speaker (website)",
@@ -190,7 +169,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Attend a public meeting (city council, school board, debate) approved by your counselor where several points of view are given on a single issue. Practice active listening skills and take careful notes of each point of view. Prepare an objective report that includes all points of view that were expressed, and share this with your counselor.",
+      "text": "Attending A Public Meeting. Attend a public meeting (city council, school board, debate) approved by your counselor where several points of view are given on a single issue. Practice active listening skills and take careful notes of each point of view. Prepare an objective report that includes all points of view that were expressed, and share this with your counselor.",
       "resources": [
         {
           "title": "3 Note-Taking Methods in 3 Minutes (video)",
@@ -205,7 +184,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "With your counselor's approval, develop a plan to teach a skill or inform someone about something. Prepare teaching aids for your plan. Carry out your plan. With your counselor, determine whether the person has learned what you intended.",
+      "text": "Peer-to-Peer Teaching. With your counselor's approval, develop a plan to teach a skill or inform someone about something. Prepare teaching aids for your plan. Carry out your plan. With your counselor, determine whether the person has learned what you intended.",
       "resources": [
         {
           "title": "Scouting's Teaching EDGE (video)",
@@ -216,7 +195,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do ONE of the following:",
+      "text": "Express Your Opinion. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -284,7 +263,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Plan a troop or crew court of honor, campfire program, or an interfaith worship service. Have the patrol leaders' council approve it, then write the script and prepare the program. Serve as master of ceremonies.",
+      "text": "Organizing Your Scout Ceremony. Plan a troop or crew court of honor, campfire program, interfaith worship service, or a similar event approved by your counselor. Have the patrol leaders' council approve it, then write the script and prepare the program. Serve as master of ceremonies. Afterward, discuss the plan and the result with your counselor.",
       "resources": [
         {
           "title": "Troop Program Features (website)",
@@ -303,12 +282,12 @@
           "url": "https://troopleader.scouting.org/ceremonies/eagle-courts-of-honor/"
         },
         {
-          "title": "Campfire Planning form (PDF)",
+          "title": "Campfire Planning Form (PDF)",
           "url": "https://filestore.scouting.org/filestore/pdf/33696.pdf"
         },
         {
-          "title": "Campfire Planning (website)",
-          "url": "https://dragon.sleepdeprived.ca/songbook/campfire_planning.htm"
+          "title": "Read, Reflect, Lead (video)",
+          "url": "https://youtu.be/mVaPpgo7Ags"
         },
         {
           "title": "Interfaith Worship Service (PDF)",
@@ -319,7 +298,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Find out about three career opportunities in communication. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
+      "text": "Communication Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
           "title": "Meet Technical Writers at Google (video)",

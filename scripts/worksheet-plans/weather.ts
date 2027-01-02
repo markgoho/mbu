@@ -1,3 +1,4 @@
+import { careers, hobby } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const plan: WorksheetPlan = {
@@ -180,29 +181,7 @@ const plan: WorksheetPlan = {
       { kind: "tick", label: "Gave the talk" },
     ],
   },
-  "12": {
-    fields: [
-      { kind: "line", labels: ["Career you researched"] },
-      {
-        kind: "grid",
-        label: "What you found",
-        rows: [
-          "Training and education",
-          "Costs",
-          "Job prospects",
-          "Salary",
-          "Job duties",
-          "Career advancement",
-        ],
-        cols: [{ name: "Findings", w: 1 }],
-        lines: 2,
-      },
-      {
-        kind: "talk",
-        label: "Notes for your talk: what might make it interesting",
-        lines: 2,
-      },
-    ],
-  },
+  "12.a": careers(undefined, "12a"),
+  "12.b": hobby(),
 };
 export default plan;

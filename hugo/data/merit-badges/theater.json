@@ -6,137 +6,118 @@
   "eagle_required": false,
   "category": "Arts and Crafts",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Theater.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "See or read three full-length plays. Write a review of each. Discuss with your counselor the plot or story. If you chose to watch the plays, comment on the acting and the staging. Note: Watching plays on television, video, or as a movie is not permitted.",
+      "text": "Before working on other requirements, learn about and describe to your counselor the following jobs on a stage play or musical:",
       "resources": [
         {
-          "title": "Theatre Merit Badge (video)",
-          "url": "https://youtu.be/wj2tyVAYlMg"
+          "title": "Learn About Job Roles in the Theatre! (video)",
+          "url": "https://youtu.be/frgpWqnsSpk"
+        },
+        {
+          "title": "Theatre Job Descriptions (website)",
+          "url": "https://theatre29.org/job-descriptions"
         }
-      ]
+      ],
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "1.a",
+          "text": "Actor"
+        },
+        {
+          "req_id": "b",
+          "path": "1.b",
+          "text": "Choreographer"
+        },
+        {
+          "req_id": "c",
+          "path": "1.c",
+          "text": "Designers (sound, lights, costumes, and special effects)"
+        },
+        {
+          "req_id": "d",
+          "path": "1.d",
+          "text": "Director and musical director"
+        },
+        {
+          "req_id": "e",
+          "path": "1.e",
+          "text": "Props coordinator"
+        },
+        {
+          "req_id": "f",
+          "path": "1.f",
+          "text": "Scenic carpenter or stage technician or wardrobe manager"
+        },
+        {
+          "req_id": "g",
+          "path": "1.g",
+          "text": "Stage manager or technical director"
+        },
+        {
+          "req_id": "h",
+          "path": "1.h",
+          "text": "Writer"
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
     },
     {
       "req_id": "2",
       "path": "2",
-      "text": "Write a one-act play that will take at least 10 minutes to perform. The play must have a main character, conflict, and a climax.",
+      "text": "Research and discuss the safety precautions needed to keep the performers and crew safe backstage and onstage. These could range from first aid supplies to making the backstage area safe to staying safe while performing or serving as crew during the actual performance.",
       "resources": [
         {
-          "title": "How to Write a One-Act Play (video)",
-          "url": "https://youtu.be/ZRTuslMz2Rw?si=cy09j4rU7f5-l9_O"
+          "title": "Health & Safety at the Theatre (video)",
+          "url": "https://youtu.be/aimbdaczHCQ"
         }
       ]
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Discuss with your counselor the safety precautions that should be practiced when working in a theater to protect the cast and crew. Then do THREE of the following:",
-      "resources": [
-        {
-          "title": "General Safety in the Theatre (video)",
-          "url": "https://youtu.be/4dGuuOgzK5U?si=9KtI0d1RU7ruD-Yg"
-        }
-      ],
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "3.a",
-          "text": "Act a major part in a full-length play; or act a part in three one-act plays."
-        },
-        {
-          "req_id": "b",
-          "path": "3.b",
-          "text": "Direct a play. Cast, rehearse, and stage it. The play must be at least 10 minutes long."
-        },
-        {
-          "req_id": "c",
-          "path": "3.c",
-          "text": "Design the set for a play or a theatrical production. Make a model of it."
-        },
-        {
-          "req_id": "d",
-          "path": "3.d",
-          "text": "Design the costumes for five characters in a theatrical production set in a historical time."
-        },
-        {
-          "req_id": "e",
-          "path": "3.e",
-          "text": "Show skill in hair and makeup design. Make up yourself or a friend as a historical figure, a clown, an extraterrestrial, or a monster as directed."
-        },
-        {
-          "req_id": "f",
-          "path": "3.f",
-          "text": "With your counselor's approval, help with the building and painting of the scenery for a theatrical production."
-        },
-        {
-          "req_id": "g",
-          "path": "3.g",
-          "text": "With your counselor's approval, design the lighting for a play; or help install, focus, color, program, and operate the lighting for a theatrical production."
-        },
-        {
-          "req_id": "h",
-          "path": "3.h",
-          "text": "With your counselor's approval, help install, focus, equalize, program, and operate the sound for a theatrical production."
-        },
-        {
-          "req_id": "i",
-          "path": "3.i",
-          "text": "Serve as the stage manager for a theatrical production. Document all cues and stage setups in your calling script."
-        },
-        {
-          "req_id": "j",
-          "path": "3.j",
-          "text": "Serve as musical director for a musical theater production."
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "select",
-        "count": 3
-      }
+      "text": "Watch one play, either live or a filmed/streaming performance of a live production. As you watch, based on the research you did on specific jobs in the theater, take notes on writing, direction, and design elements. Observe how the actors tell the story and note what you liked. Select three items that stood out to you from the production and discuss them with your counselor."
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Mime or pantomime any ONE of the following, chosen by your counselor.",
-      "resources": [
-        {
-          "title": "What is Pantomime? (video)",
-          "url": "https://youtu.be/fLTXMZj2saE"
-        }
-      ],
+      "text": "Watch one musical, either live or a filmed/streaming performance of a live production. As you watch, based on the research you did on specific jobs in the theater, take notes on writing, choreography, musical direction, and specific design elements. Select three items that stood out to you from the production and discuss them with your counselor. Also, discuss what makes a musical different from a straight play."
+    },
+    {
+      "req_id": "5",
+      "path": "5",
+      "text": "Pick ONE of the following roles in a community or school theater or in a professional setting, and either carry out the responsibility or shadow or assist another who does so, and describe the experience to your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "4.a",
-          "text": "You have come into a large room. It is full of pictures, furniture, and other things of interest."
+          "path": "5.a",
+          "text": "Wardrobe, lighting, props or sound crew of a play or musical"
         },
         {
           "req_id": "b",
-          "path": "4.b",
-          "text": "As you are getting on a bus, your books fall into a puddle. By the time you pick them up, the bus has driven off."
+          "path": "5.b",
+          "text": "Stage manager"
         },
         {
           "req_id": "c",
-          "path": "4.c",
-          "text": "You have failed a school test. You are talking with your teacher, who does not buy your story."
+          "path": "5.c",
+          "text": "Hair and makeup crew"
         },
         {
           "req_id": "d",
-          "path": "4.d",
-          "text": "You are at camp with a new Scout. You try to help them pass a cooking test. The Scout learns very slowly."
+          "path": "5.d",
+          "text": "Production manager, technical director, or musical director"
         },
         {
           "req_id": "e",
-          "path": "4.e",
-          "text": "You are at a banquet. The meat is good. You don't like the vegetable. The dessert is ice cream."
-        },
-        {
-          "req_id": "f",
-          "path": "4.f",
-          "text": "You are a circus performer such as a juggler, high-wire artist, or lion tamer doing a routine."
+          "path": "5.e",
+          "text": "Perform a significant role in your school play (could be acting, directing)."
         }
       ],
       "subrequirement_mode": {
@@ -145,15 +126,47 @@
       }
     },
     {
-      "req_id": "5",
-      "path": "5",
-      "text": "Explain the following: proscenium arch, central or arena staging, center stage, stage right, stage left, downstage, upstage, stage crew, flies, portal, cyclorama, stage brace, spotlight, floodlight, lighting control board, sound mixing desk, thrust staging, ground plans, and sightlines.",
+      "req_id": "6",
+      "path": "6",
+      "text": "Do ONE of the following:",
       "resources": [
         {
-          "title": "Stage Anatomy (video)",
-          "url": "https://youtu.be/ju6Q_0jXFE0?si=vimJx4FEihmqE6T_"
+          "title": "Is Theater Suitable as a Hobby or Professional Career Path? (website)",
+          "url": "https://teatrino.org/theater-hobby-professional-career/"
         }
-      ]
+      ],
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "5 Jobs for People Who Love Theater (video)",
+              "url": "https://youtu.be/lq0RuQvZkC4"
+            },
+            {
+              "title": "Careers in Theatre (video)",
+              "url": "https://youtu.be/tV6hdUDJFbI"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Practical Benefits of Theatre—Transferable Skills for Any Career (video)",
+              "url": "https://youtu.be/ITnA3ISD_28"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

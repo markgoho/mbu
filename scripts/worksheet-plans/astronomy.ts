@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   draw,
   grid,
   hobby,
@@ -7,7 +8,6 @@ import {
   log,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -197,8 +197,18 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.d": {
-    prompt: "Where are we when we look at it?",
-    fields: [box("What we see", 4)],
+    prompt: "What could dust, damp or a bump do to a lens?",
+    fields: [
+      grid(
+        "Proper care and storage",
+        ["At home", "In the field"],
+        [
+          ["Telescopes", 1],
+          ["Binoculars", 1],
+        ],
+        4,
+      ),
+    ],
   },
   "5.a": {
     prompt:
@@ -263,9 +273,9 @@ const plan: WorksheetPlan = {
     ],
   },
   "6.b": {
-    prompt: "What on the horizon could you line the Moon up with each time?",
+    prompt: "What could you line the moon up with each time?",
     fields: [
-      line("Hour", "Place"),
+      line("Time", "Place"),
       draw(
         [
           "Sketch 1: phase, position and landmarks (date optional)",
@@ -282,8 +292,9 @@ const plan: WorksheetPlan = {
       ),
       box("The changes you observed, explained", 4),
       tick(
-        "Sketched by direct observation: same hour and place, four nights or days within a week",
+        "Observed on four different days in a single week, at the same time and place",
       ),
+      tick("Made at least one sketch from the actual sky"),
     ],
   },
   "6.c": {
@@ -344,15 +355,13 @@ const plan: WorksheetPlan = {
       line("Planetarium or observatory", "Date (optional)"),
       {
         kind: "grid",
-        label: "For your report, scrapbook or video",
+        label: "For your report, scrapbook or video (optional)",
         rows: "children",
         cols: [{ name: "Your notes", w: 1.6 }],
         lines: 4,
       },
       tick("Visited the planetarium or observatory"),
-      tick(
-        "Submitted a written report, scrapbook or video presentation to counselor",
-      ),
+      tick("Prepared a written report, scrapbook or video presentation"),
     ],
   },
   "8.b": {
@@ -433,7 +442,7 @@ const plan: WorksheetPlan = {
       tick("Used it to observe planets, comets, galaxies or the Sun"),
     ],
   },
-  "9.a": threeCareers(),
-  "9.b": hobby("Personal hobby", "Additional training"),
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

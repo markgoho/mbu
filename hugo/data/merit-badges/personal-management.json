@@ -6,12 +6,12 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Management.pdf",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Major Expense. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -115,7 +115,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do the following:",
+      "text": "Budgets. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -155,7 +155,13 @@
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Track and record your actual income, expenses, and savings for 13 consecutive weeks (the same 13-week period for which you budgeted). (You may use the forms provided in the Personal Management merit badge pamphlet, devise your own, or use a computer-generated version.) When complete, present the records showing the results to your counselor."
+          "text": "Track and record your actual income, expenses, and savings for 13 consecutive weeks (the same 13-week period for which you budgeted). (You may use the forms linked in the Personal Management merit badge, devise your own, or use a computer-generated version.) When complete, present the records showing the results to your counselor.",
+          "resources": [
+            {
+              "title": "13-Week Income and Expense Tracker (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Management/13-Week%20Income%20and%20Expense%20Tracker_OCT2026.pdf"
+            }
+          ]
         },
         {
           "req_id": "d",
@@ -170,7 +176,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Discuss with your counselor FIVE of the following concepts:",
+      "text": "Money Concepts. Discuss with your counselor FIVE of the following concepts:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -239,7 +245,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Explain the following to your counselor:",
+      "text": "Savings and Investing. Explain the following to your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -308,7 +314,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Explain to your counselor what the following investments are and how each works:",
+      "text": "Investments. Explain to your counselor what the following investments are and how each works:",
       "resources": [
         {
           "title": "Every Type of Investment Explained (video)",
@@ -354,7 +360,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Explain to your counselor why people might purchase the following types of insurance and how they work:",
+      "text": "Insurance. Explain to your counselor why people might purchase the following types of insurance and how they work:",
       "resources": [
         {
           "title": "Different Types of Insurance and Why You Need Them (website)",
@@ -390,7 +396,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Explain to your counselor the following:",
+      "text": "Borrowing. Explain to your counselor the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -455,7 +461,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Demonstrate to your counselor your understanding of time management by doing the following:",
+      "text": "Time Management Overview. Demonstrate to your counselor your understanding of time management by doing the following:",
       "resources": [
         {
           "title": "Time Management for Teens (video)",
@@ -503,7 +509,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Prepare a written project plan demonstrating the steps below, including the desired outcome. This is a project on paper, not a real-life project. Examples could include planning a camping trip, developing a community service project or a school or religious event, or creating an annual patrol plan with additional activities not already included in the troop annual plan. Discuss your completed project plan with your counselor.",
+      "text": "Project Planning. Prepare a written project plan demonstrating the steps below, including the desired outcome. This is a project on paper, not a real-life project. Examples could include planning a camping trip, developing a community service project or a school or religious event, or creating an annual patrol plan with additional activities not already included in the troop annual plan. Discuss your completed project plan with your counselor.",
       "resources": [
         {
           "title": "How To Create a Project Plan (video)",
@@ -544,7 +550,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Do the following:",
+      "text": "Careers. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",

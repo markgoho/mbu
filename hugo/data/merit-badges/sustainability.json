@@ -7,12 +7,12 @@
   "category": "Conservation",
   "eagle_group": "environment",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Sustainability.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Describe the meaning of sustainability in your own words. Explain the importance of sustainability to society and how you can contribute to fulfilling the needs of current generations without compromising the needs of future generations.",
+      "text": "Importance of Sustainability. Describe the meaning of sustainability in your own words. Explain the importance of sustainability to society and how you can contribute to fulfilling the needs of current generations without compromising the needs of future generations.",
       "resources": [
         {
           "title": "What is Sustainability (video)",
@@ -27,7 +27,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Water. Do ONE of the following and discuss with your counselor:",
+      "text": "Water Sustainability. Do ONE of the following and discuss with your counselor:",
       "resources": [
         {
           "title": "The Water Cycle - Weather and Climate (video)",
@@ -89,7 +89,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Food. Do ONE of the following and discuss with your counselor:",
+      "text": "Eating Sustainably. Do ONE of the following and discuss with your counselor:",
       "resources": [
         {
           "title": "Matter and Energy in Food Webs (video)",
@@ -159,7 +159,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Community. Do ONE of the following and discuss with your counselor:",
+      "text": "Sustainability in Communities. Do ONE of the following and discuss with your counselor:",
       "resources": [
         {
           "title": "Impacts of Urbanization (video)",
@@ -221,7 +221,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Energy. Do ONE of the following and discuss with your counselor:",
+      "text": "Sustainable Energy. Do ONE of the following and discuss with your counselor:",
       "resources": [
         {
           "title": "Energy Resources (video)",
@@ -325,43 +325,43 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do TWO of the following and discuss with your counselor:",
+      "text": "People, Planet, and Sustainability. Do TWO of the following and discuss with your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "The United Nations lists 17 Sustainable Development Goals. These include Zero Hunger, Clean Water and Sanitation, Affordable and Clean Energy, Sustainable Cities and Communities, Responsible Consumption and Production, Climate Action, Life Below Water, and Life on Land. Pick one of these eight and summarize the goal and its current and future impact on you, your family, community, and the world.",
+          "text": "The United Nations lists 17 Sustainable Development Goals. These include Zero Hunger, Clean Water and Sanitation, Affordable and Clean Energy, Sustainable Cities and Communities, Responsible Consumption and Production, Climate Action, Life Below Water, and Life on Land. Pick one of these eight and summarize the goal and its current and future impact on you, your family, your community, and the world.",
           "resources": [
             {
               "title": "Sustainable Development Goals (video)",
-              "url": "https://www.youtube.com/watch?v=M-iJM02m_Hg"
+              "url": "https://youtu.be/M-iJM02m_Hg"
             },
             {
               "title": "Sustainable Goals (video)",
-              "url": "https://www.youtube.com/watch?v=RpqVmvMCmp0"
+              "url": "https://youtu.be/RpqVmvMCmp0"
             },
             {
               "title": "Clean Water Goal (video)",
-              "url": "https://www.youtube.com/watch?v=LCKsU4bPFOQ"
+              "url": "https://youtu.be/LCKsU4bPFOQ"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Identify how the planetary life-support systems (soil, climate, freshwater, atmospheric, nutrient, oceanic, ecosystems, and species) support life on Earth and interact with one another. Share what happens to the planet's sustainability when these systems are disrupted by natural events or human activity.",
+          "text": "Identify how the planetary life-support systems (soil, climate, fresh water, atmospheric, oceanic, and ecosystems) support life on Earth and interact with one another. Share what happens to the planet's sustainability when these systems are disrupted by natural events or human activity.",
           "resources": [
             {
               "title": "Planetary Cycles (video)",
-              "url": "https://www.youtube.com/watch?v=6j5iHvYBIcg"
+              "url": "https://youtu.be/6j5iHvYBIcg"
             },
             {
               "title": "Earth's Systems (video)",
-              "url": "https://www.youtube.com/watch?v=BnpF0ndXk-8"
+              "url": "https://youtu.be/BnpF0ndXk-8"
             },
             {
               "title": "4 Spheres of Earth (video)",
-              "url": "https://www.youtube.com/watch?v=gWHE4ug1xpc"
+              "url": "https://youtu.be/gWHE4ug1xpc"
             }
           ]
         },
@@ -446,20 +446,20 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Do the following:",
+      "text": "Sustainable Scouting. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "On a campout or other outdoor Scouting activity that you attend, make notes on the sustainability practices you and your fellow Scouts practice. Observe transportation, forestry, soil conservation, water resources, habitat, buildings, campsites, and sanitation. Share what you observed and learned with your counselor.",
+          "text": "On a campout or other outdoor Scouting activity that you attend, make notes on the sustainability practices you and your fellow Scouts follow. Observe transportation, forestry, soil conservation, water resources, habitat, buildings, campsites, and sanitation. Share what you observed and learned with your counselor.",
           "resources": [
             {
-              "title": "Sustainable Camping Tips (Packing & Hiking) (video)",
-              "url": "https://www.youtube.com/watch?v=plsDrKpN5dM"
+              "title": "Sustainable Camping Tips (Packiing & Hiking) (video)",
+              "url": "https://youtu.be/plsDrKpN5dM"
             },
             {
-              "title": "What Does LNT Means to Scouts (video)",
-              "url": "https://www.youtube.com/watch?v=oTs29BZzf8U"
+              "title": "What Does Leave No Trace Mean to Scouts? (video)",
+              "url": "https://youtu.be/oTs29BZzf8U"
             }
           ]
         },
@@ -481,15 +481,15 @@
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Identify 5 behavioral changes that you and your family can make to improve the sustainability of your household. Share and discuss each with your counselor.",
+          "text": "Identify five behavioral changes that you and your family can make to improve the sustainability of your household. Share and discuss each with your counselor.",
           "resources": [
             {
-              "title": "Sustainability in Your Life (video)",
-              "url": "https://www.youtube.com/watch?v=kZIrIQDf1nQ"
+              "title": "Sustainability in your Life (video)",
+              "url": "https://youtu.be/kZIrIQDf1nQ"
             },
             {
               "title": "10 Ways to Take Care of the Environment (video)",
-              "url": "https://www.youtube.com/watch?v=X2YgM1Zw4_E"
+              "url": "https://youtu.be/X2YgM1Zw4_E"
             }
           ]
         }
@@ -501,19 +501,19 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Learn about career opportunities in the sustainability field. Pick one and find out the education, training, and experience required. Discuss what you have learned with your counselor and explain why this career might interest you.",
+      "text": "Sustainability Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
           "title": "Career Paths in Sustainability (video)",
-          "url": "https://www.youtube.com/watch?v=u1uQk7UVuvA"
+          "url": "https://youtu.be/u1uQk7UVuvA"
         },
         {
-          "title": "Green Jobs- Building for the Future (video)",
-          "url": "https://www.youtube.com/watch?v=EDA_oLZKITo"
+          "title": "Green Jobs—Building for the Future (video)",
+          "url": "https://youtu.be/EDA_oLZKITo"
         },
         {
-          "title": "Sustainability Careers (video)",
-          "url": "https://www.youtube.com/watch?v=mdVG6glfYi8"
+          "title": "Sustainability. Careers (video)",
+          "url": "https://youtu.be/mdVG6glfYi8"
         }
       ]
     }

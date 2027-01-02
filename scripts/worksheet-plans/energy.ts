@@ -1,164 +1,308 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
-  log,
   n,
   split,
-  threeCareers,
+  talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
-import type {
-  PlanEntry,
-  PlanField,
-  WorksheetPlan,
-} from "../lib/worksheet-plan.ts";
+import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
-/** One of the five pie charts in requirement 6. */
-const chart = (part: string, prompt: string): PlanEntry => ({
-  prompt,
-  fields: [
-    draw([`Pie chart ${part}, if you don't use another sheet`], 165),
-    box(`Important ideas chart ${part} reveals`, 2.4),
-    line("Where you got your information"),
-  ],
-});
+const discussed = tick("Discussed with counselor");
 
 const plan: WorksheetPlan = {
   "1.a": {
     prompt:
-      "As you read, watch or listen, stop at the first thing that puzzles you. What is it?",
-    fields: [
-      line("Title of your source", "Where to find it again (optional)"),
-      tick("Had permission from parent or guardian to use the internet"),
-      split(
-        [
-          "Details that were interesting to you (optional)",
-          "Questions it raises (optional)",
-          "Ideas you do not understand (optional)",
-        ],
-        4.5,
-      ),
-      tick("Discussed all three with counselor"),
-    ],
+      "What did people use for heat and light before electricity? What came before that?",
+    fields: [box("How humans have used energy throughout history", 8)],
   },
   "1.b": {
     prompt:
-      "Look at the ideas you did not understand the first time. Which ones make sense now?",
+      "Which change would you have noticed most if you had lived through it?",
     fields: [
-      tick("Completed requirements 2 to 8 first"),
-      tick("Went back to your source for 1a"),
-      box("What you learned that helps you understand it better", 4),
+      {
+        kind: "grid",
+        label: "Plan for your timeline: at least six major energy milestones",
+        rows: 8,
+        cols: [
+          { name: "Date (optional)", w: 0.7, short: true },
+          { name: "Milestone", w: 1.2 },
+          { name: "How energy use changed society (optional)", w: 1.8 },
+        ],
+        lines: 2,
+      },
+      tick("Created the timeline poster, with drawings or printed images"),
+      discussed,
     ],
   },
   "2.a": {
     prompt:
+      "Walk through one room or one campsite. What is hot, plugged in or under pressure?",
+    fields: [
+      grid(
+        "Five potential energy hazards",
+        n(5),
+        [
+          ["Hazard", 1],
+          ["How to prevent or manage it", 1.6],
+        ],
+        2,
+      ),
+    ],
+  },
+  "2.b": { each: [tick("Demonstrated safe use")] },
+  "3.a": {
+    prompt: "What can make something move, heat up or light up?",
+    fields: [
+      box("Energy is", 2),
+      grid("At least five types of energy", n(5), [["Type", 1]], 1.3),
+      discussed,
+    ],
+  },
+  "3.b": {
+    prompt:
       "For each device: what goes in to make it work, and what comes out?",
     fields: [
       grid(
-        "Three devices",
+        "Three devices from the list",
         n(3),
         [
           ["Device", 0.8],
           ["How it uses energy", 1.4],
           ["Its energy conversions", 1.4],
         ],
-        4.4,
+        4,
       ),
+      discussed,
     ],
   },
-  "2.b": {
+  "3.c": {
     prompt:
       "What could you make turn, light up, warm up or ring? What would supply the energy?",
     fields: [
       tick("Constructed a system that makes at least two energy conversions"),
-      box("Your system, and the energy conversions it makes", 6),
-    ],
-  },
-  "3": {
-    prompt:
-      "Pick something you have seen working. Where does its energy come in, and where does it go?",
-    fields: [
-      box("Your example: how energy moves through it to a useful result", 5),
-    ],
-  },
-  "3.a": {
-    fields: [box("Parts of the system affected by the energy movement", 3)],
-  },
-  "3.b": { fields: [line("Primary source of energy")] },
-  "3.c": { fields: [box("Useful outcomes", 2)] },
-  "3.d": {
-    prompt: "Does all of the energy end up doing the job you wanted?",
-    fields: [box("Energy losses", 3)],
-  },
-  "4": {
-    prompt:
-      "Walk through your home at a quiet time. What is on, warm, humming or letting air in?",
-    fields: [
-      tick("Conducted an energy audit of your home"),
-      box("What you found in the audit (optional)", 4),
-      {
-        ...log("14-day energy log", n(14), [
-          { name: "Date", w: 0.7, short: true },
-          { name: "What you and your family did to reduce energy use", w: 4 },
-        ]),
-        rowHead: "Day",
-      } as PlanField,
-    ],
-    after: [
-      {
-        kind: "talk",
-        label: "Notes for your talk (4): what you learned",
-        lines: 4,
-        done: "Discussed with counselor after the 14 days",
-      },
+      box("Your system, and the energy conversions it makes (optional)", 5),
+      discussed,
     ],
   },
   "4.a": {
     prompt:
-      "Look for a meter, a tank, a woodpile or a fuel gauge. What does each one measure?",
+      "Who sends the electric bill? What do they say about where the power comes from?",
     fields: [
-      {
-        kind: "pick",
-        items: [
-          "Energy used in your home (first table)",
-          "Transportation fuel (second table)",
-        ],
-      },
-      {
-        kind: "grid",
-        label: "4a, if you picked your home: types of energy used there",
-        rows: 5,
-        cols: [
-          { name: "Type of energy", w: 1 },
-          { name: "How it is delivered", w: 1.3 },
-          { name: "How it is measured", w: 1.3 },
-          { name: "Current cost", w: 1 },
-        ],
-        lines: 2,
-      },
-      {
-        kind: "grid",
-        label:
-          "4a, if you picked transportation: trips by car or other vehicle",
-        rows: 9,
-        cols: [
-          { name: "Trip", w: 1.8 },
-          { name: "Miles driven", w: 0.9, short: true },
-          { name: "Trip", w: 1.8 },
-          { name: "Miles driven", w: 0.9, short: true },
-        ],
-        lines: 1.3,
-      },
-      line(
-        "4a, transportation: fuel used",
-        "4a, transportation: miles driven in all",
-        "4a, transportation: miles per gallon",
-      ),
+      split(["Sources for your home", "Sources for your community"], 4),
+      discussed,
     ],
   },
   "4.b": {
+    prompt:
+      "Start at your outlet and work backward. What is the first thing outside?",
+    fields: [draw(["How electricity gets to your house"], 210), discussed],
+  },
+  "5": {
+    prompt: "Which of these have you seen in use near you?",
+    fields: [
+      grid(
+        "Your three options",
+        n(3),
+        [
+          ["Option", 0.8],
+          ["How it generates electricity", 1.5],
+          ["Environmental impact", 1.5],
+        ],
+        4,
+      ),
+    ],
+  },
+  "5.a.1": {
+    fields: [
+      split(
+        [
+          "How batteries store chemical energy",
+          "How it becomes electrical energy",
+        ],
+        5,
+      ),
+      talk(
+        "the impact of battery production, and how to recycle or dispose of batteries",
+        3,
+        "Option A",
+      ),
+    ],
+  },
+  "5.a.2": {
+    fields: [
+      line("Battery you built", "Voltage, if you measured it"),
+      tick("Built a voltaic pile or a fruit battery"),
+      tick("Measured the voltage with a multimeter, or lit a small LED"),
+    ],
+  },
+  "5.b.1": {
+    fields: [
+      split(
+        [
+          "How fossil fuels are mined",
+          "How they are used to produce electricity",
+        ],
+        5,
+      ),
+    ],
+  },
+  "5.b.2": {
+    fields: [
+      box("What you noticed (Option B; optional)", 3),
+      tick("Did the experiment"),
+    ],
+  },
+  "5.c.1": {
+    fields: [
+      {
+        kind: "grid",
+        label: "Countries that use geothermal energy",
+        rows: 4,
+        cols: [
+          { name: "Country", w: 1 },
+          { name: "How it harnesses the energy", w: 2 },
+        ],
+        lines: 2,
+      },
+    ],
+  },
+  "5.c.2": {
+    fields: [
+      draw(["Plan for your model (Option C; optional)"], 120),
+      tick("Built a model of the power plant and reservoir"),
+    ],
+  },
+  "5.d.1": { fields: [box("Water energy is", 5)] },
+  "5.d.2": {
+    fields: [
+      box("What happened in your test (Option D; optional)", 3),
+      tick("Built a mini water wheel"),
+      tick("Tested it"),
+    ],
+  },
+  "5.e.1": {
+    fields: [box("How infrared energy can be used to generate electricity", 5)],
+  },
+  "5.e.2": {
+    fields: [
+      {
+        kind: "grid",
+        label: "Temperatures you compared",
+        rows: 6,
+        cols: [
+          { name: "What you measured", w: 2 },
+          { name: "Temperature", w: 1, short: true },
+        ],
+        lines: 1.3,
+      },
+    ],
+  },
+  "5.f.1": {
+    fields: [
+      box("Nuclear energy is", 3),
+      split(["Fission", "Small modular reactors"], 5),
+    ],
+  },
+  "5.f.2": { fields: [tick("Simulated a chain reaction with dominoes")] },
+  "5.g.1": {
+    fields: [
+      box("Why radio waves are a form of electromagnetic energy", 3),
+      grid(
+        "Three common devices that use radio waves",
+        n(3),
+        [
+          ["Device", 1],
+          ["Energy or information it transmits", 1.8],
+        ],
+        2,
+      ),
+    ],
+  },
+  "5.g.2.a": { fields: [tick("Demonstrated signals")] },
+  "5.g.2.b": { fields: [box("Heating patterns you observed", 3)] },
+  "5.h.1": {
+    fields: [
+      draw(["Your circuit (Option H; optional)"], 110),
+      tick("Built a circuit that uses a solar cell as its energy source"),
+    ],
+  },
+  "5.h.2": {
+    fields: [
+      line("What you cooked (optional)"),
+      tick("Built a solar pizza box oven"),
+      tick("Tested it by cooking something in it"),
+    ],
+  },
+  "5.i.1": {
+    fields: [
+      split(
+        [
+          "U.S. states that use the most wind power",
+          "Foreign countries that use the most",
+        ],
+        4,
+      ),
+    ],
+  },
+  "5.i.2": {
+    fields: [
+      {
+        kind: "grid",
+        label: "Blade variations you tested",
+        rows: 4,
+        cols: [
+          { name: "Blades", w: 1 },
+          { name: "What happened", w: 1.6 },
+        ],
+        lines: 1.6,
+      },
+      tick("Built a small windmill"),
+    ],
+  },
+  "6.a": {
+    prompt:
+      "What should all the slices of a pie chart add up to? Which slice do you expect to be the biggest?",
+    fields: [
+      draw(
+        [
+          "First pie chart of U.S. energy use, if you don't use another sheet",
+          "Second pie chart",
+        ],
+        190,
+      ),
+      line(
+        "Where you got your information (optional)",
+        "Year of the numbers (optional)",
+      ),
+      split(["Your findings (optional)", "Cost impacts (optional)"], 5),
+      tick("Discussed the findings and cost impacts with counselor"),
+    ],
+  },
+  "6.b": {
+    prompt:
+      "Walk through the building at a quiet time. What is on, warm, humming or letting air in?",
+    fields: [
+      line("Place you audited"),
+      {
+        kind: "grid",
+        label: "What you found in the audit (optional)",
+        rows: 8,
+        cols: [
+          { name: "Where", w: 1 },
+          { name: "What you found", w: 2 },
+        ],
+        lines: 1.5,
+      },
+      tick("Performed the energy audit"),
+      discussed,
+    ],
+  },
+  "6.c": {
     prompt:
       "Follow one ordinary day from waking up to going to bed. When do you use the most energy?",
     fields: [
@@ -171,85 +315,31 @@ const plan: WorksheetPlan = {
         ],
         5,
       ),
+      discussed,
     ],
   },
-  "5": {
-    prompt:
-      "What have you seen left on, left open, or running with no one there?",
-    fields: [
-      grid(
-        "Notebook page: five examples of energy waste, if you don't use a separate notebook",
-        n(5),
-        [
-          ["Example in your school or community, described", 1.3],
-          ["Possible ways to reduce this waste", 1.3],
-        ],
-        3.2,
-      ),
-      box("The idea of trade-offs in energy use", 4),
-    ],
-  },
-  "5.a": {
-    prompt: "Who would notice a difference first? What would they notice?",
-    fields: [
-      box("How the changes you suggest would improve your community", 6),
-    ],
-  },
-  "5.b": {
-    prompt:
-      "Which of your ideas would be hardest for you to do every day? What makes it hard?",
+  "7.a": {
+    prompt: "What problem is each one trying to solve?",
     fields: [
       split(
         [
-          "Changes to routines, habits or convenience that are necessary",
-          "Why people might resist the changes",
+          "Emerging technologies for generating energy",
+          "Emerging technologies for distributing energy",
         ],
         7,
       ),
+      discussed,
     ],
   },
-  "6": {
-    prompt:
-      "What should all the slices of a pie chart add up to? How big is a slice for one-fourth?",
-    after: [
-      box("How cost affects the use of a nonrenewable energy resource (6)", 5),
-      box("How cost makes alternatives practical (6)", 5),
-    ],
-  },
-  "6.a": chart("6a", "Which slice do you expect to be the biggest?"),
-  "6.b": chart(
-    "6b",
-    "Do your numbers count all imports, or imports minus exports? What year are they for?",
-  ),
-  "6.c": chart(
-    "6c",
-    "Which of these four do you think uses the most? Guess before you look it up.",
-  ),
-  "6.d": chart("6d", "How is this question different from the one in 6a?"),
-  "6.e": chart(
-    "6e",
-    "Why might some of these numbers be only estimates? Are all your numbers in the same unit?",
-  ),
-  "7": {
-    list: true,
-    prompt:
-      "In each system, where does energy get lost before anyone can use it?",
+  "7.b": {
+    prompt: "What energy around you goes unused today?",
     fields: [
-      log(
-        "Five energy systems (notes)",
-        n(5),
-        [
-          { name: "Energy system", w: 0.9 },
-          { name: "What is being done to produce more usable energy", w: 1.4 },
-          { name: "Technology", w: 1.1 },
-          { name: "Cost", w: 0.9 },
-          { name: "Environmental impacts", w: 1.1 },
-          { name: "Safety concerns", w: 1.1 },
-        ],
-        4.8,
-      ),
+      draw(["Your future energy solution"], 210),
+      box("How it would work (optional)", 5),
+      discussed,
     ],
   },
-  "8": threeCareers(3, "8"),
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

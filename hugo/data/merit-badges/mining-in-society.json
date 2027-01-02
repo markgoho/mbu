@@ -6,43 +6,90 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Mining%20in%20Society.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Minerals in Our Lives. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Select 10 different minerals. For each one, name a product for which the mineral is used.",
+          "text": "Choose a manufactured item that you use every day. Create a diagram showing at least 10 minerals that contribute to the manufacture, operation, or maintenance of that item. Explain the role each mineral plays and discuss what you learned from the activity with your counselor.",
           "resources": [
             {
-              "title": "The One Metal All of Humanity Depends On (video)",
-              "url": "https://youtu.be/lMTQb7KN5vQ"
+              "title": "Minerals Yearbook—Metals and Minerals (website)",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/minerals-yearbook-metals-and-minerals"
             },
             {
-              "title": "What Is Tungsten Used For? (video)",
+              "title": "Mineral Commodity Summaries (website)",
+              "url": "http://minerals.usgs.gov/minerals/pubs/mcs"
+            },
+            {
+              "title": "Mineral Resources Database (website)",
+              "url": "https://mineralseducationcoalition.org/mining-minerals-information/minerals-database/"
+            },
+            {
+              "title": "Top 10 Minerals Used in Everyday Life (website)",
+              "url": "https://geologyscience.com/gallery/geologic-lists/top-10-minerals-used-in-everyday-life/"
+            },
+            {
+              "title": "Quartz (video)",
+              "url": "https://youtu.be/C5B61o_bfKc"
+            },
+            {
+              "title": "Aluminum (video)",
+              "url": "https://youtu.be/PL3LCSRuvJA"
+            },
+            {
+              "title": "Tungsten (video)",
               "url": "https://youtu.be/dqMY6sdVqf8"
             },
             {
-              "title": "The Six Elements That Your Life Depends On! | Platinum Group Metals (video)",
+              "title": "Uranium (video)",
+              "url": "https://youtu.be/55wyKOo9a3E"
+            },
+            {
+              "title": "Copper (video)",
+              "url": "https://youtu.be/lMTQb7KN5vQ"
+            },
+            {
+              "title": "Platinum Group Metals (video)",
               "url": "https://youtu.be/nhxycg_iYEQ"
             },
             {
-              "title": "How Is Aluminum Made (video)",
-              "url": "https://www.youtube.com/shorts/PL3LCSRuvJA"
+              "title": "The 3 METALS That Will SAVE THE WORLD! (video)",
+              "url": "https://youtu.be/0RjqoaLyajM"
             },
             {
-              "title": "Highest Purity Silica from Spruce Pines NC (video)",
-              "url": "https://www.youtube.com/shorts/OIl_yWe1kMY"
+              "title": "The History of Iron and Steel (video)",
+              "url": "https://youtu.be/7E__zqy6xcw"
+            },
+            {
+              "title": "A World of Minerals in Your Mobile Device (website)",
+              "url": "https://pubs.usgs.gov/gip/0167/gip167.pdf"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "1.b",
+          "text": "From the minerals you chose for requirement 1(a), determine the countries where those minerals can be found and discuss how the geographic distribution of mineral resources can influence manufacturing, trade, and supply chains.",
+          "resources": [
+            {
+              "title": "USGS Mineral Resources Data System—By Commodity (website)",
+              "url": "https://mrdata.usgs.gov/mrds/map-commodity.html"
+            },
+            {
+              "title": "USGS National Minerals Information Center (website)",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "1.c",
           "text": "Explain the role mining has in producing and processing things that are grown.",
           "resources": [
             {
@@ -52,9 +99,23 @@
           ]
         },
         {
-          "req_id": "c",
-          "path": "1.c",
-          "text": "From the list of minerals you chose for requirement 1(a), determine the countries where those minerals can be found, and discuss what you learned with your counselor."
+          "req_id": "d",
+          "path": "1.d",
+          "text": "Research what is meant by the term \"critical mineral.\" Identify two materials that are currently considered critical and describe how each is used in modern products or technologies. Discuss with your counselor how the availability of these minerals can affect manufacturing, infrastructure, energy, agriculture, or national security.",
+          "resources": [
+            {
+              "title": "What Are Critical Minerals? (video)",
+              "url": "https://youtube.com/shorts/VVNwqGPZNwE"
+            },
+            {
+              "title": "Critical Minerals | Why Do You Study That? (video)",
+              "url": "https://youtu.be/qFdK05-jf8Y"
+            },
+            {
+              "title": "Critical Minerals Atlas (website)",
+              "url": "https://www.usgs.gov/tools/critical-minerals-atlas"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -64,17 +125,58 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Obtain a map of your state or region showing major cities, highways, rivers, and railroads. Mark the locations of five mining enterprises. Find out what resource is processed at each location, and identify the mine as a surface or underground operation. Discuss with your counselor how the resources mined at these locations are used."
+      "text": "Mining and Quarry Locations. Obtain a map, printed or digital, of your state or region showing major cities, highways, rivers, and railroads. Mark the locations of five mining or quarry operations. Find out what resource is processed at each location, and identify the mine as a surface or underground operation. Discuss with your counselor how the resources extracted or processed at these operations are used, and why they are located where they are.",
+      "resources": [
+        {
+          "title": "Mining in Society—Requirement 2 (video)",
+          "url": "https://youtu.be/X5BWxk4SWKg"
+        },
+        {
+          "title": "MSHA—State Mining Agencies (website)",
+          "url": "https://www.msha.gov/contact/state-mining-agencies"
+        },
+        {
+          "title": "US Map Collections (website)",
+          "url": "https://geology.com/state-map/"
+        },
+        {
+          "title": "USGS—State Minerals Statistics and Information (website)",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/state-minerals-statistics-and-information"
+        },
+        {
+          "title": "CDC—Active Mining Operations (website)",
+          "url": "https://wwwn.cdc.gov/NIOSH-Mining/MMWC/MineMap/Pins"
+        }
+      ]
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Discuss with your counselor the potential hazards a miner may encounter at an active mine and the protective measures used by miners. In your discussion, explain how:",
+      "text": "Hazards and Safety. Learn about the potential hazards a miner may encounter at an active mine and the protective measures used by miners. In a discussion with your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "The miner's personal protective equipment is worn and used, including a hard hat, safety glasses, earplugs, dust mask or respirator, self-rescue device, and high-visibility vest.",
+          "text": "Consider three potential hazards in mining. For each hazard, identify three different ways the risk could be reduced. Compare the approaches to reducing risk and explain which ones could provide the greatest protection and why.",
+          "resources": [
+            {
+              "title": "Mine Safety Systems & Hazard Management (video)",
+              "url": "https://youtu.be/xegyS2rslp0"
+            },
+            {
+              "title": "Identifying Hazard Control Options (PDF)",
+              "url": "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf"
+            },
+            {
+              "title": "What Are 5 Safety Controls: Your Guide to a Safer Mine (website)",
+              "url": "https://www.miningsafety.co.za/news/what-are-5-safety-controls-your-guide-to-a-safer-mine/"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "3.b",
+          "text": "Discuss how the miner's personal protective equipment (PPE) is worn and used, including a hard hat, safety glasses, earplugs, dust mask or respirator, self-rescue device, and high-visibility vest. Compare this with the PPE you might use in your Scouting and other activities.",
           "resources": [
             {
               "title": "12 Critical Types of PPE for Mining (video)",
@@ -83,9 +185,9 @@
           ]
         },
         {
-          "req_id": "b",
-          "path": "3.b",
-          "text": "Miners protect their hands and feet from impact, pinch, vibration, slipping, and tripping/falling hazards.",
+          "req_id": "c",
+          "path": "3.c",
+          "text": "Discuss how miners protect their hands and feet from impact, pinch, vibration, slipping, and tripping/falling hazards.",
           "resources": [
             {
               "title": "Mining Hand and Finger Injuries (website)",
@@ -94,29 +196,36 @@
           ]
         },
         {
-          "req_id": "c",
-          "path": "3.c",
-          "text": "Monitoring equipment warns miners of imminent danger, and how robots, drones, and other technology may be used in mine rescues.",
+          "req_id": "d",
+          "path": "3.d",
+          "text": "Discuss how monitoring equipment warns miners of imminent danger, and how robots, drones, and other technology may be used in mine rescues.",
           "resources": [
             {
               "title": "Why Mining Is More Advanced Than You Think! (video)",
               "url": "https://youtu.be/ABMuOXPd0dc"
             },
             {
-              "title": "IoT Based Coal Mine Safety Monitoring & Alert Using ESP8266 (video)",
-              "url": "https://youtu.be/K0espL8dKa4"
+              "title": "Smart Mining in Canada: How New Technologies Are Transforming the Mining Industry (video)",
+              "url": "https://youtu.be/hHCMQm6NSUU"
             },
+            {
+              "title": "Cat® MineStar Detect (video)",
+              "url": "https://youtu.be/U-H0t71YadQ"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "3.e",
+          "text": "Discuss how automation and technology are being used to make modern mining safer.",
+          "resources": [
             {
               "title": "Inside Rio Tinto's Most Advanced Mine (video)",
               "url": "https://youtu.be/IgeHOZHkAOU"
             },
             {
-              "title": "Smart Mining in Canada: How New Technologies Are Transforming the Mining Industry (video)",
-              "url": "https://youtu.be/hHCMQm6NSUU"
-            },
-            {
-              "title": "How Drones Are Changing Mining (video)",
-              "url": "https://youtu.be/0Q74aSzXYoA"
+              "title": "Cat® MineStar Safety Solutions (video)",
+              "url": "https://youtu.be/KWlALU6zWwE"
             }
           ]
         }
@@ -128,33 +237,65 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Discuss with your counselor the dangers someone might encounter at an abandoned mine or quarry.",
+      "text": "Abandoned Mines and Quarries. Research the hazards posed by abandoned mines and quarries, and the meaning of \"Stay Out—Stay Alive.\" Design a poster, graphic, or other method of warning people about the dangers in abandoned mine sites and quarries. Discuss with your counselor the dangers someone might encounter at an abandoned mine or quarry near where you live, and why your warning could be effective in keeping them safe.",
       "resources": [
         {
           "title": "Abandoned Mine Safety Training—Stay Out, Stay Alive (video)",
           "url": "https://youtu.be/x-xCUrfTAvE"
+        },
+        {
+          "title": "Abandoned Mine Lands (website)",
+          "url": "https://www.blm.gov/programs/aml-environmental-cleanup/aml"
+        },
+        {
+          "title": "MSHA Stay Out‐Stay Alive (website)",
+          "url": "https://www.msha.gov/news-media/special-initiatives/2015/09/24/stay-out-stay-alive"
         }
       ]
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Do ONE of the following:",
+      "text": "Mining Operations and Processing. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "With your parent or guardian's approval and your counselor's assistance, use the internet to find and take a virtual tour of two types of mines. Determine the similarities and differences between them regarding resource exploration, mine planning and permitting, types of equipment used, and the minerals produced. Discuss with your counselor what you learned from your internet-based mine tours."
+          "text": "With your parent or guardian's approval and your counselor's assistance, use the internet to find and take a virtual tour of two types of mines. Determine the similarities and differences between them regarding resource exploration, mine planning and permitting, types of equipment used, and the minerals produced. Discuss with your counselor what you learned from your internet-based mine tours.",
+          "resources": [
+            {
+              "title": "Kennecott Copper Mine (video)",
+              "url": "https://youtu.be/0fBrOULfyyA"
+            },
+            {
+              "title": "Black Thunder Coal Mine (video)",
+              "url": "https://youtu.be/2LQwxTm94Ps"
+            },
+            {
+              "title": "The Worlds Largest Underground Salt Mine (video)",
+              "url": "https://youtu.be/Xt7GzKiAqBs"
+            },
+            {
+              "title": "Virtual Underground Mine Tour in Silver Reef (video)",
+              "url": "https://youtu.be/rTGM77QAn1U"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "With your parent or guardian's permission and counselor's approval, visit a mining or minerals exhibit at a museum. Find out about the history of the museum's exhibit and the type of mining it represents. Give three examples of how mineral resources have influenced history."
+          "text": "With your parent or guardian's permission and counselor's approval, visit a mining or minerals exhibit at a museum. Find out about the history of the museum's exhibit and the type of mining it represents. Give three examples of how mineral resources have influenced history.",
+          "resources": [
+            {
+              "title": "Mining Museums and Tours (website)",
+              "url": "https://nma.org/about-nma/resources/mining-museums-and-tours/"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "With your parent or guardian's permission and counselor's approval, visit an active mine. Find out about the tasks required to explore, plan, permit, mine, and process the resource mined at that site. Take photographs, if allowed, and request brochures from your visit. Share photos, brochures, and what you have learned with your counselor."
+          "text": "With your parent or guardian's permission and counselor's approval, visit an active mine or quarry. Find out about the tasks required to explore, plan, permit, mine, and process the resource mined at that site. Take photographs, if allowed, and request brochures from your visit. Share photos, brochures, and what you have learned with your counselor."
         },
         {
           "req_id": "d",
@@ -164,30 +305,7 @@
         {
           "req_id": "e",
           "path": "5.e",
-          "text": "Discuss with your counselor two methods used to reduce rock in size, one of which uses a chemical process to extract a mineral. Explain the difference between smelting and refining.",
-          "resources": [
-            {
-              "title": "What Is Mineral Processing? (video)",
-              "url": "https://youtu.be/IgFo8Yi9k74"
-            },
-            {
-              "title": "How Gold Is Extracted From Ore | Heap Leaching Explained Step-by-Step (video)",
-              "url": "https://youtu.be/X7mIXsr3LGc"
-            },
-            {
-              "title": "Materials (Part 1: Smelting and Refining Iron and Steel) (video)",
-              "url": "https://youtu.be/US2BB4MrS00"
-            },
-            {
-              "title": "Minnesota Iron Mining Process (video)",
-              "url": "https://youtu.be/7foK-wVNSMw"
-            }
-          ]
-        },
-        {
-          "req_id": "f",
-          "path": "5.f",
-          "text": "Learn about the history of a local mine, including what is or was mined there, how the deposit was found, the mining techniques and processes used, and how the mined resource is or was used. Find out from a historian, community leader, or business person how mining has affected your community. Note any social, cultural, or economic consequences of mining in your area. Share what you have learned with your counselor."
+          "text": "Learn about the history of a local mine, including what is or was mined there, how the deposit was found, the mining techniques and processes used, and how the mined resource is or was used. Find out from a historian, community leader, or businessperson how mining has affected your community. Note any social, cultural, or economic consequences of mining in your area. Share what you have learned with your counselor."
         }
       ],
       "subrequirement_mode": {
@@ -198,33 +316,68 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do the following:",
+      "text": "Processing. Learn about the physical and chemical methods used to separate or recover valuable materials from ore and rock, including the reasons for using them. Describe two such methods to your counselor, one of which must use a chemical process. Also explain the difference between smelting and refining.",
+      "resources": [
+        {
+          "title": "What Is Mineral Processing? (video)",
+          "url": "https://youtu.be/IgFo8Yi9k74"
+        },
+        {
+          "title": "How Gold Is Extracted From Ore (video)",
+          "url": "https://youtu.be/X7mIXsr3LGc"
+        },
+        {
+          "title": "Minnesota Iron Mining Process (video)",
+          "url": "https://youtu.be/7foK-wVNSMw"
+        },
+        {
+          "title": "Ore to Steel (video)",
+          "url": "https://youtu.be/i6BIyQJZdTg"
+        }
+      ]
+    },
+    {
+      "req_id": "7",
+      "path": "7",
+      "text": "Reclamation and Sustainability. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "6.a",
-          "text": "Choose a modern mining site. Find out what is being done to help control environmental impacts. Share what you have learned about mining and sustainability.",
+          "path": "7.a",
+          "text": "Choose a modern mining site. Find out what is being done to help control environmental impacts. Share what you have learned about mining and sustainability with your counselor.",
           "resources": [
             {
-              "title": "How Is Environmental Impact Management in Mining Changing? (video)",
-              "url": "https://youtu.be/MsddhUdiY1I"
+              "title": "Environment (website)",
+              "url": "https://www.newmont.com/sustainability/Environment/default.aspx"
+            },
+            {
+              "title": "Thriving Environments (website)",
+              "url": "https://www.fcx.com/sustainability/environment"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "6.b",
+          "path": "7.b",
           "text": "Explain reclamation as it is used in mining and how mine reclamation pertains to the Leave No Trace Seven Principles and the Outdoor Code.",
           "resources": [
             {
+              "title": "Modern Mining is Responsible Mining (video)",
+              "url": "https://youtu.be/BReFIDZrcCM"
+            },
+            {
               "title": "What Happens to a Mine After It Is Closed? (video)",
               "url": "https://youtu.be/uYw06osVLMI"
+            },
+            {
+              "title": "Reclamation in Mining (video)",
+              "url": "https://youtu.be/_b_-E7Wt988"
             }
           ]
         },
         {
           "req_id": "c",
-          "path": "6.c",
+          "path": "7.c",
           "text": "Discuss with your counselor what values society has about returning the land to the benefit of wildlife and people after mining has ended. Discuss the transformation of the Summit Bechtel Reserve from a mine site to its current role.",
           "resources": [
             {
@@ -232,12 +385,16 @@
               "url": "https://youtu.be/J7DIJA9Me_M"
             },
             {
-              "title": "Mine Rehabilitation: An Ecological Rehabilitation Case Study at Mount Owen Mine, Hunter Valley, NSW (video)",
+              "title": "Mine Rehabilitation: Mount Owen Mine (video)",
               "url": "https://youtu.be/tp_hIh6nHFE"
             },
             {
-              "title": "From Coal to Conservation: The Remarkable Transformation of the Summit Bechtel Reserve (website)",
+              "title": "From Coal to Conservation: The Remarkable Transformation of Summit Bechtel Reserve (website)",
               "url": "https://www.einpresswire.com/article/641336423/from-coal-to-conservation-the-remarkable-transformation-of-summit-bechtel-reserve-site-of-bsa-s-2023-national-jamboree"
+            },
+            {
+              "title": "OSMRE at the BSA Jamboree 2023 (website w/ video)",
+              "url": "https://www.osmre.gov/news/stories/BSAJamboree2023"
             }
           ]
         }
@@ -247,66 +404,86 @@
       }
     },
     {
-      "req_id": "7",
-      "path": "7",
-      "text": "Do ONE of the following:",
+      "req_id": "8",
+      "path": "8",
+      "text": "The Future and Business of Mining. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "7.a",
+          "path": "8.a",
           "text": "Explore the anticipated benefits of interplanetary mining. Learn how NASA and private investors may search for, extract, and process minerals in outer space, and the primary reasons for mining the moon, other planets, or near-Earth asteroids. Find out how exploration and mineral processing in space differ from exploration on Earth. Share what you have learned with your counselor, and discuss the difficulties encountered in exploring, collecting, and analyzing surface or near-surface samples in space.",
           "resources": [
             {
-              "title": "Asteroid Mining: How Would It Actually Work? (video)",
-              "url": "https://youtu.be/MkpAsSf2bJs"
+              "title": "NASA's Psyche Mission to an Asteroid (video)",
+              "url": "https://youtu.be/y__vwRQ3PVg"
+            },
+            {
+              "title": "Is NASA Mining Asteroids? (video)",
+              "url": "https://youtu.be/JvCSZHfjmZ4"
+            },
+            {
+              "title": "Exploring the Solar System: Asteroid Mining (website)",
+              "url": "https://www.nisenet.org/catalog/exploring-solar-system-asteroid-mining"
+            },
+            {
+              "title": "Who Wants to Be a Trillionaire? (video)",
+              "url": "https://youtu.be/VGosZWBTF7A"
+            },
+            {
+              "title": "How Will We Extract Water on the Moon? (video)",
+              "url": "https://youtu.be/e_EaXO-9iVE"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "7.b",
+          "path": "8.b",
           "text": "Identify three minerals found dissolved in seawater or found on the ocean floor, and list three places where the ocean is mined today. Share this information with your counselor, and discuss the chief incentives for mining the oceans for minerals, the reclamation necessary after mining is over, and any special concerns when mining minerals from the ocean. Find out what sustainability problems arise from mining the oceans. Discuss what you learned with your counselor.",
           "resources": [
             {
-              "title": "Deep Sea Mining for Beginners—How Does Deep Sea Mining Work? (video)",
+              "title": "How Does Deep Sea Mining Work? (video)",
               "url": "https://youtu.be/rRiLzmWkeu8"
+            },
+            {
+              "title": "Deep Seabed Hard Minerals Mining (website)",
+              "url": "https://oceanservice.noaa.gov/deep-seabed-mineral-resources/deep-seabed-mining/"
+            },
+            {
+              "title": "Global Seabed Mineral Resources (website)",
+              "url": "https://pubs.usgs.gov/publication/fs20253017/full"
             }
           ]
         },
         {
           "req_id": "c",
-          "path": "7.c",
+          "path": "8.c",
           "text": "Learn what metals and minerals are recycled after their original use has ended. List four metals and two nonmetals, and find out how each can be recycled. Find out how recycling affects the sustainability of natural resources and how this idea is related to mining. Discuss what you learned with your counselor.",
           "resources": [
-            {
-              "title": "Deep Sea Mining for Beginners—How Does Deep Sea Mining Work? (video)",
-              "url": "https://youtu.be/rRiLzmWkeu8"
-            },
-            {
-              "title": "Types of Metals That Can Be Recycled (website)",
-              "url": "https://taylorsjunkyard.com/blog/what-metals-can-be-recycled/"
-            },
             {
               "title": "How Mining Contributes to UN SDG Part 1 (video)",
               "url": "https://youtu.be/Zq6LEeylTGg"
             },
             {
-              "title": "Can Recycling Metals Replace Mining? (video)",
-              "url": "https://youtu.be/cR-MB84XuVU"
+              "title": "What Minerals Can Be Recycled? (website)",
+              "url": "https://thesustainable.life/what-minerals-can-be-recycled/"
+            },
+            {
+              "title": "Types of Metals That Can Be Recycled (website)",
+              "url": "https://taylorsjunkyard.com/blog/what-metals-can-be-recycled/"
             }
           ]
         },
         {
           "req_id": "d",
-          "path": "7.d",
-          "text": "With your parent or guardian's permission, use the internet and other resources to determine the current price of gold, copper, aluminum, or other commodities like cement or coal, and find out the five-year price trend for two of these. Report your findings to your counselor.",
+          "path": "8.d",
+          "text": "With your parent or guardian's permission, use the internet or other sources of reliable market information to determine the current market price of two mineral commodities—such as metals, construction aggregates, coal and other energy minerals—and create a graphic depicting their five-year price trends. Discuss with your counselor some of the factors influencing the prices of these commodities, and how those prices might affect you and your family.",
           "resources": [
             {
               "title": "Commodities (website)",
               "url": "https://markets.businessinsider.com/commodities"
             },
             {
-              "title": "Metal Prices—100 Year Historical Chart (website)",
+              "title": "Metal Prices—Historical Charts (website)",
               "url": "https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart"
             }
           ]
@@ -318,23 +495,77 @@
       }
     },
     {
-      "req_id": "8",
-      "path": "8",
-      "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
-      "resources": [
+      "req_id": "9",
+      "path": "9",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "Careers in Mining (video)",
-          "url": "https://youtu.be/m2k-OBJUIBk"
+          "req_id": "a",
+          "path": "9.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Careers in Mining (video)",
+              "url": "https://youtu.be/m2k-OBJUIBk"
+            },
+            {
+              "title": "Mining and Minerals Engineering: A Day in the Life (video)",
+              "url": "https://youtu.be/S3jfqaFZMR0"
+            },
+            {
+              "title": "Mining Is Us: Geotechnical Engineer (video)",
+              "url": "https://youtu.be/GvWin0v00VU"
+            },
+            {
+              "title": "Why Mining? (video)",
+              "url": "https://youtu.be/kDIxPfDfG0M"
+            },
+            {
+              "title": "Occupational Outlook: Mining and Geological Engineers (website)",
+              "url": "https://www.bls.gov/ooh/architecture-and-engineering/mining-and-geological-engineers.htm"
+            },
+            {
+              "title": "Accredited Schools & Programs—Mining Engineering (website)",
+              "url": "https://www.smenet.org/student-resources/accredited-schools-programs"
+            }
+          ]
         },
         {
-          "title": "Mining and Minerals Engineering: A Day in the Life (video)",
-          "url": "https://youtu.be/S3jfqaFZMR0"
-        },
-        {
-          "title": "Mining Is Us: Geotechnical Engineer (video)",
-          "url": "https://youtu.be/GvWin0v00VU"
+          "req_id": "b",
+          "path": "9.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Gold Mining Equipment For Beginners (video)",
+              "url": "https://youtu.be/rzPgvwO9SRk"
+            },
+            {
+              "title": "Beginner's Guide to Rockhounding (video)",
+              "url": "https://youtu.be/MtObWPIkWy0"
+            },
+            {
+              "title": "Federal Program Working to Reforest Appalachia (video)",
+              "url": "https://www.pbs.org/video/federal-program-working-to-reforest-appalachia-xr7lvo/"
+            },
+            {
+              "title": "The Western Museum of Mining & Industry (video)",
+              "url": "https://youtu.be/X2smOlLVCKA"
+            },
+            {
+              "title": "Prospecting (website)",
+              "url": "https://400hobbies.com/prospecting/"
+            },
+            {
+              "title": "OSMRE and Partners Get Planting for Arbor Day (website)",
+              "url": "https://www.osmre.gov/news/stories/ArborDay2023"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

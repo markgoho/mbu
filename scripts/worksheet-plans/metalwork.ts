@@ -1,12 +1,12 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
-  talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanEntry, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -130,32 +130,21 @@ const plan: WorksheetPlan = {
       tick("Tempered the center punch"),
     ],
   },
-  "4.a": threeCareers(3, "4a"),
-  "4.b": {
-    prompt:
-      "Which kind of metalwork would you like to keep doing? Where could you do it safely, and who could teach you?",
-    fields: [
-      box("How you might use metalworking in a personal hobby", 2),
-      split(["Additional training", "Expenses", "Organizations"], 5),
-      talk("short-term and long-term goals"),
-    ],
-  },
-  "5": {
+  "4": {
     optionPages: true,
-    fields: [tick("Completed requirements 1 to 4 first")],
+    fields: [tick("Completed requirements 1 to 3 first")],
   },
-
   // Option A: Sheet Metal Mechanic/Tinsmith
-  "5.a.1": tools(
+  "4.a.1": tools(
     "Option A",
     "basic sheet metalworking tools",
     "Which tools measure or mark, which cut, and which bend?",
   ),
-  "5.a.2": sketches(
+  "4.a.2": sketches(
     "Option A",
     "What flat shapes would fold up into your object?",
   ),
-  "5.a.3": {
+  "4.a.3": {
     fields: [
       tick("Option A: made two objects out of 24- or 26-gauge sheet metal"),
       tick(
@@ -165,26 +154,25 @@ const plan: WorksheetPlan = {
       tick("Used cutting, bending, edging, and either soldering or brazing"),
     ],
   },
-  "5.a.3.a": { fields: [tick("Riveted a component")] },
-  "5.a.3.b": {
+  "4.a.3.a": { fields: [tick("Riveted a component")] },
+  "4.a.3.b": {
     fields: [
       tick(
         "If not made from zinc-plated or tin-plated sheet steel: preserved your work from oxidation",
       ),
     ],
   },
-
   // Option B: Silversmith
-  "5.b.1": tools(
+  "4.b.1": tools(
     "Option B",
     "a silversmith's basic tools",
     "Which tools cut, which shape, and which make the surface smooth?",
   ),
-  "5.b.2": sketches(
+  "4.b.2": sketches(
     "Option B",
     "Across your two objects, which parts will be flat, and which will be hollow?",
   ),
-  "5.b.3": {
+  "4.b.3": {
     fields: [
       tick(
         "Option B: made two objects out of 18- or 20-gauge sheet copper, or a metal allowed for Scouts with prior silversmithing experience",
@@ -195,12 +183,11 @@ const plan: WorksheetPlan = {
       tick("Included a soldered joint in both objects"),
     ],
   },
-  "5.b.3.a": { fields: [tick("Included a part you sawed")] },
-  "5.b.3.b": { fields: [tick("Included a part you sank")] },
-  "5.b.3.c": { fields: [tick("Cleaned and polished both")] },
-
+  "4.b.3.a": { fields: [tick("Included a part you sawed")] },
+  "4.b.3.b": { fields: [tick("Included a part you sank")] },
+  "4.b.3.c": { fields: [tick("Cleaned and polished both")] },
   // Option C: Founder
-  "5.c.1": {
+  "4.c.1": {
     prompt:
       "How does the metal get into a closed mold? How does the casting get out?",
     fields: [
@@ -217,12 +204,12 @@ const plan: WorksheetPlan = {
       line("Option C: one type of mold", "Another type", "A third type"),
     ],
   },
-  "5.c.2": sketches(
+  "4.c.2": sketches(
     "Option C",
     "Where could the mold split so that your object comes out without catching?",
     152,
   ),
-  "5.c.3": {
+  "4.c.3": {
     fields: [
       tick("Option C: made a mold with a pattern provided by counselor"),
       tick(
@@ -232,32 +219,31 @@ const plan: WorksheetPlan = {
       tick("Used no copyrighted materials as patterns"),
     ],
   },
-  "5.c.3.a": { fields: [tick("Made a lead-free casting")] },
-  "5.c.3.b": { fields: [tick("Made a lead-free casting")] },
-
+  "4.c.3.a": { fields: [tick("Made a lead-free casting")] },
+  "4.c.3.b": { fields: [tick("Made a lead-free casting")] },
   // Option D: Blacksmith
-  "5.d.1": tools(
+  "4.d.1": tools(
     "Option D",
     "a blacksmith's basic tools",
     "Which tools hold the metal, which hit it, and which support it?",
   ),
-  "5.d.2": sketches(
+  "4.d.2": sketches(
     "Option D",
     "How long and how thick is the bar you will start with?",
     130,
   ),
-  "5.d.3": {
+  "4.d.3": {
     fields: [
       tick(
         "Option D: used low-carbon steel at least 1/4 inch thick for all four exercises",
       ),
     ],
   },
-  "5.d.3.a": { fields: [tick("Forged a taper")] },
-  "5.d.3.b": { fields: [tick("Bent it on the anvil horn")] },
-  "5.d.3.c": { fields: [tick("Twisted a square piece")] },
-  "5.d.3.d": { fields: [tick("Bent it on the anvil edge")] },
-  "5.d.4": {
+  "4.d.3.a": { fields: [tick("Forged a taper")] },
+  "4.d.3.b": { fields: [tick("Bent it on the anvil horn")] },
+  "4.d.3.c": { fields: [tick("Twisted a square piece")] },
+  "4.d.3.d": { fields: [tick("Bent it on the anvil edge")] },
+  "4.d.4": {
     fields: [
       tick("Option D: got counselor's approval before you began"),
       tick(
@@ -265,8 +251,10 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "5.d.4.a": { fields: [tick("Added a decorative twist")] },
-  "5.d.4.b": { fields: [tick("Hammer-riveted a joint")] },
-  "5.d.4.c": { fields: [tick("Preserved your work")] },
+  "4.d.4.a": { fields: [tick("Added a decorative twist")] },
+  "4.d.4.b": { fields: [tick("Hammer-riveted a joint")] },
+  "4.d.4.c": { fields: [tick("Preserved your work")] },
+  "5.a": careers(undefined, "5a"),
+  "5.b": hobby(),
 };
 export default plan;

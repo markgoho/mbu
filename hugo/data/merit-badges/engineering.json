@@ -6,27 +6,27 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Engineering.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Select a manufactured item in your home (such as a toy or an appliance) and, under adult supervision and with the approval of your counselor, investigate how and why it works as it does. Find out what sort of engineering activities were needed to create it. Discuss with your counselor what you learned and how you got the information.",
+      "text": "Engineering in Everyday Life. Select a manufactured item in your home (such as a toy or an appliance) and, under adult supervision and with the approval of your counselor, investigate how and why it works as it does. Find out what sort of engineering activities were needed to create it. Discuss with your counselor what you learned and how you got the information.",
       "resources": [
         {
-          "title": "How to Fix Small Appliances (video)",
-          "url": "https://youtu.be/pa9EO7GKt5Q?si=62hF_Zwm6WU8MDLA"
+          "title": "How To Fix Small Appliances (video)",
+          "url": "https://youtu.be/pa9EO7GKt5Q"
         }
       ]
     },
     {
       "req_id": "2",
       "path": "2",
-      "text": "Select an engineering achievement that has had a major impact on society. Using resources such as the internet (with your parent or guardian's permission), books, and magazines, find out about the engineers who made this engineering feat possible, the special obstacles they had to overcome, and how this achievement has influenced the world today. Tell your counselor what you learned.",
+      "text": "The Impact of Engineering. Select an engineering achievement that has had a major impact on society. Using resources such as the internet (with your parent or guardian's permission), books, and magazines, find out about the engineers who made this engineering feat possible, the special obstacles they had to overcome, and how this achievement has influenced the world today. Tell your counselor what you learned.",
       "resources": [
         {
           "title": "Engineering the Brooklyn Bridge in 1883 (video)",
-          "url": "https://youtu.be/dyckL6HuLRU?si=9yxhxhYxVAw_kgyN"
+          "url": "https://youtu.be/dyckL6HuLRU"
         },
         {
           "title": "Engineering America (website)",
@@ -37,22 +37,36 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Explain the work of six types of engineers. Pick two of the six types and explain how their work is related to engineering.",
+      "text": "Engineering Specialties. Explain the work of six types of engineers. Pick two of the six types and explain how their work is related to engineering.",
       "resources": [
         {
           "title": "Solve Problems: Be an Engineer (video)",
-          "url": "https://youtu.be/D9I35Rqo04E?si=LWsUw9GGXaJiqgT4"
+          "url": "https://youtu.be/D9I35Rqo04E"
         },
         {
-          "title": "What is Engineering? (video)",
-          "url": "https://youtu.be/WcD8ii2ftAw?si=LoM2V67R25_hZgGG"
+          "title": "What Is Engineering? (video)",
+          "url": "https://youtu.be/WcD8ii2ftAw"
+        },
+        {
+          "title": "What Exactly Is an Engineer? (video)",
+          "url": "https://youtu.be/T3WP9kEqrKY"
+        },
+        {
+          "title": "Engineering Disciplines (website)",
+          "url": "https://tryengineering.org/explore-resources/engineering-disciplines/"
         }
       ]
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Visit with an engineer (who may be your counselor, parent or guardian) and do the following:",
+      "text": "Meet an Engineer. Visit with an engineer (who may be your counselor, parent or guardian) and do the following:",
+      "resources": [
+        {
+          "title": "The Informational Interview: Researching a Career (video)",
+          "url": "https://youtu.be/Mqo0IsStelk"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -87,18 +101,24 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Use the systems engineering approach to design an original piece of patrol equipment, a toy, or a useful device for the home, office, or garage.",
+      "text": "Systems Engineering. Use the systems engineering approach to design an original piece of patrol equipment, a toy, or a useful device for the home, office, or garage.",
       "resources": [
         {
           "title": "The Engineering Process (video)",
-          "url": "https://youtu.be/fxJWin195kU?si=oNshjNfLvbcZl-mg"
+          "url": "https://youtu.be/fxJWin195kU"
         }
       ]
     },
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do TWO of the following:",
+      "text": "Projects. Do TWO of the following:",
+      "resources": [
+        {
+          "title": "Metric Conversions How-To-Guide (video)",
+          "url": "https://youtu.be/4Owk2Sj5IwA"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -129,11 +149,11 @@
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Understanding Electronics. Using an electronic device such as a smartphone or tablet computer, find out how sound, video, text or images travel from one location to another. Explain how the device was designed for ease of use, function, and durability.",
+          "text": "Understanding Electronics. Using an electronic device such as a smartphone or tablet computer, find out how sound, video, text, or images travel from one location to another. Explain how the device was designed for ease of use, function, and durability.",
           "resources": [
             {
               "title": "How Does Your Mobile Phone Work? (video)",
-              "url": "https://youtu.be/1JZG9x_VOwA?si=lk5rLp6spECckVag"
+              "url": "https://youtu.be/1JZG9x_VOwA"
             }
           ]
         },
@@ -200,10 +220,10 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Explain what it means to be a registered Professional Engineer (P.E.). Name the types of engineering work for which registration is most important.",
+      "text": "Engineering Certification. Explain what it means to be a registered Professional Engineer (P.E.). Name the types of engineering work for which registration is most important.",
       "resources": [
         {
-          "title": "How To Become an Engineer & Types of Engineering Careers (video)",
+          "title": "How To Become a Professional Engineer (video)",
           "url": "https://youtu.be/PUBAxUkMcr8"
         }
       ]
@@ -211,11 +231,11 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Study the Engineer's Code of Ethics. Explain how it is like the Scout Oath and Law.",
+      "text": "Professional Ethics. Study the Engineer's Code of Ethics. Explain how it is like the Scout Oath and Law.",
       "resources": [
         {
           "title": "Ethics and Conduct for Professional Engineers (video)",
-          "url": "https://youtu.be/qVV684jvJV4?si=3_ZOiqnCPOeJZm1d"
+          "url": "https://youtu.be/qVV684jvJV4"
         },
         {
           "title": "Engineering Code of Ethics (website)",
@@ -223,18 +243,22 @@
         },
         {
           "title": "Engineering Ethics (video)",
-          "url": "https://youtu.be/5KZx81crb48?si=F4ufLBrtg09FTAFM"
+          "url": "https://youtu.be/5KZx81crb48"
         }
       ]
     },
     {
       "req_id": "9",
       "path": "9",
-      "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
           "title": "How To Become an Engineer (video)",
           "url": "https://youtu.be/77xMVKOEZ5g"
+        },
+        {
+          "title": "Engineers (website)",
+          "url": "https://www.bls.gov/ooh/architecture-and-engineering/"
         }
       ]
     }

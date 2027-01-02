@@ -7,12 +7,12 @@
   "category": "Hobbies",
   "eagle_group": "fitness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Hazards While Hiking. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -48,7 +48,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do the following:",
+      "text": "Proper Hiking Ethics and Safety. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -95,7 +95,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Explain how hiking is an aerobic activity. Develop a plan for conditioning yourself for 10-mile hikes, and describe how you will increase your fitness for longer hikes.",
+      "text": "Hiking is Aerobic Activity. Explain how hiking is an aerobic activity. Develop a plan for conditioning yourself for 10-mile hikes, and describe how you will increase your fitness for longer hikes.",
       "resources": [
         {
           "title": "Planning and Training for a Hike (video)",
@@ -110,7 +110,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Take four 10-mile hikes and one 20-mile hike, each on a different day, and each of continuous miles. Prepare a written hike plan before each hike and share it with your counselor or a designee for approval before starting the hike. Include map routes, a clothing and equipment list, and a list of items for a trail lunch. You may stop for as many short rest periods as needed, as well as one meal, during each hike, but not for an extended period such as overnight.",
+      "text": "10 Mile and 20 Mile Hike. Take four 10-mile hikes and one 20-mile hike, each on a different day, and each of continuous miles. Prepare a written hike plan before each hike and share it with your counselor or a designee for approval before starting the hike. Include map routes, a clothing and equipment list, and a list of items for a trail lunch. You may stop for as many short rest periods as needed, as well as one meal, during each hike, but not for an extended period such as overnight.",
       "resources": [
         {
           "title": "Maps and Ideas for Hikes (website)",
@@ -129,22 +129,22 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "10-mile hike #1"
+          "text": "10-mile hike 1"
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "10-mile hike #2"
+          "text": "10-mile hike 2"
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "10-mile hike #3"
+          "text": "10-mile hike 3"
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "10-mile hike #4"
+          "text": "10-mile hike 4"
         },
         {
           "req_id": "e",
@@ -159,7 +159,13 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "After each of the hikes (or during each hike if on one continuous trek) in requirement 4, write a short report on your hike. For each hike, give the date and description (or map) of the route covered, the weather, any interesting things you saw, and any challenges you had and how you overcame them. It may include something you learned about yourself, about the outdoors, or about others you were hiking with. Share this with your counselor."
+      "text": "Prepare Hike Report. After each of the hikes (or during each hike if on one continuous trek) in requirement 4, write a short report on your hike. For each hike, give the date and description (or map) of the route covered, the weather, any interesting things you saw, and any challenges you had and how you overcame them. It may include something you learned about yourself, about the outdoors, or about others you were hiking with. Share this with your counselor.",
+      "resources": [
+        {
+          "title": "Post-Hike Report Template (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Hiking/Hike%20Report%20Template.pdf"
+        }
+      ]
     }
   ]
 }

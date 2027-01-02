@@ -117,18 +117,17 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.c": {
-    list: true,
+    prompt: "What would happen between countries without it?",
+    fields: [
+      line("International law or treaty organization"),
+      box("Its role in the world", 5),
+    ],
+  },
+  "4.d": {
     prompt: "Who would notice if it stopped working?",
     fields: [
-      grid(
-        "Two organizations",
-        n(2),
-        [
-          ["Organization", 1],
-          ["Its role in the world", 2.6],
-        ],
-        5,
-      ),
+      line("International cooperative organization"),
+      box("Its role in the world", 5),
     ],
   },
   "5.a": {

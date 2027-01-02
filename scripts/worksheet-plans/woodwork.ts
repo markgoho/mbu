@@ -1,6 +1,8 @@
 import {
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -203,33 +205,15 @@ const plan: WorksheetPlan = {
   },
   "6.e": {
     prompt:
-      "What toy would a young child play with again and again? Or what could a local charity use that you could help build?",
+      "What could a school, park or local charity use that you could help build?",
     fields: [
       line("What you helped make or do (optional)"),
       tick(
-        "Helped make wooden toys for children, or helped carry out a woodworking service project that counselor approved for a charitable organization",
+        "Helped carry out a woodworking service project that counselor approved",
       ),
     ],
   },
-  "7": {
-    prompt: "What would you want to know before you said yes to this job?",
-    fields: [
-      grid(
-        "Woodworking experts in your area",
-        [
-          "Training",
-          "Apprenticeships",
-          "Career opportunities",
-          "Work conditions",
-          "Work hours",
-          "Pay rates",
-          "Union organization",
-        ],
-        [["What you learned", 1]],
-        2,
-      ),
-      tick("Talked with a cabinetmaker or finish carpenter"),
-    ],
-  },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

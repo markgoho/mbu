@@ -6,16 +6,16 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Family%20Life.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Prepare an outline on what a family is and discuss this with your counselor. Tell why families are important to individuals and to society. Discuss how the actions of one member can affect other members.",
+      "text": "Why Family Matters. Prepare an outline on what a family is and discuss this with your counselor. Tell why families are important to individuals and to society. Discuss how the actions of one member can affect other members.",
       "resources": [
         {
           "title": "Why Family Matters in Shaping Teens' Passions and Identity (podcast)",
-          "url": "https://youtu.be/Ag5jWg4QBUQ?si=WJVd1UyHAZVP_mgJ"
+          "url": "https://youtu.be/Ag5jWg4QBUQ"
         },
         {
           "title": "Introduction to Family Life (video)",
@@ -26,18 +26,18 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "List several reasons why you are important to your family and discuss this with your parent or guardian and with your counselor.",
+      "text": "Learning My Family Dynamics. List several reasons why you are important to your family and discuss this with your parent or guardian and with your counselor.",
       "resources": [
         {
           "title": "Families and Family Relationships (video)",
-          "url": "https://www.youtube.com/watch?v=2SkuK8j54UE"
+          "url": "https://youtu.be/2SkuK8j54UE"
         }
       ]
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Prepare a list of your regular home duties or chores (at least five) and do them for 90 days. Keep a record of how often you do each of them. Discuss with your counselor the effect your chores had on your family.",
+      "text": "Teamwork at Home. Prepare a list of your regular home duties or chores (at least five) and do them for 90 days. Keep a record of how often you do each of them. Discuss with your counselor the effect your chores had on your family.",
       "resources": [
         {
           "title": "10 Chores for Teens That Teach Them to Be Responsible Lifelong (video)",
@@ -64,22 +64,22 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "With the approval of your parent or guardian and your counselor, decide on and carry out an individual project that you would do around the home that would benefit your family. After completion, discuss the objective or goal and the results of the project with your family and then your counselor.",
+      "text": "Building Your Own Project. With the approval of your parent or guardian and your counselor, decide on and carry out an individual project that you would do around the home that would benefit your family. After completion, discuss the objective or goal and the results of the project with your family and then your counselor.",
       "resources": [
         {
           "title": "Handy Teen Finishes House (video)",
-          "url": "https://www.youtube.com/watch?v=q9mhk1wPefA"
+          "url": "https://youtu.be/q9mhk1wPefA"
         },
         {
-          "title": "How to Start a Project (video)",
-          "url": "https://www.youtube.com/watch?v=h1ooM4vaOaU"
+          "title": "How To Start a Project (video)",
+          "url": "https://youtu.be/h1ooM4vaOaU"
         }
       ]
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Plan and carry out a project that involves the participation of your family. After completing the project, discuss the following with your counselor:",
+      "text": "Building Your Project Together. Plan and carry out a project that involves the participation of your family. After completing the project, discuss the following with your counselor:",
       "resources": [
         {
           "title": "Time Management (video)",
@@ -110,7 +110,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do the following: Note: Some of the issues surrounding requirement 6 for the family meeting could be considered of a personal nature. Use discretion when reviewing this requirement with the Scout. Discussion of each of these subjects will very likely carry over to more than one family meeting.",
+      "text": "Running a Family Meeting. Do the following: Note: Some of the issues surrounding requirement 6 for the family meeting could be considered of a personal nature. Use discretion when reviewing this requirement with the Scout. Discussion of each of these subjects will very likely carry over to more than one family meeting.",
       "subrequirements": [
         {
           "req_id": "a",
@@ -244,19 +244,19 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Discuss with your counselor your understanding of what makes an effective parent or guardian and why, and your thoughts on the parent or guardian's role and responsibilities in the family.",
+      "text": "Being a Good Parent. Discuss with your counselor your understanding of what makes an effective parent or guardian and why, and your thoughts on the parent or guardian's role and responsibilities in the family.",
       "resources": [
         {
           "title": "What Makes a Good Parent (video)",
-          "url": "https://www.youtube.com/watch?v=wZkYTSFB5Dw"
-        },
-        {
-          "title": "How to Parent a Teen From a Teen's Perspective (video)",
-          "url": "https://youtu.be/0vdPxLfAsqo?si=sWQl5BCmV-KKourD"
+          "url": "https://youtu.be/wZkYTSFB5Dw"
         },
         {
           "title": "Being a Parent (video)",
           "url": "https://vimeo.com/1114227774"
+        },
+        {
+          "title": "How To Parent a Teen From a Teen's Perspective (video)",
+          "url": "https://youtu.be/0vdPxLfAsqo"
         }
       ]
     }

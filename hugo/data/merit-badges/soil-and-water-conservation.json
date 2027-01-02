@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Conservation",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Soil%20and%20Water%20Conservation.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -302,7 +302,7 @@
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Explain the terms: primary water treatment, secondary waste treatment, and biochemical oxygen demand.",
+          "text": "Explain these terms to your counselor in your own words: primary water treatment, secondary waste treatment, and biochemical oxygen demand.",
           "resources": [
             {
               "title": "How Does Wastewater Treatment Work? (video)",
@@ -328,7 +328,7 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Make a trip to TWO of the following places. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.",
+          "text": "Make a trip to TWO of the following places. Write a report of more than 500 words about the soil, water, and energy conservation practices you saw. Share and discuss your report with your counselor.",
           "subrequirements": [
             {
               "req_id": "1",
@@ -413,10 +413,10 @@
             {
               "req_id": "9",
               "path": "7.a.9",
-              "text": "A desalinization plant",
+              "text": "A desalination plant",
               "resources": [
                 {
-                  "title": "Carlsbad Desalinization Plant Tour (video)",
+                  "title": "Carlsbad Desalination Plant Tour (video)",
                   "url": "https://youtu.be/e1pq3Ni7Fko"
                 }
               ]
@@ -451,7 +451,7 @@
         {
           "req_id": "e",
           "path": "7.e",
-          "text": "Make a list of places in your neighborhood, camps, school ground, or park that have erosion, sedimentation, or pollution problems. Describe how these could be corrected through individual or group action."
+          "text": "Make a list of places in your neighborhood, camps, school grounds, or parks that have erosion, sedimentation, or pollution problems. Describe how these could be corrected through individual or group action."
         },
         {
           "req_id": "f",
@@ -462,6 +462,43 @@
       "subrequirement_mode": {
         "type": "select",
         "count": 2
+      }
+    },
+    {
+      "req_id": "8",
+      "path": "8",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "8.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Hydrologists and Hydrologic Technicians Careers (video)",
+              "url": "https://youtu.be/yd3MvZEdQi4"
+            },
+            {
+              "title": "Careers That Study Our Food and Water Systems (video)",
+              "url": "https://youtu.be/929T4fjkhCE"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "8.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Conservation Volunteers (video)",
+              "url": "https://youtu.be/cW6YPZd2xMI"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
       }
     }
   ]

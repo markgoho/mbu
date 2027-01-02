@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Woodwork.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Health & Safety. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -48,7 +48,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do the following:",
+      "text": "Wood. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -84,7 +84,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Do the following:",
+      "text": "Tools, Equipment, & Maintenance. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -116,10 +116,10 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Using a saw, plane, hammer, brace, and bit, make something useful of wood. Cut parts from lumber that you have squared and measured from working drawings.",
+      "text": "Make Something Useful. Using a saw, plane, hammer, brace, and bit, make something useful of wood. Cut parts from lumber that you have squared and measured from working drawings.",
       "resources": [
         {
-          "title": "Build This Simple Wooden Tool Box - Hand Saw And A Hammer (video)",
+          "title": "Build This Simple Wooden Tool Box (video)",
           "url": "https://youtu.be/xV6ql13lfjw"
         },
         {
@@ -131,12 +131,12 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Create your own woodworking project. Begin by making working drawings, list the materials you will need to complete your project, and then build your project. Keep track of the time you spend and the cost of the materials."
+      "text": "Woodworking Project. Create your own woodworking project. Begin by making working drawings, list the materials you will need to complete your project, and then build your project. Keep track of the time you spend and the cost of the materials."
     },
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do TWO of the following:",
+      "text": "Woodworking Project Options. Do TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -167,11 +167,11 @@
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Make working drawings of a project needing miter, dowel, or mortise and tenon joints and build it.",
+          "text": "Make working drawings of a project needing miter, dowel, or mortise-and-tenon joints and build it.",
           "resources": [
             {
               "title": "Mitered Mortise & Tenon Joint (video)",
-              "url": "https://youtu.be/h0ryuL0DuLE?si=aq-2Jk5UxvEdtZ4F"
+              "url": "https://youtu.be/h0ryuL0DuLE"
             }
           ]
         },
@@ -189,11 +189,15 @@
         {
           "req_id": "e",
           "path": "6.e",
-          "text": "Help make wooden toys for children OR help carry out a woodworking service project approved by your counselor for a charitable organization.",
+          "text": "Help carry out a woodworking service project approved by your counselor.",
           "resources": [
             {
-              "title": "How To Make Wooden Toys for Kids | DIY | Great Home Ideas (video)",
+              "title": "How To Make Wooden Toys for Kids (video)",
               "url": "https://youtu.be/IwLwNGAxSfg"
+            },
+            {
+              "title": "How To Create a DIY Interactive Sensory Board (website)",
+              "url": "https://www.homedepot.com/c/ap/how-to-create-a-diy-interactive-sensory-board/9ba683603be9fa5395fab901da519cbd"
             }
           ]
         }
@@ -206,17 +210,51 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Talk with a cabinetmaker or finish carpenter. Learn about training, apprenticeships, career opportunities, work conditions, work hours, pay rates, and union organization that woodworking experts have in your area.",
-      "resources": [
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "A Day at AWC: Careers in the Wood Industry (video)",
-          "url": "https://youtu.be/lPTR2xdIz9M"
+          "req_id": "a",
+          "path": "7.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Careers in the Wood Industry (video)",
+              "url": "https://youtu.be/lPTR2xdIz9M"
+            },
+            {
+              "title": "Kayleen McCabe—Her Career in Woodworking (video)",
+              "url": "https://youtu.be/NBHhOMEs9Sk"
+            },
+            {
+              "title": "Carpenters (website w/ video)",
+              "url": "https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm"
+            },
+            {
+              "title": "8 Steps for Becoming a Carpenter (video)",
+              "url": "https://youtu.be/swggmJXmYDw"
+            }
+          ]
         },
         {
-          "title": "Kayleen McCabe—Her Career in Woodworking (video)",
-          "url": "https://youtu.be/NBHhOMEs9Sk"
+          "req_id": "b",
+          "path": "7.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Carpenter Training at MCL Habitat for Humanity House (video)",
+              "url": "https://youtu.be/4QFZpBBQBpk"
+            },
+            {
+              "title": "A Total Beginner's Guide to Woodworking (video)",
+              "url": "https://youtu.be/zCNgrOR8FEU"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

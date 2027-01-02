@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Arts and Crafts",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Wood%20Carving.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -59,7 +59,7 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Discuss with your counselor your understanding of the Safety Checklist for Carving.",
+          "text": "Discuss with your counselor your understanding of the Safety Checklist for Carving linked in the Wood Carving merit badge or one approved by your counselor.",
           "resources": [
             {
               "title": "Safety Checklist for Carving (PDF)",
@@ -230,6 +230,43 @@
           "url": "https://youtu.be/bOE99r5N0Ds"
         }
       ]
+    },
+    {
+      "req_id": "8",
+      "path": "8",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "8.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Carve Out a Career in Wood Carving (video)",
+              "url": "https://youtube.com/shorts/HdzmGKvFwAI"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "8.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Wood Carving (website w/ video)",
+              "url": "https://notjustahobby.com/hobbies/woodcarving"
+            },
+            {
+              "title": "The Comprehensive Benefits of Wood Carving for Mental and Physical Health (website)",
+              "url": "https://woodcarving4u.com/the-comprehensive-benefits-of-wood-carving-for-mental-and-physical-health/"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

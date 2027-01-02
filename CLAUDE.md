@@ -110,6 +110,10 @@ Multi-context layout: `CONTEXT-MAP.md` at the root points to the Hugo-site conte
 
 Guides for Eagle-required badges, and Cybersecurity, are free and live here. Every other badge's guide is paid and lives in the private repo `markgoho/mbu-guides`, cloned beside this one. This repo is public: never put a paid guide's text, reviews or rulings in it, in a PR or issue, or on a preview channel. `scripts/check-paid-guides.sh` checks this in a pre-push hook (`bun install` installs it) and in CI. `bun run guides:dev` serves both kinds on :1315.
 
+### Guides on earlier requirements
+
+Many guides still cover the 2026 requirements, held in `hugo/data/guide-requirements/`. Before you update such a guide, sync changed requirements or delete one of those files, read `docs/agents/guide-requirements.md`.
+
 ### Counselor personas
 
 `/persona-review <persona> <badge or badge/reqN>` reviews a counselor guide as one of four personas. See `docs/personas/README.md`.

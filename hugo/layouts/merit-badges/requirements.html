@@ -61,6 +61,7 @@
 
     <div class="req-main">
       {{ partial "discontinued-notice.html" $json }}
+      {{ partial "merit-badges/edition-notice.html" (dict "slug" $slug "badge" $badge) }}
       {{ partial "req-key.html" (dict "brief" true) }}
       {{ partial "merit-badges/worksheet-options.html" (dict "slug" $slug) }}
 

@@ -1,11 +1,12 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -94,14 +95,15 @@ const plan: WorksheetPlan = {
     prompt:
       "Do you think soap and alcohol do the same job? What makes you think so?",
     fields: [
-      split(
+      grid(
+        "Notes for your talk (optional)",
+        ["Soap", "Alcohol"],
         [
-          "Why you think soap is used (optional)",
-          "Why you think alcohol is used (optional)",
+          ["How it is used in first aid", 1],
+          ["How its unique properties work", 1.2],
         ],
         4,
       ),
-      box("How you could test your hypotheses (optional)", 4),
       discussed,
     ],
   },
@@ -119,22 +121,24 @@ const plan: WorksheetPlan = {
       tick(
         "Coated your hands with cooking oil and a nontoxic powder, then washed with water",
       ),
-      tick("Coated them again the same way, then washed with soap and water"),
+      tick("Repeated the activity using soap and water"),
+      box("What this shows about the chemistry of cleaning skin (optional)", 3),
       discussed,
     ],
   },
   "2.c": {
     prompt: "How will you be able to tell whether the yeast is growing?",
     fields: [
-      box("What you did (optional record)", 4),
+      box("What you did (optional record)", 3),
       split(
         [
-          "Yeast with rubbing alcohol (optional record)",
-          "Yeast without it (optional record)",
+          "Treated samples: what you observed",
+          "Untreated samples: what you observed",
         ],
         4,
       ),
       tick("Performed the experiment with rubbing alcohol and baker's yeast"),
+      box("How this relates to using alcohol as a disinfectant (optional)", 3),
       discussed,
     ],
   },
@@ -204,8 +208,8 @@ const plan: WorksheetPlan = {
       "What does a fire need to keep burning? Which of those could you take away?",
     fields: [
       grid(
-        "Four classes of fires",
-        n(4),
+        "Five classes of fires",
+        n(5),
         [
           ["Class", 0.6],
           ["Description", 2.6],
@@ -213,8 +217,8 @@ const plan: WorksheetPlan = {
         1.8,
       ),
       grid(
-        "Four classes of fire extinguishers",
-        n(4),
+        "Five classes of fire extinguishers",
+        n(5),
         [
           ["Class", 0.6],
           ["Description", 1.3],
@@ -304,36 +308,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "8.a": {
-    prompt: "What question is the lab trying to answer?",
-    fields: [
-      line(
-        "Laboratory you visited",
-        "Job of the person you talked with (optional)",
-      ),
-      box("The research performed there (optional)", 4),
-      split(["Education they received", "Training they received"], 3),
-      tick("Visited the research laboratory"),
-      tick("Discussed the research with a chemist or chemical technician"),
-    ],
-  },
-  "8.b": {
-    prompt: "What goes into the building, and what comes out?",
-    fields: [
-      line("Company or plant you visited"),
-      box("Its products or processes", 8),
-      split(
-        [
-          "What the person you talked with does",
-          "Education they received",
-          "Training they received",
-        ],
-        8,
-      ),
-      tick("Visited the company or plant"),
-      tick("Talked with someone who works there"),
-    ],
-  },
-  "8.c": threeCareers(),
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

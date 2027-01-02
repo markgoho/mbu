@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -310,29 +312,7 @@ const plan: WorksheetPlan = {
       tick("Discussed the player reactions and what you learned"),
     ],
   },
-  "8.a": {
-    prompt: "What would you like to know about how a favorite game was made?",
-    fields: [
-      tick("Got parent or guardian's permission and counselor's approval (8a)"),
-      line("The professional's job (8a, optional)"),
-      split(
-        [
-          "What they told you about their job (optional)",
-          "How it fits into the overall development process (optional)",
-        ],
-        6,
-      ),
-      tick("Visited with the professional and asked about both"),
-    ],
-  },
-  "8.b": {
-    prompt: "What would you want to learn first in a game design class?",
-    fields: [
-      box("Skills they emphasize in the classroom (8b, optional)", 6),
-      tick(
-        "Met with a professional in game development education and discussed the skills they emphasize",
-      ),
-    ],
-  },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

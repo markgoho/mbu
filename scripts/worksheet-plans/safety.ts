@@ -5,6 +5,7 @@ import {
   grid,
   hobby,
   line,
+  n,
   split,
   talk,
   tick,
@@ -43,11 +44,42 @@ const plan: WorksheetPlan = {
     fields: [split(["What safety is", "What it means to be safe"], 4)],
   },
   "1.b": {
-    prompt:
-      "There is a hole in a busy path. What different things could someone do about it?",
+    prompt: "There is a hole in a busy path. What could happen next?",
     fields: [
-      box("What hazards are", 2),
-      box("How people manage hazards to reduce risks and improve safety", 3),
+      split(
+        ["What hazards are", "How they create risks", "How risks cause harm"],
+        4,
+      ),
+    ],
+  },
+  "1.c": {
+    prompt: "Think back to your last campout. What could have hurt someone?",
+    fields: [
+      grid(
+        "Two hazards in Scouting",
+        n(2),
+        [
+          ["Hazard", 1],
+          ["Risks it creates", 1.2],
+          ["Harm it could cause", 1.2],
+        ],
+        3,
+      ),
+    ],
+  },
+  "1.d": {
+    prompt: "What different things could someone do about the same hazard?",
+    fields: [
+      tick("Counselor agreed to the two examples"),
+      grid(
+        "Two examples",
+        n(2),
+        [
+          ["Example", 1],
+          ["How its risks can be eliminated, reduced or managed", 2.2],
+        ],
+        3.4,
+      ),
     ],
   },
   "2.a": {
@@ -69,7 +101,7 @@ const plan: WorksheetPlan = {
     fields: [
       line("Kind of building you inspected (no address)"),
       tick(
-        "Inspected it with an adult, using the pamphlet's Home Safety Checklist or one approved by counselor",
+        "Inspected it with an adult, using the linked Home Safety Checklist or one approved by counselor",
       ),
       tick(
         "Reviewed the checklist and your findings with counselor (keep them private)",
@@ -91,18 +123,30 @@ const plan: WorksheetPlan = {
     ],
   },
   "2.f": {
-    prompt: "If you had to leave in ten minutes, what would be easy to forget?",
+    prompt:
+      "Which is safer: staying in, or going out? What would change your mind?",
     fields: [
-      line("Weather or natural disasters that occur in your area"),
-      box(
-        "Family emergency action plan for evacuation (put addresses and phone numbers only on your family's copy)",
+      split(
+        ["When to shelter in place (optional)", "When to evacuate (optional)"],
         6,
       ),
-      box("How a family would use the plan and the kit in an emergency", 5),
-      tick(
-        "Assembled or inspected an emergency supplies kit, using the pamphlet's checklist or one approved by counselor",
-      ),
-      tick("Explained to counselor how to use the plan and the kit supplies"),
+      tick("Discussed with counselor"),
+    ],
+  },
+  "2.g": {
+    prompt: "If you had to leave in ten minutes, what would be easy to forget?",
+    fields: [
+      {
+        kind: "grid",
+        label: "Emergency supplies kit",
+        rows: 10,
+        cols: [
+          { name: "Supplies", w: 1 },
+          { name: "How a family would use them in an emergency", w: 1.7 },
+        ],
+        lines: 1.5,
+      },
+      tick("Assembled or inspected the kit, using a checklist"),
     ],
   },
   "3.a": {
@@ -157,7 +201,7 @@ const plan: WorksheetPlan = {
   },
   "5": {
     prompt:
-      "Which of these guidelines can you see at work in a normal Scout meeting?",
+      "Which of these policies can you see at work in a normal Scout meeting?",
     fields: [
       parts(
         "Notes for your talks (optional; no names or private stories)",
@@ -165,24 +209,19 @@ const plan: WorksheetPlan = {
         "Notes",
         4,
       ),
-      tick("Discussed the Safeguarding Youth guidelines"),
-      tick(
-        "Discussed with counselor what would prompt you to Recognize, Resist and Report",
-      ),
-      tick(
-        "Discussed how anyone can report, through the helpline and other means",
-      ),
+      tick("Discussed all three topics with your parent or guardian"),
     ],
   },
   "6": {
     prompt: "How could friends look out for each other?",
     fields: [
       parts(
-        "Your explanation (no names or private stories)",
+        "Notes for your talk (optional; no names or private stories)",
         "Situation",
         "How to avoid or prevent it",
         3,
       ),
+      tick("Discussed all three with your parents"),
     ],
   },
   "7": {
@@ -199,9 +238,34 @@ const plan: WorksheetPlan = {
   },
   "8": {
     prompt: "For each one, what can you do before you set off?",
-    fields: [parts("Traveling safely", "How you travel", "Guidelines", 2.2)],
+    each: [box("How to travel safely", 3)],
   },
-  "9.a": careers(undefined, "9a"),
-  "9.b": hobby("Hobby, lifestyle, or service as a volunteer"),
+  "8.d": { each: [box("How to avoid it", 3)] },
+  "9": {
+    prompt: "Who has to be there before anyone gets in the water or a boat?",
+    each: [
+      split(
+        [
+          "How it helps keep Scouts safe",
+          "How it eliminates, reduces or manages risk",
+        ],
+        7,
+      ),
+    ],
+  },
+  "10": {
+    prompt:
+      "Which of these would you see coming, and which could surprise you?",
+    fields: [
+      parts(
+        "Hazardous weather",
+        "Condition",
+        "How to eliminate, reduce or manage its risks",
+        3.4,
+      ),
+    ],
+  },
+  "11.a": careers(undefined, "11a"),
+  "11.b": hobby(),
 };
 export default plan;

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Scouting%20Heritage.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -43,7 +43,17 @@
             {
               "req_id": "2",
               "path": "2.a.2",
-              "text": "William D. Boyce"
+              "text": "William D. Boyce",
+              "resources": [
+                {
+                  "title": "William D. Boyce (video)",
+                  "url": "https://youtu.be/g0D3zjmebOs"
+                },
+                {
+                  "title": "William D. Boyce Biography (website)",
+                  "url": "https://pabook.libraries.psu.edu/literary-cultural-heritage-map-pa/bios/boyce__william"
+                }
+              ]
             },
             {
               "req_id": "3",
@@ -326,23 +336,31 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Careers. Do ONE of the following:",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Explore careers related to Scouting. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
               "title": "Become a Professional Scouter (website)",
               "url": "https://www.scouting.org/careers/become-a-professional-scouter/"
+            },
+            {
+              "title": "Archivists, Curators, and Museum Workers (website)",
+              "url": "https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm"
+            },
+            {
+              "title": "Museum Careers (website)",
+              "url": "https://americanhistory.si.edu/about/faqs/careers"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to serve as a Scouting volunteer. Research any training needed, expenses, and how you could serve as a unit, district, council, regional, or national volunteer. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Why Do You Volunteer? (video)",

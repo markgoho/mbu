@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Motorboating.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -16,14 +16,14 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Discuss with your counselor the following hazards you might encounter while motorboating: flammable fuel; carbon monoxide; propellers; collisions; falls overboard; capsize; or running aground. Explain what you should do to anticipate, prevent, mitigate, and respond to these hazards.",
+          "text": "Discuss with your counselor the following hazards you might encounter while motorboating: flammable fuel, carbon monoxide, propellers, collisions, falls overboard, capsizing, or running aground. Explain what you should do to anticipate, prevent, mitigate, and respond to these hazards.",
           "resources": [
             {
               "title": "Running Aground Prevention and Response (video)",
               "url": "https://youtu.be/tQ3cHcqV_8A"
             },
             {
-              "title": "Towsport Tips #4 Carbon Monoxide (video)",
+              "title": "Carbon Monoxide (video)",
               "url": "https://youtu.be/gaZQc_trnCs"
             },
             {
@@ -62,7 +62,7 @@
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Discuss the Scouting America Safety Afloat policy. Tell how it applies to motorboating activities.",
+          "text": "Discuss the Scouting America Safety Afloat policy with your counselor, explaining the meaning of each point and how it applies to motorboating activities, and promise to follow it.",
           "resources": [
             {
               "title": "Safety Afloat (website)",
@@ -177,24 +177,23 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Review how each item of the Scouting America Safety Afloat policy applies, including checking the weather prior to and during time on the water, confirming all required equipment is present and functional, and following a float plan."
-        },
-        {
-          "req_id": "b",
-          "path": "4.b",
           "text": "Explain the rules or laws that apply to recreational boating in your area or state. Have a permit to operate a motorboat, if required by the laws of your state. Discuss how you would find information regarding the boating laws in different states.",
           "resources": [
             {
-              "title": "Boating Rules and Regulations by State (website)",
-              "url": "https://www.discoverboating.com/ownership/safety/boating-rules-and-regulations-by-state"
+              "title": "Make Sure You're Safe On The Water (website)",
+              "url": "https://www.mycg.uscg.mil/News/Article/4487038/make-sure-youre-safe-on-the-water/"
             }
           ]
         },
         {
-          "req_id": "c",
-          "path": "4.c",
+          "req_id": "b",
+          "path": "4.b",
           "text": "Discuss how hazards of weather and heavy water conditions can affect safety and performance in motorboating.",
           "resources": [
+            {
+              "title": "Boating Rules and Regulations by State (website)",
+              "url": "https://www.discoverboating.com/ownership/safety/boating-rules-and-regulations-by-state"
+            },
             {
               "title": "Foul Weather Boating (video)",
               "url": "https://youtu.be/pigz13CeesU"
@@ -210,13 +209,8 @@
           ]
         },
         {
-          "req_id": "d",
-          "path": "4.d",
-          "text": "Promise that you will follow Scouting America Safety Afloat guidelines. Explain the meaning of each point."
-        },
-        {
-          "req_id": "e",
-          "path": "4.e",
+          "req_id": "c",
+          "path": "4.c",
           "text": "Explain and show the correct use of equipment required by both state and federal regulations to be carried aboard a motorboat.",
           "resources": [
             {
@@ -226,8 +220,8 @@
           ]
         },
         {
-          "req_id": "f",
-          "path": "4.f",
+          "req_id": "d",
+          "path": "4.d",
           "text": "Explain federal and state rules for a ventilation system, and tell why these rules are required.",
           "resources": [
             {
@@ -237,25 +231,15 @@
           ]
         },
         {
-          "req_id": "g",
-          "path": "4.g",
-          "text": "Explain the use of lights (sight signals) and sound signals on motorboats.",
-          "resources": [
-            {
-              "title": "Navigation Light Equipment (video)",
-              "url": "https://youtu.be/fbyeg5y_qPE"
-            }
-          ]
+          "req_id": "e",
+          "path": "4.e",
+          "text": "Explain the use of lights (sight signals) and sound signals on motorboats."
         },
         {
-          "req_id": "h",
-          "path": "4.h",
+          "req_id": "f",
+          "path": "4.f",
           "text": "Discuss the common types of anchors used in motorboating and under what conditions each would be preferred. Explain proper anchoring techniques.",
           "resources": [
-            {
-              "title": "Anchoring (video)",
-              "url": "https://youtu.be/Iv3_8a7N_aE"
-            },
             {
               "title": "Anchoring Tips (video)",
               "url": "https://youtu.be/tK_d6wYEsP4"
@@ -373,6 +357,43 @@
       ],
       "subrequirement_mode": {
         "type": "all"
+      }
+    },
+    {
+      "req_id": "6",
+      "path": "6",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Merchant Marine Academy (website)",
+              "url": "https://www.usmma.edu"
+            },
+            {
+              "title": "Water Transportation Occupations (website w/ video)",
+              "url": "https://www.bls.gov/OOH/transportation-and-material-moving/water-transportation-occupations.htm"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Why Boating Is More Than a Hobby—It's a Lifestyle (website)",
+              "url": "https://boatersknowledge.com/why-boating-is-more-than-a-hobby-its-a-lifestyle/"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
       }
     }
   ]

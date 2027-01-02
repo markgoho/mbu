@@ -3,6 +3,7 @@ import {
   careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -30,27 +31,59 @@ const plan: WorksheetPlan = {
     prompt:
       "Look around the room. What here did not grow? What is it made from?",
     fields: [
+      line("Item you use every day"),
+      draw(
+        [
+          "Diagram of the item and its minerals, if you don't use another sheet",
+        ],
+        200,
+      ),
       grid(
         "Ten minerals",
         n(10),
         [
           ["Mineral", 1],
-          ["Product it is used for", 1.2],
-          ["Countries where it can be found (for 1c)", 1.6],
+          ["Role it plays", 1.4],
+          ["Countries where it can be found (for 1b)", 1.4],
         ],
         1.8,
       ),
+      discussed,
     ],
   },
   "1.b": {
     prompt:
-      "Follow one food from the field to the store. Where was metal or rock used?",
-    fields: [split(["Producing things that are grown", "Processing them"], 5)],
+      "Look at the countries in your table. Which come up more than once?",
+    fields: [
+      grid(
+        "How where minerals are found can influence each one (optional)",
+        ["Manufacturing", "Trade", "Supply chains"],
+        [["Notes for your talk", 1]],
+        2,
+      ),
+      discussed,
+    ],
   },
   "1.c": {
     prompt:
-      "Look at the countries in your table. Which come up more than once?",
-    fields: [talk("where your minerals can be found", 3)],
+      "Follow one food from the field to the store. Where was metal or rock used?",
+    fields: [split(["Producing things that are grown", "Processing them"], 5)],
+  },
+  "1.d": {
+    prompt: "What would be hard to make if one of these ran short?",
+    fields: [
+      box("A critical mineral is", 3),
+      grid(
+        "Two critical materials",
+        n(2),
+        [
+          ["Material", 1],
+          ["How it is used in modern products or technologies", 2.2],
+        ],
+        2.4,
+      ),
+      talk("how the availability of these minerals can affect other things"),
+    ],
   },
   "2": {
     prompt: "What is each mine close to on the map? Why might that matter?",
@@ -58,43 +91,52 @@ const plan: WorksheetPlan = {
       tick(
         "Obtained a map of your state or region that shows major cities, highways, rivers and railroads",
       ),
-      tick("Marked five mining enterprises on it"),
+      tick("Marked five mining or quarry operations on it"),
       grid(
-        "Five mining enterprises",
+        "Five mining or quarry operations",
         n(5),
         [
-          ["Location", 1.1],
+          ["Location", 1],
           ["Resource processed", 1],
           ["Surface or underground", 0.9],
-          ["How it is used (optional)", 1.3],
+          ["How it is used (optional)", 1.1],
+          ["Why it is there (optional)", 1.1],
         ],
-        2.2,
+        2.4,
       ),
       discussed,
     ],
   },
   "3": {
-    prompt:
-      "Picture a mine at work: the machines, the rock, the air. What could go wrong?",
     fields: [
-      {
-        kind: "grid",
-        label: "Notes for your talk (optional)",
-        rows: 5,
-        cols: [
-          { name: "Hazard at an active mine", w: 1 },
-          { name: "How miners are protected from it", w: 1.6 },
-        ],
-        lines: 2,
-      },
+      tick(
+        "Learned about the hazards at an active mine and how miners are protected",
+      ),
     ],
-    after: [tick("Discussed hazards and protective measures with counselor")],
   },
   "3.a": {
+    prompt: "Could the danger be taken away, or only kept at a distance?",
+    fields: [
+      grid(
+        "Three potential hazards",
+        n(3),
+        [
+          ["Hazard", 1],
+          ["First way to reduce the risk", 1.2],
+          ["Second way", 1.2],
+          ["Third way", 1.2],
+        ],
+        3.4,
+      ),
+      box("Which ways could provide the greatest protection, and why", 4),
+      discussed,
+    ],
+  },
+  "3.b": {
     prompt: "What does each one keep safe?",
     fields: [
       grid(
-        "Personal protective equipment",
+        "Personal protective equipment: notes for your talk (optional)",
         [
           "Hard hat",
           "Safety glasses",
@@ -107,11 +149,16 @@ const plan: WorksheetPlan = {
           ["How it is worn", 1],
           ["How it is used", 1],
         ],
-        2.2,
+        2,
       ),
+      box(
+        "How it compares with the PPE you might use in Scouting and other activities (optional)",
+        3,
+      ),
+      discussed,
     ],
   },
-  "3.b": {
+  "3.c": {
     prompt: "Which of these could happen to a hand, and which to a foot?",
     fields: [
       grid(
@@ -122,7 +169,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "3.c": {
+  "3.d": {
     prompt: "Which dangers can't a person see, hear or smell?",
     fields: [
       box("How monitoring equipment warns miners of imminent danger", 4),
@@ -134,10 +181,27 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
+  "3.e": {
+    prompt: "Which job would you rather give to a machine than to a person?",
+    fields: [talk("automation and technology that make mining safer")],
+  },
   "4": {
     prompt:
       "Look at a photo of an abandoned mine or quarry. What danger can you see? What could be hidden?",
-    fields: [talk("the dangers at an abandoned mine or quarry", 6)],
+    fields: [
+      split(
+        [
+          "Hazards of abandoned mines and quarries",
+          '"Stay Out—Stay Alive" means',
+        ],
+        5,
+      ),
+      draw(["Sketch of your poster, graphic or other warning (optional)"], 170),
+      tick("Designed the warning"),
+      talk(
+        "the dangers near where you live, and why your warning could be effective",
+      ),
+    ],
   },
   "5.a": {
     prompt: "What is the first difference you notice between the two?",
@@ -221,20 +285,6 @@ const plan: WorksheetPlan = {
     ],
   },
   "5.e": {
-    prompt: "Why would a miner want smaller pieces?",
-    fields: [
-      split(
-        [
-          "Method that uses a chemical process (optional)",
-          "Another method (optional)",
-        ],
-        4,
-      ),
-      box("The difference between smelting and refining", 3),
-      tick("Discussed the two methods with counselor"),
-    ],
-  },
-  "5.f": {
     prompt: "What in your area might not be there without the mine?",
     fields: [
       line(
@@ -262,7 +312,22 @@ const plan: WorksheetPlan = {
       shared,
     ],
   },
-  "6.a": {
+  "6": {
+    prompt: "Why would a miner want smaller pieces?",
+    fields: [
+      grid(
+        "Two methods of separating or recovering valuable materials",
+        ["Method that uses a chemical process", "Another method"],
+        [
+          ["How it works", 1.5],
+          ["Reasons for using it", 1],
+        ],
+        4,
+      ),
+      box("The difference between smelting and refining", 3),
+    ],
+  },
+  "7.a": {
     prompt: "What could leave the site in the air or water? Who checks?",
     fields: [
       line("Modern mining site"),
@@ -271,7 +336,7 @@ const plan: WorksheetPlan = {
       tick("Shared what you learned"),
     ],
   },
-  "6.b": {
+  "7.b": {
     prompt: "What would you want this land to look like in 50 years?",
     fields: [
       box("Reclamation in mining is", 4),
@@ -284,7 +349,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "6.c": {
+  "7.c": {
     prompt:
       "Compare photos of the Summit Bechtel Reserve then and now. What changed?",
     fields: [
@@ -299,7 +364,7 @@ const plan: WorksheetPlan = {
       tick("Discussed both topics with counselor"),
     ],
   },
-  "7.a": {
+  "8.a": {
     prompt: "What would you have to bring with you that a mine on Earth has?",
     fields: [
       box("Anticipated benefits of interplanetary mining", 4),
@@ -330,7 +395,7 @@ const plan: WorksheetPlan = {
       tick("Discussed the difficulties with counselor"),
     ],
   },
-  "7.b": {
+  "8.b": {
     prompt: "What lives on the ocean floor? What might mining do to it?",
     fields: [
       grid(
@@ -358,7 +423,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "7.c": {
+  "8.c": {
     prompt: "What happens to a can or a phone after someone is done with it?",
     fields: [
       grid(
@@ -387,36 +452,35 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "7.d": {
+  "8.d": {
     prompt:
       "Which of these is in something you use? Do you think its price went up or down?",
     fields: [
       permission,
       {
         kind: "grid",
-        label: "Current prices",
-        rows: 4,
+        label: "Two mineral commodities",
+        rows: 2,
         cols: [
           { name: "Commodity", w: 1.2 },
-          { name: "Price", w: 1, short: true },
+          { name: "Current market price", w: 1, short: true },
           { name: "Unit (optional)", w: 1 },
           { name: "Date (optional)", w: 0.8, short: true },
         ],
         lines: 1.5,
       },
-      grid(
-        "Five-year price trend for two of them",
-        n(2),
+      draw(["Five-year price trend: first commodity", "Second commodity"], 150),
+      split(
         [
-          ["Commodity", 1],
-          ["What the price did", 2.2],
+          "Factors that influence the prices (optional)",
+          "How they might affect you and your family (optional)",
         ],
-        2.6,
+        5,
       ),
-      draw(["First price graph (optional)", "Second (optional)"], 130),
-      tick("Reported your findings to counselor"),
+      discussed,
     ],
   },
-  "8": careers(),
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

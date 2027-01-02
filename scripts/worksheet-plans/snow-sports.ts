@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   n,
   split,
   talk,
@@ -213,7 +215,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   "7": { optionPages: true },
   // Option A: Downhill (Alpine) Skiing
   "7.a.1": {
@@ -223,7 +224,7 @@ const plan: WorksheetPlan = {
       tick("Showed how to maintain your skis"),
       tick("Showed how to use/maintain your release bindings"),
       split(
-        ["What the DIN standard is", "What the DIN standard means to skiers"],
+        ["What the DIN setting is", "What the DIN setting means to skiers"],
         4,
       ),
     ],
@@ -270,9 +271,7 @@ const plan: WorksheetPlan = {
   },
   "7.a.7": {
     fields: [
-      tick(
-        "Demonstrated five to 10 christies on Alpine skis on a moderate slope",
-      ),
+      tick("Demonstrated five to 10 wedge christies on a moderate slope"),
     ],
   },
   "7.a.8": {
@@ -286,7 +285,6 @@ const plan: WorksheetPlan = {
     ],
   },
   "7.a.10": organizations("ski"),
-
   // Option B: Cross-Country (Nordic) Skiing
   "7.b.1": {
     fields: [
@@ -386,7 +384,6 @@ const plan: WorksheetPlan = {
       tick("Pole drag"),
     ],
   },
-
   // Option C: Snowboarding
   "7.c.1": {
     prompt:
@@ -446,17 +443,9 @@ const plan: WorksheetPlan = {
     fields: [tick("Showed traversing on slightly steeper terrain")],
   },
   "7.c.8": {
-    fields: [
-      tick("Demonstrated an ollie"),
-      tick("Demonstrated a nose-end grab"),
-      tick("Demonstrated a wheelie"),
-      tick("Did all three on a moderate slope"),
-    ],
-  },
-  "7.c.9": {
     fields: [tick("Made a controlled run down an intermediate slope")],
   },
-  "7.c.10": {
+  "7.c.9": {
     fields: [
       tick("Rode through changes in pitch"),
       tick("Rode through changes in snow conditions"),
@@ -464,8 +453,7 @@ const plan: WorksheetPlan = {
       balance,
     ],
   },
-  "7.c.11": organizations("snowboarding"),
-
+  "7.c.10": organizations("snowboarding"),
   // Option D: Snowshoeing
   "7.d.1": {
     prompt:
@@ -538,5 +526,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "7.d.10": { fields: [mapAndCompass] },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

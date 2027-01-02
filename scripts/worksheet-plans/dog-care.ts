@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   draw,
   grid,
   hobby,
@@ -7,7 +8,6 @@ import {
   log,
   split,
   talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -210,6 +210,7 @@ const plan: WorksheetPlan = {
   "7.f": {
     prompt: "Look back at 7a to 7e. What would you have needed?",
     fields: [
+      talk("how each item in your kit is used", 4),
       grid(
         "First-aid kit",
         Array<string>(8).fill(""),
@@ -267,10 +268,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "10.a": threeCareers(),
-  "10.b": hobby(
-    "Personal hobby and/or healthy lifestyle",
-    "Additional training required",
-  ),
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

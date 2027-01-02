@@ -1,10 +1,10 @@
 import {
   box,
+  careers,
   draw,
   grid,
   line,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -289,6 +289,6 @@ const plan: WorksheetPlan = {
       tick("Discussed both with counselor"),
     ],
   },
-  "8": threeCareers(),
+  "8": careers(),
 };
 export default plan;

@@ -8,6 +8,7 @@
  */
 
 import { Glob } from "bun";
+import { guideDataPath } from "./lib/guide-data-path.ts";
 import { classifyQuotes } from "./lib/requirement-quotes.ts";
 
 interface Requirement {
@@ -625,7 +626,7 @@ async function main(): Promise<void> {
   const quoteNotes: string[] = [];
 
   for (const slug of badgeSlugs) {
-    const badgePath = `hugo/data/merit-badges/${slug}.json`;
+    const badgePath = guideDataPath(slug);
     const badgeData = (await Bun.file(badgePath).json()) as BadgeData;
     const mappings = badgeData.requirements.flatMap(requirement =>
       extractRequirementMappings(requirement),

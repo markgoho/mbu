@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Health%20Care%20Professions.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -330,15 +330,19 @@
               "url": "https://www.coursera.org/articles/medical-technologist"
             },
             {
-              "title": "How To Become a Phlebotomist—From Phlebotomy Training To Certification (video)",
+              "title": "Cytotechnologist, Mayo Clinic (video)",
+              "url": "https://youtu.be/xrlB1R0PY6o"
+            },
+            {
+              "title": "How To Become a Phlebotomist (video)",
               "url": "https://youtu.be/8CsBFLL6MQo"
             },
             {
-              "title": "How To Become a Radiologic Technologist | X-Ray Tech | Prerequisites | Radiology Program | Clinicals (video)",
+              "title": "How To Become a Radiologic Technologist (video)",
               "url": "https://youtu.be/Kz8rF2usnuI"
             },
             {
-              "title": "How To Become an Ultrasound Tech: Step-by-Step Guide (video)",
+              "title": "How To Become an Ultrasound Tech (video)",
               "url": "https://youtu.be/PeIsLi0Jp0k"
             },
             {

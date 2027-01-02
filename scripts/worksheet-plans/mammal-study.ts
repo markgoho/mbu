@@ -191,6 +191,7 @@ const plan: WorksheetPlan = {
       line("Book title and author", "Mammal species"),
       box("Your 500-word report, if you don't use other paper", 18),
       box("Your 500-word report, continued (4f)", 18),
+      tick("Shared and discussed the report with counselor"),
     ],
   },
   "4.g": {

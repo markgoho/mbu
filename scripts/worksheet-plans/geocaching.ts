@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -312,5 +314,7 @@ const plan: WorksheetPlan = {
       tick("Shared the materials you used and developed for the geohunt"),
     ],
   },
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

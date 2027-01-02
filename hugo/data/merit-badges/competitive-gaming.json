@@ -5,7 +5,7 @@
   "url": "https://www.scouting.org/merit-badges/competitive-gaming/",
   "eagle_required": false,
   "category": "Hobbies",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -18,12 +18,12 @@
           "text": "Create a timeline showing how video gaming has evolved since 1958. Include at least one significant event from each decade.",
           "resources": [
             {
-              "title": "Video Game History Timeline (website)",
-              "url": "https://www.museumofplay.org/video-game-history-timeline/"
+              "title": "How To Make a Timeline (video)",
+              "url": "https://youtu.be/0PFlCPKIpRk"
             },
             {
-              "title": "The History of Video Games: From Pong to Fortnite (video)",
-              "url": "https://youtu.be/vQ0XSceaPNs"
+              "title": "Video Game History Timeline (website)",
+              "url": "https://www.museumofplay.org/video-game-history-timeline/"
             },
             {
               "title": "The Video Game Revolution (website)",
@@ -64,10 +64,6 @@
               "url": "https://drive.google.com/file/d/12HVwGZbzfuvZNJ1fT7Htygk7BgyFnSXF/view"
             },
             {
-              "title": "Video Gaming and Esports (website)",
-              "url": "https://hwb.gov.wales/keeping-safe-online/views-from-the-experts/video-gaming-and-esports-the-differences-and-distinctions-in-detail"
-            },
-            {
               "title": "PlayVS Game Title Overview (website)",
               "url": "https://help.playvs.com/en/articles/5915810-game-title-overview"
             }
@@ -92,7 +88,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Living the Scout Oath and Law Online. Do the following: Note: View the Personal Safety Awareness \"Digital Safety\" video (with your parent or guardian's permission.)",
+      "text": "Gamer Safety. Do the following: Note: View the Personal Safety Awareness \"Digital Safety\" video (with your parent or guardian's permission.)",
       "resources": [
         {
           "title": "Digital Safety (video)",

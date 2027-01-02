@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Collections.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "Stamp and coin collecting are excluded from eligibility for this merit badge.",
     "Scouts must remember to follow the Leave No Trace Seven Principles and the Outdoor Code while on field trips and when collecting specimens. Make sure you have permission of the land manager prior to taking any samples for your collection. Collecting is prohibited in most National and State Parks. Pictures or sketches may suffice for a collection and limit impacted disturbances."
@@ -291,17 +291,43 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Find out about career opportunities in collecting. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
-      "resources": [
+      "text": "Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "Curators, Conservators, and Museum Workers Careers (video)",
-          "url": "https://youtu.be/zLYjrT_jvY0"
+          "req_id": "a",
+          "path": "7.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Curators, Conservators, and Museum Workers Careers (video)",
+              "url": "https://youtu.be/zLYjrT_jvY0"
+            },
+            {
+              "title": "Dream Jobs: Antiquer (video)",
+              "url": "https://youtu.be/bvMjvg23mBk"
+            },
+            {
+              "title": "Creative Careers (video)",
+              "url": "https://youtu.be/iasmTx5L9Ck"
+            }
+          ]
         },
         {
-          "title": "Dream Jobs: Antiquer (video)",
-          "url": "https://youtu.be/bvMjvg23mBk"
+          "req_id": "b",
+          "path": "7.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Welcome To The Hobby (video)",
+              "url": "https://youtu.be/Wjj30NjXd4c"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

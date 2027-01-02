@@ -6,12 +6,12 @@
   "eagle_required": true,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Camping Hazards. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -54,11 +54,15 @@
             },
             {
               "title": "First Aid for Snakebites (video)",
-              "url": "https://youtu.be/DFFzJIy-ak8?si=SnD_WCthjEE-Bi0W"
+              "url": "https://youtu.be/DFFzJIy-ak8"
             },
             {
               "title": "Types of Heat Reactions (website)",
               "url": "https://www.weather.gov/safety/heat-illness"
+            },
+            {
+              "title": "Bad Bugs and Their Bites (website)",
+              "url": "https://www.webmd.com/allergies/ss/slideshow-bad-bugs"
             }
           ]
         }
@@ -70,11 +74,11 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Learn the Leave No Trace Seven Principles and the Outdoor Code, and explain what they mean. Write a personal and group plan for implementing these principles on your next outing.",
+      "text": "LNT and Outdoor Code Planning. Learn the Leave No Trace Seven Principles and the Outdoor Code, and explain what they mean. Write a personal and group plan for implementing these principles on your next outing.",
       "resources": [
         {
           "title": "Principles of LNT (video)",
-          "url": "https://youtu.be/Rpq01rO9ZR0?si=hjjnThExBUjG0aIW"
+          "url": "https://youtu.be/Rpq01rO9ZR0"
         },
         {
           "title": "The Outdoor Code (website)",
@@ -89,15 +93,15 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Make a written plan for an overnight trek and show how to get to your camping spot by using a topographical map and one of the following:",
+      "text": "Overnight Trek. Make a written plan for an overnight trek and show how to get to your camping spot by using a topographical map and one of the following:",
       "resources": [
         {
-          "title": "How to Read a Topographic Map (video)",
-          "url": "https://www.youtube.com/watch?v=CoVcRxza8nI&t=45s"
+          "title": "How To Read a Topographic Map (video)",
+          "url": "https://youtu.be/CoVcRxza8nI"
         },
         {
           "title": "Scouting America Planning Worksheet (PDF)",
-          "url": "https://filestore.scouting.org/filestore/boyscouts/pdf/512-505-2016-Scout-Planning-Worksheet.pdf?_gl=1*1jwbf2y*_gcl_au*MjA1Nzc0ODA2My4xNzUxOTczMjY5*_ga*NjM2Nzg0MDM0LjE3NTM2NDM4MDI.*_ga_20G0JHESG4*czE3NTQ0MjQyNzckbzI5JGcxJHQxNzU0NDI4Njk0JGoxNSRsMCRoMA..&_ga=2.84744985.1230580687.1754312921-636784034.1753643802"
+          "url": "https://filestore.scouting.org/filestore/boyscouts/pdf/512-505-2016-Scout-Planning-Worksheet.pdf"
         }
       ],
       "subrequirements": [
@@ -143,17 +147,29 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Do the following:",
+      "text": "Duty Roster and Preparation Support. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Make a duty roster showing how your patrol is organized for an actual overnight campout. List assignments for each member."
+          "text": "Make a duty roster showing how your patrol is organized for an actual overnight campout. List assignments for each member.",
+          "resources": [
+            {
+              "title": "Patrol Duty Roster (website)",
+              "url": "https://troopleader.scouting.org/wp-content/uploads/sites/5/2018/03/Fillable-Duty-Roster.pdf"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Help a Scout patrol or a Webelos Scout unit in your area prepare for an actual campout, including creating the duty roster, menu planning, equipment needs, general planning, and setting up camp."
+          "text": "Help a Scout patrol or a Webelos Scout unit in your area prepare for an actual campout, including creating the duty roster, menu planning, equipment needs, general planning, and setting up camp.",
+          "resources": [
+            {
+              "title": "Camping Trip Planning (website)",
+              "url": "https://troopleader.scouting.org/general-troop-information/camping-equipment/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -163,12 +179,12 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Do the following:",
+      "text": "Camping Clothing & Equipment. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Prepare a list of clothing you would need for overnight campouts in both warm and cold weather. Explain the term \"layering.\"",
+          "text": "Prepare a list of clothing you would need for overnight campouts in both warm and cold weather. Explain the term \"layering\".",
           "resources": [
             {
               "title": "Cold Weather Gear (website)",
@@ -177,6 +193,10 @@
             {
               "title": "Warm Weather Gear (website)",
               "url": "https://scoutlife.org/outdoors/outdoorarticles/6992/checklist-for-a-basic-warm-weather-outing/"
+            },
+            {
+              "title": "Basics of Layering (video)",
+              "url": "https://youtu.be/W8AjrLz_I4o"
             }
           ]
         },
@@ -230,7 +250,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do the following:",
+      "text": "Tents, Sanitation, Backpacks & Sleeping Bags. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -283,8 +303,8 @@
           "text": "Tell the difference between internal- and external-frame packs. Discuss the advantages and disadvantages of each.",
           "resources": [
             {
-              "title": "How to Choose a Backpack (video)",
-              "url": "https://youtu.be/LI1va-97f4w?si=Yt51x6hhjMUuf7uV"
+              "title": "How To Choose a Backpack (video)",
+              "url": "https://youtu.be/LI1va-97f4w"
             }
           ]
         },
@@ -319,7 +339,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Prepare for an overnight campout with your patrol by doing the following:",
+      "text": "Overnight Campout Preparation. Prepare for an overnight campout with your patrol by doing the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -345,7 +365,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Do the following:",
+      "text": "Camp Cooking. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -419,12 +439,123 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Show experience in camping by doing the following:",
+      "text": "Camp Experience. Show experience in camping by doing the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Camp for at least 20 nights at designated Scouting activities or events. One long-term camping experience of up to six consecutive nights may be applied toward this requirement. Two nights may be counted toward the total for each additional long-term camping trip. Each night must be spent either under the sky, in a tent you have pitched yourself (if a tent is provided and already set up, you do not need to pitch your own), in a hammock that is safely strung outdoors, in a lean-to, or other three-sided shelter with an open front. Nights spent in indoor lock-in events, cabin camping, hotel stays, or other covered accommodations do not count toward the 20 nights."
+          "text": "Camp for at least 20 nights at designated Scouting activities or events. One long-term camping experience of up to six consecutive nights may be applied toward this requirement. Two nights may be counted toward the total for each additional long-term camping trip. Each night must be spent either under the sky, in a natural wilderness survival shelter, in a tent you have pitched yourself (if a tent is provided and already set up, you do not need to pitch your own), in a hammock that is safely strung outdoors, in a lean-to, or other three-sided shelter with an open front. Nights spent in indoor lock-in events, cabin camping, hotel stays, other covered accommodations, vehicles, or trailers of any type do not count toward the 20 nights. Note: In your Scouts BSA Handbook or Scoutbook, add date and any details for each camping event.",
+          "resources": [
+            {
+              "title": "Camping Log (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Camping/Camping%20Log.pdf"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "9.a.1",
+              "text": "Night 1"
+            },
+            {
+              "req_id": "2",
+              "path": "9.a.2",
+              "text": "Night 2"
+            },
+            {
+              "req_id": "3",
+              "path": "9.a.3",
+              "text": "Night 3"
+            },
+            {
+              "req_id": "4",
+              "path": "9.a.4",
+              "text": "Night 4"
+            },
+            {
+              "req_id": "5",
+              "path": "9.a.5",
+              "text": "Night 5"
+            },
+            {
+              "req_id": "6",
+              "path": "9.a.6",
+              "text": "Night 6"
+            },
+            {
+              "req_id": "7",
+              "path": "9.a.7",
+              "text": "Night 7"
+            },
+            {
+              "req_id": "8",
+              "path": "9.a.8",
+              "text": "Night 8"
+            },
+            {
+              "req_id": "9",
+              "path": "9.a.9",
+              "text": "Night 9"
+            },
+            {
+              "req_id": "10",
+              "path": "9.a.10",
+              "text": "Night 10"
+            },
+            {
+              "req_id": "11",
+              "path": "9.a.11",
+              "text": "Night 11"
+            },
+            {
+              "req_id": "12",
+              "path": "9.a.12",
+              "text": "Night 12"
+            },
+            {
+              "req_id": "13",
+              "path": "9.a.13",
+              "text": "Night 13"
+            },
+            {
+              "req_id": "14",
+              "path": "9.a.14",
+              "text": "Night 14"
+            },
+            {
+              "req_id": "15",
+              "path": "9.a.15",
+              "text": "Night 15"
+            },
+            {
+              "req_id": "16",
+              "path": "9.a.16",
+              "text": "Night 16"
+            },
+            {
+              "req_id": "17",
+              "path": "9.a.17",
+              "text": "Night 17"
+            },
+            {
+              "req_id": "18",
+              "path": "9.a.18",
+              "text": "Night 18"
+            },
+            {
+              "req_id": "19",
+              "path": "9.a.19",
+              "text": "Night 19"
+            },
+            {
+              "req_id": "20",
+              "path": "9.a.20",
+              "text": "Night 20"
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
         },
         {
           "req_id": "b",
@@ -445,33 +576,33 @@
             {
               "req_id": "2",
               "path": "9.b.2",
-              "text": "Backpack, snowshoe, or cross-country ski for at least 4 miles.",
+              "text": "Backpack, snowshoe, or cross-country ski for at least four miles.",
               "resources": [
                 {
                   "title": "Learn to Snowshoe (video)",
-                  "url": "https://youtu.be/bIylS8VFGcg?si=_C2XoAWrFGsx0bSa"
+                  "url": "https://youtu.be/bIylS8VFGcg"
                 }
               ]
             },
             {
               "req_id": "3",
               "path": "9.b.3",
-              "text": "Take a bike trip of at least 15 miles or at least four hours.",
+              "text": "Take a nonmotorized bike trip of at least 15 miles or at least four hours.",
               "resources": [
                 {
                   "title": "What I Wish I Knew Before Bikepacking (video)",
-                  "url": "https://youtu.be/eC-XDuniSco?si=ThrPiNPJvBWOimjp"
+                  "url": "https://youtu.be/eC-XDuniSco"
                 }
               ]
             },
             {
               "req_id": "4",
               "path": "9.b.4",
-              "text": "Take a nonmotorized trip on the water of at least four hours or 5 miles.",
+              "text": "Take a nonmotorized trip on the water of at least four hours or five miles.",
               "resources": [
                 {
                   "title": "Canoeing With LNT (video)",
-                  "url": "https://youtu.be/F8vjVVCf9YI?si=5TuRYuF6q8BjpESE"
+                  "url": "https://youtu.be/F8vjVVCf9YI"
                 }
               ]
             },
@@ -506,7 +637,7 @@
         {
           "req_id": "c",
           "path": "9.c",
-          "text": "On any of these camping experiences, perform a conservation project approved by the landowner or land managing agency. This can be done alone or with others.",
+          "text": "On any of these camping experiences, perform a conservation project approved by the landowner or land-managing agency. This can be done alone or with others.",
           "resources": [
             {
               "title": "Project Planning Checklist (PDF)",
@@ -522,7 +653,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Discuss how the things you did to earn this badge have taught you about personal health and safety, survival, public health, conservation, and good citizenship. In your discussion, tell how Scout spirit and the Scout Oath and Scout Law apply to camping and outdoor ethics."
+      "text": "Discussion of Learning. Discuss how the things you did to earn this badge have taught you about personal health and safety, survival, public health, conservation, and good citizenship. In your discussion, tell how Scout spirit and the Scout Oath and Scout Law apply to camping and outdoor ethics."
     }
   ]
 }

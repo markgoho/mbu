@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Arts and Crafts",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Music%20Bugling.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "A bugle, trumpet, or cornet may be used to meet these requirements."
   ],
@@ -145,6 +145,21 @@
       "req_id": "6",
       "path": "6",
       "text": "Serve as bugler in your troop for three months."
+    },
+    {
+      "req_id": "7",
+      "path": "7",
+      "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+      "resources": [
+        {
+          "title": "Taps Across America (video)",
+          "url": "https://youtu.be/If9O_nfP3rA"
+        },
+        {
+          "title": "Buglers Across America (website)",
+          "url": "https://www.buglesacrossamerica.org/volunteer-audition"
+        }
+      ]
     }
   ]
 }

@@ -27,6 +27,7 @@
  * Usage: bun run scripts/audit-drg-merged-pages.ts [--json]
  */
 import { Glob } from "bun";
+import { guideDataPath } from "./lib/guide-data-path.ts";
 
 type Requirement = {
   req_id: string;
@@ -57,7 +58,9 @@ function digitBoundaryOk(reqNumber: string, prefix: string): boolean {
   return boundary === "" || !/[0-9]/.test(boundary);
 }
 
-async function loadGuidePages(guideDir: string): Promise<Map<string, PageInfo>> {
+async function loadGuidePages(
+  guideDir: string,
+): Promise<Map<string, PageInfo>> {
   const pages = new Map<string, PageInfo>();
   const glob = new Glob("req*.md");
   for await (const filename of glob.scan({ cwd: guideDir })) {
@@ -82,7 +85,7 @@ async function loadGuidePages(guideDir: string): Promise<Map<string, PageInfo>> 
 
 async function auditBadge(slug: string): Promise<Finding[]> {
   const findings: Finding[] = [];
-  const dataPath = `hugo/data/merit-badges/${slug}.json`;
+  const dataPath = guideDataPath(slug);
   const guideDir = `hugo/content/merit-badges/${slug}/guide`;
 
   if (!(await Bun.file(dataPath).exists())) return findings;
@@ -103,7 +106,9 @@ async function auditBadge(slug: string): Promise<Finding[]> {
 
     const letters = subreqs.map(s => s.req_id);
     const dedicated = new Set(
-      letters.filter(letter => filenames.includes(`req${req.req_id}${letter}.md`)),
+      letters.filter(letter =>
+        filenames.includes(`req${req.req_id}${letter}.md`),
+      ),
     );
     const remaining = letters.filter(letter => !dedicated.has(letter));
     if (remaining.length === 0) continue;
@@ -129,7 +134,9 @@ async function auditBadge(slug: string): Promise<Finding[]> {
 
     for (const letter of remaining) {
       const marker = `${req.req_id}${letter}`;
-      const hasHeading = candidatePages.some(f => pages.get(f)!.headingLetters.has(marker));
+      const hasHeading = candidatePages.some(f =>
+        pages.get(f)!.headingLetters.has(marker),
+      );
       if (!hasHeading) {
         findings.push({
           slug,
@@ -164,7 +171,9 @@ async function main() {
   }
 
   const byCategory = {
-    "missing-heading": allFindings.filter(f => f.category === "missing-heading"),
+    "missing-heading": allFindings.filter(
+      f => f.category === "missing-heading",
+    ),
     "no-coverage": allFindings.filter(f => f.category === "no-coverage"),
   };
 

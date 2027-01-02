@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Model%20Design.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -328,21 +328,43 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
-      "resources": [
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "How To Be a Professional Model Maker—My Journey (video)",
-          "url": "https://youtu.be/xRMVKOgxo0s"
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "How To Be a Professional Model Maker—My Journey (video)",
+              "url": "https://youtu.be/xRMVKOgxo0s"
+            },
+            {
+              "title": "How To Get a Job in 3D Printing (video)",
+              "url": "https://youtu.be/gKczfa3tXBo"
+            },
+            {
+              "title": "30 Jobs for Model Makers (Precision Pioneers) (website)",
+              "url": "https://interviewguy.com/jobs-for-model-makers/"
+            }
+          ]
         },
         {
-          "title": "How To Get a Job in 3D Printing (video)",
-          "url": "https://youtu.be/gKczfa3tXBo"
-        },
-        {
-          "title": "30 Jobs for Model Makers (Precision Pioneers) (website)",
-          "url": "https://interviewguy.com/jobs-for-model-makers/"
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Building Scale Models (video)",
+              "url": "https://youtu.be/d27tOwET0SU"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

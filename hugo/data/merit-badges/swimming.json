@@ -7,12 +7,12 @@
   "category": "Sports",
   "eagle_group": "fitness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Safe Swimming. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -52,7 +52,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Before doing the following requirements, successfully complete the Scouting America swimmer test, found in the Swimming merit badge pamphlet.",
+      "text": "Swimmer Test. Before doing the following requirements, successfully complete the Scouting America swimmer test, found in the Swimming merit badge pamphlet.",
       "resources": [
         {
           "title": "Swimming Merit Badge Pamphlet (PDF)",
@@ -63,7 +63,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Correctly perform the following strokes:",
+      "text": "Swimming Strokes. Correctly perform the following strokes:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -144,12 +144,12 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Swim continuously for 150 yards in a strong manner using each of the following strokes in any order; front crawl or trudgen (25 yards); back crawl (25 yards); sidestroke (25 yards); breaststroke (25 yards); and elementary backstroke (50 yards)."
+      "text": "Continuous Swim. Swim continuously for 150 yards in a strong manner using each of the following strokes in any order; front crawl or trudgen (25 yards); back crawl (25 yards); sidestroke (25 yards); breaststroke (25 yards); and elementary backstroke (50 yards)."
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Do the following:",
+      "text": "Water Rescue. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -169,7 +169,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do the following:",
+      "text": "Survival Floating. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -211,7 +211,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "In water over your head, but not to exceed 10 feet, do the following:",
+      "text": "Surface Diving. In water over your head, but not to exceed 10 feet, do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -248,12 +248,12 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Following the guidelines set in the Scouting America Safe Swim Defense guidelines, in water at least 7 feet deep, show a standing headfirst dive from a dock or pool deck. Show a long shallow dive, also from the dock or pool deck. Note: If your state, city, or local community requires a water depth greater than 7 feet, it is important to abide by that mandate."
+      "text": "Dock or Pool Deck Dive. Following the guidelines set in the Scouting America Safe Swim Defense guidelines, in water at least 7 feet deep, show a standing headfirst dive from a dock or pool deck. Show a long shallow dive, also from the dock or pool deck. Note: If your state, city, or local community requires a water depth greater than 7 feet, it is important to abide by that mandate."
     },
     {
       "req_id": "9",
       "path": "9",
-      "text": "Explain the health benefits of regular aerobic exercise, and discuss why swimming is favored as both fitness and therapeutic exercise.",
+      "text": "Swimming Health Benefits. Explain the health benefits of regular aerobic exercise, and discuss why swimming is favored as both fitness and therapeutic exercise.",
       "resources": [
         {
           "title": "What Happens to Your Body When You Swim? (video)",

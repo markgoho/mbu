@@ -209,7 +209,7 @@
       ]
     },
     "metalwork": {
-      "requirement": "5",
+      "requirement": "4",
       "worksheets": [
         {
           "label": "Sheet Metal Mechanic/Tinsmith",
@@ -251,7 +251,7 @@
       ]
     },
     "plant-science": {
-      "requirement": "8",
+      "requirement": "7",
       "worksheets": [
         {
           "label": "Agronomy",
@@ -268,7 +268,7 @@
       ]
     },
     "radio": {
-      "requirement": "8",
+      "requirement": "9",
       "worksheets": [
         {
           "label": "Amateur Radio",
@@ -287,8 +287,12 @@
           "file": "radio-amateur-radio-direction-finding-merit-badge-worksheet.pdf"
         },
         {
-          "label": "FRS and GMRS Walkie Talkies",
+          "label": "FRS and GMRS Walkie-Talkies",
           "file": "radio-frs-and-gmrs-walkie-talkies-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Public Safety Radio Systems",
+          "file": "radio-public-safety-radio-systems-merit-badge-worksheet.pdf"
         }
       ]
     },

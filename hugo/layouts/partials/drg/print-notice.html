@@ -1,0 +1,4 @@
+{{- /* drg/print-notice.html -- mbu override of the uni-theme hook: which
+  edition of the requirements the printed guide covers. Params: the guide
+  section Page. */ -}}
+{{ partial "merit-badges/edition-notice.html" (dict "slug" (path.Base .Parent.File.Dir) "badge" .Parent "page" .) }}

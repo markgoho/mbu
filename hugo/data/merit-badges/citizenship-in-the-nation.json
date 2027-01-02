@@ -6,16 +6,16 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Citizenship%20in%20the%20Nation.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "What is the Constitution of the United States? What does the Constitution do? What principles does it reflect? Why is it important to have a Constitution?",
+      "text": "The Constitution of the United States. What is the Constitution of the United States? What does the Constitution do? What principles does it reflect? Why is it important to have a Constitution?",
       "resources": [
         {
           "title": "Creating the Constitution (video)",
-          "url": "https://vimeo.com/1157341979/58d0d206c3?fl=pl&fe=vl"
+          "url": "https://vimeo.com/1157341979/58d0d206c3"
         },
         {
           "title": "What Is Federalism? | Things Explained (video)",
@@ -34,7 +34,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "List the six purposes for creating the United States Constitution set forth in the Preamble to the Constitution. How do these purposes affect your family and community?",
+      "text": "What is the Preamble? List the six purposes for creating the United States Constitution set forth in the Preamble to the Constitution. How do these purposes affect your family and community?",
       "resources": [
         {
           "title": "What Does the Preamble Actually Mean? (video)",
@@ -49,7 +49,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "List the three branches of the United States government. Explain:",
+      "text": "Three Branches of Government. List the three branches of the United States government. Explain:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -147,7 +147,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Discuss the importance of:",
+      "text": "Declaration of Independence. Discuss the importance of:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -194,11 +194,11 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Watch the national evening news for five days in a row or read the main stories in a national media organization (e.g., a newspaper or news website) for five days in a row. Discuss the national issues that you learned about with your counselor. Choose one issue and explain how it affects you, your family, and community.",
+      "text": "Discuss National Issues. Watch the national evening news for five days in a row or read the main stories in a national media organization (e.g., a newspaper or news website) for five days in a row. Discuss the national issues that you learned about with your counselor. Choose one issue and explain how it affects you, your family, and community.",
       "resources": [
         {
           "title": "Tracking Planner (PDF)",
-          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Citizenship%20in%20the%20Nation/Media%20Tracking%20Planner.docx"
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Citizenship%20in%20the%20Nation/Media%20Tracking%20Planner.pdf"
         },
         {
           "title": "Factbot (website)",
@@ -221,7 +221,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "With your counselor's approval, choose a speech of national historical importance. Explain:",
+      "text": "National Historic Speech. With your counselor's approval, choose a speech of national historical importance. Explain:",
       "resources": [
         {
           "title": "I Have a Dream Speech by Martin Luther King Jr. (video)",
@@ -287,7 +287,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do TWO of the following:",
+      "text": "Discuss a National Landmark. Do TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -342,24 +342,12 @@
           "text": "Choose a United States national monument that interests you. Using books, brochures, the internet (with your parent or guardian's permission), and other resources, find out more about the monument. Tell your counselor what you learned, and explain why the monument is important to this country's citizens.",
           "resources": [
             {
-              "title": "US Senate (website)",
-              "url": "https://www.senate.gov/senators/senators-contact.htm"
+              "title": "What Is a National Monument, and Why You Should Care? (video)",
+              "url": "https://youtu.be/HGHCSkb4hTg"
             },
             {
-              "title": "GovTrack (website)",
-              "url": "https://www.govtrack.us/"
-            },
-            {
-              "title": "USA.gov (website)",
-              "url": "https://www.usa.gov/elected-officials"
-            },
-            {
-              "title": "Common Cause (website)",
-              "url": "https://www.commoncause.org/find-your-representative/"
-            },
-            {
-              "title": "US House of Representatives (website)",
-              "url": "https://www.house.gov/representatives/find-your-representative"
+              "title": "National Park Service Monuments & Memorials (website)",
+              "url": "https://www.nps.gov/subjects/monuments/index.htm"
             }
           ]
         }
@@ -372,7 +360,29 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Name your representatives in the United States Congress. Write to your representative in Congress explaining your views on a national issue. Show your correspondence, along with any response you receive, to your counselor."
+      "text": "Letter to Government. Name your representatives in the United States Congress. Write to your representative in Congress explaining your views on a national issue. Show your correspondence, along with any response you receive, to your counselor.",
+      "resources": [
+        {
+          "title": "US Senate (website)",
+          "url": "https://www.senate.gov/senators/senators-contact.htm"
+        },
+        {
+          "title": "GovTrack (website)",
+          "url": "https://www.govtrack.us/"
+        },
+        {
+          "title": "USA.gov (website)",
+          "url": "https://www.usa.gov/elected-officials"
+        },
+        {
+          "title": "Common Cause (website)",
+          "url": "https://www.commoncause.org/find-your-representative/"
+        },
+        {
+          "title": "US House of Representatives (website)",
+          "url": "https://www.house.gov/representatives/find-your-representative"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -199,7 +201,10 @@ const plan: WorksheetPlan = {
     ],
   },
   "10": {
-    fields: [line("Kind of fish"), tick("Caught one fish on a fly")],
+    fields: [
+      line("Kind of fish"),
+      tick("Caught one fish using a fly rod and a fly"),
+    ],
   },
   "11": {
     fields: [
@@ -207,5 +212,7 @@ const plan: WorksheetPlan = {
       tick("Cooked the fish you cleaned"),
     ],
   },
+  "12.a": careers(undefined, "12a"),
+  "12.b": hobby(),
 };
 export default plan;

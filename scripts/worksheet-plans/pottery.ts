@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -183,16 +185,7 @@ const plan: WorksheetPlan = {
       shared,
     ],
   },
-  "8": {
-    prompt:
-      "Which part of this badge did you like most? Who gets paid to do that?",
-    fields: [
-      box("Career opportunities you found", 3),
-      line("The one you picked"),
-      split(["Education", "Training", "Experience"], 5),
-      box("Why it might interest you", 3),
-      tick("Discussed with counselor"),
-    ],
-  },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

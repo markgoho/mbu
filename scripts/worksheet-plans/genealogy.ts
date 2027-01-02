@@ -1,25 +1,16 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   n,
   split,
+  talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
-import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
-
-const resources = (kind: string): PlanField =>
-  grid(
-    `Three types of ${kind} genealogical resources`,
-    n(3),
-    [
-      ["Type of resource", 1],
-      ["Where you can find it", 1],
-      ["How it can help you chart your family tree", 1.5],
-    ],
-    3.8,
-  );
+import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const plan: WorksheetPlan = {
   "1.a": {
@@ -29,35 +20,41 @@ const plan: WorksheetPlan = {
       grid(
         "What each word means",
         ["Genealogy", "Ancestor", "Descendant"],
-        [["Your explanation", 1]],
-        1.8,
+        [
+          ["Your explanation", 1.4],
+          ["Example from a family (leave out anything private)", 1],
+        ],
+        2,
       ),
     ],
   },
   "1.b": {
-    prompt: "Why might someone compare a family to a tree?",
+    prompt: "Why might someone draw a family as branches?",
     fields: [
-      split(["A family tree is", "Information that would be kept there"], 5),
+      split(
+        ["A pedigree chart is", "Information that may be recorded there"],
+        5,
+      ),
     ],
   },
   "1.c": {
     prompt: "Look at a blank form. Who has a place on it?",
     fields: [
       split(
-        ["A family group record is", "Information that would be kept there"],
+        ["A family group sheet is", "Information that may be recorded there"],
         5,
       ),
     ],
   },
   "2.a": {
     prompt:
-      "Which moments would you put in a film about this person's life? Which came first?",
+      "Which moments would you put in a film about your life? Which came first?",
     fields: [
       {
         kind: "grid",
         label:
-          "Timeline for yourself or a relative (keep private: for a living person, the year is enough)",
-        rows: 10,
+          "Timeline of your life, with at least five significant events (leave out anything private)",
+        rows: 8,
         cols: [
           { name: "Year", w: 0.6, short: true },
           { name: "What happened", w: 3 },
@@ -65,7 +62,7 @@ const plan: WorksheetPlan = {
         lines: 1.5,
       },
       box(
-        "Short biography based on the timeline (2a): leave out anything the person would want kept private",
+        "Short biography (2a), with at least one complete sentence for each event",
         14,
       ),
     ],
@@ -75,18 +72,30 @@ const plan: WorksheetPlan = {
       "What happened this week that you would like to remember in 20 years?",
     fields: [
       log(
-        "Six-week journal (2b)",
-        ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
+        "Three-week journal (2b)",
+        [
+          "Week 1, first day",
+          "Week 1, second day",
+          "Week 1, third day",
+          "Week 2, first day",
+          "Week 2, second day",
+          "Week 2, third day",
+          "Week 3, first day",
+          "Week 3, second day",
+          "Week 3, third day",
+        ],
         [
           { name: "Date", w: 0.7, short: true },
           {
-            name: "What you wrote (optional if you keep a separate journal; leave out anything private)",
+            name: "What you wrote, in at least two sentences (optional if you keep a separate journal; leave out anything private)",
             w: 6,
           },
         ],
-        4,
+        3,
       ),
-      tick("Kept a journal for six weeks and wrote in it at least once a week"),
+      tick(
+        "Kept a journal for three weeks, with entries on three different days of each week",
+      ),
     ],
   },
   "3": {
@@ -94,68 +103,64 @@ const plan: WorksheetPlan = {
       "What do you wonder about this person's life when they were your age?",
     fields: [
       tick(
-        "Chose a relative or family acquaintance to interview, with parent or guardian's help",
+        "Chose an older relative or family acquaintance, with the help of a trusted adult",
       ),
-      {
-        kind: "grid",
-        label:
-          "Record of the interview (3). Keep names, birth dates and maiden names of living people in your own notes, not here",
-        rows: 6,
-        cols: [
-          { name: "What you asked", w: 1 },
-          { name: "What you learned", w: 1.8 },
+      grid(
+        "Your interview. Leave out names and anything the person would want kept private",
+        [
+          "Challenges they lived through",
+          "How they overcame them",
+          "Lessons you can apply to your life today",
         ],
-        lines: 3,
-      },
+        [["What they told you", 1]],
+        4,
+      ),
+      box("Your paragraph about what you learned about their life", 8),
       tick("Interviewed the person"),
+      tick("Discussed the lessons you learned with counselor"),
     ],
   },
   "4.a": {
     prompt:
       "What papers or objects does a life leave behind? Who might have kept them?",
-    fields: [resources("physical")],
-  },
-  "4.b": {
-    prompt: "What could you search from a computer that once took a long trip?",
-    fields: [resources("digital")],
-  },
-  "4.c": {
-    prompt:
-      "Which event do you want to be sure about? Who would have written it down at the time?",
     fields: [
-      line("Type of document (no names or dates)", "Type of event it supports"),
-      tick(
-        "Obtained at least one document that supports an event that is or can be recorded on your pedigree chart or family group record",
+      grid(
+        "Five types of resources",
+        n(5),
+        [
+          ["Type of resource", 1],
+          ["Information it might include", 1.8],
+        ],
+        2,
       ),
     ],
   },
-  "4.d": {
+  "4.b": {
     prompt:
-      "What would make you trust this record? What would make you doubt it?",
+      "Which event do you want to be sure about? Who would have written it down at the time?",
+    fields: [
+      line("Type of document (no names or dates)", "What it is evidence of"),
+      tick(
+        "Obtained at least one historical document with evidence you could record on your chart or group sheet",
+      ),
+    ],
+  },
+  "4.c": {
+    prompt: "Who made this document, and why?",
     fields: [
       split(
         [
-          "How you found the document",
-          "How you would evaluate the information in it",
+          "How to analyze it",
+          "How to identify the family history information in it",
         ],
         6,
       ),
     ],
   },
-  "4.e": {
-    prompt: "Who needed each record when it was made?",
+  "4.d": {
+    prompt: "What if two records give two different birth years?",
     fields: [
-      grid(
-        "A likely place to find each record",
-        [
-          "Marriage record",
-          "Census record",
-          "Birth record",
-          "Burial information",
-        ],
-        [["Likely place", 1]],
-        1.7,
-      ),
+      talk("why it is important to verify information with different sources"),
     ],
   },
   "5": {
@@ -174,72 +179,113 @@ const plan: WorksheetPlan = {
       tick("Reported the results"),
     ],
   },
-  "6": {
+  "6.a": {
     prompt:
-      "Who would you like to put on your tree? Your parent or guardian and counselor can help you decide how to show your family.",
+      "Your parent or guardian and counselor can help you decide how to show a family.",
     fields: [
-      grid(
-        'Plan for your tree (optional). Keep private: first names or initials are enough, and it is fine to write "unknown"',
-        ["You", "One generation back", "Two generations back"],
-        [["Who goes here", 1]],
-        2.6,
+      tick(
+        "Completed at least three generations on a pedigree chart: the primary person, their parents and both sets of grandparents",
+      ),
+      tick("Included dates and places of known life events"),
+      box("What you still need to find out (6a; optional)", 3),
+    ],
+  },
+  "6.b": {
+    prompt: "Who is on both sheets?",
+    fields: [
+      tick(
+        "Completed a family group sheet that lists the person as a parent with their children",
       ),
       tick(
-        "Began your family tree, listing yourself and at least two additional generations",
+        "Completed another that lists the same person as a child with their parents",
       ),
+      talk("your research process", 4, "6b"),
+    ],
+  },
+  "6.c": {
+    prompt: "Which item would you save first?",
+    fields: [
+      grid("Scrapbook items (optional record)", n(10), [["Item", 1]], 1.2),
+      tick("Created a family scrapbook with at least 10 items"),
+      talk("what you learned about yourself and your family", 4, "6c"),
+    ],
+  },
+  "6.d": {
+    prompt: "Who made it first? Has the recipe changed?",
+    fields: [
+      line("Family recipe"),
+      tick("Prepared it with at least one member of your family"),
+      talk("your experience", 4, "6d"),
+    ],
+  },
+  "6.e": {
+    prompt: "What does each source show that the others don't?",
+    fields: [
+      grid(
+        "Five historical sources about one person",
+        n(5),
+        [
+          ["Source", 1],
+          ["What you see", 1.2],
+          ["What you think", 1.2],
+          ["What you wonder", 1.2],
+        ],
+        3.4,
+      ),
+      box("Summary of what you learned (6e)", 7),
+      talk("your research process", 3, "6e"),
+    ],
+  },
+  "6.f": {
+    prompt: "What in your home or your family's habits might come from there?",
+    fields: [
+      line("Ancestral homeland"),
+      grid(
+        "What you learned about it",
+        ["History", "Heritage", "Language", "Culture"],
+        [["Notes", 1]],
+        2.6,
+      ),
+      tick("Created a visual display of what you learned"),
+      tick("Shared it with your troop or a member of your family"),
+      talk("your research process", 3, "6f"),
+    ],
+  },
+  "6.g": {
+    prompt: "Who has kept it all this time? Why did they?",
+    fields: [
+      line("Photo, heirloom or record (no names)"),
+      grid(
+        "Your interview with a family member (leave out anything private)",
+        ["Details", "Memories", "Stories"],
+        [["What you heard", 1]],
+        2.6,
+      ),
+      box("Summary of what you learned (6g)", 6),
+      tick("Interviewed a family member about the item"),
+      talk("your research process", 3, "6g"),
     ],
   },
   "7": {
-    prompt:
-      "Which people belong on each form? Your parent or guardian and counselor can help you decide how to show your family.",
+    prompt: "How would you have looked for a record before any of these?",
     fields: [
-      split(
-        [
-          "First form: what you still need to find out (optional)",
-          "Second form: what you still need to find out (optional)",
-        ],
-        3,
-      ),
-      tick(
-        "Completed a family group record form that lists you, and any brothers and sisters, as the children",
-      ),
-      tick(
-        "Completed another family group record form that shows your parent or guardian, and any brothers and sisters they have, as the children",
-      ),
+      {
+        kind: "grid",
+        label: "How each advance has helped genealogy researchers",
+        rows: "children",
+        cols: [{ name: "How it has helped", w: 1 }],
+        lines: 3,
+      },
     ],
   },
-  "8.a": {
-    prompt:
-      "How would you have looked for a record before there were computers?",
-    fields: [split(["Effect of computers", "Effect of the internet"], 5)],
-  },
-  "8.b": {
-    prompt:
-      "What can a photo tell you that a name and a date can't? What if the only copy of a record is far away?",
-    fields: [
-      box("How photography, including microfilming, has influenced it", 6),
-    ],
-  },
-  "8.c": {
-    prompt: "How do you find one topic in a thick book without reading it all?",
-    fields: [
-      split(
-        ["How record indexing works", "How it has influenced genealogy"],
-        6,
-      ),
-    ],
-  },
-  "9": {
+  "8": {
     prompt: "What surprised you? What would you still like to find out?",
-    fields: [
-      box(
-        "Notes for your talk (optional). Leave out anything your family would want kept private",
-        6,
-      ),
-      tick(
-        "Discussed what you learned about your family and your family members",
-      ),
+    each: [
+      box("Notes for your talk (optional). Leave out anything private", 4),
+      tick("Discussed with counselor"),
     ],
   },
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

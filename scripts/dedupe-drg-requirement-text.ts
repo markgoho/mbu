@@ -18,6 +18,7 @@
  *   BADGE_SLUGS="camping,hiking" bun run dedupe:drg-requirements
  */
 import { Glob } from "bun";
+import { guideDataPath } from "./lib/guide-data-path.ts";
 import {
   classifyQuotes,
   emptyMatchingQuotes,
@@ -58,7 +59,7 @@ for await (const filePath of new Glob(
 ).scan(".")) {
   const slug = filePath.split("/")[3] ?? "";
   if (onlySlugs.length > 0 && !onlySlugs.includes(slug)) continue;
-  const dataFile = Bun.file(`hugo/data/merit-badges/${slug}.json`);
+  const dataFile = Bun.file(guideDataPath(slug));
   if (!(await dataFile.exists())) continue;
   const requirements = (
     (await dataFile.json()) as {

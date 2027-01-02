@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -291,21 +293,7 @@ const plan: WorksheetPlan = {
       tick("Gave the talk on all three, using visual aids"),
     ],
   },
-  "10": {
-    prompt:
-      "What have you heard about snakes or toads that you aren't sure is true?",
-    fields: [
-      grid(
-        "Superstitions or false beliefs",
-        n(5),
-        [
-          ["What people say", 1],
-          ["The correct explanation", 1.4],
-        ],
-        2.6,
-      ),
-      grid("Unusual behavior or other true facts", n(7), [["Example", 1]], 2.4),
-    ],
-  },
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

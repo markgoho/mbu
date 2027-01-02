@@ -270,9 +270,10 @@ const plan: WorksheetPlan = {
       tick(
         "Kept the report to at least one page and no more than three (one page can be photos, graphs, or figures)",
       ),
+      tick("Shared and discussed the report with counselor"),
     ],
   },
   "9.a": careers(undefined, "9a"),
-  "9.b": hobby("Hobby"),
+  "9.b": hobby(),
 };
 export default plan;

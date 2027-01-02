@@ -35,7 +35,8 @@ const plan: WorksheetPlan = {
       "If a friend looked after your pet for a week, what would they need to know?",
     fields: [
       box("Care, feeding and housing of your pet, in 200 words or more", 20),
-      box("Interesting facts about it", 4),
+      tick("Discussed what you wrote with counselor"),
+      box("Interesting facts about your experience with your pet", 4),
       box("Why you have this kind of pet", 3),
       box("Local laws about keeping it, if there are any", 3),
     ],

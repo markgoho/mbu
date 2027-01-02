@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Trades",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Painting.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Explain the proper safety procedures to follow when preparing surfaces and applying coatings.",
+      "text": "Painting Safety Procedures and Prep. Explain the proper safety procedures to follow when preparing surfaces and applying coatings.",
       "resources": [
         {
           "title": "Best Safety Equipment for Painting (video)",
@@ -26,7 +26,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do the following:",
+      "text": "Understanding the Purpose of Coatings. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -42,15 +42,11 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Explain the differences between oil-based paints, acrylic-based paints, and water-based paints.",
+          "text": "Explain the differences between oil-based paints and acrylic-based paints.",
           "resources": [
             {
-              "title": "Paints - Oil, Water, Enamel, Acrylic (video)",
-              "url": "https://www.youtube.com/watch?v=jEyTpUfbrYA"
-            },
-            {
               "title": "Water vs Oil Based Paints (video)",
-              "url": "https://www.youtube.com/watch?v=T99OFHCLF4s"
+              "url": "https://youtu.be/T99OFHCLF4s"
             }
           ]
         },
@@ -78,7 +74,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Prepare and paint two different surfaces using patching materials or caulking and the proper primers and topcoats. Suggested projects include an interior or exterior wall, a door, a piece of furniture, a concrete wall or floor, a porch rail, or a fence. Your counselor must preapprove the projects.",
+      "text": "Prep and Paint Two Surfaces. Prepare and paint two different surfaces using patching materials or caulking and the proper primers and topcoats. Suggested projects include an interior or exterior wall, a door, a piece of furniture, a concrete wall or floor, a porch rail, or a fence. Your counselor must preapprove the projects.",
       "resources": [
         {
           "title": "How To Paint an Exterior Metal Door (video)",
@@ -89,14 +85,18 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Prepare and paint an item using harmonizing colors that you have selected using the color wheel in the Painting merit badge pamphlet.",
+      "text": "Paint Using Color. Prepare and paint an item using harmonizing colors that you have selected using the color wheel linked in the Painting merit badge.",
       "resources": [
+        {
+          "title": "Choosing a Color Palette for Your Home (video)",
+          "url": "https://youtu.be/K75ynD7aAeg"
+        },
         {
           "title": "Decorating With a Color Scheme (video)",
           "url": "https://youtu.be/672JGEhg8vM"
         },
         {
-          "title": "Color Wheel from Painting Merit Badge Pamphlet (PDF)",
+          "title": "Color Wheel (PDF)",
           "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Painting/Painting_Color%20Wheet%20from%202025%20MBP.pdf"
         }
       ]
@@ -104,7 +104,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Show the right way to use, clean, maintain, and store painting equipment.",
+      "text": "Cleaning and Storing Paint Equipment. Show the right way to use, clean, maintain, and store painting equipment.",
       "resources": [
         {
           "title": "How To Clean Paint Brushes (video)",
@@ -113,39 +113,55 @@
         {
           "title": "How To Use a Paint Sprayer (video)",
           "url": "https://youtu.be/ygmP3UBnLLU"
+        },
+        {
+          "title": "How To Clean Paintbrushes Like a Pro (video)",
+          "url": "https://youtu.be/Vjx0vSx80W8"
         }
       ]
     },
     {
       "req_id": "6",
       "path": "6",
-      "text": "Explain the importance of ladder safety, personal hygiene, and the use of personal protective equipment when painting.",
+      "text": "Ladder Safety, PPE, and Personal Hygiene. Explain the importance of ladder safety, personal hygiene, and the use of personal protective equipment when painting.",
       "resources": [
         {
           "title": "Ladder Safety Tips (website)",
           "url": "https://www.homedepot.com/c/ab/ladder-safety-tips/9ba683603be9fa5395fab9017d77401c"
+        },
+        {
+          "title": "Ladder Safety—Three Points of Contact (video)",
+          "url": "https://youtu.be/jBw7i4EnexQ"
+        },
+        {
+          "title": "How To Choose Respirators (video)",
+          "url": "https://youtu.be/imC4fB4pYd0"
+        },
+        {
+          "title": "PPE for Interior Painting (video)",
+          "url": "https://youtu.be/HWdws9vQ0J4"
         }
       ]
     },
     {
       "req_id": "7",
       "path": "7",
-      "text": "Explain some of the environmental and health issues concerning removing paint, applying paint, and discarding old paint.",
+      "text": "Environmental and Health Issues. Explain some of the environmental and health issues concerning removing paint, applying paint, and discarding old paint.",
       "resources": [
         {
-          "title": "How to Dispose of Old Paint (video)",
-          "url": "https://www.youtube.com/watch?v=7YKuwlGgWpc"
+          "title": "How To Dispose of Old Paint (video)",
+          "url": "https://youtu.be/7YKuwlGgWpc"
         },
         {
           "title": "Paint Removers (video)",
-          "url": "https://www.youtube.com/watch?v=8lG6dAZE52k"
+          "url": "https://youtu.be/8lG6dAZE52k"
         }
       ]
     },
     {
       "req_id": "8",
       "path": "8",
-      "text": "Do ONE of the following:",
+      "text": "Painting Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -169,11 +185,23 @@
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
-              "title": "Easy Wall Painting DIY I Balcony makeover I Yoga wall art (video)",
+              "title": "Easy Wall Painting DIY (video)",
               "url": "https://youtu.be/UpImD3qedKw"
+            },
+            {
+              "title": "Paint a Mural (website)",
+              "url": "https://www.homedepot.com/c/ap/garage-to-home-gym-transformation/9ba683603be9fa5395fab9016f6e5c70"
+            },
+            {
+              "title": "Color Me Happy (video)",
+              "url": "https://www.pbs.org/video/color-me-happy-wddguo/"
+            },
+            {
+              "title": "Scenic Art (video)",
+              "url": "https://youtu.be/BpHiGaUFeIs"
             }
           ]
         }

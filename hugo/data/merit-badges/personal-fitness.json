@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Fitness.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -217,7 +217,7 @@
           "text": "Include a measure of cardiorespiratory (aerobic) fitness: Record the time required to complete a mile walk or run as fast as you can. If you are unable to walk or run as a result of a disability that is permanent or is expected to last for longer than two years, work with your counselor to define a test with a similar degree of aerobic challenge.",
           "resources": [
             {
-              "title": "1-Mile Walk/Run - Compare Results (PDF)",
+              "title": "1-Mile Walk/Run—Compare Results (PDF)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/1-Mile%20Walk-Run%20-%20Compare%20Results.pdf"
             }
           ]
@@ -244,7 +244,7 @@
               "url": "https://youtu.be/YopP5mCAMSI"
             },
             {
-              "title": "Muscular Strength - Compare Results (PDF)",
+              "title": "Muscular Strength—Compare Results (PDF)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/Muscular%20Strength%20-%20Compare%20Results.pdf"
             }
           ]
@@ -255,7 +255,7 @@
           "text": "Include at least one measure of flexibility, such as a back-saver sit-and-reach test or a back scratch test.",
           "resources": [
             {
-              "title": "Flexibility - Compare Results (PDF)",
+              "title": "Flexibility—Compare Results (PDF)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/Flexiblity%20-%20Compare%20Results.pdf"
             },
             {
@@ -264,7 +264,7 @@
             },
             {
               "title": "Back-Saver Sit-and-Reach Test (video)",
-              "url": "https://youtu.be/T2LzgbHXbUI?si=UZl1SrQ5DFTGpCGE"
+              "url": "https://youtu.be/T2LzgbHXbUI"
             }
           ]
         }
@@ -302,7 +302,13 @@
         {
           "req_id": "d",
           "path": "5.d",
-          "text": "Based on your diet log, identify at least two improvement goals related to diet and nutrition."
+          "text": "Based on your diet log, identify at least two improvement goals related to diet and nutrition.",
+          "resources": [
+            {
+              "title": "Real Food (website)",
+              "url": "https://realfood.gov/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -448,31 +454,31 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Future Career or Lifestyle. Do ONE of the following:",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Explore three careers related to personal fitness. Research one career area by interviewing an expert in the field, visiting a site, or using other resources. Learn about training, education, expenses, job outlook, salary, and advancement. Discuss your findings and career interest with your counselor.",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
               "title": "Careers Related to Personal Fitness (video)",
-              "url": "https://youtu.be/9a9XU7D0DIo?si=BTdpODHe1FhUa-Sq"
+              "url": "https://youtu.be/9a9XU7D0DIo"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Explore how an area of personal fitness could contribute to a hobby or healthy lifestyle. Research education, costs, and organizations related to this activity. Discuss your findings and goals with your counselor.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
-              "title": "Seated Wheelchair Workout (video)",
-              "url": "https://youtu.be/d6x-A0CmI-I?si=BlRXUSzEPxx22VYv"
+              "title": "Regular Exercise is Part of a Healthy Lifestyle (video)",
+              "url": "https://youtu.be/KFbeFLLJbWo"
             },
             {
-              "title": "Seated Cardio Workout (video)",
-              "url": "https://youtu.be/hHiSWTU9xNk?si=6MgZZKv2n3RN-fVl"
+              "title": "Volunteering to Encourage Healthy Habits (video)",
+              "url": "https://youtu.be/ZL0Hxi-K8lA"
             }
           ]
         }

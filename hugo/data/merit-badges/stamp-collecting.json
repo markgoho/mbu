@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Stamp%20Collecting.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -525,6 +525,55 @@
           "req_id": "e",
           "path": "8.e",
           "text": "A collection of postal items discovered in your mail by monitoring it over a period of 30 days. Include at least five different types listed in requirement 3."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
+    },
+    {
+      "req_id": "9",
+      "path": "9",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "9.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "What Does It Take To Become a Stamp Dealer? (website)",
+              "url": "https://www.americanstampdealer.com/SubMenu/become_a_stamp_dealer_.aspx?id=492"
+            },
+            {
+              "title": "How To Break Into an Auction House Career and Land a Senior Specialist Role (website)",
+              "url": "https://www.collecttalent.com/blog/how-to-break-into-an-auction-house-career-and-land-a-senior-specialist-role"
+            },
+            {
+              "title": "Philatelist (website)",
+              "url": "https://jobs.magnet.edu/career/philatelist"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "9.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "How To Start Your Stamp Collection Today! (video)",
+              "url": "https://youtu.be/2Gq6IqYo66I"
+            },
+            {
+              "title": "Stamp Collecting (video)",
+              "url": "https://youtu.be/Bu6vw5qlO3M"
+            },
+            {
+              "title": "Why Stamp Collecting Is Brilliant for Mental Health (video)",
+              "url": "https://youtu.be/UXawXuquYYo"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

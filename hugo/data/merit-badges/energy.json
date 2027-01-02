@@ -6,32 +6,42 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Energy.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "History of Energy. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "With your parent or guardian's permission, use the internet to find a blog, podcast, website, or an article on the use or conservation of energy. Discuss with your counselor what details in the article were interesting to you, the questions it raises, and what ideas it addresses that you do not understand.",
+          "text": "Explain to your counselor how humans have used energy throughout history.",
           "resources": [
             {
-              "title": "The Essentials of Energy (video)",
-              "url": "https://youtu.be/ytwIzy3XuGg"
+              "title": "History of Energy (video)",
+              "url": "https://youtu.be/caSnC5q9QFY"
             },
             {
-              "title": "World's Most Asked Questions: What Is Energy? (video)",
-              "url": "https://youtu.be/CW0_S5YpYVo"
+              "title": "From FIre to Fusion (video)",
+              "url": "https://youtu.be/EJz-zpTQBGo"
+            },
+            {
+              "title": "Energy Kids: Electricity Timeline (website)",
+              "url": "https://www.eia.gov/kids/history-of-energy/timelines/electricity.php"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "After you have completed requirements 2 through 8, revisit your source for requirement 1(a). Explain to your counselor what you have learned in completing the requirements that helps you better understand the article."
+          "text": "Create a timeline poster showing at least six major energy milestones. Include drawings or printed images and discuss with your counselor how energy use changed society at each stage.",
+          "resources": [
+            {
+              "title": "How To Make a Timeline (video)",
+              "url": "https://youtu.be/0PFlCPKIpRk"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -41,29 +51,116 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Show you understand energy forms and conversions by doing the following:",
-      "resources": [
+      "text": "Safety Practices. Do the following:",
+      "subrequirements": [
         {
-          "title": "Different Forms of Energy (video)",
-          "url": "https://youtu.be/mA7aYNCpHdg"
+          "req_id": "a",
+          "path": "2.a",
+          "text": "Identify five potential energy hazards in your home or camp and explain how to prevent or manage them.",
+          "resources": [
+            {
+              "title": "Extension Cord Safety (video)",
+              "url": "https://youtu.be/VmWlka-SG1o"
+            },
+            {
+              "title": "Electrical Hazards During & After a Storm (video)",
+              "url": "https://youtu.be/UmNGg8RAdb4"
+            },
+            {
+              "title": "Propane Safety In Your Home (website w/ video)",
+              "url": "https://propane.com/propane-safety-in-your-home/"
+            }
+          ]
         },
         {
-          "title": "Energy Transformations (video)",
-          "url": "https://youtu.be/5UL_FX5wCH4"
+          "req_id": "b",
+          "path": "2.b",
+          "text": "Demonstrate safe use of:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "2.b.1",
+              "text": "Batteries",
+              "resources": [
+                {
+                  "title": "Lithium Ion Battery Safety Tip Sheet (PDF)",
+                  "url": "https://www.nfpa.org/downloadable-resources/safety-tip-sheets/lithium-ion-battery-safety-for-consumers-tip-sheet"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "2.b.2",
+              "text": "Electrical outlets",
+              "resources": [
+                {
+                  "title": "Outlets, The Ins and Outs (video)",
+                  "url": "https://youtu.be/Hj91JO6_7DM"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "2.b.3",
+              "text": "Heat sources",
+              "resources": [
+                {
+                  "title": "Space Heater Fire Safety Tips (video)",
+                  "url": "https://youtu.be/lb1EVo49nXQ"
+                },
+                {
+                  "title": "Home Heating Safety (website)",
+                  "url": "https://www.nfpa.org/education-and-research/home-fire-safety/heating#maincontent"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "3",
+      "path": "3",
+      "text": "What is Energy? Do the following and discuss with your counselor:",
+      "resources": [
+        {
+          "title": "World's Most Asked Questions: What Is Energy? (video)",
+          "url": "https://youtu.be/CW0_S5YpYVo"
         }
       ],
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "2.a",
-          "text": "Explain how THREE of the following devices use energy, and explain their energy conversions: toaster, greenhouse, lightbulb, bow drill, cell phone, nuclear reactor, sauna, or electric vehicles.",
+          "path": "3.a",
+          "text": "Define energy and identify at least FIVE types.",
+          "resources": [
+            {
+              "title": "Five Renewable Energies (video)",
+              "url": "https://youtu.be/1kUE0BZtTRc"
+            },
+            {
+              "title": "Every Type of Energy Explained in 6 Minutes (video)",
+              "url": "https://youtu.be/IFh710R9TXQ"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "3.b",
+          "text": "Explain how THREE of the following devices use energy, and explain their energy conversions: toaster, greenhouse, lightbulb, bow drill, cellphone, nuclear reactor, sauna, or electric vehicle.",
           "resources": [
             {
               "title": "How Does a Toaster Work? (video)",
               "url": "https://youtu.be/s5gufMXDg9M"
             },
             {
-              "title": "How Do Greenhouses Work? Easy Explanation! (video)",
+              "title": "How Do Greenhouses Work? (video)",
               "url": "https://youtu.be/KI-Wf2odCqM"
             },
             {
@@ -79,22 +176,22 @@
               "url": "https://youtu.be/AYgxeSvPXK4"
             },
             {
-              "title": "What Is Nuclear Energy? | National Geographic (video)",
+              "title": "What Is Nuclear Energy? (video)",
               "url": "https://youtu.be/Ta3z3pGK0vU"
             },
             {
-              "title": "ICE vs. Electric: The Future of Driving Compared (video)",
+              "title": "ICE vs EV: The Future of Driving Compared (video)",
               "url": "https://youtu.be/734-EmRGYPI"
             }
           ]
         },
         {
-          "req_id": "b",
-          "path": "2.b",
-          "text": "Construct a system that makes at least two energy conversions and explain this to your counselor.",
+          "req_id": "c",
+          "path": "3.c",
+          "text": "Construct a system that makes at least two energy conversions.",
           "resources": [
             {
-              "title": "Solar Motor-Free Energy Motor (video)",
+              "title": "Solar Motor (video)",
               "url": "https://youtu.be/VQqpnAKf9cM"
             },
             {
@@ -102,11 +199,7 @@
               "url": "https://youtu.be/DcZkmj1afZs"
             },
             {
-              "title": "How to Make a Simple Windmill for Free Energy - School Project | Functional (video)",
-              "url": "https://youtu.be/P6al80Gv4wg"
-            },
-            {
-              "title": "How to Make a Free Energy Using Water Wheel - Science Project Without Electricity (video)",
+              "title": "How To Make a Free Energy Using Water Wheel (video)",
               "url": "https://youtu.be/-1xsyt4T6eU"
             }
           ]
@@ -117,35 +210,35 @@
       }
     },
     {
-      "req_id": "3",
-      "path": "3",
-      "text": "Show you understand energy efficiency by explaining to your counselor a common example of a situation where energy moves through a system to produce a useful result. Do the following:",
-      "resources": [
-        {
-          "title": "Energy Transfers in Appliances (video)",
-          "url": "https://youtu.be/gWil5xVfwqw"
-        }
-      ],
+      "req_id": "4",
+      "path": "4",
+      "text": "Electricity. Do the following and discuss with your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "3.a",
-          "text": "Identify the parts of the system that are affected by the energy movement."
+          "path": "4.a",
+          "text": "Find out what sources of energy are used to provide electricity to your home and community.",
+          "resources": [
+            {
+              "title": "Power Profiler (website)",
+              "url": "https://www.epa.gov/egrid/power-profiler#/SRVC"
+            },
+            {
+              "title": "Measure the Impact of Your Energy Use on the Environment (website)",
+              "url": "https://www.epa.gov/energy/measure-impact-your-energy-use-environment"
+            }
+          ]
         },
         {
           "req_id": "b",
-          "path": "3.b",
-          "text": "Name the system's primary source of energy."
-        },
-        {
-          "req_id": "c",
-          "path": "3.c",
-          "text": "Identify the useful outcomes of the system."
-        },
-        {
-          "req_id": "d",
-          "path": "3.d",
-          "text": "Identify the energy losses of the system."
+          "path": "4.b",
+          "text": "Draw a diagram to show how electricity gets to your house.",
+          "resources": [
+            {
+              "title": "How Electricity Works in a House From Start to Finish (video)",
+              "url": "https://youtu.be/S0MGyBCMJw0"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -153,39 +246,484 @@
       }
     },
     {
-      "req_id": "4",
-      "path": "4",
-      "text": "Conduct an energy audit of your home. Keep a 14-day log that records what you and your family did to reduce energy use. Include the following in your report and, after the 14-day period, discuss what you have learned with your counselor.",
-      "resources": [
-        {
-          "title": "Energy 101: Home Energy Assessment (video)",
-          "url": "https://youtu.be/YolBP0-vkBU"
-        },
-        {
-          "title": "Do It Yourself Home Energy Audit Form (PDF)",
-          "url": "https://www.seattle.gov/Documents/Departments/OSE/GreenHomeGuide-FYIenergyaudit.pdf"
-        }
-      ],
+      "req_id": "5",
+      "path": "5",
+      "text": "Sources of Energy. Do THREE of the following Options and explain to your counselor how they generate electricity as well as any environmental impact of each:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "4.a",
-          "text": "List the types of energy used in your home such as electricity, wood, oil, liquid petroleum, and natural gas, and tell how each is delivered and measured, and the current cost; OR record the transportation fuel used, miles driven, miles per gallon, and trips using your family car or another vehicle.",
+          "path": "5.a",
+          "text": "Option A—Chemical Energy (Battery). Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.a.1",
+              "text": "Explain how chemical energy is stored in batteries and converted into electrical energy. Discuss the environmental impact of battery production and how they should be properly recycled or disposed of.",
+              "resources": [
+                {
+                  "title": "How Do Batteries Work? (video)",
+                  "url": "https://www.youtube.com/shorts/o_KgpABBWzI"
+                },
+                {
+                  "title": "What Is the Impact of Lithium Mining? (video)",
+                  "url": "https://youtu.be/hthe8OqRmcs"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.a.2",
+              "text": "Build a simple voltaic pile (like a penny-and-foil battery) or a fruit battery (like a lemon or potato battery) and use a multimeter to measure the voltage, or use it to light up a small LED.",
+              "resources": [
+                {
+                  "title": "How To Make a Lemon Battery (video)",
+                  "url": "https://youtu.be/GhbuhT1GDpI"
+                },
+                {
+                  "title": "Why Does a Potato Battery Work Better Than a Lemon Battery? (video)",
+                  "url": "https://youtu.be/GZiLVqGd9JY"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "b",
+          "path": "5.b",
+          "text": "Option B—Fossil Fuels. Do ALL of the following:",
+          "is_option": true,
           "resources": [
             {
-              "title": "Use of Energy Explained - Energy Use in Homes (website)",
-              "url": "https://www.eia.gov/energyexplained/use-of-energy/homes.php"
+              "title": "From Coal to Clean Energy: A Utility-Scale Milestone in New Mexico (video)",
+              "url": "https://youtu.be/TGppuZZosxQ"
+            },
+            {
+              "title": "How Forsite Development Transforms Retired Coal Sites Into Clean Solar Energy Hubs (video)",
+              "url": "https://youtu.be/XSsiohv0DLc"
+            },
+            {
+              "title": "The Impact of Fossil Fuels on the Environment (video)",
+              "url": "https://youtu.be/aZ0harKTvaA"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.b.1",
+              "text": "Explain how fossil fuels are mined and used to produce electricity.",
+              "resources": [
+                {
+                  "title": "Electricity Production—Burning Fossil Fuels (video)",
+                  "url": "https://youtu.be/1gLsApOvzYQ"
+                },
+                {
+                  "title": "What Are Fossil Fuels? (video)",
+                  "url": "https://youtu.be/Lt5sKs8ebZM"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.b.2",
+              "text": "Do the Chocolate Chip Mining experiment.",
+              "resources": [
+                {
+                  "title": "Chocolate Chip Mining (website)",
+                  "url": "https://www.calacademy.org/educators/lesson-plans/fossil-fuels-chocolate-chip-mining"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "5.c",
+          "text": "Option C—Geothermal Energy. Do ALL of the following:",
+          "is_option": true,
+          "resources": [
+            {
+              "title": "What Is Geothermal Energy and How Does It Work? (video)",
+              "url": "https://youtu.be/VVK6VhAGanw"
+            },
+            {
+              "title": "Should We Build A Geothermal Power Plant In Yellowstone? (video)",
+              "url": "https://youtu.be/rqkJiMDAIpA"
+            },
+            {
+              "title": "Geothermal and the Environment (video)",
+              "url": "https://youtu.be/xBzEmpGPnH0"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.c.1",
+              "text": "Name countries that use geothermal energy and how they harness it.",
+              "resources": [
+                {
+                  "title": "The Secret Behind Iceland's Geothermal Energy (video)",
+                  "url": "https://youtu.be/eWkhpWRRpVo"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.c.2",
+              "text": "Build a model of a geothermal power plant and reservoir.",
+              "resources": [
+                {
+                  "title": "Diorama of a Geothermal Power Plant (video)",
+                  "url": "https://youtu.be/Fmymif64QIY"
+                },
+                {
+                  "title": "Geothermal Power Plant Model (video)",
+                  "url": "https://youtu.be/Yr433Sd1UTk"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "d",
+          "path": "5.d",
+          "text": "Option D—Hydro Energy. Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.d.1",
+              "text": "Explain water energy.",
+              "resources": [
+                {
+                  "title": "Hydropower 101 (video)",
+                  "url": "https://youtu.be/q8HmRLCgDAI"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.d.2",
+              "text": "Build and test a mini water wheel.",
+              "resources": [
+                {
+                  "title": "How Do Waterwheels Work? (video)",
+                  "url": "https://youtu.be/oayf60yFWkc"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "e",
+          "path": "5.e",
+          "text": "Option E—Infrared. Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.e.1",
+              "text": "Explain how infrared energy can be used to generate electricity.",
+              "resources": [
+                {
+                  "title": "What Is Infrared Light? (video)",
+                  "url": "https://youtu.be/XCD6fAHc97c"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.e.2",
+              "text": "Compare temperatures using an IR thermometer or thermal camera.",
+              "resources": [
+                {
+                  "title": "Thermal Imaging vs Infrared Thermometer (video)",
+                  "url": "https://youtu.be/n0zfI-ZGeow"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "f",
+          "path": "5.f",
+          "text": "Option F—Nuclear Energy. Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.f.1",
+              "text": "Explain nuclear energy, including fission and small modular reactors.",
+              "resources": [
+                {
+                  "title": "Nuclear Energy (website)",
+                  "url": "https://www.ans.org/nuclear/energy/"
+                },
+                {
+                  "title": "What Is Nuclear Energy? Shrink Down to an Atom and Find Out (video)",
+                  "url": "https://youtu.be/6K5gy3RLcKc"
+                },
+                {
+                  "title": "Nuclear Power: The Clean, Green Energy Dream? (video)",
+                  "url": "https://youtu.be/8OzwQoPH8ao"
+                },
+                {
+                  "title": "Nuclear Energy Explained (video)",
+                  "url": "https://youtu.be/sIgi0FTsOHg"
+                },
+                {
+                  "title": "Small Modular Reactors (video)",
+                  "url": "https://youtu.be/ldEy6UU8o4A"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.f.2",
+              "text": "Simulate a chain reaction with dominoes.",
+              "resources": [
+                {
+                  "title": "Nuclear Fission Chaiin Reaction (video)",
+                  "url": "https://youtu.be/7vqTjV4EoZA"
+                },
+                {
+                  "title": "Domino Chain Reaction (video)",
+                  "url": "https://youtu.be/y97rBdSYbkg"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "g",
+          "path": "5.g",
+          "text": "Option G—Radio Waves. Do ALL of the following:",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.g.1",
+              "text": "Explain why radio waves are considered a form of electromagnetic energy. Then identify three common devices that use radio waves and describe what energy or information they transmit.",
+              "resources": [
+                {
+                  "title": "What Is a Radio Wave? (video)",
+                  "url": "https://youtu.be/mp6St2hgv8A"
+                },
+                {
+                  "title": "Radio Waves—Different Types | How They're Used for Communication (video)",
+                  "url": "https://youtu.be/a272XhMzzCI"
+                },
+                {
+                  "title": "The Electromagnetic Spectrum Explained (video)",
+                  "url": "https://youtu.be/BTz_uYh0g3c"
+                },
+                {
+                  "title": "Devices that Use Radio Waves (video)",
+                  "url": "https://www.youtube.com/shorts/kxioG-KtqFU?feature=share"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.g.2",
+              "text": "Do ONE of the following:",
+              "subrequirements": [
+                {
+                  "req_id": "a",
+                  "path": "5.g.2.a",
+                  "text": "Use a radio or walkie-talkie to demonstrate signals.",
+                  "resources": [
+                    {
+                      "title": "How Broadcast Radio Works (video)",
+                      "url": "https://youtu.be/CU8cVH8YYuo"
+                    },
+                    {
+                      "title": "How Walkie-Talkies Work (video)",
+                      "url": "https://youtu.be/T6dBTaPAmQ0"
+                    },
+                    {
+                      "title": "Two-Way Radio Etiquette (website)",
+                      "url": "https://callmc.com/two-way-radio-etiquette-basic-rules-of-radio-communication/"
+                    }
+                  ]
+                },
+                {
+                  "req_id": "b",
+                  "path": "5.g.2.b",
+                  "text": "Observe heating patterns in a microwave with a chocolate bar.",
+                  "resources": [
+                    {
+                      "title": "Measure the Speed of Light With a Chocolate Bar (video)",
+                      "url": "https://youtu.be/GMXpanh6B6I"
+                    }
+                  ]
+                }
+              ],
+              "subrequirement_mode": {
+                "type": "select",
+                "count": 1
+              }
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "h",
+          "path": "5.h",
+          "text": "Option H—Solar Energy. Do ALL of the following:",
+          "is_option": true,
+          "resources": [
+            {
+              "title": "How Does Solar Energy Work? (video)",
+              "url": "https://youtu.be/KE4blc-4jqE"
+            },
+            {
+              "title": "Solar 3.0: This New Technology Could Change Everything (video)",
+              "url": "https://youtu.be/tQmFVcD-Mbo"
+            },
+            {
+              "title": "How Green Is Solar Energy Really? (video)",
+              "url": "https://youtu.be/EWV4e453y8Y"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.h.1",
+              "text": "Build a simple electric circuit that uses a solar cell as its energy source."
+            },
+            {
+              "req_id": "2",
+              "path": "5.h.2",
+              "text": "Build a solar pizza box oven and test it by cooking something in it.",
+              "resources": [
+                {
+                  "title": "Build A Pizza Box Solar Oven (video)",
+                  "url": "https://youtu.be/nhgNh3BdMsc"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "i",
+          "path": "5.i",
+          "text": "Option I—Wind Energy. Do ALL of the following:",
+          "is_option": true,
+          "resources": [
+            {
+              "title": "How Do Wind Turbines Work? (video)",
+              "url": "https://youtu.be/xy9nj94xvKA"
+            },
+            {
+              "title": "Here's How Wind Farms Affect Our Environment (video)",
+              "url": "https://youtu.be/Z6qL4keo_Ns"
+            },
+            {
+              "title": "Wind Power Advances: Cutting-Edge Technologies Shaping the Future (video)",
+              "url": "https://youtu.be/9tJjDQ-X2mo"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.i.1",
+              "text": "Research which U.S. states and foreign countries use the most wind power.",
+              "resources": [
+                {
+                  "title": "Where Wind Power Is Harnessed (website)",
+                  "url": "https://www.eia.gov/energyexplained/wind/where-wind-power-is-harnessed.php"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "5.i.2",
+              "text": "Build a small windmill and test blade variations.",
+              "resources": [
+                {
+                  "title": "The Physics of Windmill Design (video)",
+                  "url": "https://youtu.be/WGKIjojADmg"
+                },
+                {
+                  "title": "How To Make a Simple Windmill for Free Energy (video)",
+                  "url": "https://youtu.be/P6al80Gv4wg"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 3
+      }
+    },
+    {
+      "req_id": "6",
+      "path": "6",
+      "text": "Energy Resources Now. Do the following and discuss with your counselor:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Create pie charts showing the latest U. S. energy use and discuss findings and cost impacts.",
+          "resources": [
+            {
+              "title": "U.S. Energy Consumption by Source and Sector (website)",
+              "url": "https://www.eia.gov/energyexplained/us-energy-facts/"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "4.b",
+          "path": "6.b",
+          "text": "Perform an energy audit of your home or a location approved by your counselor.",
+          "resources": [
+            {
+              "title": "Energy 101: Home Energy Assessment (video)",
+              "url": "https://youtu.be/YolBP0-vkBU"
+            },
+            {
+              "title": "Do It Yourself Home Energy Audit Form (PDF)",
+              "url": "https://www.seattle.gov/Documents/Departments/OSE/GreenHomeGuide-FYIenergyaudit.pdf"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "6.c",
           "text": "Describe ways you and your family can use energy resources more wisely. In preparing your discussion, consider the energy required for the things you do and use on a daily basis (cooking, showering, using lights, driving, watching TV, using the computer). Explain what is meant by sustainable energy sources. Explain how you can change your energy use through reuse and recycling.",
           "resources": [
             {
               "title": "Save Energy (video)",
-              "url": "https://www.youtube.com/watch?v=AKcfc2WXIWY"
+              "url": "https://youtu.be/AKcfc2WXIWY"
             },
             {
               "title": "Environmental Footprint Calculator (website)",
@@ -211,260 +749,75 @@
       }
     },
     {
-      "req_id": "5",
-      "path": "5",
-      "text": "In a notebook, identify and describe five examples of energy waste in your school or community. Suggest in each case possible ways to reduce this waste. Describe the idea of trade-offs in energy use. In your response, do the following:",
-      "resources": [
-        {
-          "title": "The Surprising Places We Waste Energy (video)",
-          "url": "https://youtu.be/QsAgaD7IeuA"
-        }
-      ],
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "5.a",
-          "text": "Explain how the changes you suggest would lower costs, reduce pollution, or otherwise improve your community."
-        },
-        {
-          "req_id": "b",
-          "path": "5.b",
-          "text": "Explain what changes to routines, habits, or convenience are necessary to reduce energy waste. Tell why people might resist the changes you suggest.",
-          "resources": [
-            {
-              "title": "Actions for a Healthy Planet (website)",
-              "url": "https://www.un.org/en/actnow/ten-actions#:~:text=Use%20less%20energy%20by%20reducing,instead%20of%20using%20a%20dryer."
-            }
-          ]
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "all"
-      }
-    },
-    {
-      "req_id": "6",
-      "path": "6",
-      "text": "Prepare pie charts showing the following information, and explain to your counselor the important ideas each chart reveals. Tell where you got your information. Explain how cost affects the use of a nonrenewable energy resource and makes alternatives practical.",
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "6.a",
-          "text": "The energy resources that supply the United States with most of its energy",
-          "resources": [
-            {
-              "title": "U.S. Energy Consumption by Source and Sector (website)",
-              "url": "https://www.eia.gov/energyexplained/us-energy-facts/"
-            },
-            {
-              "title": "Everything You Need to Know About the Energy Flowcharts (video)",
-              "url": "https://youtu.be/OBuAzxp3EE0"
-            },
-            {
-              "title": "Monthly Energy Review (website)",
-              "url": "https://www.eia.gov/totalenergy/data/monthly/"
-            }
-          ]
-        },
-        {
-          "req_id": "b",
-          "path": "6.b",
-          "text": "The share of energy resources used by the United States that comes from other countries",
-          "resources": [
-            {
-              "title": "Why Does the US Import Oil When They Export So Much? (video)",
-              "url": "https://youtu.be/evIAnt5mNGI"
-            },
-            {
-              "title": "US Energy Imports and Exports (website)",
-              "url": "https://www.eia.gov/todayinenergy/detail.php?id=65664"
-            }
-          ]
-        },
-        {
-          "req_id": "c",
-          "path": "6.c",
-          "text": "The proportion of energy resources used by homes, businesses, industry, and transportation",
-          "resources": [
-            {
-              "title": "Use of Energy Explained (website)",
-              "url": "https://www.eia.gov/energyexplained/use-of-energy/"
-            },
-            {
-              "title": "Energy Consumption & Efficiency Data | Energy Information Agency (website)",
-              "url": "https://www.eia.gov/consumption/"
-            }
-          ]
-        },
-        {
-          "req_id": "d",
-          "path": "6.d",
-          "text": "The fuels used to generate America's electricity",
-          "resources": [
-            {
-              "title": "Total Energy: Primary Energy Consumption by Source (website)",
-              "url": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T01.03#/?f=A"
-            }
-          ]
-        },
-        {
-          "req_id": "e",
-          "path": "6.e",
-          "text": "The world's known and estimated primary energy resource reserves",
-          "resources": [
-            {
-              "title": "International Data (website)",
-              "url": "https://www.eia.gov/international/overview/world"
-            }
-          ]
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "all"
-      }
-    },
-    {
       "req_id": "7",
       "path": "7",
-      "text": "Tell what is being done to make FIVE of the following energy systems produce more usable energy. In your explanation, describe the technology, cost, environmental impacts, and safety concerns.",
-      "resources": [
-        {
-          "title": "How Cheap Renewable Energy Is Finally Flattening Emissions (video)",
-          "url": "https://youtu.be/Z8JFCJP70rg"
-        }
-      ],
+      "text": "Future Energy Sources. Do the following and discuss with your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Biomass digesters or waste-to-energy plants",
+          "text": "Research emerging technologies for generating and distributing energy.",
           "resources": [
             {
-              "title": "Flexible Clean Energy: Powering Tomorrow With Biomass (video)",
-              "url": "https://youtu.be/cxvl24c_oeQ"
+              "title": "Charting America's Energy Technology Future (video)",
+              "url": "https://youtu.be/RnMHLzFQljA"
+            },
+            {
+              "title": "Future Energy Technology: NSF (website)",
+              "url": "https://www.nsf.gov/focus-areas/energy"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Cogeneration plants",
-          "resources": [
-            {
-              "title": "The Combined Cycle Gas Turbine - the World's Most Efficient Power Machine (video)",
-              "url": "https://youtu.be/P-sMnC8CxI8"
-            }
-          ]
-        },
+          "text": "Design your own future energy solution."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "8",
+      "path": "8",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
         {
-          "req_id": "c",
-          "path": "7.c",
-          "text": "Fossil fuel power plants",
+          "req_id": "a",
+          "path": "8.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
-              "title": "From Coal to Clean Energy: A Utility-Scale Milestone in New Mexico (video)",
-              "url": "https://youtu.be/TGppuZZosxQ"
+              "title": "Careers in Energy and Natural Resources (video)",
+              "url": "https://youtu.be/jBZ3vurfhXM"
             },
             {
-              "title": "How Forsite Development Transforms Retired Coal Sites Into Clean Solar Energy Hubs (video)",
-              "url": "https://youtu.be/XSsiohv0DLc"
-            }
-          ]
-        },
-        {
-          "req_id": "d",
-          "path": "7.d",
-          "text": "Fuel cells",
-          "resources": [
-            {
-              "title": "Fuel Cell Technology - the Future of Clean Energy (video)",
-              "url": "https://youtu.be/6tvvsCxBfeM"
-            }
-          ]
-        },
-        {
-          "req_id": "e",
-          "path": "7.e",
-          "text": "Geothermal power plants",
-          "resources": [
-            {
-              "title": "The Secret Behind Iceland's Geothermal Energy (video)",
-              "url": "https://youtu.be/eWkhpWRRpVo"
+              "title": "7 Nuclear Careers that Don't Require an Engineering Degree (PDF)",
+              "url": "https://www.energy.gov/ne/articles/7-nuclear-careers-dont-require-engineering-degree"
             },
             {
-              "title": "Should We Build A Geothermal Power Plant In Yellowstone? (video)",
-              "url": "https://youtu.be/rqkJiMDAIpA"
+              "title": "Solar and Wind Generation Occupations (website)",
+              "url": "https://www.bls.gov/opub/btn/volume-10/solar-and-wind-generation-occupations-a-look-at-the-next-decade.htm"
             }
           ]
         },
         {
-          "req_id": "f",
-          "path": "7.f",
-          "text": "Nuclear power plants",
+          "req_id": "b",
+          "path": "8.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
-              "title": "The Path to a New Era for Nuclear Energy (video)",
-              "url": "https://youtu.be/jRYUjQw5fWE"
-            },
-            {
-              "title": "How Close Are We to Nuclear Fusion? (video)",
-              "url": "https://youtu.be/xKeCmpZ0-U4"
-            }
-          ]
-        },
-        {
-          "req_id": "g",
-          "path": "7.g",
-          "text": "Solar power systems",
-          "resources": [
-            {
-              "title": "Solar 3.0: This New Technology Could Change Everything (video)",
-              "url": "https://youtu.be/tQmFVcD-Mbo"
-            }
-          ]
-        },
-        {
-          "req_id": "h",
-          "path": "7.h",
-          "text": "Tidal energy, wave energy, or ocean thermal energy conversion devices",
-          "resources": [
-            {
-              "title": "OTEC: The Huge Ocean Energy Source You've Never Heard of (video)",
-              "url": "https://youtu.be/HsyIbzIiaBM"
-            }
-          ]
-        },
-        {
-          "req_id": "i",
-          "path": "7.i",
-          "text": "Wind turbines",
-          "resources": [
-            {
-              "title": "Wind Power Advances: Cutting-Edge Technologies Shaping the Future (video)",
-              "url": "https://youtu.be/9tJjDQ-X2mo"
+              "title": "50 Everyday Energy-Saving Tips (website)",
+              "url": "https://www.consumerenergycenter.org/50-ways-to-conserve-energy/"
             }
           ]
         }
       ],
       "subrequirement_mode": {
         "type": "select",
-        "count": 5
+        "count": 1
       }
-    },
-    {
-      "req_id": "8",
-      "path": "8",
-      "text": "Identify three career opportunities that would use skills and knowledge in energy. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
-      "resources": [
-        {
-          "title": "Careers in Energy and Natural Resources (video)",
-          "url": "https://youtu.be/jBZ3vurfhXM"
-        },
-        {
-          "title": "7 Nuclear Careers that Don't Require an Engineering Degree (PDF)",
-          "url": "https://www.energy.gov/ne/articles/7-nuclear-careers-dont-require-engineering-degree"
-        }
-      ]
     }
   ]
 }

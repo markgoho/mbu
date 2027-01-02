@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Dentistry.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -272,18 +272,18 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Identify three career opportunities that would use skills and knowledge in dentistry. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
+      "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
-          "title": "Dental Hygienist Spotlight | Exploring Dental Careers (video)",
+          "title": "Dental Hygienist Spotlight (video)",
           "url": "https://youtu.be/9dI8FdZruRc"
         },
         {
-          "title": "Dental Assistant Spotlight | Exploring Dental Careers (video)",
+          "title": "Dental Assistant Spotlight (video)",
           "url": "https://youtu.be/qnsrkWAUchw"
         },
         {
-          "title": "Join the Dental Workforce: Becoming a Dental Technician (video)",
+          "title": "Becoming a Dental Technician (video)",
           "url": "https://youtu.be/CNx0tw4RLn4"
         },
         {
@@ -291,7 +291,7 @@
           "url": "https://youtu.be/xjSg0OIigI0"
         },
         {
-          "title": "Careers in Dentistry—Dental Receptionist (video)",
+          "title": "Dental Receptionist (video)",
           "url": "https://youtu.be/qC1VjKRAl_8"
         },
         {

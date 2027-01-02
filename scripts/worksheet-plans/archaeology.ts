@@ -3,6 +3,7 @@ import {
   careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -190,8 +191,7 @@ const plan: WorksheetPlan = {
       box("How they influenced your current community", 5),
     ],
   },
-  "9": careers(),
-  "10.a": {
+  "9.a": {
     prompt:
       "What was your part in the project? How did it help the archaeologist?",
     fields: [
@@ -215,12 +215,12 @@ const plan: WorksheetPlan = {
         ],
         7,
       ),
-      box("The steps of archaeological inquiry (for 10a)", 5),
+      box("The steps of archaeological inquiry (for 9a)", 5),
       tick("Assisted a qualified archaeologist for at least eight hours"),
       tick("Followed the archaeologist's directions and all safety procedures"),
     ],
   },
-  "10.b": {
+  "9.b": {
     prompt: "Which things lie close together? What might that mean?",
     fields: [
       tick("Got counselor's approval"),
@@ -262,10 +262,10 @@ const plan: WorksheetPlan = {
       tick("Used the steps of archaeological inquiry"),
     ],
   },
-  "11": {
+  "10": {
     fields: [tick("Was supervised by a qualified archaeologist or instructor")],
   },
-  "11.a": {
+  "10.a": {
     prompt: "What should a visitor notice first?",
     fields: [
       line("Exhibit", "Where it is displayed"),
@@ -273,7 +273,7 @@ const plan: WorksheetPlan = {
       tick("Helped prepare the exhibit for display in a public area"),
     ],
   },
-  "11.b": {
+  "10.b": {
     prompt:
       "What was harder than you expected? What might that say about the people who did it long ago?",
     fields: [
@@ -283,5 +283,7 @@ const plan: WorksheetPlan = {
       tick("Used the methods of experimental archaeology"),
     ],
   },
+  "11.a": careers(undefined, "11a"),
+  "11.b": hobby(),
 };
 export default plan;

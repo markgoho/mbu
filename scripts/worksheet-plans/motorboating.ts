@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   log,
   split,
   talk,
@@ -56,10 +58,20 @@ const plan: WorksheetPlan = {
     ],
   },
   "1.c": {
-    prompt: "Who has to be ready before a motorboat leaves the dock?",
+    prompt: "How would you say each point to a friend who has never boated?",
     fields: [
-      talk("the Safety Afloat policy", 4),
-      box("How it applies to motorboating", 5),
+      log(
+        "Safety Afloat for motorboating",
+        9,
+        [
+          { name: "Point", w: 1 },
+          { name: "What it means", w: 1.6 },
+          { name: "How it applies to motorboating", w: 1.6 },
+        ],
+        2.6,
+      ),
+      discussed,
+      tick("Promised to follow the policy"),
     ],
   },
   "2.a": {
@@ -140,19 +152,6 @@ const plan: WorksheetPlan = {
   },
   "4.a": {
     prompt:
-      "Which items happen before you leave, and which go on all the time you are out?",
-    fields: [
-      { kind: "see", id: "Safety Afloat for motorboating" },
-      tick("Reviewed how each item applies"),
-      tick("Included checking the weather before and during time on the water"),
-      tick(
-        "Included confirming that all required equipment is present and works",
-      ),
-      tick("Included following a float plan"),
-    ],
-  },
-  "4.b": {
-    prompt:
       "What would you want every other boat driver on a busy lake to know?",
     fields: [
       box("Rules or laws that apply in your area or state", 5),
@@ -160,7 +159,7 @@ const plan: WorksheetPlan = {
       talk("how to find the boating laws of different states", 2.5),
     ],
   },
-  "4.c": {
+  "4.b": {
     prompt: "How would the same boat ride feel different in big waves?",
     fields: [
       grid(
@@ -175,23 +174,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "4.d": {
-    prompt: "How would you say each point to a friend who has never boated?",
-    fields: [
-      log(
-        "Safety Afloat for motorboating",
-        9,
-        [
-          { name: "Point", w: 1 },
-          { name: "What it means (4d)", w: 1.6 },
-          { name: "How it applies to motorboating (4a, optional)", w: 1.6 },
-        ],
-        2.6,
-      ),
-      tick("Promised to follow the Safety Afloat guidelines"),
-    ],
-  },
-  "4.e": {
+  "4.c": {
     prompt:
       "Which things on board are there only for when something goes wrong?",
     fields: [
@@ -208,7 +191,7 @@ const plan: WorksheetPlan = {
       tick("Showed the correct use of the equipment"),
     ],
   },
-  "4.f": {
+  "4.d": {
     prompt:
       "Where on a boat could the smell of fuel build up? How would it get out?",
     fields: [
@@ -216,12 +199,12 @@ const plan: WorksheetPlan = {
       box("Why these rules are required", 3),
     ],
   },
-  "4.g": {
+  "4.e": {
     prompt:
       "At night, how could you tell which way another boat is heading? In fog, how would you know one was near?",
     fields: [split(["Lights (sight signals)", "Sound signals"], 7)],
   },
-  "4.h": {
+  "4.f": {
     prompt: "How would holding on to mud differ from holding on to rocks?",
     fields: [
       {
@@ -298,5 +281,7 @@ const plan: WorksheetPlan = {
       tick("Sheet bend"),
     ],
   },
+  "6.a": careers(undefined, "6a"),
+  "6.b": hobby(),
 };
 export default plan;

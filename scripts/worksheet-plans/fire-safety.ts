@@ -1,11 +1,12 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -235,24 +236,14 @@ const plan: WorksheetPlan = {
     prompt:
       "If smoke or fire blocked your usual way out, what other way could you use?",
     fields: [
-      box("Home fire-escape plan (keep private)", 5),
-      {
-        kind: "grid",
-        label: "Fire-drill schedule (keep private)",
-        rows: 4,
-        cols: [
-          { name: "When", w: 1 },
-          { name: "Notes (optional)", w: 2 },
-        ],
-        lines: 1.4,
-      },
       draw(
-        ["Map to your family meeting point (keep private; no address)"],
-        160,
+        [
+          "Fire-escape plan: exit routes from each room, and a meeting place outside (keep private; no address)",
+        ],
+        380,
       ),
-      draw(["Floor plan with exits marked (keep private; no address)"], 330),
-      tick("Developed the plan and the schedule with your family"),
-      tick("Conducted a home fire drill"),
+      tick("Conducted a fire-escape drill"),
+      tick("Reviewed the plan and the drill with counselor"),
     ],
   },
   "5.h": {
@@ -381,21 +372,6 @@ const plan: WorksheetPlan = {
     prompt: "If a spark landed at your campsite, what would burn easily?",
     fields: [box("How to set up a campsite and keep it safe from fire", 4)],
   },
-  "8.h": {
-    prompt:
-      "What mistake could someone make with this? How will your lesson help prevent it?",
-    fields: [
-      line("Skill or topic you will teach"),
-      grid(
-        "Your lesson plan",
-        ["Explain", "Demonstrate", "Guide", "Enable"],
-        [["What you will say and do", 1]],
-        2.4,
-      ),
-      tick("Reviewed the lesson plan with counselor"),
-      tick("Taught it to one or more Scouts, using the EDGE method"),
-    ],
-  },
   "9.a": {
     prompt: "Which wildland fires do people start without meaning to?",
     fields: [
@@ -413,28 +389,26 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "10.a": {
+  "10": {
     prompt: "What does each vehicle carry that the others don't?",
     fields: [
-      line("Fire station you visited (10a)"),
-      pairs(
-        "Types of fire service vehicles (10a)",
-        5,
-        "Type of vehicle",
-        "What it is used for (optional)",
-        1.3,
-      ),
-      split(
+      line("Place or activity you visited"),
+      grid(
+        "What you found out",
         [
-          "Fire prevention activities in your community (10a)",
-          "The firefighters' careers (10a, no names)",
+          "Fire prevention activities in your community",
+          "Safety equipment",
+          "Vehicles",
+          "Training activities",
         ],
-        4,
+        [["Notes", 1]],
+        3,
       ),
-      tick("Visited the fire station in person"),
+      tick("Visited it"),
       tick("Discussed what you learned with counselor"),
     ],
   },
-  "10.b": threeCareers(3, "10b"),
+  "11.a": careers(undefined, "11a"),
+  "11.b": hobby(),
 };
 export default plan;

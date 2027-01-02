@@ -1,4 +1,12 @@
-import { box, grid, split, talk, tick } from "../lib/worksheet-plan-fields.ts";
+import {
+  box,
+  careers,
+  grid,
+  hobby,
+  split,
+  talk,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const reviewed = tick("Reviewed with counselor");
@@ -249,5 +257,7 @@ const plan: WorksheetPlan = {
       "Completed the figure of 8, markers 3-4 boat lengths apart, with draw stroke and both sweeps",
     ),
   },
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

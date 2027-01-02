@@ -1,12 +1,12 @@
 import {
   box,
+  careers,
   grid,
   hobby,
   line,
   log,
   split,
   talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type {
@@ -156,20 +156,27 @@ const plan: WorksheetPlan = {
       "Read the label on a packaged food at home. What did you not expect to find in it?",
     fields: [
       talk("why reading food labels is important", 3),
-      box("How to identify common allergens", 4),
+      box("How to identify major allergen groups", 4),
     ],
   },
   "2.a": {
     prompt:
       "Sort what you ate yesterday into these groups. Which group is the emptiest?",
     fields: [
+      line("Your estimated caloric needs (optional)"),
       grid(
         "Food groups",
-        ["Fruits", "Vegetables", "Grains", "Proteins", "Dairy"],
+        [
+          "Fruits",
+          "Vegetables",
+          "Whole grains",
+          "Protein foods",
+          "Dairy, or fortified dairy alternatives",
+        ],
         [
           ["Five examples", 1.8],
-          ["Recommended daily servings", 1],
-          ["Recommended serving size", 1],
+          ["Recommended daily amount for you", 1],
+          ["Examples of serving sizes", 1],
         ],
         3,
       ),
@@ -177,8 +184,12 @@ const plan: WorksheetPlan = {
   },
   "2.b": {
     prompt:
-      "Where do oils and sugars turn up in food that you didn't add yourself?",
-    fields: [split(["Why limit oils", "Why limit sugars"], 4)],
+      "Where do fats and sugars turn up in food that you didn't add yourself?",
+    fields: [
+      box("The role of dietary fats in a healthy eating pattern", 3),
+      split(["Why limit saturated fat", "Why limit added sugars"], 4),
+      box("The difference between naturally occurring and added sugars", 3),
+    ],
   },
   "2.c": {
     prompt:
@@ -187,29 +198,24 @@ const plan: WorksheetPlan = {
       grid(
         "Five-day record",
         ["Day 1", "Day 2", "Day 3", "Day 4", "Day 5"],
-        [
-          ["Your activity, and how active you were", 2.4],
-          ["Daily caloric need", 1],
-        ],
-        1.8,
+        [["Your physical activity", 1]],
+        1.6,
       ),
+      line("Your estimated daily caloric needs"),
       grid(
-        "Meal plan for one day: notes for your talk (optional)",
-        ["Breakfast", "Lunch", "Dinner", "Snacks, if any"],
+        "One day of meals and snacks",
+        ["Breakfast", "Lunch", "Dinner", "Snacks"],
         [["What you would eat", 1]],
         1.8,
       ),
-      discussed,
+      talk("how your plan meets your nutritional needs", 3),
     ],
   },
   "2.d": {
     prompt: "What do you eat when no one else is choosing?",
     fields: [
       split(
-        [
-          "Your current eating habits (optional)",
-          "What you can do to eat healthier (optional)",
-        ],
+        ["Your current eating habits (optional)", "Changes you could make"],
         5,
       ),
       discussed,
@@ -223,14 +229,15 @@ const plan: WorksheetPlan = {
         "Food label terms: notes for your talk (optional)",
         [
           "Calorie",
-          "Fat",
+          "Total fat",
           "Saturated fat",
           "Trans fat",
           "Cholesterol",
           "Sodium",
-          "Carbohydrate",
+          "Total carbohydrate",
           "Dietary fiber",
-          "Sugar",
+          "Total sugars",
+          "Added sugars",
           "Protein",
         ],
         [["What it means", 1]],
@@ -239,8 +246,8 @@ const plan: WorksheetPlan = {
       discussed,
       split(
         [
-          "How to calculate total carbohydrates for two servings",
-          "How to calculate nutritional values for two servings",
+          "How to calculate the calories in two servings",
+          "How to calculate the nutrients in two servings",
         ],
         5,
       ),
@@ -381,6 +388,10 @@ const plan: WorksheetPlan = {
       "What will the weather and the day's plans be like? Which meal has to be quick?",
     fields: [
       line("People you will feed (up to eight)"),
+      box(
+        "How your menu meets the group's nutritional needs for the planned activities",
+        4,
+      ),
       log(
         "Camp menu",
         ["Breakfast 1", "Breakfast 2", "Lunch", "Dinner", "Snack", "Dessert"],
@@ -483,6 +494,10 @@ const plan: WorksheetPlan = {
       "Pick up a can of food and a packet of dry food. Which would you carry all day?",
     fields: [
       line("People you will feed (three to five)"),
+      box(
+        "How your menu meets the group's nutritional needs for the planned activity",
+        4,
+      ),
       grid(
         "Trail menu",
         ["Breakfast", "Lunch", "Dinner", "Snack"],
@@ -565,7 +580,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "7.a": threeCareers(),
+  "7.a": careers(undefined, "7a"),
   "7.b": hobby(),
 };
 export default plan;

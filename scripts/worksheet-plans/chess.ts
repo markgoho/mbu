@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   talk,
@@ -300,5 +302,7 @@ const plan: WorksheetPlan = {
       tick("Had each competitor play at least two games"),
     ],
   },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

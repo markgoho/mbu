@@ -1,10 +1,11 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
-  split,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -257,40 +258,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "9": {
-    prompt:
-      "When did you last solve a problem in your own way? What helped you do it?",
-    fields: [
-      split(
-        [
-          "Skills (optional)",
-          "Education (optional)",
-          "Training (optional)",
-          "Experience (optional)",
-        ],
-        4,
-      ),
-      tick(
-        "Discussed the diverse skills, education, training and experience it takes to be an inventor",
-      ),
-      box(
-        "How you can prepare to be creative and inventive at home, in school and in your community (optional)",
-        3,
-      ),
-      tick(
-        "Discussed how to prepare yourself to be creative and inventive in all three places",
-      ),
-      grid(
-        "Three career fields: notes for your talk (optional)",
-        n(3),
-        [
-          ["Career field", 1],
-          ["How it might use an inventor's skills", 2],
-        ],
-        1.6,
-      ),
-      tick("Discussed three career fields with counselor"),
-    ],
-  },
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

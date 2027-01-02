@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Electricity.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Demonstrate that you know how to respond to electrical emergencies by doing the following:",
+      "text": "Electrical Emergencies. Demonstrate that you know how to respond to electrical emergencies by doing the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -94,18 +94,22 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Complete an electrical home safety inspection of your home, using the checklist found in the Electricity merit badge pamphlet or one approved by your counselor. Discuss what you find with your counselor.",
+      "text": "Safety Inspection. Complete an electrical safety inspection of your home, using the checklist linked in the Electricity merit badge or one approved by your counselor. Discuss what you find with your counselor.",
       "resources": [
         {
-          "title": "Electrical Fire Safety Checklist (PDF)",
+          "title": "Electrical Home Safety Checklist (PDF)",
           "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Electricity/Electrical%20Safety%20Checklist.docx.pdf"
+        },
+        {
+          "title": "Indoor Electric Safety (video)",
+          "url": "https://youtu.be/a52UVl3FoSA"
         }
       ]
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Make a simple electromagnet and use it to show magnetic attraction and repulsion.",
+      "text": "Electromagnetism. Make a simple electromagnet and use it to show magnetic attraction and repulsion.",
       "resources": [
         {
           "title": "How To Make an Electromagnet! (video)",
@@ -116,7 +120,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Do the following:",
+      "text": "Electricity Distribution and Production. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -148,7 +152,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Make a simple drawing to show how a battery and an electric bell work. Describe the purpose of each of the components.",
+      "text": "Circuits. Make a simple drawing to show how a battery and an electric bell work. Describe the purpose of each of the components.",
       "resources": [
         {
           "title": "How an Electric Bell Works / 3D Animation (video)",
@@ -163,7 +167,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do the following:",
+      "text": "Overload Protection. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -211,7 +215,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Make a floor plan wiring diagram of the lights, switches, and outlets for a room in your home. Show which fuse or circuit breaker protects each one.",
+      "text": "Home Wiring. Make a floor plan wiring diagram of the lights, switches, and outlets for a room in your home. Show which fuse or circuit breaker protects each one.",
       "resources": [
         {
           "title": "How To Wire a Bedroom Diagram (video)",
@@ -222,7 +226,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Do the following:",
+      "text": "Electrical Metering and Conservation. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -252,8 +256,8 @@
           "text": "Discuss with your counselor five ways your family can conserve energy.",
           "resources": [
             {
-              "title": "Saving Energy at Home - Energy Efficiency Tips (video)",
-              "url": "https://youtu.be/pY6fAYkscTY"
+              "title": "How To Reduce Home Energy Cost (video)",
+              "url": "https://youtu.be/FjUeZkkeTSU"
             }
           ]
         }
@@ -265,7 +269,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Explain the following:",
+      "text": "Terminology. Explain the following to your counselor in your own words:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -281,10 +285,10 @@
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Units of measure: ampere (amps), ohms, volts, watts, and watt-hours",
+          "text": "Units of measure: amperes (amps), ohms, volts, watts, and watt-hours",
           "resources": [
             {
-              "title": "The Difference Between Volts, Watts, and Amps - Explained Like You're Five (video)",
+              "title": "The Difference Between Volts, Watts, and Amps—Explained Like You're Five (video)",
               "url": "https://youtu.be/lsef_Vlx83M"
             }
           ]
@@ -292,10 +296,10 @@
         {
           "req_id": "c",
           "path": "9.c",
-          "text": "Electrical conditions: generating source with example, ground, open circuit, overvoltage, potential difference, and short circuit",
+          "text": "Electrical conditions: power source with example, grounding, open circuit, overvoltage, potential difference, and short circuit",
           "resources": [
             {
-              "title": "Open Circuits, Closed Circuits & Short Circuits - Basic Introduction (video)",
+              "title": "Open Circuits, Closed Circuits & Short Circuits—Basic Introduction (video)",
               "url": "https://youtu.be/v5RJf_V0LYA"
             },
             {
@@ -307,7 +311,7 @@
         {
           "req_id": "d",
           "path": "9.d",
-          "text": "Equipment and their use: circuit, conductor, Ground Fault Circuit Interrupter (GFCI), insulator, inverter, rectifier, rheostat, substation, surge protection, solar panel, transformer, transmission and distribution systems, and wind turbine.",
+          "text": "Equipment, components, and how they are used: circuit, conductor, ground fault circuit interrupter (GFCI), insulator, inverter, rectifier, rheostat, substation, surge protector, solar panel, transformer, transmission, and distribution systems, and wind turbine",
           "resources": [
             {
               "title": "Types of Circuit Breakers (website w/ video)",
@@ -327,7 +331,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Do TWO of the following:",
+      "text": "Projects. Do TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -404,7 +408,7 @@
     {
       "req_id": "11",
       "path": "11",
-      "text": "Identify three career opportunities that would use skills and knowledge in electricity. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
+      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
           "title": "Electricians: The Many Career Paths (video)",

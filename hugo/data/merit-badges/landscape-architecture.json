@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Architecture_Landscape.pdf",
-  "last_updated": "2025-12-26",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -112,13 +112,35 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Identify three career opportunities that would use skills and knowledge in landscape architecture. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
-      "resources": [
+      "text": "Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "Career Connections: Landscape Architect (video)",
-          "url": "https://youtu.be/vVRUsQ8WrW8?si=miQ1-ySUPKVHHO8s"
+          "req_id": "a",
+          "path": "5.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Career Connections: Landscape Architect (video)",
+              "url": "https://youtu.be/vVRUsQ8WrW8"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "5.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Volunteering at the UCF Arboretum (video)",
+              "url": "https://youtu.be/pa1G9vS9im0"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -252,5 +254,7 @@ const plan: WorksheetPlan = {
       tick("Taught orienteering techniques to your patrol, troop or crew"),
     ],
   },
+  "11.a": careers(undefined, "11a"),
+  "11.b": hobby(),
 };
 export default plan;

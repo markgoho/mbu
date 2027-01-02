@@ -1,7 +1,13 @@
 import * as cheerio from "cheerio";
 import { extractBadgeNotes } from "./lib/badge-notes";
 import { decodeEntities, htmlToText } from "./lib/requirement-html-text";
-import { resolveAlignedRequirementId } from "./lib/requirement-id-alignment";
+import {
+  hasSameOpening,
+  isInlineFormOfCommittedList,
+  isSameRequirementGroup,
+  repairSiblingIds,
+  resolveAlignedRequirementId,
+} from "./lib/requirement-id-alignment";
 import { cleanResources, type Resource } from "./lib/resource-links";
 import type { MeritBadge } from "./merit-badges";
 import { findBadgeBySlug } from "./merit-badges";
@@ -98,6 +104,8 @@ const SUBREQUIREMENT_MODE_OVERRIDES: Record<
   Requirement["subrequirement_mode"]
 > = {
   "shotgun-shooting:1": { type: "all" },
+  // "Choose two different cultures": the choice is the cultures, not the parts.
+  "basketry:4": { type: "all" },
   // "Choose one and do ALL": the choice is sheep or goat, not one of the parts.
   "animal-science:6.sheep-or-goat": { type: "all" },
   // The Scout picks professions or a career, then does every part.
@@ -698,6 +706,15 @@ function inferSubrequirementMode({
     return { type: "select", count: textSelectionCount };
   }
 
+  // "Do the following" and "Do ALL" are never a choice, whatever count the API
+  // gives (Emergency Preparedness 2: 3 of 7; Radio 9 Option F: 6 of 7).
+  if (
+    /\bdo (?:all|the following)\b/i.test(text) &&
+    !/\b(?:ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN)\b/.test(text)
+  ) {
+    return { type: "all" };
+  }
+
   // The API's childrenRequired is NOT reliably "how many the scout picks":
   // for plenty of do-all groups it comes back one short of the child count
   // (wildland-fire-management 7(a) reports 5 of 6, snow-sports 7(b) 10 of
@@ -751,6 +768,17 @@ function deriveRequirementId({
     return {
       requirementId: requirementNumberId,
       isOption: optionHeading,
+      hasExplicitMarker: true,
+    };
+  }
+
+  const optionLetter = requirementRow["text"].match(
+    /^option\s+([a-z])\s*[—-]/i,
+  );
+  if (optionLetter?.[1] !== undefined) {
+    return {
+      requirementId: optionLetter[1].toLowerCase(),
+      isOption: true,
       hasExplicitMarker: true,
     };
   }
@@ -904,28 +932,50 @@ function buildNestedRequirements({
     ),
   });
 
-  return buildRequirementsForRows({
+  const requirements = buildRequirementsForRows({
     requirementRows: rootRequirementRows,
     parentPath: "",
     requirementRowsByParentId,
   });
+  // Top-level requirements are always numbered. Multisport 4 has no number in
+  // the official data and mentions an option, so it would get a slug.
+  requirements.forEach((requirement, index) => {
+    if (!/^\d+$/.test(requirement["req_id"])) {
+      requirement["req_id"] = String(index + 1);
+    }
+  });
+  return repairRequirementMarkers({ requirements });
 }
 
-function canReuseExistingRequirement({
-  existingRequirement,
-  nextRequirement,
+function repairRequirementMarkers({
+  requirements,
 }: {
-  existingRequirement?: Requirement;
-  nextRequirement: Requirement;
-}): boolean {
-  if (existingRequirement === undefined) {
-    return false;
+  requirements: Requirement[];
+}): Requirement[] {
+  const repairs = repairSiblingIds(
+    requirements.map(requirement => requirement["req_id"]),
+  );
+  const repairedRequirements =
+    repairs === undefined
+      ? requirements
+      : repairs.flatMap(({ index, id }) => {
+          const requirement = requirements[index];
+          if (requirement === undefined) {
+            return [];
+          }
+          requirement["req_id"] = id;
+          return [requirement];
+        });
+
+  for (const requirement of repairedRequirements) {
+    if (requirement["subrequirements"] !== undefined) {
+      requirement["subrequirements"] = repairRequirementMarkers({
+        requirements: requirement["subrequirements"],
+      });
+    }
   }
 
-  const existingChildCount =
-    existingRequirement["subrequirements"]?.length ?? 0;
-  const nextChildCount = nextRequirement["subrequirements"]?.length ?? 0;
-  return existingChildCount === nextChildCount;
+  return repairedRequirements;
 }
 
 function mergeResources({
@@ -952,13 +1002,25 @@ function alignWithExistingRequirements({
   requirements: Requirement[];
   existingRequirements?: Requirement[];
 }): Requirement[] {
+  const isSameGroup = isSameRequirementGroup({
+    committedTexts: (existingRequirements ?? []).map(({ text }) => text),
+    freshTexts: requirements.map(({ text }) => text),
+  });
+
   return requirements.map((requirement, siblingIndex) => {
     const existingRequirement = existingRequirements?.[siblingIndex];
     const alignedRequirement = cloneRequirement({ requirement });
 
     if (
       existingRequirement?.["subrequirements"] !== undefined &&
-      alignedRequirement["subrequirements"] === undefined
+      alignedRequirement["subrequirements"] === undefined &&
+      isInlineFormOfCommittedList({
+        committedText: existingRequirement["text"],
+        committedChildTexts: existingRequirement["subrequirements"].map(
+          ({ text }) => text,
+        ),
+        freshText: alignedRequirement["text"],
+      })
     ) {
       const preservedRequirement = cloneRequirement({
         requirement: existingRequirement,
@@ -975,20 +1037,20 @@ function alignWithExistingRequirements({
       return preservedRequirement;
     }
 
-    if (
-      existingRequirement !== undefined &&
-      canReuseExistingRequirement({
-        existingRequirement,
-        nextRequirement: alignedRequirement,
-      })
-    ) {
+    if (existingRequirement !== undefined && isSameGroup) {
       alignedRequirement["req_id"] = resolveAlignedRequirementId({
         committedId: existingRequirement["req_id"],
         freshId: requirement["req_id"],
         freshIdHasExplicitMarker:
           requirementsWithExplicitMarker.has(requirement),
       });
-      if (existingRequirement["is_option"] === true) {
+      if (
+        existingRequirement["is_option"] === true &&
+        hasSameOpening({
+          committedText: existingRequirement["text"],
+          freshText: requirement["text"],
+        })
+      ) {
         alignedRequirement["is_option"] = true;
       }
     }
@@ -1031,10 +1093,82 @@ function rebuildPaths({
   });
 }
 
+// Slips in the official text that change no meaning, as [wrong, right]. An entry
+// does nothing once the official text is fixed.
+const OFFICIAL_SLIPS: [string, string][] = [
+  // Artificial Intelligence 8(a)
+  ["methods may inclu—with", "methods may include—with"],
+  // Backpacking 12(a)
+  ["guardian1s", "guardian's"],
+  // Cooking 7(a)
+  [
+    "permissionan internet —or library search",
+    "permission—an internet or library search",
+  ],
+  // Electricity 9(d)
+  ["transmission,and", "transmission, and"],
+  // Environmental Science 10, 11
+  ["Study.. ", "Study. "],
+  ["advancement.Your", "advancement. Your"],
+  // First Aid 13(e), 15
+  ["Stroke Stroke", "Stroke"],
+  ["Hobbies. ONE of the following", "Hobbies. Do ONE of the following"],
+  // Hiking 2, 3
+  ["Ethics and Safety Do the following", "Ethics and Safety. Do the following"],
+  ["plan fo.r conditioning", "plan for conditioning"],
+  // Photography, Sustainability
+  ["ualilty", "uality"],
+  ["ustainablility", "ustainability"],
+];
+
+// Official text that was replaced with another requirement's by mistake. The
+// committed text stays while the official text is still the wrong one.
+const MISPLACED_TEXT: Record<string, RegExp> = {
+  // Since 2027, 2(a)(10), .22 rimfire at 50 feet, repeats 2(b)(10), the BB and
+  // pellet rifle scores.
+  "rifle-shooting:2.a.j": /^Adjust sights .*borrowed air rifle/,
+};
+
+function restoreMisplacedText({
+  badgeSlug,
+  requirements,
+  committedRequirements,
+}: {
+  badgeSlug: string;
+  requirements: Requirement[];
+  committedRequirements?: Requirement[];
+}): void {
+  for (const requirement of requirements) {
+    const committed = committedRequirements?.find(
+      ({ path }) => path === requirement["path"],
+    );
+    if (
+      committed !== undefined &&
+      MISPLACED_TEXT[`${badgeSlug}:${requirement["path"]}`]?.test(
+        requirement["text"],
+      )
+    ) {
+      requirement["text"] = committed["text"];
+    }
+    restoreMisplacedText({
+      badgeSlug,
+      requirements: requirement["subrequirements"] ?? [],
+      committedRequirements: committed?.["subrequirements"],
+    });
+  }
+}
+
 function correctTypos({ text }: { text: string }): string {
-  return decodeHtmlEntities({ text })
+  // "&mddash;" is a misspelled entity (Crime Prevention 11).
+  const decoded = decodeHtmlEntities({
+    text: text.replaceAll("&mddash;", "—"),
+  })
     .replaceAll(/\bRapel\b/g, "Rappel")
     .replaceAll(/\brapel\b/g, "rappel");
+  return OFFICIAL_SLIPS.reduce(
+    (corrected, [wrong, right]) => corrected.replaceAll(wrong, right),
+    decoded.replaceAll(/(Hobbies|Careers)\.Do /g, "$1. Do "),
+  );
 }
 
 function correctTyposInRequirements({
@@ -1298,6 +1432,11 @@ async function main(): Promise<void> {
     parentPath: "",
   });
   correctTyposInRequirements({ requirements });
+  restoreMisplacedText({
+    badgeSlug: badge["slug"],
+    requirements,
+    committedRequirements: committedBadgeData?.["requirements"],
+  });
   applyRequirementOverrides({
     badgeSlug: badge["slug"],
     requirements,

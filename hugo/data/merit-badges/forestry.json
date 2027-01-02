@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Conservation",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Forestry.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "Scouts must remember to follow the Leave No Trace Seven Principles and the Outdoor Code while on field trips and when collecting specimens. Make sure you have permission of the land manager prior to taking any samples for your collection. Collecting is prohibited in most National and State Parks. Pictures or sketches may suffice for a collection and limit impacted disturbances."
   ],
@@ -264,7 +264,7 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Visit a managed public or private forest area with the manager or a forester who is familiar with it. Write a brief report describing the type of forest, the management objectives, and the forestry techniques used to achieve the objectives.",
+          "text": "Visit a managed public or private forest area with the manager or a forester who is familiar with it. Write a brief report describing the type of forest, the management objectives, and the forestry techniques used to achieve the objectives. Share and discuss your report with your counselor.",
           "resources": [
             {
               "title": "International Paper Managed Forest Tour (video)",
@@ -275,7 +275,7 @@
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "With a knowledgeable individual, visit a current or past logging operation or wood-using manufacturing plant. Write a brief report describing the following:",
+          "text": "With a knowledgeable individual, visit a current or past logging operation or wood-using manufacturing plant. Write a brief report describing the following, and share and discuss it with your counselor:",
           "resources": [
             {
               "title": "A Possible Virtual Tour: Big Logging Equipment in Action (video)",
@@ -326,11 +326,11 @@
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Take part in a forest-fire prevention campaign in cooperation with your local fire warden, state wildfire agency, forester, or counselor. Write a brief report describing the campaign, how it will help prevent wildfires, and your part in it.",
+          "text": "Take part in a forest-fire prevention campaign in cooperation with your local fire warden, state wildfire agency, forester, or counselor. Write a brief report describing the campaign, how it will help prevent wildfires, and your part in it. Share and discuss your report with your counselor.",
           "resources": [
             {
               "title": "Your Home Can Survive a Wildfire (video)",
-              "url": "https://youtu.be/vL_syp1ZScM"
+              "url": "https://youtu.be/vL_syp1ZScM?"
             }
           ]
         }
@@ -431,17 +431,39 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Visit one or more local foresters and write a brief report about the person (or persons) OR write about a forester's occupation including the education, qualifications, career opportunities, and duties related to forestry.",
-      "resources": [
+      "text": "Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "Forestry Degree Requirements (website)",
-          "url": "https://www.environmentalscience.org/degree/forestry#"
+          "req_id": "a",
+          "path": "8.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Forestry Degree Requirements (website)",
+              "url": "https://www.environmentalscience.org/degree/forestry"
+            },
+            {
+              "title": "How To Become a Forester—Forestry Jobs, Forest Ecology, and Other Environmental Jobs! (video)",
+              "url": "https://youtu.be/NRloBRkwinc"
+            }
+          ]
         },
         {
-          "title": "How to Become a Forester - Forestry Jobs, Forest Ecology, and Other Environmental Jobs! (video)",
-          "url": "https://youtu.be/NRloBRkwinc"
+          "req_id": "b",
+          "path": "8.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "National Forest Association—Volunteer (video)",
+              "url": "https://youtu.be/-msT9zua9w0"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Home%20Repairs.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "A parent, guardian, or the counselor may supervise the Scout's work on any Home Repairs requirements."
   ],
@@ -14,7 +14,7 @@
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Safe Working Habits. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -50,7 +50,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Under the supervision of your parent, guardian, or counselor, do THREE of the following:",
+      "text": "Storing Your Tools & Sealing Your Home. Under the supervision of your parent, guardian, or counselor, do THREE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -135,7 +135,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Under the supervision of your parent, guardian, or counselor, do THREE of the following:",
+      "text": "Storage, Taking Care of Furniture, and Fences. Under the supervision of your parent, guardian, or counselor, do THREE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -155,7 +155,13 @@
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Build a workbench."
+          "text": "Build a workbench.",
+          "resources": [
+            {
+              "title": "How To Build a Workbench (video)",
+              "url": "https://youtu.be/RWfT2rZCo8Y"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -198,7 +204,13 @@
         {
           "req_id": "e",
           "path": "3.e",
-          "text": "Repair a sagging door or gate."
+          "text": "Repair a sagging door or gate.",
+          "resources": [
+            {
+              "title": "Fix Sagging or Sticking Doors (video)",
+              "url": "https://youtu.be/UrDc3kxYeP8"
+            }
+          ]
         },
         {
           "req_id": "f",
@@ -235,7 +247,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Under the supervision of your parent, guardian, or counselor, do TWO of the following:",
+      "text": "Electrical Repairs & Maintenance. Under the supervision of your parent, guardian, or counselor, do TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -260,13 +272,23 @@
             {
               "title": "How To Replace a Lamp Cord (video)",
               "url": "https://youtu.be/SsvPe1bo2Qs"
+            },
+            {
+              "title": "Home Help: How To Replace a Lamp Cord (video)",
+              "url": "https://youtu.be/bS4bK-Hby_0"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Install a single-pole light switch."
+          "text": "Install a single-pole light switch.",
+          "resources": [
+            {
+              "title": "HowTo Replace Switches and Outlets (video)",
+              "url": "https://youtu.be/hludzoUjXl0"
+            }
+          ]
         },
         {
           "req_id": "d",
@@ -279,7 +301,11 @@
             },
             {
               "title": "How To Change an Outlet (video)",
-              "url": "https://youtu.be/OC-b-00d-R0?si=uLx_WNclhiSbWhrx"
+              "url": "https://youtu.be/OC-b-00d-R0"
+            },
+            {
+              "title": "How To Replace Switches and Outlets (video)",
+              "url": "https://youtu.be/hludzoUjXl0"
             }
           ]
         }
@@ -292,7 +318,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Under the supervision of your parent, guardian, or counselor, locate and know how to turn off the main water source, including well pumps, and do TWO of the following:",
+      "text": "Plumbing Repairs. Under the supervision of your parent, guardian, or counselor, locate and know how to turn off the main water source, including well pumps, and do TWO of the following:",
       "resources": [
         {
           "title": "How To Turn Off the Water to Your House (website)",
@@ -366,6 +392,10 @@
           "text": "Clean or replace a sprinkler head.",
           "resources": [
             {
+              "title": "How To Replace a Sprinkler Head Without Digging (video)",
+              "url": "https://youtu.be/CEFJaFo44Fk"
+            },
+            {
               "title": "How To Clean a Sprinkler Head (video)",
               "url": "https://youtu.be/K6qXBbpL8VE"
             }
@@ -380,7 +410,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Under the supervision of your parent, guardian, or counselor, do THREE of the following:",
+      "text": "Repairing Floors, Painting Walls, and Fixing Decor. Under the supervision of your parent, guardian, or counselor, do THREE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -474,7 +504,13 @@
         {
           "req_id": "h",
           "path": "6.h",
-          "text": "Fix a drawer slide or fix/replace cabinet pulls."
+          "text": "Fix a drawer slide or fix/replace cabinet pulls.",
+          "resources": [
+            {
+              "title": "How To Upgrade Soft Close Cabinets (video)",
+              "url": "https://youtu.be/ASiFTW3LTbQ"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -485,7 +521,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do ONE of the following:",
+      "text": "Researching Careers/Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -495,13 +531,17 @@
             {
               "title": "Maintenaince and Repair Workers Careers (video)",
               "url": "https://youtu.be/I_mhZjRcH5s"
+            },
+            {
+              "title": "General Maintenance and Repair Workers (website w/ video)",
+              "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/general-maintenance-and-repair-workers.htm"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Mastering DIY Home Repairs (video)",

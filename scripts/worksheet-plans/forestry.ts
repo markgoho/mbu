@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -186,6 +188,7 @@ const plan: WorksheetPlan = {
         4,
       ),
       tick("Visited with the manager or a forester who is familiar with it"),
+      tick("Shared and discussed the report with counselor"),
     ],
   },
   "5.b": {
@@ -193,6 +196,7 @@ const plan: WorksheetPlan = {
     fields: [
       line("Logging operation or manufacturing plant"),
       tick("Visited with a knowledgeable individual"),
+      tick("Shared and discussed the report with counselor"),
       {
         kind: "grid",
         label: "Your brief report for 5b",
@@ -217,6 +221,7 @@ const plan: WorksheetPlan = {
         4,
       ),
       tick("Took part in the forest-fire prevention campaign"),
+      tick("Shared and discussed the report with counselor"),
     ],
   },
   "6": { fields: [line("Camp, recreation area or neighborhood")] },
@@ -271,15 +276,7 @@ const plan: WorksheetPlan = {
       line("State or local wildfire control agency"),
     ],
   },
-  "8": {
-    prompt: "What might a forester do on a winter day? On a summer day?",
-    fields: [
-      box(
-        "About the forester or foresters you visited, or about a forester's occupation (education, qualifications, career opportunities and duties)",
-        16,
-      ),
-      tick("If you wrote about a person: visited one or more local foresters"),
-    ],
-  },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

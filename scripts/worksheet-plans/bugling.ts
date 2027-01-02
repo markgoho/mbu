@@ -1,4 +1,11 @@
-import { box, grid, line, split, tick } from "../lib/worksheet-plan-fields.ts";
+import {
+  box,
+  grid,
+  hobby,
+  line,
+  split,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 /** The calls the text names in requirement 3, spelled as it spells them. */
@@ -64,5 +71,6 @@ const plan: WorksheetPlan = {
       tick("Served as bugler in your troop for three months"),
     ],
   },
+  "7": hobby(),
 };
 export default plan;

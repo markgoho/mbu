@@ -1,4 +1,12 @@
-import { box, draw, grid, tick } from "../lib/worksheet-plan-fields.ts";
+import {
+  box,
+  careers,
+  draw,
+  grid,
+  hobby,
+  line,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type { PlanEntry, WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const discussed = tick("Discussed with counselor");
@@ -86,5 +94,25 @@ const plan: WorksheetPlan = {
     "campstool seat",
     "What does a seat have to do that a basket doesn't?",
   ),
+  "4": {
+    prompt: "What grew near the people who made each one?",
+    fields: [
+      line("First culture or region", "Second culture or region"),
+      {
+        kind: "grid",
+        label: "What you found",
+        rows: "children",
+        rowHead: "Aspect",
+        cols: [
+          { name: "First", w: 1.2 },
+          { name: "Second", w: 1.2 },
+        ],
+        lines: 5,
+      },
+      tick("Discussed with counselor"),
+    ],
+  },
+  "5.a": careers(undefined, "5a"),
+  "5.b": hobby(),
 };
 export default plan;

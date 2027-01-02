@@ -1,9 +1,9 @@
 import {
   box,
+  careers,
   grid,
   line,
   n,
-  pickedCareer,
   split,
   talk,
   tick,
@@ -192,6 +192,6 @@ const plan: WorksheetPlan = {
       tick("Shared what you learned with counselor"),
     ],
   },
-  "8": pickedCareer(),
+  "8": careers(),
 };
 export default plan;

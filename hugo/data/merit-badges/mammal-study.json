@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Mammal%20Study.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "If collecting is permitted, do so ethically and sustainably. Collect sparingly, only taking what you need, and ensure that your collection practices do not harm the surrounding environment. Be aware of and adhere to local laws regarding collection. Pictures or sketches may suffice for a collection and limit impacted disturbances."
   ],
@@ -14,14 +14,14 @@
     {
       "req_id": "1",
       "path": "1",
-      "text": "Explain the following terms: animal, invertebrate, vertebrate, and mammal. Name three characteristics that distinguish mammals from all other animals.",
+      "text": "Explain the following terms to your counselor in your own words: animal, invertebrate, vertebrate, and mammal. Name three characteristics that distinguish mammals from all other animals.",
       "resources": [
         {
           "title": "Characteristics and Categories of Mammals (video)",
           "url": "https://youtu.be/jscSDZG1nFo"
         },
         {
-          "title": "10 Traits of Mammals (video)",
+          "title": "Ten Traits of Mammals (video)",
           "url": "https://youtu.be/JOqVQ3m-bDQ"
         },
         {
@@ -101,7 +101,7 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Under the guidance of a nature center or natural history museum, make two study skins of rats or mice. Tell the uses of study skins and mounted specimens respectively.",
+          "text": "Under the guidance of a nature center or natural history museum, make two study skins of rats or mice. Tell the uses of study skins and mounted specimens, respectively.",
           "resources": [
             {
               "title": "Skinning Your Rat (video)",
@@ -178,7 +178,7 @@
         {
           "req_id": "f",
           "path": "4.f",
-          "text": "Write a report of 500 words on a book about a mammal species."
+          "text": "Write a report of 500 words on a book about a mammal species. Share and discuss your report with your counselor."
         },
         {
           "req_id": "g",
@@ -258,7 +258,7 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, healthy lifestyle, or volunteer activity. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Top Tips to get into Wildlife Photography (video)",

@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -335,39 +337,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "8.a": {
-    prompt: "Who works behind the scenes at a gym or for a sports team?",
-    fields: [
-      line("First career", "Second career", "Third career"),
-      line("The one you researched"),
-      {
-        kind: "pick",
-        items: ["Interviewed an expert", "Visited a site", "Other resources"],
-      },
-      grid(
-        "What you learned",
-        [
-          "Training",
-          "Education",
-          "Expenses",
-          "Job outlook",
-          "Salary",
-          "Advancement",
-        ],
-        [["Findings", 1]],
-        2,
-      ),
-      talk("your findings and career interest", 3),
-    ],
-  },
-  "8.b": {
-    prompt: "Which part of your program would you keep doing for fun?",
-    fields: [
-      line("Hobby or healthy lifestyle"),
-      box("How personal fitness could contribute to it", 3),
-      split(["Education", "Costs", "Organizations"], 5),
-      talk("your findings and goals", 4),
-    ],
-  },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

@@ -122,7 +122,7 @@ export const pickedCareer = (): PlanEntry => ({
 
 /** "Explore how you could use knowledge and skills from this merit badge …" */
 export const hobby = (
-  what = "Hobby or healthy lifestyle",
+  what = "Hobby, volunteer activity, or healthy lifestyle",
   training = "Training needed",
 ): PlanEntry => ({
   prompt: "What could you start this month with what you already have?",

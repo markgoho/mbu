@@ -1,3 +1,4 @@
+import { careers, hobby } from "../lib/worksheet-plan-fields.ts";
 import type {
   Column,
   PlanEntry,
@@ -183,22 +184,60 @@ const plan: WorksheetPlan = {
     ],
   },
   "6": { optionPages: true },
-  "7": {
+  "6.avian.a": {
     prompt:
-      "Which part of this badge did you like most? Who gets paid to do that?",
+      "Walk through the house as a bird. What do you need in a day, and how does fresh air reach you?",
     fields: [
-      { kind: "line", labels: ["Career 1", "Career 2", "Career 3"] },
-      { kind: "line", labels: ["The one you picked"] },
+      { kind: "draw", labels: ["Layer house or broiler house"], height: 215 },
       {
-        kind: "split",
-        labels: ["Education", "Training", "Experience"],
-        lines: 5,
+        kind: "grid",
+        label: "Protecting birds from heat, cold and bad weather",
+        rows: [
+          "Insulation",
+          "Ventilation",
+          "Temperature controls",
+          "Automatic lights",
+          "Other controls",
+        ],
+        cols: [{ name: "How it is used", w: 1 }],
+        lines: 2,
       },
-      { kind: "box", label: "Why it might interest you", lines: 3 },
-      { kind: "tick", label: "Discussed with counselor" },
+      {
+        kind: "box",
+        label: "Why light is important for egg production",
+        lines: 3,
+      },
     ],
   },
-
+  "6.avian.b": { fields: [{ kind: "box", lines: 4 }] },
+  "6.avian.c": {
+    prompt: "What does an egg carton at the store tell you?",
+    fields: [
+      { kind: "box", label: "How eggs are graded", lines: 4 },
+      {
+        kind: "grid",
+        label: "Classes of chicken meat",
+        rows: 6,
+        cols: [
+          { name: "Class", w: 1 },
+          { name: "Description", w: 2 },
+        ],
+        lines: 1.6,
+      },
+    ],
+  },
+  "6.avian.d.1": records("Egg flock records", [
+    { name: "Feed purchased", w: 1.1 },
+    { name: "Eggs sold", w: 0.9 },
+  ]),
+  "6.avian.d.2": records("Chicken records", intakeAndGain),
+  "6.avian.d.3": visit(
+    "How many birds does one person look after? What do machines do there that people used to do?",
+  ),
+  "6.avian.e": {
+    prompt: "Sort them first: by age, then by male and female.",
+    fields: [terms(["Chick", "Pullet", "Hen", "Cockerel", "Cock", "Capon"])],
+  },
   "6.beef-cattle.a": {
     list: true,
     prompt:
@@ -271,7 +310,6 @@ const plan: WorksheetPlan = {
       ]),
     ],
   },
-
   "6.dairy.a": {
     fields: [
       {
@@ -343,7 +381,45 @@ const plan: WorksheetPlan = {
   "6.dairy.f": visit(
     "What was cleaner, louder or bigger than you expected? What would you ask the people who work there?",
   ),
-
+  "6.hog.a": {
+    prompt: "Which part of the animal does bacon come from?",
+    fields: [
+      {
+        kind: "draw",
+        labels: ["Principal wholesale and retail cuts of pork"],
+        height: 260,
+      },
+      {
+        kind: "grid",
+        label: "Recommended USDA grades of pork",
+        rows: 5,
+        cols: [
+          { name: "Grade", w: 1 },
+          { name: "Basis", w: 2.4 },
+        ],
+        lines: 2,
+      },
+    ],
+  },
+  "6.hog.b": {
+    prompt:
+      "Put the stages from breeding to weaning in order. What is the sow's body doing in each one?",
+    fields: [
+      {
+        kind: "box",
+        label: "Outline: from breeding through weaning",
+        lines: 10,
+      },
+      {
+        kind: "talk",
+        label: "Notes for your talk: growth and finishing periods",
+        lines: 4,
+      },
+    ],
+  },
+  "6.hog.c.1": records("Feeder pig records", intakeAndGain),
+  "6.hog.c.2": visit("How are the pigs, or the meat, protected from germs?"),
+  "6.hog.d": { fields: [terms(["Gilt", "Sow", "Barrow", "Boar"])] },
   "6.horse.a": {
     prompt:
       "Where would you keep feed, tack and water? How would you lead a horse out safely?",
@@ -422,7 +498,6 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-
   "6.sheep-or-goat": { fields: [{ kind: "pick", items: ["Sheep", "Goat"] }] },
   "6.sheep-or-goat.a": {
     fields: [
@@ -459,100 +534,7 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-
-  "6.hog.a": {
-    prompt: "Which part of the animal does bacon come from?",
-    fields: [
-      {
-        kind: "draw",
-        labels: ["Principal wholesale and retail cuts of pork"],
-        height: 260,
-      },
-      {
-        kind: "grid",
-        label: "Recommended USDA grades of pork",
-        rows: 5,
-        cols: [
-          { name: "Grade", w: 1 },
-          { name: "Basis", w: 2.4 },
-        ],
-        lines: 2,
-      },
-    ],
-  },
-  "6.hog.b": {
-    prompt:
-      "Put the stages from breeding to weaning in order. What is the sow's body doing in each one?",
-    fields: [
-      {
-        kind: "box",
-        label: "Outline: from breeding through weaning",
-        lines: 10,
-      },
-      {
-        kind: "talk",
-        label: "Notes for your talk: growth and finishing periods",
-        lines: 4,
-      },
-    ],
-  },
-  "6.hog.c.1": records("Feeder pig records", intakeAndGain),
-  "6.hog.c.2": visit("How are the pigs, or the meat, protected from germs?"),
-  "6.hog.d": { fields: [terms(["Gilt", "Sow", "Barrow", "Boar"])] },
-
-  "6.avian.a": {
-    prompt:
-      "Walk through the house as a bird. What do you need in a day, and how does fresh air reach you?",
-    fields: [
-      { kind: "draw", labels: ["Layer house or broiler house"], height: 215 },
-      {
-        kind: "grid",
-        label: "Protecting birds from heat, cold and bad weather",
-        rows: [
-          "Insulation",
-          "Ventilation",
-          "Temperature controls",
-          "Automatic lights",
-          "Other controls",
-        ],
-        cols: [{ name: "How it is used", w: 1 }],
-        lines: 2,
-      },
-      {
-        kind: "box",
-        label: "Why light is important for egg production",
-        lines: 3,
-      },
-    ],
-  },
-  "6.avian.b": { fields: [{ kind: "box", lines: 4 }] },
-  "6.avian.c": {
-    prompt: "What does an egg carton at the store tell you?",
-    fields: [
-      { kind: "box", label: "How eggs are graded", lines: 4 },
-      {
-        kind: "grid",
-        label: "Classes of chicken meat",
-        rows: 6,
-        cols: [
-          { name: "Class", w: 1 },
-          { name: "Description", w: 2 },
-        ],
-        lines: 1.6,
-      },
-    ],
-  },
-  "6.avian.d.1": records("Egg flock records", [
-    { name: "Feed purchased", w: 1.1 },
-    { name: "Eggs sold", w: 0.9 },
-  ]),
-  "6.avian.d.2": records("Chicken records", intakeAndGain),
-  "6.avian.d.3": visit(
-    "How many birds does one person look after? What do machines do there that people used to do?",
-  ),
-  "6.avian.e": {
-    prompt: "Sort them first: by age, then by male and female.",
-    fields: [terms(["Chick", "Pullet", "Hen", "Cockerel", "Cock", "Capon"])],
-  },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

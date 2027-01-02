@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Arts and Crafts",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Sculpture.pdf",
-  "last_updated": "2026-01-10",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -106,11 +106,15 @@
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Exploring the Benefits of Sculpting as a Hobby (website)",
               "url": "https://metamuu.com/archives/21536"
+            },
+            {
+              "title": "The Emotional and Mental Health Benefits of Art (video)",
+              "url": "https://youtu.be/e-IiUcUVAwk"
             }
           ]
         }

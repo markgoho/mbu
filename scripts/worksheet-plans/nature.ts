@@ -1,12 +1,12 @@
 import {
   box,
+  careers,
   grid,
   hobby,
   line,
   log,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -67,7 +67,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   // Birds
   "4.a.1": {
     prompt: "Before you reach for a field guide: what shape is its beak?",
@@ -93,7 +92,6 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-
   // Mammals
   "4.b.1": {
     prompt: "What time of day are wild mammals easiest to see near you?",
@@ -109,7 +107,6 @@ const plan: WorksheetPlan = {
       tick("Made plaster casts of its tracks"),
     ],
   },
-
   // Reptiles and Amphibians
   "4.c.1": {
     prompt:
@@ -149,7 +146,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   // Insects and Spiders
   "4.d.1": {
     prompt: "Count the legs. What else sets one apart from the next?",
@@ -176,7 +172,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   // Fish
   "4.e.1": {
     prompt: "What shape are its body, mouth and tail?",
@@ -197,7 +192,6 @@ const plan: WorksheetPlan = {
       tick("Collected all four"),
     ],
   },
-
   // Mollusks and Crustaceans
   "4.f.1": {
     prompt: "Does it have legs with joints, or a soft body?",
@@ -228,7 +222,6 @@ const plan: WorksheetPlan = {
       tick("Collected, mounted and labeled all six"),
     ],
   },
-
   // Plants
   "4.g.1": {
     prompt: "What can you tell about a plant by looking, before you touch it?",
@@ -254,7 +247,6 @@ const plan: WorksheetPlan = {
       tick("Created a catalog of your photos"),
     ],
   },
-
   // Soils and Rocks
   "4.h.1": {
     prompt: "Rub a damp pinch between your fingers. What does it feel like?",
@@ -286,7 +278,6 @@ const plan: WorksheetPlan = {
       tick("Collected and identified all five"),
     ],
   },
-
   "5": {
     prompt:
       "What would a natural area look like if every visitor took one thing home?",
@@ -338,7 +329,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "7.a": threeCareers(3, "7a"),
-  "7.b": hobby("Personal hobby", "Additional training"),
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

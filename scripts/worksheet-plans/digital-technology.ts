@@ -246,6 +246,7 @@ const plan: WorksheetPlan = {
       tick(
         "Used presentation software to develop a report with at least five slides, each with text and some type of visual",
       ),
+      tick("Shared and discussed the report with counselor"),
     ],
   },
   "6.e": {
@@ -284,6 +285,7 @@ const plan: WorksheetPlan = {
         "Included at least three articles, two photographs or illustrations, and one link to a website of interest to your audience",
       ),
       approvedOnline("webpage"),
+      tick("Shared the webpage and discussed it with counselor"),
     ],
   },
   "7.a": {
@@ -366,6 +368,6 @@ const plan: WorksheetPlan = {
     ],
   },
   "9.a": careers(undefined, "9a"),
-  "9.b": hobby("Hobby or interest"),
+  "9.b": hobby(),
 };
 export default plan;

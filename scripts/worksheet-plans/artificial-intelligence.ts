@@ -1,10 +1,11 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -279,30 +280,7 @@ const plan: WorksheetPlan = {
       tick("Shared how you developed it and how teaching it went"),
     ],
   },
-  "8.a": threeCareers(3, "8a"),
-  "8.b": {
-    prompt:
-      "How could a parent, guardian or counselor help you find someone to interview?",
-    fields: [
-      line("Job of the professional you interviewed (8b, optional)"),
-      grid(
-        "What you learned (8b)",
-        [
-          "Day-to-day work",
-          "Challenges they face",
-          "Their vision for the future of AI or automation",
-          "Training",
-          "Education",
-          "Certification requirements",
-          "Experience",
-          "Expenses",
-        ],
-        [["Answer", 1]],
-        2.2,
-      ),
-      tick("Interviewed the professional"),
-      shared,
-    ],
-  },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

@@ -1,10 +1,10 @@
 import {
   box,
+  careers,
   grid,
   line,
   log,
   n,
-  split,
   talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
@@ -210,6 +210,7 @@ const plan: WorksheetPlan = {
           "Court of honor",
           "Campfire program",
           "Interfaith worship service",
+          "Similar event approved by counselor",
         ],
       },
       {
@@ -229,26 +230,9 @@ const plan: WorksheetPlan = {
       tick("Wrote the script"),
       tick("Prepared the program"),
       tick("Served as master of ceremonies"),
+      tick("Discussed the plan and the result with counselor"),
     ],
   },
-  "9": {
-    prompt:
-      "Whose job is it to write, say or show the things you read and watch?",
-    fields: [
-      grid(
-        "Three career opportunities in communication",
-        n(3),
-        [["Career", 1]],
-        1.4,
-      ),
-      line("Career you picked"),
-      split(
-        ["Education required", "Training required", "Experience required"],
-        5,
-      ),
-      box("Why this profession might interest you", 3),
-      discussed,
-    ],
-  },
+  "9": careers(),
 };
 export default plan;

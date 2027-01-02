@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   grid,
   line,
   n,
@@ -220,29 +221,6 @@ const plan: WorksheetPlan = {
       tick("Shared what you learned with counselor"),
     ],
   },
-  "6.a": {
-    prompt:
-      "Which area of business sounds most like something you would enjoy? Who gets paid to do that?",
-    fields: [
-      line("Primary area of business you chose (6a)"),
-      line("Career 1", "Career 2", "Career 3"),
-      line("The one you selected"),
-      split(["Education", "Training", "Experience"], 5),
-      box("Why it interests you", 3),
-      tick("Discussed with counselor"),
-    ],
-  },
-  "6.b": {
-    prompt:
-      "How could a parent, guardian or counselor help you find a business leader to interview?",
-    fields: [
-      line("Leader's position and company (6b)"),
-      split(["What you learned about the company", "Their career path"], 7),
-      box("The role ethics plays in making business decisions (optional)", 4),
-      tick("Interviewed the business leader"),
-      tick("Discussed the role ethics plays in making business decisions"),
-      tick("Shared what you learned with counselor"),
-    ],
-  },
+  "6": careers(),
 };
 export default plan;

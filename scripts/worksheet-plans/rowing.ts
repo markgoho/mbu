@@ -1,4 +1,12 @@
-import { box, grid, split, talk, tick } from "../lib/worksheet-plan-fields.ts";
+import {
+  box,
+  careers,
+  grid,
+  hobby,
+  split,
+  talk,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const discussed = tick("Discussed with counselor");
@@ -247,5 +255,7 @@ const plan: WorksheetPlan = {
       "Pretend to row for a minute. Which parts of your body are working?",
     fields: [talk("", 2.5)],
   },
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

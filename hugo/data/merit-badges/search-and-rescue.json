@@ -5,225 +5,59 @@
   "url": "https://www.scouting.org/merit-badges/search-and-rescue/",
   "eagle_required": false,
   "category": "Public Service",
-  "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Search%20and%20Rescue.pdf",
-  "last_updated": "2026-12-22",
-  "notes": [
-    "Prohibited Activities: The Scouting America's Guide to Safe Scouting states under \"Prohibited Activities\" that flying in aircraft as part of a search and rescue mission is a prohibited activity for youth members. For complete information, see Scouting America's Guide to Safe Scouting."
-  ],
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Hazards and First Aid. Do the following:",
+      "text": "Hazards, Risks, and First Aid. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Show or explain first aid for, and prevention of, injuries and conditions that searchers and subjects could develop during an SAR situation, including:",
-          "subrequirements": [
+          "text": "The hazards and risks that you are most likely to encounter while participating in search and rescue (SAR) training",
+          "resources": [
             {
-              "req_id": "1",
-              "path": "1.a.1",
-              "text": "Dehydration",
-              "resources": [
-                {
-                  "title": "Dehydration (video)",
-                  "url": "https://youtu.be/KahsIEbFROI"
-                }
-              ]
+              "title": "Preventative Search and Rescue (website w/ video)",
+              "url": "https://www.nps.gov/media/video/view.htm?id=D254F4A6-BB33-4F9C-827C-F7D0BD5213B9"
             },
             {
-              "req_id": "2",
-              "path": "1.a.2",
-              "text": "Heatstroke",
-              "resources": [
-                {
-                  "title": "Heat Exhaustion vs Heat Stroke (video)",
-                  "url": "https://youtu.be/8gn3DEYOPuE"
-                },
-                {
-                  "title": "Heat Stroke (video)",
-                  "url": "https://youtu.be/PpHM4DfPZQU"
-                }
-              ]
-            },
-            {
-              "req_id": "3",
-              "path": "1.a.3",
-              "text": "Hypothermia",
-              "resources": [
-                {
-                  "title": "Hypothermia (video)",
-                  "url": "https://youtu.be/my6JB41apTw"
-                }
-              ]
-            },
-            {
-              "req_id": "4",
-              "path": "1.a.4",
-              "text": "Shock",
-              "resources": [
-                {
-                  "title": "Recognizing and Treating Shock (video)",
-                  "url": "https://youtu.be/S0aCHtEn7to"
-                },
-                {
-                  "title": "Shock (video)",
-                  "url": "https://youtu.be/AHls9NRGCZk"
-                }
-              ]
-            },
-            {
-              "req_id": "5",
-              "path": "1.a.5",
-              "text": "Blisters",
-              "resources": [
-                {
-                  "title": "Blisters (video)",
-                  "url": "https://youtu.be/5y2QIZwzfuI"
-                }
-              ]
-            },
-            {
-              "req_id": "6",
-              "path": "1.a.6",
-              "text": "Eye injuries",
-              "resources": [
-                {
-                  "title": "First Aid for Eyes (video)",
-                  "url": "https://youtu.be/zULuu4QwX4s"
-                }
-              ]
-            },
-            {
-              "req_id": "7",
-              "path": "1.a.7",
-              "text": "Ankle and knee sprains",
-              "resources": [
-                {
-                  "title": "Figure 8 Ankle Wrap (video)",
-                  "url": "https://youtu.be/Z_kCbkxR4xk"
-                },
-                {
-                  "title": "Orthopedic Injuries (website)",
-                  "url": "https://www.scouting.org/health-and-safety/safety-moments/orthopedic-injuries/"
-                },
-                {
-                  "title": "Bone, Joint, and Muscle Injuries (video)",
-                  "url": "https://youtu.be/BAUiP1P3GE0"
-                }
-              ]
-            },
-            {
-              "req_id": "8",
-              "path": "1.a.8",
-              "text": "Bug bites of chiggers, ticks, mosquitoes, and biting gnats",
-              "resources": [
-                {
-                  "title": "Tick Checks (video)",
-                  "url": "https://youtu.be/mwAHhOwqeX4"
-                },
-                {
-                  "title": "Mosquito Bites (video)",
-                  "url": "https://youtu.be/m4iapNcv8-Q"
-                }
-              ]
-            },
-            {
-              "req_id": "9",
-              "path": "1.a.9",
-              "text": "Bee stings",
-              "resources": [
-                {
-                  "title": "Bee Stings (video)",
-                  "url": "https://youtu.be/01Po5RTNfhs"
-                },
-                {
-                  "title": "Treatment of a Bee Sting (video)",
-                  "url": "https://youtu.be/nv2BUxZMWAI"
-                }
-              ]
-            },
-            {
-              "req_id": "10",
-              "path": "1.a.10",
-              "text": "Bites of spiders",
-              "resources": [
-                {
-                  "title": "What You Need To Know About Spider Bites (video)",
-                  "url": "https://youtu.be/QQVYRvD55Uc"
-                }
-              ]
-            },
-            {
-              "req_id": "11",
-              "path": "1.a.11",
-              "text": "Sting of a scorpion",
-              "resources": [
-                {
-                  "title": "Scorpion Stings (video)",
-                  "url": "https://youtu.be/YFI2VMy6mT0"
-                }
-              ]
-            },
-            {
-              "req_id": "12",
-              "path": "1.a.12",
-              "text": "Bite of a wild mammal",
-              "resources": [
-                {
-                  "title": "Treatment of Animal Bites (video)",
-                  "url": "https://youtu.be/X0HYjzU2NKk"
-                }
-              ]
-            },
-            {
-              "req_id": "13",
-              "path": "1.a.13",
-              "text": "Bite of a venomous snake",
-              "resources": [
-                {
-                  "title": "Snakebites (video)",
-                  "url": "https://youtu.be/_H8ROJD1oIo"
-                },
-                {
-                  "title": "Rattlesnake Bites (video)",
-                  "url": "https://youtu.be/PZ93mhPZS3s"
-                }
-              ]
+              "title": "Don't Get Carried Away (website w/ video)",
+              "url": "https://www.nps.gov/media/video/view.htm?id=F942423E-615E-4E76-8998-CA92E679C247"
             }
-          ],
-          "subrequirement_mode": {
-            "type": "all"
-          }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain how the Scout Basic Essentials address hazards outdoors and help lost Scouts stay safe before they are rescued.",
+          "text": "What you can do to eliminate, reduce, or manage these risks",
           "resources": [
             {
-              "title": "Scout Outdoor Essentials (website)",
-              "url": "https://scoutlife.org/outdoors/outdoorarticles/6976/scout-outdoor-essentials-checklist/"
-            },
-            {
-              "title": "Scout Essentials and Outdoor Hazards (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Search%20and%20Rescue/Scout%20Essentials%20and%20Outdoor%20Hazards.pdf"
-            },
-            {
-              "title": "Essentials for Safe Hiking (video)",
-              "url": "https://youtu.be/YGQG0C0HBGw"
+              "title": "Risk Assessment (website)",
+              "url": "https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/risk-assessments/"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Discuss how the safety gear carried by SAR team members in their field packs addresses SAR hazards.",
+          "text": "Select FOUR injuries that are most likely to occur during search and rescue operations and explain and demonstrate to your counselor that you know how to apply effective first aid for each of them.",
           "resources": [
             {
-              "title": "What I Carry in My Search and Rescue Pack (video)",
-              "url": "https://youtu.be/8G2pYjxCfgg"
+              "title": "Understanding Limb Injuries: Strains, Sprains, Dislocations, Fractures (video)",
+              "url": "https://youtu.be/qi0YYFt5RCY"
+            },
+            {
+              "title": "Heat Exhaustion (website)",
+              "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion"
+            },
+            {
+              "title": "Severe Bleeding/Shock (website)",
+              "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
+            },
+            {
+              "title": "Hypothermia (website)",
+              "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia"
             }
           ]
         }
@@ -235,88 +69,27 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Staying and Getting Found. Do the following:",
+      "text": "First Aid and Scout Essentials Kits. Using checklists linked in the Search and Rescue merit badge or ones approved by your counselor, assemble or inspect the following kits. Explain how you could use the items in these kits during search and rescue training:",
+      "resources": [
+        {
+          "title": "Personal, Family, and Troop First Aid Kit Checklist (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist%20Version%20Oct%202026.pdf"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Explain how a trip plan and the buddy system help Scouts with staying found and getting found.",
-          "resources": [
-            {
-              "title": "How To Plan an Adventure (video)",
-              "url": "https://youtu.be/79WYqkiExZU"
-            },
-            {
-              "title": "Scout Trip Planning (website)",
-              "url": "https://scoutingmagazine.org/2007/03/outdoor-smarts-lost-and-found/"
-            },
-            {
-              "title": "Why You Should Make Trip Plans (website)",
-              "url": "https://www.adventurealan.com/why-you-should-make-a-trip-plan/"
-            }
-          ]
+          "text": "A personal first-aid kit"
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Explain how seasonal and daily weather changes affect Trip Plans.",
+          "text": "A Scout Essentials kit",
           "resources": [
             {
-              "title": "Search and Rescue Expert Stresses Importance of Preparedness (video)",
-              "url": "https://youtu.be/CLQo5ftVqnc"
-            }
-          ]
-        },
-        {
-          "req_id": "c",
-          "path": "2.c",
-          "text": "Explain and show how a lost Scout could send signals that would alert a ground, airborne, or water SAR team to their location.",
-          "resources": [
-            {
-              "title": "5 Ground To Air Signals That Save Lives (video)",
-              "url": "https://youtube.com/shorts/Srj6Cy6D0YU"
-            },
-            {
-              "title": "Various Ways To Signal for Search and Rescue (video)",
-              "url": "https://youtu.be/6ZDiIfqTI-k"
-            },
-            {
-              "title": "Signaling for Help in the Wilderness (website)",
-              "url": "https://scoutingmagazine.org/2019/02/signaling-for-help-in-the-wilderness/"
-            }
-          ]
-        },
-        {
-          "req_id": "d",
-          "path": "2.d",
-          "text": "Demonstrate how to use a signaling mirror.",
-          "resources": [
-            {
-              "title": "How To Use a Signal Mirror (video)",
-              "url": "https://youtu.be/kYN46GuZmpE"
-            },
-            {
-              "title": "The Signal Mirror: A Low-Tech Lifesaver (website)",
-              "url": "https://scoutingmagazine.org/issues/0103/d-outs.html"
-            }
-          ]
-        },
-        {
-          "req_id": "e",
-          "path": "2.e",
-          "text": "Explain how a Personal Locator Beacon (PLB) works and the role of the Air Force Rescue Coordination Center (AFRCC).",
-          "resources": [
-            {
-              "title": "How Does an EPIRB Work? (video)",
-              "url": "https://youtu.be/xwbgU9envik"
-            },
-            {
-              "title": "How Modern Rescue Beacons Work—The Anatomy of a Rescue | EPIRB and Personal Locator Beacons (video)",
-              "url": "https://youtu.be/YM4V76rTMtI"
-            },
-            {
-              "title": "Emergency Beacons (website)",
-              "url": "https://www.sarsat.noaa.gov/emergency-406-beacons/"
+              "title": "Scout Essentials (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Scout%20Essentials%20Oct26.pdf"
             }
           ]
         }
@@ -328,12 +101,160 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Maps. Using a map, a compass and a GPS device or app approved by your counselor, do the following:",
+      "text": "Staying Found. Do the following:",
+      "resources": [
+        {
+          "title": "How To Plan an Adventure (video)",
+          "url": "https://youtu.be/79WYqkiExZU"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Point out and explain the 5 D's (Date, Description, Details, Direction or Declination, Distance) of the map.",
+          "text": "Explain how a trip plan and the buddy system help Scouts with staying and getting found."
+        },
+        {
+          "req_id": "b",
+          "path": "3.b",
+          "text": "Explain how seasonal and daily weather changes affect trip plans."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "4",
+      "path": "4",
+      "text": "Emergency Signaling. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "4.a",
+          "text": "Explain the importance of contrast, such as noise, motion, light, color, and shape, in drawing attention for emergency signaling.",
+          "resources": [
+            {
+              "title": "Signaling in Emergencies (video)",
+              "url": "https://youtu.be/Gtp-wVJR348"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "4.b",
+          "text": "Discuss and show how search teams can signal to and respond to signals from lost Scouts in these circumstances:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "4.b.1",
+              "text": "During a ground search",
+              "resources": [
+                {
+                  "title": "Various Ways To Signal for Search and Rescue (video)",
+                  "url": "https://youtu.be/6ZDiIfqTI-k"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "4.b.2",
+              "text": "Using an aircraft or drone search",
+              "resources": [
+                {
+                  "title": "5 Ground To Air Signals That Save Lives (video)",
+                  "url": "https://youtube.com/shorts/Srj6Cy6D0YU"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "4.b.3",
+              "text": "In watercraft",
+              "resources": [
+                {
+                  "title": "Signaling Devices for a Water Rescue (video)",
+                  "url": "https://youtube.com/shorts/-0euvnZe_OM"
+                },
+                {
+                  "title": "Water Rescue Signaling (video)",
+                  "url": "https://youtu.be/mQUXLU4bQkE"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "4.c",
+          "text": "Discuss how a search team could respond to distress signals sent from:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "4.c.1",
+              "text": "A cellphone from a remote location",
+              "resources": [
+                {
+                  "title": "How Police Track Mobiles? Network Triangulation and GPS Triangulation (video)",
+                  "url": "https://youtu.be/7qgn8uXX_Bo"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "4.c.2",
+              "text": "A Personal Locator Beacon (PLB)",
+              "resources": [
+                {
+                  "title": "What Happens When I Activate My Beacon? (video)",
+                  "url": "https://youtu.be/y0FgfIUtMSw"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "d",
+          "path": "4.d",
+          "text": "Show how lost Scouts could use items from a Scout Essentials kit to signal a SAR team.",
+          "resources": [
+            {
+              "title": "Signaling Devices in Survival Kits (video)",
+              "url": "https://open.video/@preparedwanderer/v/signaling-devices-in-survival-kits-do-they-work"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "4.e",
+          "text": "Explain what SOS means.",
+          "resources": [
+            {
+              "title": "SOS Morse Code Distress Signal (video)",
+              "url": "https://youtu.be/CETGq7sqytE"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "5",
+      "path": "5",
+      "text": "Maps. Using a map, a compass, and a GPS device or app approved by your counselor, do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "5.a",
+          "text": "Point out and explain the Date, Description, Details, Direction, Declination, and Distance of the map.",
           "resources": [
             {
               "title": "The 5 D's in Navigation (video)",
@@ -347,8 +268,8 @@
         },
         {
           "req_id": "b",
-          "path": "3.b",
-          "text": "Choose a location on the map and record the altitude, latitude, longitude, and US National Grid coordinates. Describe how these coordinate systems differ.",
+          "path": "5.b",
+          "text": "Choose a location on the map and record the altitude, latitude, and longitude.",
           "resources": [
             {
               "title": "How To Read a US National Grid Map (website)",
@@ -362,23 +283,27 @@
         },
         {
           "req_id": "c",
-          "path": "3.c",
-          "text": "Orient the map and take a bearing to another map location. Estimate the distance between, and describe the terrain between, the two locations.",
+          "path": "5.c",
+          "text": "Orient the map and take a bearing to another map location. Describe the terrain between the two locations. Estimate the distance and duration of hiking time between the two locations.",
           "resources": [
             {
-              "title": "How To Use a Map and Compass (website)",
+              "title": "How To Use a Map and Compass (website w/ video)",
               "url": "https://troopleader.scouting.org/rank-advancement-skills/campcraft/navigation-and-measurements/"
+            },
+            {
+              "title": "GPS Exercises You Can Do at Home To Prepare for a SAR Mission (video)",
+              "url": "https://youtu.be/n7WfD19wXaY"
             }
           ]
         },
         {
           "req_id": "d",
-          "path": "3.d",
-          "text": "Show a hypothetical place last seen and point out an area on your map that could be used for containment using natural or human-made boundaries.",
+          "path": "5.d",
+          "text": "Show a hypothetical place last seen and point out an area on your map that could be used for confinement using natural or human-made boundaries.",
           "resources": [
             {
               "title": "Search Containment (video)",
-              "url": "https://www.youtube.com/shorts/-fbXrnZ0C3o"
+              "url": "https://youtube.com/shorts/-fbXrnZ0C3o"
             }
           ]
         }
@@ -388,36 +313,43 @@
       }
     },
     {
-      "req_id": "4",
-      "path": "4",
+      "req_id": "6",
+      "path": "6",
       "text": "Incident Command System (ICS). Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "4.a",
+          "path": "6.a",
           "text": "Explain how a local ICS is organized and how it compares with Scouting's patrol method.",
           "resources": [
             {
               "title": "Introduction to ICS (video)",
               "url": "https://youtu.be/P-dPBso2xPM"
-            },
-            {
-              "title": "Incident Command System (website w/ video)",
-              "url": "https://www.upstate.edu/emergencymgt/about/incident_command.php"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "4.b",
+          "path": "6.b",
+          "text": "Explain how Scouts can use the ICS model to manage Scouting events and projects.",
+          "resources": [
+            {
+              "title": "Example Exercise (website w/ video)",
+              "url": "https://ncdp.columbia.edu/ct-dph-videos/"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "6.c",
           "text": "Explain how local community agencies work to train for and manage search and rescue situations.",
           "resources": [
             {
-              "title": "Search & Rescue Training (video)",
+              "title": "Search and Rescue Training (video)",
               "url": "https://youtu.be/h1B9mwnmEaQ"
             },
             {
-              "title": "CERT Search & Rescue Training (video)",
+              "title": "CERT Search and Rescue Training (video)",
               "url": "https://youtu.be/A-SiF8cdO9k"
             },
             {
@@ -432,36 +364,19 @@
       }
     },
     {
-      "req_id": "5",
-      "path": "5",
+      "req_id": "7",
+      "path": "7",
       "text": "SAR Teams. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "5.a",
-          "text": "Explain the official duties of a search and rescue team.",
-          "resources": [
-            {
-              "title": "What You Should Know As A Search & Rescue Team Member (video)",
-              "url": "https://youtu.be/ZF5m_fge5cY"
-            }
-          ]
+          "path": "7.a",
+          "text": "Explain the official duties of a search and rescue team."
         },
         {
           "req_id": "b",
-          "path": "5.b",
-          "text": "Explain the differences between wilderness, urban, and water SARs.",
-          "resources": [
-            {
-              "title": "Types of Search and Rescue (website)",
-              "url": "https://sregear.com/blogs/news/the-different-types-of-search-and-rescue"
-            }
-          ]
-        },
-        {
-          "req_id": "c",
-          "path": "5.c",
-          "text": "Identify four types of search and rescue teams and explain situations where they are used.",
+          "path": "7.b",
+          "text": "Identify FOUR types of search and rescue teams and explain situations in which they are used.",
           "resources": [
             {
               "title": "Types of SAR Teams (website)",
@@ -475,14 +390,14 @@
       }
     },
     {
-      "req_id": "6",
-      "path": "6",
-      "text": "Search and Rescue Procedures. Do the following:",
+      "req_id": "8",
+      "path": "8",
+      "text": "Search and Rescue Procedures. Explain the following to your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "6.a",
-          "text": "Explain the difference between search and rescue.",
+          "path": "8.a",
+          "text": "The difference between search and rescue",
           "resources": [
             {
               "title": "Search or Rescue (video)",
@@ -496,8 +411,8 @@
         },
         {
           "req_id": "b",
-          "path": "6.b",
-          "text": "Explain the difference between PLS (place last seen) and LKP (last known point).",
+          "path": "8.b",
+          "text": "The difference between PLS (place last seen) and LKP (last known point)",
           "resources": [
             {
               "title": "PLS and LKP (website)",
@@ -507,8 +422,8 @@
         },
         {
           "req_id": "c",
-          "path": "6.c",
-          "text": "Explain the importance of effective communication in SAR operations.",
+          "path": "8.c",
+          "text": "The importance of effective communication in SAR operations",
           "resources": [
             {
               "title": "Urban Search and Rescue Communications Specialist Training (video)",
@@ -518,153 +433,69 @@
         },
         {
           "req_id": "d",
-          "path": "6.d",
-          "text": "Explain how predictions of \"lost person behavior\" determine SAR search plans for a young child, a teenager, and an adult.",
+          "path": "8.d",
+          "text": "How predictions of \"lost person behavior\" determine SAR search plans for a young child, a teenager, and an adult",
           "resources": [
             {
-              "title": "Lost Person Behavior Scenario (video)",
-              "url": "https://youtu.be/e2x38A4aAoU"
-            },
-            {
-              "title": "Help Us Find You (video)",
-              "url": "https://youtu.be/NUgeL0R_qZU"
+              "title": "Lost Person Behavior (video)",
+              "url": "https://youtu.be/xXhKYTgqz-k"
             }
           ]
         },
         {
           "req_id": "e",
-          "path": "6.e",
-          "text": "Explain the following terms:",
+          "path": "8.e",
+          "text": "How \"search urgency\" affects SAR planning",
           "resources": [
             {
-              "title": "Search and Rescue Glossary (website)",
-              "url": "https://myem.jibc.ca/wp-content/uploads/2018/04/SAR-Glossary-from-SAR-Mgmt-Course.pdf"
+              "title": "Determining the Urgency of Conducting a Search and Rescue (website)",
+              "url": "https://www.medicalalgorithms.com/determining-the-urgency-of-conducting-a-search-and-rescue"
             }
-          ],
+          ]
+        },
+        {
+          "req_id": "f",
+          "path": "8.f",
+          "text": "The importance of search clues and how they are recorded, handled, and preserved",
+          "resources": [
+            {
+              "title": "Clue Awareness During Searches (website)",
+              "url": "http://monosar.com/search_and_rescue_skills_clue_awareness.html"
+            },
+            {
+              "title": "Evidence Search (video)",
+              "url": "https://www.youtube.com/shorts/ao70uTz9N24"
+            }
+          ]
+        },
+        {
+          "req_id": "g",
+          "path": "8.g",
+          "text": "Examples of early-phase and late-phase searches",
+          "resources": [
+            {
+              "title": "Area Search (video)",
+              "url": "https://youtu.be/4tea6R4-5tk"
+            },
+            {
+              "title": "Five Stages of Rescue (PDF)",
+              "url": "https://sarbc.org/sarbc/pdfs/Five%20Stages%20of%20Rescue.pdf"
+            },
+            {
+              "title": "Initial Response Searches (PDF)",
+              "url": "https://www.clanstewart.ca/~pgsar/Training/GSAR%20Manual/15%20Initial%20Response%20Searches.pdf"
+            }
+          ]
+        },
+        {
+          "req_id": "h",
+          "path": "8.h",
+          "text": "Explain these types of ground searches and when they are used:",
           "subrequirements": [
             {
               "req_id": "1",
-              "path": "6.e.1",
-              "text": "Evaluating search urgency"
-            },
-            {
-              "req_id": "2",
-              "path": "6.e.2",
-              "text": "Establishing confinement",
-              "resources": [
-                {
-                  "title": "Establishing Confinement (video)",
-                  "url": "https://youtu.be/JxWP2D538PY"
-                }
-              ]
-            },
-            {
-              "req_id": "3",
-              "path": "6.e.3",
-              "text": "Scent item"
-            },
-            {
-              "req_id": "4",
-              "path": "6.e.4",
-              "text": "Area air scent dog",
-              "resources": [
-                {
-                  "title": "Training For A Search And Rescue (video)",
-                  "url": "https://youtu.be/2HFOg1LRFmc"
-                },
-                {
-                  "title": "Scent and Rescue Dogs (website)",
-                  "url": "https://www.buckeyesardogs.org/scent/"
-                }
-              ]
-            },
-            {
-              "req_id": "5",
-              "path": "6.e.5",
-              "text": "Briefing and debriefing",
-              "resources": [
-                {
-                  "title": "Thorns and Roses (website)",
-                  "url": "https://markaray.wordpress.com/2016/05/17/thorns-and-roses-and-plcs/"
-                },
-                {
-                  "title": "Start, Stop, Continue (video)",
-                  "url": "https://youtu.be/S__cfVygihk"
-                }
-              ]
-            },
-            {
-              "req_id": "6",
-              "path": "6.e.6",
-              "text": "Clue awareness",
-              "resources": [
-                {
-                  "title": "Clue Awareness (video)",
-                  "url": "https://youtu.be/luSyvsEcXzs"
-                },
-                {
-                  "title": "Tracking in SAR (website)",
-                  "url": "https://rescue101sar.org/blog/f/tracking-the-essential-skill-for-search-and-rescue-teams"
-                },
-                {
-                  "title": "Clue Awareness and Detection (PPT)",
-                  "url": "https://aa3sd.net/newsar/sar_ftm_v1_0_0/presentations/pdf/9_clue_detection.pdf"
-                }
-              ]
-            },
-            {
-              "req_id": "7",
-              "path": "6.e.7",
-              "text": "Evidence preservation",
-              "resources": [
-                {
-                  "title": "Evidence Search (video)",
-                  "url": "https://www.youtube.com/shorts/ao70uTz9N24"
-                }
-              ]
-            },
-            {
-              "req_id": "8",
-              "path": "6.e.8",
-              "text": "Tracking a subject",
-              "resources": [
-                {
-                  "title": "Footprint Tracking (video)",
-                  "url": "https://youtu.be/CBYg9TZMvZA"
-                },
-                {
-                  "title": "Dog Scent Tracking Demo (video)",
-                  "url": "https://youtu.be/bFVckg9ra7o"
-                },
-                {
-                  "title": "Tracking With Drones (video)",
-                  "url": "https://www.youtube.com/shorts/uNIbbUt-KCY"
-                },
-                {
-                  "title": "Human Tracking, Whistle Science @ 8:30 (video)",
-                  "url": "https://youtu.be/0GRsfcVZK_A"
-                },
-                {
-                  "title": "Tracking Dog Scent-Preservation (video)",
-                  "url": "https://youtu.be/yAf0UM-nglk"
-                }
-              ]
-            },
-            {
-              "req_id": "9",
-              "path": "6.e.9",
-              "text": "Locating a subject using attraction",
-              "resources": [
-                {
-                  "title": "Ground Search Techniques (website)",
-                  "url": "https://www.cibolasar.org/?page_id=478"
-                }
-              ]
-            },
-            {
-              "req_id": "10",
-              "path": "6.e.10",
-              "text": "Hasty search",
+              "path": "8.h.1",
+              "text": "Hasty",
               "resources": [
                 {
                   "title": "Hasty Searching (video)",
@@ -677,9 +508,54 @@
               ]
             },
             {
-              "req_id": "11",
-              "path": "6.e.11",
-              "text": "Trail sweep search",
+              "req_id": "2",
+              "path": "8.h.2",
+              "text": "Trail sweep",
+              "resources": [
+                {
+                  "title": "Sweep Searches (PDF)",
+                  "url": "https://www.clanstewart.ca/~pgsar/Training/GSAR%20Manual/16%20Sweep%20Search.pdf"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "8.h.3",
+              "text": "Confinement",
+              "resources": [
+                {
+                  "title": "Establishing Confinement (video)",
+                  "url": "https://youtu.be/JxWP2D538PY"
+                }
+              ]
+            },
+            {
+              "req_id": "4",
+              "path": "8.h.4",
+              "text": "Tracking",
+              "resources": [
+                {
+                  "title": "Footprint Tracking (video)",
+                  "url": "https://youtu.be/CBYg9TZMvZA"
+                },
+                {
+                  "title": "Dog Scent Tracking Demo (video)",
+                  "url": "https://youtu.be/bFVckg9ra7o"
+                },
+                {
+                  "title": "Human Tracking (video)",
+                  "url": "https://youtu.be/0GRsfcVZK_A"
+                },
+                {
+                  "title": "Tracking Dog Scent-Preservation (video)",
+                  "url": "https://youtu.be/yAf0UM-nglk"
+                }
+              ]
+            },
+            {
+              "req_id": "5",
+              "path": "8.h.5",
+              "text": "Sound sweep",
               "resources": [
                 {
                   "title": "Conducting a Sound Sweep (website)",
@@ -688,13 +564,49 @@
               ]
             },
             {
-              "req_id": "12",
-              "path": "6.e.12",
-              "text": "Grid search",
+              "req_id": "6",
+              "path": "8.h.6",
+              "text": "Grid",
               "resources": [
                 {
                   "title": "Zone Search (video)",
                   "url": "https://www.youtube.com/shorts/Mw6V0W4Vyk0"
+                }
+              ]
+            },
+            {
+              "req_id": "7",
+              "path": "8.h.7",
+              "text": "Light attraction"
+            },
+            {
+              "req_id": "8",
+              "path": "8.h.8",
+              "text": "Station attraction"
+            },
+            {
+              "req_id": "9",
+              "path": "8.h.9",
+              "text": "Canine",
+              "resources": [
+                {
+                  "title": "Training For A Search And Rescue (video)",
+                  "url": "https://youtu.be/2HFOg1LRFmc"
+                },
+                {
+                  "title": "Scent and Rescue Dogs (website)",
+                  "url": "https://www.buckeyesardogs.org/scent/"
+                }
+              ]
+            },
+            {
+              "req_id": "10",
+              "path": "8.h.10",
+              "text": "Drone",
+              "resources": [
+                {
+                  "title": "Tracking With Drones (video)",
+                  "url": "https://www.youtube.com/shorts/uNIbbUt-KCY"
                 }
               ]
             }
@@ -709,13 +621,13 @@
       }
     },
     {
-      "req_id": "7",
-      "path": "7",
+      "req_id": "9",
+      "path": "9",
       "text": "Plan and Complete a Search. Do the following with a team of Scouts, friends, or family to execute a practice SAR exercise:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "7.a",
+          "path": "9.a",
           "text": "Choose a hypothetical SAR scenario, either one presented in the Search and Rescue merit badge pamphlet or one approved by your counselor.",
           "resources": [
             {
@@ -730,7 +642,7 @@
         },
         {
           "req_id": "b",
-          "path": "7.b",
+          "path": "9.b",
           "text": "Develop an Incident Action Plan (IAP) for a hasty search using the scenario information.",
           "resources": [
             {
@@ -741,8 +653,8 @@
         },
         {
           "req_id": "c",
-          "path": "7.c",
-          "text": "Before the search begins, conduct a PAUSE briefing to review hazards, safety concerns, personal and shared Scout Basic Essentials, and other gear.",
+          "path": "9.c",
+          "text": "Before the search begins, conduct a PAUSE briefing with your group to identify potential hazards, review safety protocols and weather considerations, check personal and shared Scout Essentials, and confirm all required gear is present and operational. PAUSE is an acronym to remind Scouts to Pause before acting, Assess the situation and surroundings, Understand potential risks and consequences, Share the plan with their buddy or leader, and Execute the activity safely.",
           "resources": [
             {
               "title": "Pause. Look. Act. (video)",
@@ -760,13 +672,13 @@
         },
         {
           "req_id": "d",
-          "path": "7.d",
+          "path": "9.d",
           "text": "Execute the search."
         },
         {
           "req_id": "e",
-          "path": "7.e",
-          "text": "After the search, hold a team debriefing to discuss the search, problems, successful and unsuccessful tactics, and ideas for improvement.",
+          "path": "9.e",
+          "text": "After the search, hold a team debriefing to review the search, problems, successful and unsuccessful tactics, and ideas for improvement using the Philmont Thorns, Roses, and Buds discussion model.",
           "resources": [
             {
               "title": "Philmont Thorns and Roses (website)",
@@ -780,14 +692,14 @@
       }
     },
     {
-      "req_id": "8",
-      "path": "8",
-      "text": "Careers. Do ONE of the following:",
+      "req_id": "10",
+      "path": "10",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "8.a",
-          "text": "Explore careers related to Search and Rescue merit badge or emergency management. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "path": "10.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
               "title": "What it Means to be a Search and Rescue Responder (video)",
@@ -798,22 +710,26 @@
               "url": "https://youtu.be/lowz7P4QIVs"
             },
             {
-              "title": "U.S. Air Force: Combat Search and Rescue (video)",
+              "title": "Combat Search and Rescue (video)",
               "url": "https://youtu.be/yY2kdlk4zps"
             },
             {
               "title": "Emergency Management Directors (video)",
               "url": "https://youtu.be/uRmE4z1sGbA"
+            },
+            {
+              "title": "EMTs and Paramedics (website)",
+              "url": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "8.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to serve as a volunteer on a disaster relief team, a wilderness rescue team, or a ski patrol. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursue this.",
+          "path": "10.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
-              "title": "How To Prepare To Join a Search and Rescue Team | SAR Training for Finding Missing Persons (video)",
+              "title": "How To Prepare To Join a Search and Rescue Team (video)",
               "url": "https://youtu.be/wpC861dIwvQ"
             },
             {

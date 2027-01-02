@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Business and Industry",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/American%20Business.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -274,33 +274,17 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do ONE of the following:",
-      "subrequirements": [
+      "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+      "resources": [
         {
-          "req_id": "a",
-          "path": "6.a",
-          "text": "Choose one of the primary areas of business and identify three career opportunities. Select one and research the education, training, and experience required for this career. Discuss this with your counselor and explain why this interests you.",
-          "resources": [
-            {
-              "title": "Careers in Business (video)",
-              "url": "https://youtu.be/wVfhXYdTcdQ"
-            },
-            {
-              "title": "Business Administration: A Complete Guide and Career Insight (video)",
-              "url": "https://youtu.be/jMIa9SJiFb8"
-            }
-          ]
+          "title": "Careers in Business (video)",
+          "url": "https://youtu.be/wVfhXYdTcdQ"
         },
         {
-          "req_id": "b",
-          "path": "6.b",
-          "text": "Select a business leader and interview this individual to learn more about his or her company and career path. Discuss the role ethics plays in making business decisions. Share what you have learned with your counselor."
+          "title": "Business Administration: A Complete Guide (video)",
+          "url": "https://youtu.be/jMIa9SJiFb8"
         }
-      ],
-      "subrequirement_mode": {
-        "type": "select",
-        "count": 1
-      }
+      ]
     }
   ]
 }
