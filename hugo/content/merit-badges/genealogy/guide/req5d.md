@@ -36,7 +36,7 @@ Some facilities combine education with access to records. Others focus more heav
 
 A lot of beginners assume genealogy is just typing a name into a search box. But good family history depends on asking better questions, choosing stronger sources, and organizing information well. Education helps with all of that.
 
-A good teacher can show you how to search with spelling variations, why a timeline matters, or how to compare two possible records for the same person. Those are the same habits you have practiced in [Req 2a](/merit-badges/genealogy/guide/req2a/) and [Req 4c–4d](/merit-badges/genealogy/guide/req4cd/).
+A good teacher can show you how to search with spelling variations, why a timeline matters, or how to compare two possible records for the same person. Those are the same habits you have practiced in [Req 2a](/merit-badges/genealogy/guide/req2a/) and [Req 4b](/merit-badges/genealogy/guide/req4b/).
 
 Educational institutions also make genealogy more welcoming. They create places where beginners can ask questions without feeling embarrassed and where experienced researchers can keep improving.
 

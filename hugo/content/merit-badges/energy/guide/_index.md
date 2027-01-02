@@ -4,7 +4,7 @@ layout: "guide"
 badge_name: "Energy"
 group_title: "Getting Started"
 next: "/merit-badges/energy/guide/req1/"
-next_title: "Reading Energy Stories"
+next_title: "Energy Through History"
 ---
 
 Every time you flip on a light, charge a phone, toast bread, or ride in a car, you are using energy. Most of the time it feels invisible. This badge helps you see it clearly: where energy comes from, how it changes form, where it gets wasted, and how smart choices can stretch every unit farther.
@@ -33,7 +33,7 @@ A typical incandescent light bulb turns only a small part of its electrical ener
 
 ## Get Ready!
 
-You are going to read, measure, compare, sketch, audit, and investigate. Some requirements are about science ideas. Others are about real-life decisions your family, school, and community make every day. Bring a notebook, stay curious, and get ready to ask, “Where did that energy come from — and where did it go?”
+You are going to draw, demonstrate, build, test, audit, and invent. Some requirements are about science ideas. Others are about real-life decisions your family, school, and community make every day. Bring a notebook, stay curious, and get ready to ask, “Where did that energy come from — and where did it go?”
 
 ## Kinds of Energy
 
@@ -67,7 +67,7 @@ Energy can do useful work, but it can also hurt you. Heat can burn, moving machi
 
 {{< drg/external-link title="Energy Literacy (PDF)" url="https://www.energy.gov/sites/prod/files/2017/07/f35/Energy_Literacy.pdf" description="A U.S. Department of Energy resource that explains the big ideas behind energy, systems, and trade-offs in clear language." >}}
 
-You have the big picture. Next, you will start with a simple but powerful step: reading how other people talk about energy and learning how to ask better questions.
+You have the big picture. Next, go back to the beginning and find out how people first learned to use energy.
 
 {{< drg/next-page
     text="Every Energy Scout starts by noticing how people explain energy"

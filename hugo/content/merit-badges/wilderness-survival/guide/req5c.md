@@ -1,256 +1,252 @@
 ---
-title: "Wildlife Protection"
+title: "Survival Shelters"
 layout: guide
 group_title: "5. Shelter & Exposure"
 req_number: "5c"
 prev: "/merit-badges/wilderness-survival/guide/req5b/"
 prev_title: "Outdoor Clothing"
 next: "/merit-badges/wilderness-survival/guide/req5d/"
-next_title: "Survival Shelters"
+next_title: "Building & Testing a Shelter"
 ---
 
 {{< drg/requirement number="5c" />}}
 
-Most Scout camping trips won't encounter bears or raccoons, but many will. Both are smart, food-motivated animals that can cause serious problems for unprepared campers. Understanding their behavior and knowing how to manage your camp prevents dangerous situations.
+A survival shelter is built from whatever materials the environment provides. You won't have nails, saws, or a tent—only branches, leaves, snow, and your hands. Understanding how to improvise shelter in a forest or snow conditions means understanding what materials work and why they work.
 
-## Understanding Bear Behavior
+## The Forest Environment
 
-Most bears want to stay away from people. A bear that visits your camp is usually looking for an easy meal, not a fight. You can avoid most trouble by keeping your food away from bears and by not surprising them.
+A forest provides abundant materials: branches, leaves, bark, saplings, and logs. Your shelter's goal is to trap body heat and block wind and rain.
 
-### What Bears Want
+### Finding the Best Location
 
-Bears are calorie-seeking machines. In spring and fall, they actively forage to build fat reserves. A campsite with accessible food is an irresistible opportunity. Once a bear learns your camp has food, it will return—and each visit becomes more dangerous as the bear becomes bolder.
+Before building, scout the area:
 
-**Bears are attracted to:**
-- Garbage and food scraps
-- Cooking smells and grease
-- Unattended meals
-- Scented personal items (sunscreen, deodorant, soap)
-- Pet food
-- Bird seed
+**High ground:** Avoid low areas where water collects during rain. Water flows downhill—position yourself above where it flows.
 
-### Types of Bear Encounters
+**Natural windbreaks:** Look for dense stands of trees, rocky outcroppings, or hillsides that block wind naturally. Building in the open requires much more work.
 
-**Surprise encounters:** You startle a bear on the trail. It may feel it has to defend itself, its cubs, or its food. Making noise as you hike helps prevent this.
+**Dry materials nearby:** Branches, leaves, and bark should be close. Carrying heavy materials long distances is exhausting.
 
-**Camp raids:** A bear smells food and investigates. This is preventable through proper food storage.
+**Water source:** Close by, but not right next to it. Flash floods, tides, and insects can all be a problem at the water's edge.
 
-**Habituation:** A bear has learned that camps = food and is no longer afraid. These bears are dangerous and often need to be relocated or destroyed.
+**Avoid hazards:** Don't shelter under dead trees or dead branches, below loose rock, in gullies that can flood, or on open ridges where lightning can strike.
 
-## Preventing Bear Problems
+**Easy to see:** Pick a spot near an open area where you can put signals. Mark a hidden shelter with bright cloth.
 
-### Food Storage is Priority One
+### Keep It Small
 
-Store food so that bears can't get it. Check the rules before your trip, because some parks require a bear canister or a metal food locker and don't allow hanging.
+Build the smallest shelter that does the job. For one person, about **7 feet long, 3 feet wide, and 2 feet high** is enough. A small shelter takes less work and holds your body heat better. Pace yourself, so you don't soak your clothes with sweat.
 
-**Bear canister or bear bag:**
-- Use a food locker or a bear canister (a hard container that locks) if you can. It works only when it is closed and locked.
-- Set a canister on flat ground, away from water and cliffs. Don't tie a rope or anything else to it, because that helps a bear carry it off.
-- Where hanging is allowed, hang a bear bag from a rope at least 12 feet above the ground and 6 feet from any tree trunk.
-- Never store food in your tent. Not ever.
+### Basic Forest Shelters
 
-{{< drg/image src="images/bear-bag-two-trees.avif" alt="A bear bag hangs from the middle of a rope between two trees, at least 12 feet above the ground and at least 6 feet from each trunk. The rope goes over a branch on each tree and is tied to the trunks. A person stands below for scale" caption="Measure to the bottom of the bag. The rope goes over a branch on each tree, and the bag is tied in the middle." >}}
+#### Lean-To Shelter
 
-**What to store (anything with a smell):**
-- All food, drinks, and food packaging
-- Garbage
-- Cookware and utensils (they retain food smells)
-- Toiletries (sunscreen, bug spray, lip balm, toothpaste, deodorant, soap)
-- Clothes with food spilled on them
-- Pet food
+The simplest and fastest shelter to build.
 
-**Distance matters:** Store food at least **200 feet** from where you sleep. That is about 80 adult steps. If a bear finds your food, you want to be far away from it.
+**Structure:**
+1. Find two trees 6-8 feet apart or set up two branches as uprights (secured with stones or dug into the ground)
+2. Place a strong branch between them as a crossbeam, no higher than your waist (lower is warmer)
+3. Lean branches against the side the wind comes from, at about a 60-degree angle, so rain runs off
+4. Pile leaves and branches on the slanted roof for insulation
+5. Stuff leaves and branches inside for a bed and insulation from the ground
 
-{{< drg/safety-first >}}
-Never keep food in your tent. Not a little bit. Not "just for breakfast." Keep out anything else that smells, too. A tent won't stop a bear. Before bed, change out of the clothes you cooked in.
-{{< /drg/safety-first >}}
+**Time to build:** 1-2 hours
 
-### Camp Management
+**Protection:** Blocks wind from one direction. Not fully enclosed. Best for dry or light rain conditions. In heavy rain, the open front lets water blow in.
 
-**Cook away from camp:**
-- Cook and eat at least **200 feet** from where you sleep, and downwind of your tents.
-- Cook your meals before dark.
-- Clean up immediately after eating.
+**Insulation:** The layers of leaves and branches trap dead air. Make it thick (6-12 inches minimum on the roof).
 
-**Clean up thoroughly:**
-- Wash dishes right away. Strain out food bits and pack them out. Scatter the dishwater at least **200 feet** from your camp and from any stream or lake.
-- Wipe down tables and cooking surfaces.
-- Never leave food scraps on the ground.
-- Store cooking pots and utensils with food.
+#### Debris Shelter (A-Frame)
 
-**Garbage is food to bears:**
-- Pack out all trash. Until you leave, store it the same way as your food.
-- Burn only wood in fires, not trash with food residue.
-- Never bury garbage—bears will dig it up.
+More enclosed than a lean-to and excellent for cold conditions.
 
-{{< drg/image src="images/bear-camp-triangle.avif" alt="A camp seen from above. The cooking area and the food are each at least 200 feet from the tents, and the tents are at least 200 feet from the stream. The wind blows from the tents toward the cooking area" caption="Every distance is at least 200 feet. Cook downwind, so food smells blow away from the tents." >}}
+**Structure:**
+1. Prop one end of a long, strong branch on a stump, rock, or low tree fork, about 2 to 3 feet off the ground. Rest the other end on the ground. This is the ridgepole.
+2. Lean branches along both sides of the ridgepole to make an A shape. Leave just enough room inside for your body and bedding.
+3. Layer leaves and branches thickly over the frame
+4. Stuff the interior with leaves and branches for bedding and insulation
+5. Leave one end open slightly for an entrance
 
-### While Hiking
+**Time to build:** 2-3 hours
 
-**Make noise:** Bears want to avoid you. Most bear encounters happen when Scouts surprise bears on the trail. Talk, call out, or clap, most of all near streams, in thick brush, and around blind corners. Stay together as a group.
+**Protection:** Fully enclosed on three sides and the roof. Open entrance is the only potential leak point. Excellent for rain and wind.
 
-**Stay alert:** Keep your eyes and ears open. If you see fresh bear signs (scat, claw marks, overturned logs), you're in active bear territory. Make extra noise. Never get between a mother and her cubs. If you see cubs, leave the way you came.
+**Insulation:** The thick leaf/branch covering and interior stuffing create excellent insulation. This is a better choice than lean-to for cold weather.
 
-**Never approach bears:** Even from a distance, never approach a bear for a photo or to watch it. Stay at least 100 yards away. That is the length of a football field. If a bear notices you, back away slowly. Don't run.
+#### Natural Shelter with Enhancement
 
-{{< drg/video
-    title="Preventing and Managing Bear Encounters"
-    url="https://youtu.be/SHZ-prhA7E0" >}}
+Nature often provides partial shelters:
 
-### If You Meet a Bear on the Trail
+**Rock overhangs or caves:** Give you an instant roof and block the wind.
+- Check first for animals, snakes, and loose rock
+- Build a windbreak of branches across the open side
+- Cover the floor with a thick layer of leaves
+- Keep any fire outside the overhang, away from your bedding
 
-1. **Stop and stay calm.** Gather your group and pick up any small children.
-2. **Never run.** You can't outrun a bear, and running can make it chase you. Don't climb a tree, either. Bears can climb.
-3. **Talk in a low, calm voice** and slowly wave your arms, so the bear can tell you are human. Don't scream or make sudden moves.
-4. **Keep your pack on.** Don't drop it or throw food. A pack protects your back.
-5. **Back away slowly, moving sideways,** and keep the bear in sight. If it follows you, stop and stand your ground.
-6. **Leave the bear a way out.** Then leave the area or take a detour.
+**Fallen trees:** A large fallen tree creates a natural windbreak. Lean branches against it and cover with leaves to create shelter.
 
-### If a Bear Comes into Camp
+**Dense evergreen trees:** Branches form a natural shelter. Add dry leaves or needles to sit on, and you have a quick shelter. Don't use a tree that stands alone or is the tallest around if lightning is possible.
 
-A bear that gets food from people will come back for more, and the next group could be in danger. So don't feed it, don't leave food out for it, and don't let it get your food if you can **safely** prevent it.
+{{< drg/image src="images/lean-to-side-view.avif" alt="A lean-to from the side. Branches slope from a waist-high crossbeam down to the ground on the side the wind comes from, under 6 to 12 inches of leaves. A sleeper lies on a deep bed under the roof" caption="The roof slopes at about 60 degrees, with its back to the wind. The sleeper lies along the crossbeam, seen here from the feet." >}}
 
-1. **Get everyone together** and tell the adult leaders. Never run.
-2. **Get to a safe place.** Go into a building or a hard-sided vehicle if one is close. A tent is not a safe place.
-3. **From a distance, act as a group.** Stand tall, wave your arms, and make noise by yelling or banging pots.
-4. **Leave the bear a way out.** Don't surround it.
-5. **Never fight a bear for food it already has,** and don't go near it to get your things back. Move away.
-6. **Report it to rangers right away,** even if it took nothing. If someone is in danger, call 911.
+### Building Materials and Methods
 
-### If a Bear Attacks
+**Ridgepole (main branch):** Must be strong enough to support weight. Test it before committing branches to it. Thicker is better than thin.
 
-Attacks are rare. What to do depends on the kind of bear and what it is doing.
+**Leaning branches:** Collect branches 6-10 feet long and 1-3 inches in diameter. They don't need to be perfectly straight.
 
-- **Black bear:** Don't play dead. Get to a building or car if you can. If you can't, **fight back** with anything you have, and aim for the face.
-- **Grizzly or brown bear:** **Play dead.** Keep your pack on. Lie flat on your stomach, spread your legs, and clasp your hands behind your neck. Stay still until the bear has left. If the attack goes on and on, fight back.
-- **Any bear that follows you like prey or attacks you in a tent:** Don't play dead. **Fight back.**
+**Insulation (leaves, needles, bark):** The thicker the better. Aim for 6-12 inches of material on the roof. Leaves compress over time, so add extra.
 
-**Bear spray:**
-- Ask the park whether it is allowed and advised where you are going. Buy a kind made for bears, with an EPA registration number.
-- Carry it where you can grab it fast. An adult leader should carry it and know how to use it.
-- Use it only on a bear that is charging or acting aggressively. Follow the directions on the can.
-- Never spray it on people, tents, or gear. It does not work like bug spray.
+**Bedding (leaves, pine needles):** Create a layer at least 12 inches deep. Ground is cold—insulation under you is as important as insulation over you.
 
-{{< drg/external-link
-    title="Staying Safe Around Bears"
-    url="https://www.nps.gov/subjects/bears/safety.htm"
-    description="The National Park Service's steps for meeting a bear, attacks, and bear spray." >}}
+**Live or dead?** For practice, use only dead material that is already on the ground, and follow Leave No Trace. In a real emergency, your life comes first, so use live branches if you need them.
 
-{{< drg/external-link
-    title="Bear Safety: Storing Food"
-    url="https://www.nps.gov/subjects/bears/storingfood.htm"
-    description="How to use food lockers and bear canisters, and what counts as food." >}}
-
-{{< drg/tip >}}
-The best bear problem is one you prevent. A bear that never gets food from a camp has no reason to come back.
-{{< /drg/tip >}}
-
-## Understanding Raccoon Behavior
-
-Raccoons are smarter and bolder than most people realize. They have excellent problem-solving skills and incredible dexterity. A raccoon can open latches, unlock containers, and undo zippers. Many are used to people and will raid a camp at night while Scouts are sleeping.
-
-### What Raccoons Want
-
-Raccoons are opportunistic feeders. They eat almost anything and are especially attracted to:
-- Garbage
-- Pet food
-- Unattended food
-- Bird seed
-- Eggs and small animals
-
-Unlike bears, raccoons often visit in groups. A raccoon raid can be chaos—trash scattered everywhere, food destroyed, your camp destroyed.
-
-### Preventing Raccoon Problems
-
-**Trash management:**
-- Never leave trash on the ground or in an open container.
-- Store trash the same way you store food. Raccoons are excellent climbers, so a hard, locked container works best.
-- Raccoons have incredible dexterity—a bungee cord won't stop them. Use a sealed, lockable container.
-
-**Food storage:**
-- Raccoons are nocturnal. Store all food in a sealed container before dark.
-- A bear canister works against raccoons too (and is easier to secure against them).
-- Never leave food in a tent.
-
-**Campsite management:**
-- Don't leave pots, pans, or dishes out overnight.
-- Remove dog/pet food before dark.
-- Clean up spills immediately.
-- If cooking at night (not recommended), clean up immediately.
-
-**Keep distance:**
-- Store food and garbage at least **200 feet** from where you sleep, the same as for bears.
-- Raccoons will come right up to a tent that smells of food.
-
-{{< drg/safety-first >}}
-Raccoons can carry rabies. Never attempt to catch, pet, or hand-feed a raccoon. If a raccoon is acting strangely (stumbling, overly aggressive, disoriented), it may have rabies—leave the area and report it to rangers. A raccoon can have rabies and look healthy.
-
-**If a raccoon bites or scratches you,** wash the wound with soap and lots of water for 15 minutes. Then get medical care right away, even if the wound is small.
-{{< /drg/safety-first >}}
-
-### If Raccoons Raid Your Camp
-
-**During a raid:**
-1. **Make noise.** Yell, clap, blow a whistle.
-2. **Use a flashlight.** Shine it at the raccoons.
-3. **Don't approach.** Stand your ground but don't move toward them.
-4. **Give them a way out.** A cornered raccoon may bite. Never try to pull food away from one.
-
-**After a raid:**
-1. **Assess damage.** Check what was destroyed or stolen.
-2. **Secure remaining food.** Put everything in sealed containers or hang it properly.
-3. **Clean up.** Don't leave scattered trash for the next night.
-4. **Report it.** If raccoons are habitually raiding camps, park rangers need to know.
+**Securing materials:** For lashing, use:
+- Paracord (if available)
+- Strips of bark from fallen trees
+- Vines (never poison ivy)
+- Clothing or rope improvised from plant fibers
 
 {{< drg/video
-    title="Keeping Raccoons Away from Your Campsite"
-    url="https://youtu.be/SO1Ax9sBU6I" >}}
+    title="A Quick Shelter under a Tree"
+    url="https://youtu.be/x6M8HHRWRTk" >}}
 
-## Regional Differences
+## The Snow Environment
 
-Bear and raccoon behavior vary by region. Research before you go:
+Snow is an excellent insulator (it's actually mostly air), but it requires different shelter techniques than a forest.
 
-**Black bears (most common):** Found in many parts of North America. They can be black, brown, cinnamon, or even blond, so color won't tell you which bear you see.
+### Understanding Snow
 
-**Grizzly and brown bears:** Found in Alaska, western Canada, and parts of Montana, Wyoming, Idaho, and Washington, from river valleys and coasts up to high mountains. Look for a hump at the shoulders and a face that curves inward.
+Snow insulates because it holds many tiny pockets of air. Your shelter uses this natural insulation.
 
-**Raccoons (everywhere):** Present in most US habitats. Same prevention strategies everywhere.
+**Key principle:** Minimize air exposure and maximize snow's insulation. A snow shelter is warmer than being exposed to wind, even at the same temperature.
 
-**Know your region:** Before any trip, ask park rangers what wildlife is active and what precautions are needed.
+### Snow Cave
+
+A snow cave gives the best protection in a bad storm. It also takes the most time and work, and digging can soak your clothes. In an emergency, if you are tired or it's getting dark, build a snow trench or use a tree pit.
+
+**Requirements:**
+- A deep, stable snowdrift
+- Snow that packs together (not dry powder)
+- Something to dig with, such as a shovel, pot, or strong piece of bark
+- A location away from avalanche terrain
+
+**Building steps:**
+1. **Find the location:** Look for a deep drift on flat or gentle ground. Stay off and out from under steep slopes, where avalanches can start or run.
+2. **Dig the entrance low:** Dig a tunnel that slants **up** into the drift for several feet. Warm air rises, so it stays inside.
+3. **Expand the main chamber:** Dig upward and back to create a sleeping cavity larger than the entrance. The sleeping floor should be higher than the entrance.
+4. **Maximize insulation:** The raised floor uses gravity—warm air rises, cold air sinks into the entrance. This creates natural stratification.
+5. **Smooth the roof:** Smooth the interior ceiling so dripping water rolls down the walls instead of dripping on you.
+6. **Make air holes:** Use a ski pole or stick to poke several holes in the roof. Check them often, because snow can plug them. **You can suffocate without them.**
+7. **Insulation from the ground:** Use tree branches or pine boughs as a bed layer.
+
+**Mark it:** Put a ski pole, branch, or bright cloth outside so rescuers can find you and nobody walks on the roof. Keep your digging tool inside with you.
+
+**Time to build:** Several hours
+
+**Protection:** Excellent insulation. The snow blocks wind completely. Inside, it can be much warmer than outside, though still near freezing.
+
+{{< drg/image src="images/snow-cave-cutaway.avif" alt="A snow cave cut open from the side. A tunnel slants up from a low entrance to a sleeping floor that is higher. Two air holes go through the roof, which is at least 18 inches thick. A marker stands on top. A label says no flames inside" caption="Warm air rises and stays with the sleeper. Check often that the air holes are open." >}}
+
+{{< drg/video
+    title="Tree Well Shelter"
+    url="https://youtu.be/mQL4luClk_I" >}}
+
+### Snow Trench
+
+Simpler and faster to build than a cave.
+
+{{< drg/safety-first >}}
+Learn how a snow trench works so you can describe it and use one in a real emergency. Don't dig one for practice. The Guide to Safe Scouting doesn't allow Scouts to dig or enter trenches. Snow caves and quinzhees are the only exceptions it names.
+{{< /drg/safety-first >}}
+
+**Building steps:**
+1. **Dig a trench:** Dig down into the snow 2-3 feet deep, making the trench long enough to lie down in.
+2. **Create insulation underneath:** Line the bottom with pine branches or clothing to insulate from the ground.
+3. **Build a roof:** Lay branches over the top of the trench and pile snow on them to create a roof.
+4. **Create openings:** Make an entrance at one end, and poke a few air holes. Check them often.
+
+**Time to build:** 1-2 hours
+
+**Protection:** Good insulation. More vulnerable to wind than a cave because the roof is less solid.
+
+### Snow Bivy
+
+The fastest shelter when time is critical.
+
+**Building steps:**
+1. **Dig a shallow pit:** Dig or stamp out a hollow in a drift, just deep enough for your body and out of the wind.
+2. **Insulate the bottom:** Use pine boughs or branches.
+3. **Create a windbreak:** Build a small wall on the windward side using snow blocks or branches.
+4. **Use available materials:** Drape your jacket or an emergency shelter material over the top for minimal protection.
+
+**Time to build:** 15-30 minutes
+
+**Protection:** Minimal. Provides some wind protection and insulation from the ground. Best as a last resort when time is critical.
+
+### Materials and Mistakes
+
+**Snow selection:** Wet snow bonds and compacts well. Dry powder doesn't bond—shelters in dry powder are weak and prone to collapse.
+
+**Roof thickness:** The roof should be at least 18 inches thick for insulation and structural strength.
+
+**Air:** Always make air holes and keep them clear.
+
+**No flames inside:** Never use a stove, candle, lantern, or fire in a snow shelter. Carbon monoxide has no smell, and it can kill you.
+
+**Entrance height:** Keep the entrance low. This prevents wind from entering and keeps warm air from escaping.
+
+**Avoid avalanche terrain:** Never dig a cave or trench on a slope that could avalanche. Stick to flat or gentle terrain.
 
 {{< drg/did-you-know >}}
-A raccoon's sense of touch is so sensitive that it can feel the difference between objects by touching them through water. They're incredibly dexterous and have been observed opening latches, zippers, and even some locks. Raccoon-proofing a campsite requires sealed containers, not just latches.
+The snow under a big evergreen tree is often much shallower than the snow around it. Crawl in and clear a small space, and you have a **tree pit**, one of the quickest snow shelters. Be careful as you get close: deep, loose snow beside a tree can swallow a person.
 {{< /drg/did-you-know >}}
 
-{{< drg/checklist title="Bear and Raccoon Prevention Checklist" >}}
-**Before Your Trip:**
-- Research what bears/raccoons live in your area
-- Get current information from park rangers
-- Ask if bear spray is allowed and advised
+## Key Principles for Any Survival Shelter
 
-**Setting Up Camp:**
-- Pick a food storage spot at least 200 feet from tents
-- Put food in a bear canister, food locker, or bear bag
-- Store cookware, trash, and anything with a smell along with the food
-- Set up the cooking area at least 200 feet from tents
+**Location matters most.** A great shelter in a bad location is worse than a poor shelter in a good location. Being safe from floods, falling branches, and avalanches matters more than how well you build.
 
-**Daily Management:**
-- Cook during daylight
-- Clean up immediately after meals
-- Don't leave food unattended
-- Store all food and trash before dark, never in a tent
-- Dump strained dishwater at least 200 feet from camp and water
+**Insulation is critical.** Insulation under you (bed) and over you (roof) matter equally. Many survival shelters fail because Scouts insulate the roof but sleep on cold ground.
 
-**If Wildlife Visits:**
-- Get everyone together, and never run
-- Make noise from a safe distance
-- Don't corner the animal or feed it
-- Give animals an escape route
-- Let them leave without confrontation
-- Report it to rangers
+**Airflow is necessary.** Your shelter needs ventilation. If it is sealed too tightly, you can run out of fresh air or get wet from your own breath. Leave a small entrance and air holes.
+
+**Never build a fire or light a stove inside a shelter.** It can fill the space with carbon monoxide or set it on fire.
+
+**Speed matters in emergencies.** A simple shelter you can build in an hour is better than the perfect shelter you can't finish before dark.
+
+**Test it before depending on it.** If possible, test a shelter design before relying on it in a real emergency. Know what works in your environment.
+
+{{< drg/checklist title="Shelter Building Checklist" >}}
+**Before You Start:**
+- [ ] Location is level, drains well, and is above flood level
+- [ ] Windbreak or natural protection
+- [ ] Water source nearby, but not right beside it
+- [ ] Away from hazards (dead trees, loose rock, flood zones, avalanche terrain)
+
+**Forest Shelter:**
+- [ ] Ridgepole is strong and secure
+- [ ] Roof insulation is 6+ inches thick
+- [ ] Bedding is 12+ inches deep
+- [ ] Entrance faces away from prevailing wind
+- [ ] Interior is cramped but cozy (small space = less to heat)
+
+**Snow Shelter:**
+- [ ] Terrain is safe (not avalanche slope)
+- [ ] Entrance is low and narrow
+- [ ] Sleeping area is elevated above entrance
+- [ ] Several air holes are open
+- [ ] No flames inside
+- [ ] Marked on the outside
+- [ ] Roof is smooth (drips roll down walls)
+- [ ] Bedding insulates from snow floor
 {{< /drg/checklist >}}
 
+{{< drg/external-link
+    title="How to Build a Survival Shelter"
+    url="https://youtu.be/wTQqrECMkPE"
+    description="Comprehensive video on building debris shelters and other forest survival structures." >}}
+
 {{< drg/next-page
-    text="With wildlife protection understood, you're ready to learn how to build shelters that protect you from the elements"
-    teaser="Different environments require different shelter-building approaches."
+    text="Now that you know how to describe shelter-building, you're ready to actually build one and spend a night testing it"
+    teaser="Building a shelter from scratch and sleeping in it is the final shelter requirement."
     url="/merit-badges/wilderness-survival/guide/req5d/" >}}

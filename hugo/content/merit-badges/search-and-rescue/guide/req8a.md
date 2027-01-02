@@ -1,77 +1,52 @@
 ---
-title: "Research an SAR Career"
+title: "Search vs. Rescue"
 layout: "guide"
-group_title: "8. Future Paths"
+group_title: "8. Search Procedures"
 req_number: "8a"
 req_path: "8.a"
 prev: "/merit-badges/search-and-rescue/guide/req8/"
-prev_title: "Choose Your Career Path"
+prev_title: "Search Procedures and Terms"
 next: "/merit-badges/search-and-rescue/guide/req8b/"
-next_title: "Volunteer Response Paths"
+next_title: "PLS and LKP"
 ---
 
 {{< drg/requirement number="8a" />}}
 
-This requirement is really about learning how a field works, not just choosing a dream job. Search and rescue touches many professions: law enforcement, emergency management, fire and rescue, aviation, dispatch, park services, medicine, weather, mapping, and logistics. Your job is to pick one and study it like an investigator.
+People often say "search and rescue" as if it were one job, but the two words describe different parts of the mission.
 
-## Good career choices to research
+**Search** means locating the subject, their clues, or their most likely area. **Rescue** means helping that person survive, treating urgent problems, and getting them to safety.
 
-- Emergency manager
-- Park ranger
-- Firefighter or rescue technician
-- Sheriff's deputy in a county with SAR duties
-- Flight paramedic or rescue pilot
-- Dispatcher or emergency communications specialist
-- Wilderness EMT or paramedic
-- GIS or mapping specialist in emergency management
+A mission may start as a search and become a rescue the moment the subject is found alive and needs medical care, packaging, transport, or evacuation. It may also become a recovery operation if the subject is not alive.
 
-## What to collect in your research
+## Why the distinction matters
 
-A strong report answers the same categories named in the requirement:
+If teams blur these ideas together, they can miss important planning needs.
 
-- **Training and education:** What degrees, certifications, or academies are typical?
-- **Costs:** Tuition, gear, testing fees, travel, or licensing expenses.
-- **Job prospects:** Is the field growing? Is it competitive?
-- **Salary:** What pay range is common in your area or nationally?
-- **Job duties:** What does the person actually do day to day?
-- **Advancement:** What are the next steps after entry-level work?
+- A search plan focuses on clues, probability, terrain, and where to deploy teams.
+- A rescue plan focuses on patient condition, hazards, equipment, evacuation route, and medical support.
 
-{{< drg/checklist title="Questions to ask in an interview" subtitle="Use these if you speak with a real professional" >}}
+For example, finding an injured hiker in a canyon does not end the mission. It starts a new phase that may need litter teams, rope systems, medics, and a safer route out.
 
-- **What training mattered most when you started?**
-- **What surprises people about this job?**
-- **What parts are exciting, stressful, or physically demanding?**
-- **What should a teenager do now to prepare for this path?**
-  {{< /drg/checklist >}}
+{{< drg/be-prepared title="Your team locates the subject quickly" >}}
+That is good news, but the mission is not automatically over.
+
+- **First:** Report the find accurately.
+- **Next:** Assess the subject's condition and immediate hazards.
+- **Then:** Shift from search mindset to rescue mindset if the person needs care or evacuation.
+  {{< /drg/be-prepared >}}
 
 {{< drg/tip >}}
-If you interview someone, ask about a normal week, not just the biggest rescue of their career. Everyday work tells you much more about whether the job truly fits you.
+A simple way to remember it: search answers "Where are they?" Rescue answers "How do we get them out safely?"
 {{< /drg/tip >}}
 
-## How to discuss why the career interests you
-
-Do not stop at "it sounds cool." A better answer connects the career to something real about you.
-
-Examples:
-
-- You like solving problems under pressure.
-- You enjoy map work, weather, or logistics.
-- You want a job that mixes outdoor work with service.
-- You are drawn to medicine, aviation, communications, or leadership.
-
 {{< drg/external-link
-    title="Occupational Outlook Handbook"
-    url="https://www.bls.gov/ooh/"
-    description="Reliable federal career profiles with salary, job-growth, and education information." >}}
+    title="National Association for Search and Rescue"
+    url="https://www.nasar.org/"
+    description="Background on the range of search and rescue disciplines, from locating subjects to specialized rescue operations." >}}
 
-{{< drg/external-link
-    title="CareerOneStop"
-    url="https://www.careeronestop.org/"
-    description="A practical career-research tool for training pathways, wages, and related occupations." >}}
-
-If you want to think less about professions and more about service roles you could grow into over time, the next page explores the volunteer side of the SAR world.
+Next, learn the two starting-point terms that often shape where a mission begins on the map.
 
 {{< drg/next-page
-    text="Move from careers to community service roles."
-    teaser="Explore how this badge can lead toward volunteer disaster relief, wilderness rescue, or ski patrol work."
+    text="Move from mission phases to map starting points."
+    teaser="Learn the difference between a place last seen and a last known point."
     url="/merit-badges/search-and-rescue/guide/req8b/" >}}

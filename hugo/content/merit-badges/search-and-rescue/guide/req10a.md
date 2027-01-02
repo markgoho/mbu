@@ -1,0 +1,77 @@
+---
+title: "Research an SAR Career"
+layout: "guide"
+group_title: "10. Careers & Hobbies"
+req_number: "10a"
+req_path: "10.a"
+prev: "/merit-badges/search-and-rescue/guide/req10/"
+prev_title: "Choose Your Career Path"
+next: "/merit-badges/search-and-rescue/guide/req10b/"
+next_title: "Hobbies, Volunteering & Healthy Living"
+---
+
+{{< drg/requirement number="10a" />}}
+
+This requirement is really about learning how a field works, not just choosing a dream job. Search and rescue touches many professions: law enforcement, emergency management, fire and rescue, aviation, dispatch, park services, medicine, weather, mapping, and logistics. Your job is to pick one and study it like an investigator.
+
+## Good career choices to research
+
+- Emergency manager
+- Park ranger
+- Firefighter or rescue technician
+- Sheriff's deputy in a county with SAR duties
+- Flight paramedic or rescue pilot
+- Dispatcher or emergency communications specialist
+- Wilderness EMT or paramedic
+- GIS or mapping specialist in emergency management
+
+## What to collect in your research
+
+A strong report answers the same categories named in the requirement:
+
+- **Training and education:** What degrees, certifications, or academies are typical?
+- **Costs:** Tuition, gear, testing fees, travel, or licensing expenses.
+- **Job prospects:** Is the field growing? Is it competitive?
+- **Salary:** What pay range is common in your area or nationally?
+- **Job duties:** What does the person actually do day to day?
+- **Advancement:** What are the next steps after entry-level work?
+
+{{< drg/checklist title="Questions to ask in an interview" subtitle="Use these if you speak with a real professional" >}}
+
+- **What training mattered most when you started?**
+- **What surprises people about this job?**
+- **What parts are exciting, stressful, or physically demanding?**
+- **What should a teenager do now to prepare for this path?**
+  {{< /drg/checklist >}}
+
+{{< drg/tip >}}
+If you interview someone, ask about a normal week, not just the biggest rescue of their career. Everyday work tells you much more about whether the job truly fits you.
+{{< /drg/tip >}}
+
+## How to discuss why the career interests you
+
+Do not stop at "it sounds cool." A better answer connects the career to something real about you.
+
+Examples:
+
+- You like solving problems under pressure.
+- You enjoy map work, weather, or logistics.
+- You want a job that mixes outdoor work with service.
+- You are drawn to medicine, aviation, communications, or leadership.
+
+{{< drg/external-link
+    title="Occupational Outlook Handbook"
+    url="https://www.bls.gov/ooh/"
+    description="Reliable federal career profiles with salary, job-growth, and education information." >}}
+
+{{< drg/external-link
+    title="CareerOneStop"
+    url="https://www.careeronestop.org/"
+    description="A practical career-research tool for training pathways, wages, and related occupations." >}}
+
+If you want to think less about professions and more about service roles you could grow into over time, the next page explores the volunteer side of the SAR world.
+
+{{< drg/next-page
+    text="Move from careers to community service roles."
+    teaser="Explore how this badge can lead toward volunteer disaster relief, wilderness rescue, or ski patrol work."
+    url="/merit-badges/search-and-rescue/guide/req10b/" >}}

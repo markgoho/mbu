@@ -1,49 +1,100 @@
 ---
-title: "Choose a Future-Focused Topic"
+title: "Mining, Reclamation, and Sustainability"
 layout: "guide"
-group_title: "7. Choose a Future-Focused Topic"
+group_title: "7. Reclamation and Sustainability"
 req_number: "7"
 req_path: "7"
 prev: "/merit-badges/mining-in-society/guide/req6/"
-prev_title: "Mining, Reclamation, and Sustainability"
-next: "/merit-badges/mining-in-society/guide/req7a/"
-next_title: "Mining Beyond Earth"
+prev_title: "Processing Ore and Rock"
+next: "/merit-badges/mining-in-society/guide/req8/"
+next_title: "Choose a Future-Focused Topic"
 ---
 
 {{< drg/requirement number="7" />}}
 
-You must choose exactly one option here. These four paths all look toward the future or the broader resource picture, but they do it in very different ways. One looks outward to space, one downward to the oceans, one back into the recycling stream, and one into prices and market trends.
+This requirement connects three ideas that belong together: controlling impacts during mining, reclaiming the land afterward, and deciding what the land should become for wildlife and people. Mining is not only about extracting a resource. It is also about what the operator does while mining is active and what remains when the work is over.
 
-## Your Options
+- **7a** focuses on a modern site and the controls used right now.
+- **7b** explains reclamation and connects it to Scouting values.
+- **7c** asks what society gains when mined land is restored and reused well.
 
-- **[Req 7a — Mining Beyond Earth](/merit-badges/mining-in-society/guide/req7a/)**: Explore how the Moon, asteroids, and other worlds could one day provide materials.
-- **[Req 7b — Mining the Oceans](/merit-badges/mining-in-society/guide/req7b/)**: Study minerals from seawater and the seafloor, plus the environmental concerns of ocean mining.
-- **[Req 7c — Recycling and Resource Recovery](/merit-badges/mining-in-society/guide/req7c/)**: Connect mining to recycling by tracking how metals and nonmetals are recovered after use.
-- **[Req 7d — Commodity Prices and Trends](/merit-badges/mining-in-society/guide/req7d/)**: Use real data to study prices and five-year trends for mined materials.
+## Requirement 7a
 
-## How to choose
+{{< drg/requirement number="7a" />}}
 
-| Option | Best for Scouts who... | Main tools needed | What you will gain |
-|---|---|---|---|
-| 7a | Love science, space, and engineering | Research sources and note-taking | A big-picture view of future resource use beyond Earth |
-| 7b | Care about oceans and environmental questions | Research sources and maps | A balanced view of marine mineral opportunities and concerns |
-| 7c | Like sustainability and practical systems | Research sources and examples from daily life | A clearer understanding of how recycling supports resource conservation |
-| 7d | Enjoy numbers, graphs, and economics | Reliable price data and simple trend charts | A feel for how markets influence mining decisions |
+A modern mine has to manage much more than ore production. It may need to control dust, noise, stormwater, runoff, erosion, waste rock placement, tailings handling, habitat disturbance, fuel storage, and traffic. Sustainability in mining does not mean “no impact.” It means reducing harm where possible, planning carefully, monitoring conditions, and thinking ahead to land use after mining.
 
-{{< drg/checklist title="Choose the option that fits your strengths" subtitle="All four are good, but they reward different kinds of thinking" >}}
-- **Pick 7a** if you like NASA, robotics, and future missions.
-- **Pick 7b** if you want to weigh resource demand against environmental uncertainty.
-- **Pick 7c** if you want the most direct connection to sustainability in everyday life.
-- **Pick 7d** if you want to work with real-world data and see how prices change over time.
+Look for concrete controls when you research your chosen site. Examples include watering roads to reduce dust, lined storage areas, water-treatment systems, sediment ponds, progressive reclamation on completed sections, wildlife monitoring, and limits on where waste material can go.
+
+{{< drg/checklist title="Environmental controls to look for" subtitle="Choose a site and see which of these are mentioned" >}}
+- **Dust control**: Water sprays, covered conveyors, or speed limits on haul roads.
+- **Water management**: Diversion ditches, settling ponds, treatment systems, or monitoring wells.
+- **Slope and erosion control**: Benching, grading, drainage planning, and revegetation.
+- **Waste management**: Planned storage of waste rock or tailings.
+- **Habitat protection**: Buffer zones, seasonal limits, or restoration work.
 {{< /drg/checklist >}}
 
+### What sustainability means here
+
+For this discussion, sustainability means meeting today's need for materials while reducing unnecessary damage and planning for the future. A counselor will likely appreciate hearing that sustainability in mining involves tradeoffs. Society needs minerals for homes, transportation, energy systems, and agriculture, but responsible mining tries to lower impacts and leave the site in a condition that is safer and more useful after mining ends.
+
+## Requirement 7b
+
+{{< drg/requirement number="7b" />}}
+
+Reclamation is the work of stabilizing, reshaping, revegetating, and otherwise improving land disturbed by mining after active extraction ends, and sometimes while mining is still continuing in another part of the site. It can include grading slopes, replacing topsoil, planting vegetation, managing water, removing hazards, and preparing the land for a new use.
+
+Reclamation does not mean turning every site back into exactly what it was before. In some places that is impossible. Instead, it means making the land safer, more stable, and more beneficial than if it were simply abandoned.
+
+### How reclamation connects to Leave No Trace and the Outdoor Code
+
+The Leave No Trace Seven Principles are: plan ahead and prepare; travel and camp on durable surfaces; dispose of waste properly; leave what you find; minimize campfire impacts; respect wildlife; and be considerate of others.
+
+The connection is not perfect, because Leave No Trace is usually about minimizing impact while visiting the outdoors, not running an industrial site. Still, the values overlap in important ways.
+
+- **Plan ahead and prepare** connects to planning the reclamation before the first load of rock is moved.
+- **Dispose of waste properly** connects to safe handling of waste rock, tailings, fuel, and contaminated water.
+- **Leave what you find** reminds us that landscapes have value, and disturbance should be planned carefully rather than done carelessly.
+- **Respect wildlife** connects to habitat restoration and long-term land stewardship.
+- **The Outdoor Code** calls Scouts to be clean in their outdoor manners, careful with fire, considerate in the outdoors, and conservation-minded. Reclamation is one way society tries to live up to those responsibilities after resource extraction.
+
 {{< drg/tip >}}
-If you enjoyed [Req 6](/merit-badges/mining-in-society/guide/req6/) and want the strongest sustainability connection, Req 7c is often the smoothest next step. If you want the most unusual topic, Req 7a usually wins.
+When you explain this to your counselor, say clearly that reclamation is not the same as pretending mining never happened. It is a stewardship response to real disturbance.
 {{< /drg/tip >}}
 
-Choose the topic that will lead to your strongest discussion, then follow the page for that option. The first one looks beyond Earth.
+## Requirement 7c
+
+{{< drg/requirement number="7c" />}}
+
+This part asks a values question. Why should society care what happens after mining ends? One answer is safety. Unstable slopes, pits, polluted water, or abandoned facilities can remain hazardous. Another answer is long-term usefulness. Restored land can support wildlife habitat, recreation, forestry, grazing, renewable energy, or public space.
+
+There is also a fairness question. Communities that lived with the impacts of mining often expect something better than permanent damage after the resource is gone. Reclaimed land can become a visible sign that extraction was followed by responsibility.
+
+The Summit Bechtel Family National Scout Reserve, near West Virginia's New River Gorge, is a strong example. Coal was once mined there, both underground and at the surface. It shows how land with a mining past can be transformed into a place for outdoor adventure, conservation, and Scouting programs. That transformation is not magic. It depends on planning, land shaping, cleanup, access design, and a new vision for how people and nature can use the landscape.
+
+{{< drg/did-you-know >}}
+A reclaimed site does not always return to one single use. The same former mine area might support habitat, stormwater management, trails, and educational programs all at once.
+{{< /drg/did-you-know >}}
+
+{{< drg/image src="images/reclaimed-mine-to-scout-reserve.avif" alt="Before-and-after comparison of a former mine landscape transformed into green recreation land with trails and trees" >}}
+
+{{< drg/video
+    title="This Is What Happens When We Mine for Metals — Lumina Learning"
+    url="https://www.youtube.com/watch?v=K6FasptWdeU" >}}
+
+{{< drg/external-link
+    title="Office of Surface Mining Reclamation and Enforcement — Programs"
+    url="https://www.osmre.gov/programs"
+    description="Explains reclamation programs and the long-term work of restoring and managing formerly mined lands." >}}
+
+{{< drg/external-link
+    title="EPA — Abandoned Mine Lands"
+    url="https://www.epa.gov/superfund/abandoned-mine-lands"
+    description="Provides examples of why restoration and cleanup matter for people, water, wildlife, and future land use." >}}
+
+You have now examined mining's responsibilities after extraction. Next, you will choose one future-focused topic and see how mining connects to space, the oceans, recycling, or commodity markets.
 
 {{< drg/next-page
-    text="You have compared four future-focused ways to complete this requirement"
-    teaser="Start with the space-mining option and explore how mining ideas change when there is no atmosphere, no easy resupply, and extreme distance from Earth."
-    url="/merit-badges/mining-in-society/guide/req7a/" >}}
+    text="You have connected mining to stewardship, reclamation, and future land use"
+    teaser="Choose one modern topic and explore how mining reaches into technology, sustainability, and global markets."
+    url="/merit-badges/mining-in-society/guide/req8/" >}}

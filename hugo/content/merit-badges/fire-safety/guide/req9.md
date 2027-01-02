@@ -108,7 +108,7 @@ Understanding how wildfires behave helps you stay safe:
 
 ---
 
-Now let's explore the people who fight these fires and the careers available in fire service.
+Now it's time to meet people who protect your community from fire.
 
  {{< drg/next-page
     text="Understanding wildfire risks,"

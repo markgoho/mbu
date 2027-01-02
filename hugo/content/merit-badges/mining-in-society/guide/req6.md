@@ -1,100 +1,83 @@
 ---
-title: "Mining, Reclamation, and Sustainability"
+title: "Processing Ore and Rock"
 layout: "guide"
-group_title: "6. Reclamation and Sustainability"
+group_title: "6. Processing Ore and Rock"
 req_number: "6"
 req_path: "6"
-prev: "/merit-badges/mining-in-society/guide/req5f/"
+prev: "/merit-badges/mining-in-society/guide/req5e/"
 prev_title: "Your Community's Mining Story"
 next: "/merit-badges/mining-in-society/guide/req7/"
-next_title: "Choose a Future-Focused Topic"
+next_title: "Mining, Reclamation, and Sustainability"
 ---
 
 {{< drg/requirement number="6" />}}
 
-This requirement connects three ideas that belong together: controlling impacts during mining, reclaiming the land afterward, and deciding what the land should become for wildlife and people. Mining is not only about extracting a resource. It is also about what the operator does while mining is active and what remains when the work is over.
+This requirement is about what happens after ore comes out of the ground. Most mined rock is not pure mineral. Valuable material is mixed with waste rock, so the operation has to break the material down and separate what it wants from what it does not. That can happen with physical size reduction, chemical extraction, or both.
 
-- **6a** focuses on a modern site and the controls used right now.
-- **6b** explains reclamation and connects it to Scouting values.
-- **6c** asks what society gains when mined land is restored and reused well.
+You need to **describe two methods** to your counselor. At least **one** must be a **chemical** process. You also need to know **why** each one is used, and the difference between **smelting** and **refining**.
 
-## Requirement 6a
+## Why Process Rock at All?
 
-{{< drg/requirement number="6a" />}}
+- To **get rid of waste**. An ore may hold only a few pounds of metal in a ton of rock.
+- To **set the mineral free** from the rock around it.
+- To **save money** on shipping, because there is less to move.
+- To make a product that is **pure enough** to use.
 
-A modern mine has to manage much more than ore production. It may need to control dust, noise, stormwater, runoff, erosion, waste rock placement, tailings handling, habitat disturbance, fuel storage, and traffic. Sustainability in mining does not mean “no impact.” It means reducing harm where possible, planning carefully, monitoring conditions, and thinking ahead to land use after mining.
+## Physical Methods
 
-Look for concrete controls when you research your chosen site. Examples include watering roads to reduce dust, lined storage areas, water-treatment systems, sediment ponds, progressive reclamation on completed sections, wildlife monitoring, and limits on where waste material can go.
+The simplest way to reduce rock in size is mechanical crushing and grinding. Crushers squeeze or break large rock into smaller pieces. Mills grind that material further so the useful minerals can be separated more easily. The point is not just to make the rock smaller. It is to expose more mineral surfaces so later steps work better.
 
-{{< drg/checklist title="Environmental controls to look for" subtitle="Choose a site and see which of these are mentioned" >}}
-- **Dust control**: Water sprays, covered conveyors, or speed limits on haul roads.
-- **Water management**: Diversion ditches, settling ponds, treatment systems, or monitoring wells.
-- **Slope and erosion control**: Benching, grading, drainage planning, and revegetation.
-- **Waste management**: Planned storage of waste rock or tailings.
-- **Habitat protection**: Buffer zones, seasonal limits, or restoration work.
+Once the rock is broken up, other physical methods can **separate** the pieces:
+
+- **Screening** sorts pieces by size.
+- **Gravity** separates heavy bits from light ones. Gold panning works this way.
+- **Magnets** pull some iron minerals out of crushed rock.
+
+A quarry making aggregate may rely mostly on physical crushing and screening because the final product is the rock itself, sorted by size. A metal mine may crush and grind ore so the valuable minerals can later be concentrated or chemically treated.
+
+## Chemical Methods
+
+Chemical extraction uses a solution or reaction to separate the valuable mineral from the ore. One common example is leaching, where a chemical solution moves through crushed ore and dissolves the target mineral. The dissolved mineral can then be recovered from the solution.
+
+The key idea is that chemical extraction does not just break rock into smaller pieces. It changes where the valuable mineral is located by moving it into a solution or another form that can be collected.
+
+{{< drg/checklist title="How the two methods differ" subtitle="This comparison is useful in your counselor discussion" >}}
+- **Mechanical size reduction** breaks rock physically.
+- **Chemical extraction** separates the desired mineral using a chemical process.
+- **Crushing and grinding** prepare material for later steps.
+- **Leaching or similar methods** help recover minerals that are not easy to separate by size alone.
 {{< /drg/checklist >}}
 
-### What sustainability means here
+{{< drg/image src="images/ore-processing-flow.avif" alt="Process flow showing blasted rock moving to crusher, mill, chemical extraction, and metal product" >}}
 
-For this discussion, sustainability means meeting today's need for materials while reducing unnecessary damage and planning for the future. A counselor will likely appreciate hearing that sustainability in mining involves tradeoffs. Society needs minerals for homes, transportation, energy systems, and agriculture, but responsible mining tries to lower impacts and leave the site in a condition that is safer and more useful after mining ends.
+**Froth flotation** uses both kinds. Chemicals make the mineral bits stick to air bubbles, and the bubbles carry them to the top.
 
-## Requirement 6b
+## Smelting Versus Refining
 
-{{< drg/requirement number="6b" />}}
+These two words are related, but they are not the same.
 
-Reclamation is the work of stabilizing, reshaping, revegetating, and otherwise improving land disturbed by mining after active extraction ends, and sometimes while mining is still continuing in another part of the site. It can include grading slopes, replacing topsoil, planting vegetation, managing water, removing hazards, and preparing the land for a new use.
+### Smelting
 
-Reclamation does not mean turning every site back into exactly what it was before. In some places that is impossible. Instead, it means making the land safer, more stable, and more beneficial than if it were simply abandoned.
+Smelting uses heat, and often chemical reactions, to separate a metal from its ore or concentrate. In smelting, the goal is usually to free the metal from oxygen, sulfur, or other compounds and produce a more metal-rich material.
 
-### How reclamation connects to Leave No Trace and the Outdoor Code
+### Refining
 
-The Leave No Trace Seven Principles are: plan ahead and prepare; travel and camp on durable surfaces; dispose of waste properly; leave what you find; minimize campfire impacts; respect wildlife; and be considerate of others.
+Refining is the step that improves purity after the metal has already been recovered in rougher form. A refinery removes remaining impurities so the final product meets the quality needed for manufacturing, wiring, structural uses, or other applications.
 
-The connection is not perfect, because Leave No Trace is usually about minimizing impact while visiting the outdoors, not running an industrial site. Still, the values overlap in important ways.
-
-- **Plan ahead and prepare** connects to planning the reclamation before the first load of rock is moved.
-- **Dispose of waste properly** connects to safe handling of waste rock, tailings, fuel, and contaminated water.
-- **Leave what you find** reminds us that landscapes have value, and disturbance should be planned carefully rather than done carelessly.
-- **Respect wildlife** connects to habitat restoration and long-term land stewardship.
-- **The Outdoor Code** calls Scouts to be clean in their outdoor manners, careful with fire, considerate in the outdoors, and conservation-minded. Reclamation is one way society tries to live up to those responsibilities after resource extraction.
+A simple way to remember it is this: **smelting gets the metal out; refining cleans it up**.
 
 {{< drg/tip >}}
-When you explain this to your counselor, say clearly that reclamation is not the same as pretending mining never happened. It is a stewardship response to real disturbance.
+If your counselor asks for an example, you might explain that ore may be crushed first, then chemically or physically concentrated, then smelted to recover metal, and finally refined to produce a purer final material.
 {{< /drg/tip >}}
 
-## Requirement 6c
-
-{{< drg/requirement number="6c" />}}
-
-This part asks a values question. Why should society care what happens after mining ends? One answer is safety. Unstable slopes, pits, polluted water, or abandoned facilities can remain hazardous. Another answer is long-term usefulness. Restored land can support wildlife habitat, recreation, forestry, grazing, renewable energy, or public space.
-
-There is also a fairness question. Communities that lived with the impacts of mining often expect something better than permanent damage after the resource is gone. Reclaimed land can become a visible sign that extraction was followed by responsibility.
-
-The Summit Bechtel Family National Scout Reserve, near West Virginia's New River Gorge, is a strong example. Coal was once mined there, both underground and at the surface. It shows how land with a mining past can be transformed into a place for outdoor adventure, conservation, and Scouting programs. That transformation is not magic. It depends on planning, land shaping, cleanup, access design, and a new vision for how people and nature can use the landscape.
-
-{{< drg/did-you-know >}}
-A reclaimed site does not always return to one single use. The same former mine area might support habitat, stormwater management, trails, and educational programs all at once.
-{{< /drg/did-you-know >}}
-
-{{< drg/image src="images/reclaimed-mine-to-scout-reserve.avif" alt="Before-and-after comparison of a former mine landscape transformed into green recreation land with trails and trees" >}}
-
-{{< drg/video
-    title="This Is What Happens When We Mine for Metals — Lumina Learning"
-    url="https://www.youtube.com/watch?v=K6FasptWdeU" >}}
-
 {{< drg/external-link
-    title="Office of Surface Mining Reclamation and Enforcement — Programs"
-    url="https://www.osmre.gov/programs"
-    description="Explains reclamation programs and the long-term work of restoring and managing formerly mined lands." >}}
+    title="Minerals Education Coalition — Mining and Mineral Processing"
+    url="https://mineralseducationcoalition.org/mining-minerals-information/"
+    description="A readable introduction to mining, processing, and the steps between ore and finished mineral products." >}}
 
-{{< drg/external-link
-    title="EPA — Abandoned Mine Lands"
-    url="https://www.epa.gov/superfund/abandoned-mine-lands"
-    description="Provides examples of why restoration and cleanup matter for people, water, wildlife, and future land use." >}}
-
-You have now examined mining's responsibilities after extraction. Next, you will choose one future-focused topic and see how mining connects to space, the oceans, recycling, or commodity markets.
+You know how rock becomes metal. Next, look at what happens to the land.
 
 {{< drg/next-page
-    text="You have connected mining to stewardship, reclamation, and future land use"
-    teaser="Choose one modern topic and explore how mining reaches into technology, sustainability, and global markets."
+    text="You can explain how valuable material is taken out of rock"
+    teaser="Turn next to reclamation and sustainability, and see how mined land gets a new purpose."
     url="/merit-badges/mining-in-society/guide/req7/" >}}

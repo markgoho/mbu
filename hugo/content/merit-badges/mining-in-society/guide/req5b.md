@@ -7,7 +7,7 @@ req_path: "5.b"
 prev: "/merit-badges/mining-in-society/guide/req5a/"
 prev_title: "Compare Two Virtual Mine Tours"
 next: "/merit-badges/mining-in-society/guide/req5c/"
-next_title: "Visit an Active Mine"
+next_title: "Visit an Active Mine or Quarry"
 ---
 
 {{< drg/requirement number="5b" />}}

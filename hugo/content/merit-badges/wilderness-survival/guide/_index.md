@@ -4,7 +4,7 @@ layout: guide
 badge_name: "Wilderness Survival"
 group_title: "Getting Started"
 next: "/merit-badges/wilderness-survival/guide/req1a/"
-next_title: "Backcountry Injuries & Conditions"
+next_title: "Hazards & Risks"
 ---
 
 ## Overview
@@ -65,6 +65,6 @@ Camping on or near water brings hazards like capsizing, hypothermia, and drownin
 You're ready to dive into the skills. Start with understanding the hazards of backcountry travel and how to prevent them—then move through the priorities of survival, building shelters, signaling for rescue, and treating water. Each skill builds on what you learned before, and together they form a complete picture of wilderness readiness.
 
 {{< drg/next-page
-    text="Begin by learning the injuries and conditions that most commonly threaten backcountry travelers"
-    teaser="and how to prevent and treat them."
+    text="Begin with the hazards you are most likely to meet"
+    teaser="Learn to spot them in a real emergency and in training."
     url="/merit-badges/wilderness-survival/guide/req1a/" >}}

@@ -1,85 +1,89 @@
 ---
-title: "Tools of Ocean Science"
+title: "Read or Visit, Then Share"
 layout: "guide"
-group_title: "9. How Scientists Investigate"
+group_title: "9. Explore and Extend"
 req_number: "9"
 req_path: "9"
-prev: "/merit-badges/oceanography/guide/req8c/"
-prev_title: "Give an Oceanography Speech"
-next: "/merit-badges/oceanography/guide/extended-learning/"
-next_title: "Extended Learning"
+prev: "/merit-badges/oceanography/guide/req8/"
+prev_title: "Watching a Coast from Space"
+next: "/merit-badges/oceanography/guide/req10/"
+next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="9" />}}
+{{< drg/requirement number="9" children="false" />}}
 
-The ocean is too big, too deep, and too dark to study with one tool. Marine scientists use many methods, each answering a different kind of question.
+Learn something new about the ocean from a book or a place, then pass it on in a short talk.
 
-## Method 1: Direct Sampling
+## Requirement 9a
 
-Scientists collect actual material from the ocean so they can study it closely. That can include water samples, sediment cores, plankton tows, rock samples, or biological specimens.
+{{< drg/requirement number="9a" children="false" />}}
 
-This method is powerful because it gives real physical evidence. If you want to measure salinity, identify plankton, or examine mud from the seafloor, you need a sample.
+You need only one. You do **not** have to write a report.
 
-## Method 2: Remote Sensing
+### Choice 1: read a book (9a1)
 
-Remote sensing means gathering information without standing in the exact place being measured. Satellites are a major example. They can monitor sea-surface temperature, storm patterns, ocean color, and even large-scale current patterns.
+{{< drg/requirement number="9a1" />}}
 
-Aircraft, drones, and some ship-mounted instruments also count as remote-sensing tools.
+**Ask your counselor to approve the book first.** Look for one about how the ocean works: deep-sea exploration, coral reefs, currents, famous expeditions, or strange animals. A librarian can help. Choose one that you will enjoy and can finish.
 
-## Method 3: Sonar and Seafloor Mapping
+Keep a bookmark with a few lines on it. Write down surprising facts, new words, and the page number. They will become your talk.
 
-Scientists use sound waves to map the seafloor and detect objects underwater. This is especially important because light does not travel far in deep or murky water.
+{{< drg/external-link
+    title="Ocean-Themed Books (website)"
+    url="https://fulcolibrary.bibliocommons.com/v2/list/display/1635787069/2123346779"
+    description="A library list of books about the ocean, to give you ideas." >}}
 
-Sonar can help scientists:
+### Choice 2: visit (9a2)
 
-- measure depth
-- map ridges, canyons, and trenches
-- locate shipwrecks
-- study the shape of the seafloor
+{{< drg/requirement number="9a2" />}}
 
-## Method 4: Underwater Vehicles and Observatories
+You can go **in person** or **virtually**, so this works even if you live far from the sea. You could visit:
 
-Marine scientists use remotely operated vehicles, autonomous underwater vehicles, submersibles, and fixed observing stations. These tools can go deeper and stay longer than human divers.
+- an oceanographic research ship
+- an oceanographic institute
+- a marine laboratory
+- a marine aquarium
 
-They can carry cameras, sensors, sampling arms, and measuring equipment into places that are otherwise difficult to study.
+On a visit, look for:
+
+- **tools:** winches, sonar screens, tanks, microscopes, and underwater robots
+- **people:** what does each one do, and what did they study?
+- **a question** they are trying to answer right now
+
+Get permission before you take pictures of people. If you write or call a lab, have a parent or guardian with you or copied on the message. Go with an adult.
+
+For a virtual tour, pause and take notes. A tour takes time to do well, so a two-minute clip is not enough.
 
 {{< drg/video
-    title="Studying the Ocean EXPLAINED (video)"
-    url="https://youtu.be/ibPuzpHuAgY" >}}
+    title="Tour of a Research Vessel (video)"
+    url="https://youtu.be/LVDQi5iG99M" >}}
 
 {{< drg/video
-    title="How do Scientists Explore the Deep Sea? (video)"
-    url="https://youtu.be/vKzgIyCTY8k?si=gAsNKqiPyHLcwXys" >}}
+    title="A Virtual Tour of Bodega Marine Laboratory (video)"
+    url="https://youtu.be/DYI_gw72bk8" >}}
 
-## Other Useful Methods You Might Mention
+## Requirement 9b
 
-You only need four, but marine scientists also use:
+{{< drg/requirement number="9b" />}}
 
-- scuba diving and underwater observation
-- laboratory experiments
-- long-term moored buoys
-- computer models that test how systems may behave
+Your audience is your patrol, **or** another group that your counselor approves first. **Three to five minutes** is about 400 to 650 words if you speak slowly.
 
-{{< drg/did-you-know >}}
-Scientists often know more about the shape of a planet's surface from orbit than about the deepest parts of Earth's own seafloor.
-{{< /drg/did-you-know >}}
+### A plan that fits
 
-## A Strong Way to Explain These Methods
+1. **Hook (20 seconds):** a surprising fact or a question.
+2. **What I read, or where I went (30 seconds).**
+3. **Three things I learned (about a minute each),** with an example or a picture for each.
+4. **Why it matters,** and one thing I still wonder.
 
-When describing the four methods to your counselor, pair each one with the kind of question it answers.
-
-For example:
-
-- sampling answers "What is this made of?"
-- remote sensing answers "What pattern is happening over a large area?"
-- sonar answers "What shape is under the water?"
-- underwater vehicles answer "What is happening in places people cannot easily reach?"
-
-That kind of explanation shows understanding, not just memorization.
-
-You have now completed the main requirements. The final section goes beyond the badge and points you toward real-world ocean learning.
+{{< drg/checklist title="Before you stand up" subtitle="Practice makes it shorter and clearer" >}}
+- Write a few words on a card, not every sentence.
+- Practice out loud with a timer, at least twice.
+- Explain any science word in plain language.
+- Look at people, and slow down.
+- Leave time for a question or two.
+{{< /drg/checklist >}}
 
 {{< drg/next-page
-    text="You now know several core methods marine scientists use to investigate the ocean."
-    teaser="Finish with ideas for going deeper through real organizations, experiences, and advanced topics."
-    url="/merit-badges/oceanography/guide/extended-learning/" >}}
+    text="You have shared what you learned."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/oceanography/guide/req10/" >}}

@@ -1,240 +1,113 @@
 ---
-title: "Equipment & Devices"
+title: "Modulation & Data"
 layout: "guide"
-group_title: "5. Radio Hardware & Services"
+group_title: "5. Information by Radio"
 req_number: "5"
 req_path: "5"
 prev: "/merit-badges/radio/guide/req4/"
-prev_title: "Modulation & Data"
+prev_title: "Wave Propagation"
 next: "/merit-badges/radio/guide/req6/"
-next_title: "FCC, ITU & Call Signs"
-guide_nav:
-  - group_title: "Getting Started"
-    items:
-      - title: "Introduction & Overview"
-        url: "/merit-badges/radio/guide/"
-        is_sub: false
-  - group_title: "Radio Safety"
-    items:
-      - title: "Req 1 — Radio Safety"
-        url: "/merit-badges/radio/guide/req1/"
-        is_sub: false
-  - group_title: "Radio Fundamentals"
-    items:
-      - title: "Req 2a — The Electromagnetic Spectrum"
-        url: "/merit-badges/radio/guide/req2a/"
-        is_sub: true
-      - title: "Req 2b — Radio Basics"
-        url: "/merit-badges/radio/guide/req2b/"
-        is_sub: true
-  - group_title: "How Radio Waves Travel"
-    items:
-      - title: "Req 3 — Wave Propagation"
-        url: "/merit-badges/radio/guide/req3/"
-        is_sub: false
-  - group_title: "Information by Radio"
-    items:
-      - title: "Req 4 — Modulation & Data"
-        url: "/merit-badges/radio/guide/req4/"
-        is_sub: false
-  - group_title: "Radio Hardware & Services"
-    items:
-      - title: "Req 5 — Equipment & Devices"
-        url: "/merit-badges/radio/guide/req5/"
-        is_sub: false
-  - group_title: "Radio Regulation"
-    items:
-      - title: "Req 6 — FCC, ITU & Call Signs"
-        url: "/merit-badges/radio/guide/req6/"
-        is_sub: false
-  - group_title: "Cell Phones"
-    items:
-      - title: "Req 7 — Cellular Technology"
-        url: "/merit-badges/radio/guide/req7/"
-        is_sub: false
-  - group_title: "Amateur & Professional Radio"
-    items:
-      - title: "Req 8 — Choose Your Option"
-        url: "/merit-badges/radio/guide/req8/"
-        is_sub: false
-  - group_title: "Option A: Amateur Radio"
-    items:
-      - title: "Req 8a — Amateur Radio Overview"
-        url: "/merit-badges/radio/guide/req8a/"
-        is_sub: false
-      - title: "Req 8a1 — Why Amateur Radio Exists"
-        url: "/merit-badges/radio/guide/req8a1/"
-        is_sub: true
-      - title: "Req 8a2 — License Classes"
-        url: "/merit-badges/radio/guide/req8a2/"
-        is_sub: true
-      - title: "Req 8a3 — Q Signals & Terms"
-        url: "/merit-badges/radio/guide/req8a3/"
-        is_sub: true
-      - title: "Req 8a4 — Emergency Calls"
-        url: "/merit-badges/radio/guide/req8a4/"
-        is_sub: true
-      - title: "Req 8a5 — Transceivers & Repeaters"
-        url: "/merit-badges/radio/guide/req8a5/"
-        is_sub: true
-      - title: "Req 8a6 — Make a Contact"
-        url: "/merit-badges/radio/guide/req8a6/"
-        is_sub: true
-  - group_title: "Option B: Radio Broadcasting"
-    items:
-      - title: "Req 8b — Broadcasting Overview"
-        url: "/merit-badges/radio/guide/req8b/"
-        is_sub: false
-      - title: "Req 8b1 — Broadcast Regulations"
-        url: "/merit-badges/radio/guide/req8b1/"
-        is_sub: true
-      - title: "Req 8b2 — Produce a Program"
-        url: "/merit-badges/radio/guide/req8b2/"
-        is_sub: true
-      - title: "Req 8b3 — Log Broadcast Stations"
-        url: "/merit-badges/radio/guide/req8b3/"
-        is_sub: true
-      - title: "Req 8b4 — Broadcasting Terms"
-        url: "/merit-badges/radio/guide/req8b4/"
-        is_sub: true
-      - title: "Req 8b5 — Alternative Platforms"
-        url: "/merit-badges/radio/guide/req8b5/"
-        is_sub: true
-  - group_title: "Option C: Shortwave Listening"
-    items:
-      - title: "Req 8c — Shortwave Overview"
-        url: "/merit-badges/radio/guide/req8c/"
-        is_sub: false
-      - title: "Req 8c1 — Shortwave Listening Sessions"
-        url: "/merit-badges/radio/guide/req8c1/"
-        is_sub: true
-      - title: "Req 8c2 — Medium-Wave Listening"
-        url: "/merit-badges/radio/guide/req8c2/"
-        is_sub: true
-      - title: "Req 8c3 — Compare Day & Night Logs"
-        url: "/merit-badges/radio/guide/req8c3/"
-        is_sub: true
-      - title: "Req 8c4 — Why Distant Stations Appear at Night"
-        url: "/merit-badges/radio/guide/req8c4/"
-        is_sub: true
-      - title: "Req 8c5 — Smartphone Listening"
-        url: "/merit-badges/radio/guide/req8c5/"
-        is_sub: true
-  - group_title: "Option D: Direction Finding"
-    items:
-      - title: "Req 8d — Direction Finding Overview"
-        url: "/merit-badges/radio/guide/req8d/"
-        is_sub: false
-      - title: "Req 8d1 — What Is ARDF?"
-        url: "/merit-badges/radio/guide/req8d1/"
-        is_sub: true
-      - title: "Req 8d2 — Frequencies & Equipment"
-        url: "/merit-badges/radio/guide/req8d2/"
-        is_sub: true
-      - title: "Req 8d3 — Build a Directional Antenna"
-        url: "/merit-badges/radio/guide/req8d3/"
-        is_sub: true
-      - title: "Req 8d4 — Participate in a Fox Hunt"
-        url: "/merit-badges/radio/guide/req8d4/"
-        is_sub: true
-      - title: "Req 8d5 — Map Your Hunt"
-        url: "/merit-badges/radio/guide/req8d5/"
-        is_sub: true
-  - group_title: "Option E: FRS & GMRS"
-    items:
-      - title: "Req 8e — FRS & GMRS Overview"
-        url: "/merit-badges/radio/guide/req8e/"
-        is_sub: false
-      - title: "Req 8e1 — FRS vs. GMRS vs. Others"
-        url: "/merit-badges/radio/guide/req8e1/"
-        is_sub: true
-      - title: "Req 8e2 — FRS/GMRS Details"
-        url: "/merit-badges/radio/guide/req8e2/"
-        is_sub: true
-      - title: "Req 8e3 — Use Radios in the Field"
-        url: "/merit-badges/radio/guide/req8e3/"
-        is_sub: true
-  - group_title: "Radio Careers"
-    items:
-      - title: "Req 9 — Choose Career or Hobby"
-        url: "/merit-badges/radio/guide/req9/"
-        is_sub: false
-      - title: "Req 9a — Research a Radio Career"
-        url: "/merit-badges/radio/guide/req9a/"
-        is_sub: true
-      - title: "Req 9b — Radio as Hobby or Service"
-        url: "/merit-badges/radio/guide/req9b/"
-        is_sub: true
-  - group_title: "Beyond the Badge"
-    items:
-      - title: "Extended Learning"
-        url: "/merit-badges/radio/guide/extended-learning/"
-        is_sub: false
+next_title: "Diagrams & Hardware"
 ---
 
 {{< drg/requirement number="5" />}}
 
-This requirement moves from theory to hardware. You'll learn the difference between block diagrams and schematics, draw a station block diagram, catalog the radio devices you use every day, and understand two important applications: NOAA Weather Radio and RFID.
+A raw radio wave by itself carries no information — it's just a steady oscillation. To send a voice, a song, or a data file, you have to modify ("modulate") the wave in a way that encodes the information. This requirement covers the classic analog methods, modern digital standards, the relationship between encoding and range, and how wireless compares to wired connections.
 
 ---
 
-## Requirement 5a: Block Diagrams vs. Schematics
+## Requirement 5a: Modulation Methods
 
-{{< drg/requirement number="5a" />}}
+{{< drg/inherited-requirement number="5a" req_path="5.a" />}}
 
-| Feature | Block Diagram | Schematic Diagram |
-|---------|--------------|-------------------|
-| **Purpose** | Shows the overall flow and organization of a system | Shows the exact electrical connections between individual components |
-| **Level of detail** | High-level; each block represents a major functional stage | Component-level; shows every resistor, capacitor, transistor, and wire |
-| **Symbols** | Simple labeled boxes connected by arrows | Standardized electronic symbols (zigzag for resistor, parallel lines for capacitor, etc.) |
-| **Who uses it** | Anyone trying to understand how a system fits together | Engineers and technicians who need to build or repair the circuit |
-| **Analogy** | A road map showing cities and highways | A street-by-street navigation guide showing every turn |
+### Continuous Wave (CW) — Morse Code
 
-**For your counselor:** A block diagram is like describing a recipe by listing the steps ("chop vegetables, heat oil, stir-fry, plate"). A schematic is like listing every ingredient, measurement, temperature, and timing detail.
+The simplest method: the transmitter is turned on and off in patterns of short and long bursts (dots and dashes) to spell out characters in Morse code. No voice, no music — just the presence or absence of a signal. CW is extremely efficient and can be decoded even when signals are very weak, which is why it remains popular with amateur radio operators for long-distance contacts.
+
+### Amplitude Modulation (AM)
+
+The **amplitude** (strength) of the carrier wave is varied to match the shape of the audio signal. When the announcer's voice gets louder, the carrier wave gets taller; when the voice gets quieter, the carrier shrinks. AM is simple and requires relatively narrow bandwidth, but it's vulnerable to electrical noise (lightning, motors, power lines) because noise also changes signal amplitude.
+
+### Frequency Modulation (FM)
+
+The **frequency** of the carrier wave is varied to match the audio signal. The amplitude stays constant. Because most electrical noise affects amplitude rather than frequency, FM is much more resistant to static and interference than AM. This is why FM radio sounds cleaner than AM. The trade-off: FM requires more bandwidth per channel.
+
+### Single Sideband (SSB)
+
+AM actually generates three parts: a carrier wave and two mirror-image "sidebands" that contain the actual information. SSB strips away the carrier and one sideband, transmitting only the remaining sideband. This saves power and bandwidth — roughly half the bandwidth and less than one-sixth the power of full AM for the same voice quality. SSB is the workhorse mode for long-distance voice communication on HF amateur and marine radio.
+
+### Frequency Hopping
+
+Instead of staying on one frequency, the transmitter rapidly jumps between many frequencies in a pattern known to both the transmitter and receiver. This makes the signal extremely difficult to intercept or jam and reduces interference. Modern Bluetooth and some military systems use frequency hopping. The concept was co-invented by actress Hedy Lamarr and composer George Antheil during World War II.
 
 {{< drg/video
-    title="How to Read a Schematic — RimstarOrg"
-    url="https://www.youtube.com/watch?v=_HZ-EQ8Hc8E" >}}
+    title="All Modulation Types Explained in 3 Minutes — Wireless Explained"
+    url="https://www.youtube.com/watch?v=c3eMoHuPRy0" >}}
+
+{{< drg/did-you-know >}}
+Hedy Lamarr — the 1940s Hollywood star — co-patented frequency-hopping spread spectrum technology in 1942 to help the Navy guide torpedoes without enemy jamming. Her idea was ahead of its time and wasn't widely adopted until decades later, but it's now foundational to Bluetooth, Wi-Fi, and military radio.
+{{< /drg/did-you-know >}}
 
 ---
 
-## Requirement 5b: Radio Station Block Diagram
+## Requirement 5b: Digital vs. Analog
 
 {{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
-Here's what each component does:
+Analog systems (AM, FM) transmit a continuous signal that degrades gradually with distance and interference — the farther you are, the noisier the signal gets. Digital systems convert information into binary data (1s and 0s) before transmission and add **error correction** — extra data bits that let the receiver detect and fix errors caused by noise and interference.
 
-| Component | Function |
-|-----------|----------|
-| **Microphone** | Converts sound waves (your voice) into an electrical audio signal |
-| **Transmitter** | Takes the audio signal and modulates it onto a radio-frequency carrier wave |
-| **Amplifier** | Boosts the modulated RF signal to a power level sufficient to reach distant receivers |
-| **Feedline** | A cable (typically coaxial cable) that carries the amplified RF signal from the transmitter to the antenna with minimal loss |
-| **Antenna** | Converts the electrical RF signal into electromagnetic waves that radiate into space |
-| **Receiver** | Captures incoming radio waves via the antenna and demodulates them back into an audio signal |
-| **Speaker** | Converts the electrical audio signal back into sound waves you can hear |
-| **Transceiver** | A combined transmitter and receiver in one unit — most modern ham radios are transceivers |
+### Why Digital Is More Reliable
 
-### Drawing Your Diagram
+- **Error correction:** If a few bits are corrupted in transit, the receiver can reconstruct the original data perfectly. Analog signals have no equivalent — noise is permanent.
+- **Compression:** Digital signals can be compressed, allowing more information to fit in the same bandwidth.
+- **Encryption:** Digital signals can be encrypted for privacy — far harder to achieve with analog.
+- **Graceful vs. harsh degradation:** An analog signal gets progressively noisier. A digital signal stays perfect until the error rate exceeds what correction can handle — then it drops out entirely ("cliff effect"). For most practical purposes, this means digital is either clear or silent, with no middle ground of static.
 
-1. Start with the **microphone** on the left.
-2. Draw an arrow into the **transceiver** box (which contains both the transmitter and receiver).
-3. From the transceiver, draw an arrow through an **amplifier** box.
-4. From the amplifier, draw an arrow through the **feedline** to the **antenna**.
-5. Show the return path: antenna → feedline → transceiver (receiver section) → **speaker**.
-6. Label every box and every arrow showing signal flow direction.
-
-{{< drg/image src="images/station-signal-paths.avif" alt="A radio station as blocks. Sending: mic, transmitter, amplifier, switch, feedline, antenna. Receiving: antenna, feedline, switch, receiver, speaker. The transmitter and the receiver are both inside a box marked transceiver." caption="The switch is set to send. It connects the one feedline and antenna to one path at a time." >}}
-
-{{< drg/tip >}}
-A transceiver contains both a transmitter and a receiver, but you should still draw the transmitter and receiver as separate blocks inside the transceiver box. This shows your counselor that you understand the transceiver is two functions in one chassis.
-{{< /drg/tip >}}
+**Bluetooth** uses frequency hopping spread spectrum in the 2.4 GHz band for short-range connections (headphones, speakers, keyboards). **Wi-Fi** uses sophisticated modulation schemes (OFDM) in the 2.4 GHz and 5 GHz bands for high-speed data. **5G** uses advanced encoding across multiple frequency bands (including millimeter wave) for extremely high data rates over cellular networks.
 
 ---
 
-## Requirement 5c: Consumer Radio Devices
+## Requirement 5c: Encoding and Range
 
-{{< drg/requirement number="5c" />}}
+{{< drg/inherited-requirement number="5c" req_path="5.c" />}}
+
+There's a fundamental trade-off in radio: **data rate vs. range**. The more information you try to push through a signal, the shorter the effective range — because higher data rates require wider bandwidth and are more sensitive to noise.
+
+| Method | Typical Range | Data Rate | Why |
+|--------|--------------|-----------|-----|
+| **CW (Morse)** | Worldwide (HF) | ~50 bits/sec | Extremely narrow bandwidth; can be decoded in heavy noise |
+| **SSB voice** | Worldwide (HF) | ~2,400 bits/sec equivalent | Narrow bandwidth, efficient power use |
+| **FM voice** | 30–50 miles (VHF) | ~64 kbits/sec equivalent | Wider bandwidth, line-of-sight required |
+| **Bluetooth** | 30–300 feet | 1–3 Mbits/sec | Very low power, designed for short range |
+| **Wi-Fi** | 100–300 feet indoors | 50–1,000+ Mbits/sec | High bandwidth, but signals attenuate quickly through walls |
+| **5G mmWave** | 500–1,500 feet | 1–10+ Gbits/sec | Extremely high frequency; blocked by buildings, trees, even rain |
+
+The pattern: simpler, narrower signals travel farther; faster, wider signals are limited to shorter ranges.
+
+---
+
+## Requirement 5d: Wi-Fi vs. Wired/Fiber
+
+{{< drg/inherited-requirement number="5d" req_path="5.d" />}}
+
+| Connection Type | Typical Max Data Rate | Latency | Reliability |
+|----------------|----------------------|---------|-------------|
+| **Wi-Fi 6 (802.11ax)** | ~1–2 Gbps (shared among devices) | 5–20 ms | Subject to interference, walls, distance |
+| **Ethernet (Cat 7a)** | 10 Gbps (dedicated) | <1 ms | Very reliable; physical connection required |
+| **Fiber optic** | 10–100+ Gbps | <1 ms | Extremely reliable; immune to RF interference |
+
+**Key points for your counselor discussion:**
+
+- Wi-Fi is convenient but shares bandwidth among all connected devices and is affected by interference from other Wi-Fi networks, Bluetooth, and microwave ovens.
+- Ethernet and fiber provide dedicated, consistent bandwidth with almost no latency.
+- Fiber optic is the fastest because light travels through glass with virtually no loss — and light waves have a frequency tens of thousands of times higher than Wi-Fi's radio waves, which leaves room for enormous data rates.
+- For most home and office use, Wi-Fi is "good enough." For applications demanding maximum speed and minimum latency (gaming, video editing, data centers), wired connections are superior.
+
+---
+
+## Requirement 5e: Consumer Radio Devices
+
+{{< drg/requirement number="5e" />}}
 
 You interact with radio-based devices far more often than you probably realize. Here's a starter list — aim for at least 10 items in your counselor discussion:
 
@@ -263,31 +136,9 @@ You interact with radio-based devices far more often than you probably realize. 
 
 ---
 
-## Requirement 5d: NOAA Weather Radio
+## Requirement 5f: RFID
 
-{{< drg/requirement number="5d" />}}
-
-**NOAA Weather Radio (NWR)** is a nationwide network of radio stations broadcasting continuous weather information directly from the National Weather Service. It operates on seven VHF frequencies between 162.400 MHz and 162.550 MHz.
-
-### How It Alerts You
-
-- **Continuous broadcast:** NWR stations transmit 24/7, providing current conditions, forecasts, and hazard information for your area.
-- **SAME technology:** Specific Area Message Encoding (SAME) allows weather radios with SAME capability to remain silent until a warning is issued for your specific county or region. When a tornado warning, severe thunderstorm warning, flash flood, or other hazard is issued, the radio automatically activates and broadcasts the alert — even at 3 a.m.
-- **All-hazards alerting:** NWR also broadcasts non-weather emergencies like AMBER alerts, chemical spills, and national security events through the Emergency Alert System (EAS).
-
-### Why It Matters for Scouts
-
-Cell phone alerts depend on cell towers — which can fail during the very storms that create emergencies. A dedicated NOAA Weather Radio works on batteries, receives signals from high-power transmitters, and is designed to wake you up when danger is approaching. Many Scout leaders carry one in their camp kit.
-
-{{< drg/be-prepared title="Weather Radio for Camp" >}}
-A portable NOAA Weather Radio with SAME capability and battery backup should be part of your troop's standard camping equipment. Program it with your county's SAME code before the trip so it only alerts for your area.
-{{< /drg/be-prepared >}}
-
----
-
-## Requirement 5e: RFID
-
-{{< drg/requirement number="5e" />}}
+{{< drg/requirement number="5f" />}}
 
 **RFID (Radio-Frequency Identification)** uses radio waves to read information from a small electronic tag attached to an object or embedded in a card.
 
@@ -315,9 +166,9 @@ The RFID chip in a U.S. passport stores a digital copy of your photo, name, and 
 
 ---
 
-You've now covered the hardware, devices, and services that make radio practical. Next, you'll learn who controls the airwaves — and why that matters.
+You now understand how information rides on radio waves. Next, you'll look at the actual hardware — the physical equipment that makes a radio station work.
 
 {{< drg/next-page
-    text="Every radio service shares the same electromagnetic spectrum"
-    teaser="Learn how the FCC and ITU keep the airwaves organized, how call signs work, and why the phonetic alphabet exists."
+    text="Information needs hardware to move"
+    teaser="Learn the components of a radio station — from microphone to antenna — and draw how RFID works."
     url="/merit-badges/radio/guide/req6/" >}}

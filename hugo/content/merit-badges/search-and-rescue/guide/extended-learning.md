@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/search-and-rescue/guide/req8b/"
-prev_title: "Req 8b — Volunteer Response Paths"
+prev: "/merit-badges/search-and-rescue/guide/req10b/"
+prev_title: "Hobbies, Volunteering & Healthy Living"
 next: "/merit-badges/search-and-rescue/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

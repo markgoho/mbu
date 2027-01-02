@@ -19,8 +19,8 @@
     },
     {
       "id": "this-is-what-happens-when-we-mine-for-metals",
-      "file": "req6.md",
-      "requirement_path": "6",
+      "file": "req7.md",
+      "requirement_path": "7",
       "video_id": "K6FasptWdeU",
       "title": "This Is What Happens When We Mine for Metals",
       "channel": "Lumina Learning",
@@ -29,13 +29,13 @@
       "url": "https://www.youtube.com/watch?v=K6FasptWdeU",
       "status": "working",
       "relevance": "This introduction connects modern mining with environmental impacts and responsible practices, which supports the page discussion of sustainability, reclamation, and post-mining land use.",
-      "query": "Mining in Society Requirement 6a",
+      "query": "Mining in Society Requirement 7a",
       "trust_score": 5
     },
     {
       "id": "the-history-and-future-of-butte-montana",
-      "file": "req5f.md",
-      "requirement_path": "5.f",
+      "file": "req5e.md",
+      "requirement_path": "5.e",
       "video_id": "_-UA0Bc2_PI",
       "title": "The history and future of Butte, Montana",
       "channel": "CBS Sunday Morning",
@@ -64,8 +64,8 @@
     },
     {
       "id": "damian-palin-mining-minerals-from-seawater",
-      "file": "req7b.md",
-      "requirement_path": "7.b",
+      "file": "req8b.md",
+      "requirement_path": "8.b",
       "video_id": "9Q2hew8759w",
       "title": "Damian Palin: Mining minerals from seawater",
       "channel": "TED",

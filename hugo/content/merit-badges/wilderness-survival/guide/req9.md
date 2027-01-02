@@ -15,7 +15,7 @@ Survival shows love to feature someone eating bugs, berries, or a squirrel cooke
 
 ## Food Is Last on the List
 
-Food is number seven of the [seven priorities of survival](/merit-badges/wilderness-survival/guide/req2/). Being hungry feels bad, but it is not what puts a lost person in danger first. Cold, heat, injuries, and lack of water can all do that much sooner.
+Food is number seven of the [seven priorities of survival](/merit-badges/wilderness-survival/guide/req3/). Being hungry feels bad, but it is not what puts a lost person in danger first. Cold, heat, injuries, and lack of water can all do that much sooner.
 
 - **You have time.** A healthy person can go many days without food. In hot weather, going without water can become dangerous within hours.
 - **You will probably be found first.** Most people who get lost in the backcountry are found within 24 hours, especially when they left a trip plan.
@@ -46,12 +46,12 @@ If you are not absolutely sure what a plant is **and** that it is safe to eat, l
 What about fishing? A hook and a length of line weigh almost nothing, and an insect or a worm can catch a fish. If your other needs are met and the water is right there, it may be worth a try. In most cases, your energy is still better spent on shelter, water, and signals.
 
 {{< drg/tip >}}
-The requirement says it is **usually** not wise. Think about when the answer might change, such as an emergency that lasts many days, or a person who truly knows the plants in that area. Being able to talk about that shows your counselor you understand the reasons.
+The requirement says it is **dangerous**. Be ready to explain why even a hungry person is safer waiting. Someone who truly knows the plants in an area may still choose to eat one they are sure of, but a lost, tired, and worried person makes mistakes.
 {{< /drg/tip >}}
 
 ## What to Do Instead
 
-- **Pack extra food on every trip.** Trail food is one of the Scout Basic Essentials. Bars, nuts, and dried fruit need no cooking.
+- **Pack extra food on every trip.** Trail food is one of the Scout Essentials. Bars, nuts, and dried fruit need no cooking.
 - **Count what you have.** Your group may still have food for camp meals. Share it and make it last.
 - **Rest.** The less energy you use, the less food you need.
 - **Keep drinking water.** Thirst can feel like hunger.

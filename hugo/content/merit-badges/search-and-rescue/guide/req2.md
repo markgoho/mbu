@@ -1,122 +1,189 @@
 ---
-title: "Staying Found and Getting Found"
-layout: "guide"
-group_title: "2. Staying Found and Navigating"
+title: "First-Aid & Scout Essentials Kits"
+layout: guide
+group_title: "2. Kits"
 req_number: "2"
-req_path: "2"
 prev: "/merit-badges/search-and-rescue/guide/req1c/"
-prev_title: "What Goes in an SAR Pack"
+prev_title: "First Aid for Four Injuries"
 next: "/merit-badges/search-and-rescue/guide/req3/"
-next_title: "Reading the Map Like a Searcher"
+next_title: "Staying Found"
 ---
 
-{{< drg/requirement number="2" />}}
+{{< drg/requirement number="2" children="false" />}}
 
-A search that never has to happen is the best kind. These five skills work together: make a real plan, notice how weather changes that plan, know how to signal, practice using your signaling tools, and understand how locator beacons fit into the bigger rescue system.
+You need **two** kits: a **personal first-aid kit** and a **Scout Essentials kit**. You can **assemble** them, which means putting them together yourself, or **inspect** them, which means checking kits you already have. Either way, work from a checklist. Use the two official ones below, or another one that your counselor approves. Then **explain** how you could use the items during search and rescue training.
 
-- **Req 2a:** Prevent getting lost by using a trip plan and the buddy system.
-- **Req 2b:** Match your plan to changing weather and time of day.
-- **Req 2c:** Use signals that search teams can actually notice.
-- **Req 2d:** Practice a signaling mirror instead of just talking about it.
-- **Req 2e:** Learn where a Personal Locator Beacon fits in modern rescue.
+{{< drg/external-link
+    title="Personal, Family, and Troop First Aid Kit Checklist (PDF)"
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist%20Version%20Oct%202026.pdf"
+    description="Scouting America's checklist. Use the personal kit column." >}}
 
-{{< drg/tip >}}
-When counselors hear "staying found," they are usually listening for prevention first and signaling second. A smart trip plan beats a great rescue signal every time.
-{{< /drg/tip >}}
+{{< drg/external-link
+    title="Scout Essentials (PDF)"
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Scout%20Essentials%20Oct26.pdf"
+    description="Scouting America's list for a day hike and for a backpacking trip, with the hazard each item deals with." >}}
 
-## Requirement 2a
+### How to Inspect a Kit
+
+1. Empty everything onto a table.
+2. Check each item against the list. Mark what is missing.
+3. Look at dates, batteries, and packages. Replace what is old, torn, or used.
+4. Ask whether it fits the trip, the season, and **you**.
+5. Pack it again so the things you need fastest are on top.
+
+---
+
+## Requirement 2a: Personal First-Aid Kit
 
 {{< drg/requirement number="2a" />}}
 
-A trip plan is a written answer to the question, "Where are we going, when should we be back, and what should someone do if we are late?" It helps you stay found because it forces you to think ahead. It helps you get found because it gives rescuers a starting point.
 
-A good trip plan usually includes route, destination, departure time, expected return time, who is going, emergency contacts, and any alternate plans. If you change the plan, tell the person holding it. A perfect plan that stays in your backpack does not help anyone.
+Your first aid kit should be small enough to fit in a pocket or backpack pouch, but comprehensive enough to handle common injuries.
 
-The buddy system adds a second safety net. Buddies notice if one person is lagging, getting confused, overheating, or wandering off. They also give rescuers better information if someone does go missing.
+### Essential Items
 
-{{< drg/checklist title="What belongs in a trip plan" subtitle="The clearer the plan, the smaller the search area if something goes wrong" >}}
+**Bandages & Wound Care:**
+- Adhesive bandages (various sizes)
+- Disposable gloves (non-latex)
+- Sterile gauze pads (2x2" and 4x4")
+- Roller bandage
+- Medical tape
+- Soap or cleansing wipes
+- Antibiotic ointment (small tube)
+- Antiseptic wipes or alcohol prep pads
+- Tweezers (splinters, ticks)
 
-- **Where:** Trail, route, destination, and likely turn-around point.
-- **When:** Departure time, checkpoints if useful, and expected return time.
-- **Who:** Everyone in the group plus emergency contacts.
-- **What if delayed:** The time when the home contact should start calling for help.
-  {{< /drg/checklist >}}
+**Pain & Inflammation:**
+- Pain reliever (ibuprofen or acetaminophen)
+- Antihistamine (for allergies, insect bites)
+- Hydrocortisone cream (1%) for itch
 
-## Requirement 2b
+**Specialized Items:**
+- Elastic bandage (for sprains)
+- Triangular bandage (sling or securing large wound)
+- Moleskin or blister treatment
+- Nail clippers (small)
+
+**Personal Medications:**
+- Any prescription medications you take
+- Epinephrine auto-injector (such as an EpiPen), if one is prescribed for you
+
+Talk with a parent or guardian before you pack or take any medicine, even one sold without a prescription. Never give your medicine to someone else.
+
+### Organization Tips
+
+- Keep everything in a waterproof pouch or bag
+- Label items clearly
+- Check expiration dates periodically
+- Replace used items after each trip
+- Keep a simple instruction card (basic first aid steps)
+
+---
+
+## Requirement 2b: Scout Essentials Kit
 
 {{< drg/requirement number="2b" />}}
 
-Weather changes where you can travel, how fast you can move, what gear you need, and how visible you will be. A route that feels easy on a cool spring morning can become dangerous in afternoon heat, winter ice, monsoon lightning, or an early sunset.
+The Scout Essentials are the things to carry on every outing. The official list sorts them into systems. Some are **personal**, so each Scout carries their own. Others can be **shared** by a group. If your kit has to work when you are alone, carry the shared ones too.
 
-Seasonal weather affects larger choices: snowpack, swollen creeks, hunting seasons, fire restrictions, heat risk, and daylight hours. Daily weather affects tactical choices: when to start, whether to take exposed ridges, how much water to carry, and whether fog or storms may block visibility.
+| System | For a day hike | How it helps you survive |
+|---|---|---|
+| Emergency communication | Whistle | Calls searchers, and answers them |
+| Hydration | 2 to 4 liters of water | Keeps you thinking clearly and able to move |
+| Nutrition | Trail food, lunch, and snacks | Gives energy and lifts your spirits |
+| Illumination | LED headlamp or flashlight | Lets you work after dark, and signal |
+| Shelter | Space blanket | Blocks wind and rain and holds in heat |
+| Environmental protection | Extra clothes and rain gear | Your first shelter is what you wear |
+| Transportation | Backpack | Keeps your hands free and your gear together |
+| Personal care | Personal care kit | Keeps you clean and healthy |
+| First aid | First-aid kit | Stops a small problem from growing |
+| Sun protection | Sunscreen and sunglasses | Prevents sunburn and sore eyes, in snow too |
+| Bug protection | Insect repellent | Keeps off ticks and mosquitoes that carry disease |
+| Navigation | Map and compass | Helps you avoid getting lost |
+| Fire | A way to start a fire, and tinder | Warms you, dries clothes, boils water, and signals |
+| Tools | Knife | Cuts cord, shavings, and bandages |
+| Gear repair | Repair kit | Keeps your other gear working |
+| Time keeping | Watch or clock | Tells you how much daylight is left |
+| Planning | Trip plan | Tells people where to look for you |
 
-The merit badge pamphlet warns Scouts to know the weather where they are going and to understand how quickly it can change. That is why trip plans should include forecast checks and backup decisions, not just a destination.
+You may know the older list of **ten** Scout Basic Essentials. It covers most of the same jobs. The newer list adds some, such as a whistle and a space blanket, so check which one your counselor wants.
 
-| Condition | Trip-plan change it may require |
-| --- | --- |
-| Hot weather | Earlier start, more water, more shade breaks |
-| Thunderstorms | Avoid ridges, lakes, and exposed high ground |
-| Cold rain | Add insulation, rain gear, and emergency shelter |
-| Short winter daylight | Shorter route and firmer turnaround time |
+### Fit It to Your Trip
 
-## Requirement 2c
+The official list has a second column for backpacking trips. It adds a signal mirror, a phone with a charger, a personal locator beacon, a water filter, more light, and more shelter. Also think about:
 
-{{< drg/requirement number="2c" />}}
+- **Cold weather:** a wool hat, gloves, dry socks, and more insulation
+- **Hot, dry weather:** more water, long light clothing, and a hat with a wide brim
+- **Wet weather:** a waterproof bag for dry clothes
 
-A good signal is noticeable, repeatable, and easy to interpret as human-made. Searchers on foot may hear a whistle or see bright fabric. Air crews may notice movement, reflective flashes, or large ground-to-air signals. Water teams may notice color contrast, strobe lights, or paddle and hand motions.
+### How It Helps in SAR Training
 
-Useful signals include:
+These items do two jobs in this badge. They keep **you** safe while you search, and they show you what a **lost Scout** might have. If the missing person carried a whistle, your team knows to stop and listen. If they had a space blanket, your team looks for something shiny.
 
-- **Sound:** Whistle blasts carry farther than yelling and use less energy. Three of anything, such as three blasts, is a call for help.
-- **Light:** Flashlights, headlamps, or mirror flashes work well in open areas.
-- **Movement:** Waving a bright jacket or tarp can catch attention.
-- **Ground signals:** Large shapes in open terrain can help aircraft see you.
+Search teams carry the same essentials, and more of them:
 
-{{< drg/be-prepared title="You hear a helicopter but cannot see the crew looking your way" >}}
-Stay in the most open safe spot nearby. Use your whistle and mirror, then wave a bright item in a steady pattern. Do not run under the aircraft or move into dangerous terrain just to be seen.
+| Hazard for searchers | What they add |
+|---|---|
+| A search that runs into the night | Two lights, spare batteries, and food for 24 hours |
+| Losing touch with the base | A radio, a GPS unit, a notebook, and a pencil |
+| Branches, falls, and traffic | Eye protection, gloves, a helmet, and a bright vest |
+| Finding someone hurt or cold | Extra first-aid supplies and a second blanket |
 
-- **First:** Make yourself bigger and brighter.
-- **Next:** Repeat the same signal instead of trying five different ones.
-- **Then:** Stay put so the crew can relocate you.
-  {{< /drg/be-prepared >}}
+### Keep Some of It in Your Pockets
 
-## Requirement 2d
+If you get separated from your pack, only the things on your body can help you. Keep a whistle, a space blanket, and a way to start a fire in your pockets.
 
-{{< drg/requirement number="2d" />}}
+---
 
-A signaling mirror is one of the best daylight tools for long-distance signaling because the flash can travel much farther than your voice. To use one well, face the sun, make a bright spot with the mirror, and sweep that flash across the target such as an aircraft, distant ridge, boat, or search team.
+## Explain How You Would Use the Items
 
-If your mirror has a sighting hole, hold it near your eye and align the reflected bright spot with the target. If it does not, practice aiming by watching where the reflected light lands. The key is not random waving. You want controlled flashes that pass across the rescuer’s line of sight.
+When you show your counselor your kits, pick up each item and explain the purpose of each item and how you'd use it:
 
-{{< drg/image src="images/signal-mirror-aiming.avif" alt="Scout using a signaling mirror and sighting hole to aim sunlight toward a distant search aircraft" >}}
+**First aid kit example:** "These gloves protect me when I help someone who is bleeding. This gauze goes on a cut, and I press on it to stop the bleeding. This elastic bandage supports a sprained ankle. These tweezers remove ticks and splinters. My antihistamine helps with itching, but trouble breathing after a sting needs epinephrine and 911."
 
-## Requirement 2e
-
-{{< drg/requirement number="2e" />}}
-
-A Personal Locator Beacon is an emergency device that sends a distress signal through a satellite system when activated. Unlike a normal text message, it is built for rescue, not everyday communication. Many PLBs also transmit location information from an internal GPS receiver, which helps rescuers narrow the search area faster.
-
-A PLB does not replace judgment, navigation, or a trip plan. It is a last-resort emergency tool for serious situations.
-
-The Air Force Rescue Coordination Center coordinates many inland federal search-and-rescue missions in the United States. In the merit badge pamphlet resources section, the AFRCC appears as one of the key organizations connected to rescue coordination. For a Scout-level explanation, think of AFRCC as part of the system that helps route beacon alerts and connect the right rescue agencies to the incident.
-
-{{< drg/safety-first >}}
-Never activate a PLB just because you are delayed or uncomfortable. It is for real emergencies where rescue help is needed.
-{{< /drg/safety-first >}}
-
-{{< drg/external-link
-    title="NOAA — Emergency Distress Beacons"
-    url="https://www.sarsat.noaa.gov/emergency-406-beacons/"
-    description="How personal locator beacons and other 406 MHz beacons work, and why to register yours." >}}
+**Scout Essentials example:** "This space blanket holds in body heat and weighs almost nothing. If I had to stay out, I'd wrap it around me and sit on my pack. My whistle works in fog, trees, and the dark, so I'd blow three blasts. With this headlamp I can finish a shelter after sunset."
 
 {{< drg/external-link
-    title="Air Force Rescue Coordination Center"
-    url="https://www.1af.acc.af.mil/Units/AFRCC/"
-    description="Official overview of the inland search-and-rescue coordination center referenced in the merit badge pamphlet." >}}
+    title="First Aid Kit Buying Guide"
+    url="https://scoutlife.org/video-audio/4937/first-aid-kit-buying-guide/"
+    description="ScoutLife article on choosing and building first aid kits." >}}
 
-In Req 1b, you looked at the gear that helps you stay safe. Now take that prevention mindset into navigation and map reading, where searchers turn scattered clues into a clear picture of terrain and movement.
+## Practice Using Your Kit
+
+Don't wait until an emergency to learn how to use your kit. Practice at home:
+
+- Wrap a sprained ankle with the elastic bandage
+- Use tweezers to remove a splinter
+- Apply a bandage to a minor cut
+- Light a fire with your fire starter, with an adult's permission and in a safe place
+- Use your headlamp in darkness
+- Purify water using your treatment method
+- Use your signal mirror in sunlight
+
+Familiarity breeds confidence. You want your items to be second nature when you really need them.
+
+{{< drg/be-prepared title="You Need to Treat a Blister Immediately" >}}
+You're 5 miles into a hike and feel a hot spot forming on your heel.
+
+- **Stop immediately.** Don't push through. Early treatment prevents a serious blister.
+- **Clean and dry the area.** Change into dry socks if yours are damp.
+- **Cover it:** Put moleskin over the hot spot. If a blister has already formed, cut a donut shape so the hole goes around it.
+- **Tape the area:** Use medical tape to secure it and prevent further rubbing.
+- **Keep monitoring:** Check the area regularly. If a blister forms despite prevention, treat it.
+- **Keep hiking if it feels good.** If it still rubs, stop and fix it again.
+
+Without your first aid kit, a hot spot becomes a painful blister that ends your hike. With it, you keep going.
+{{< /drg/be-prepared >}}
+
+{{< drg/did-you-know >}}
+The items in a good kit rarely get used on any single trip. But the Scout who carries one is prepared for the unexpected, while the Scout without one is vulnerable. Over a lifetime of outdoor adventures, that difference is huge.
+{{< /drg/did-you-know >}}
+
+{{< drg/tip >}}
+Store your kits in locations where you'll actually have them—one in your backpack, one in the family car, one at home. Heat can ruin medicine, so don't leave it in a hot car. If a kit is not with you, it can't help you.
+{{< /drg/tip >}}
 
 {{< drg/next-page
-    text="Move from trip plans and signals to map skills."
-    teaser="Learn how searchers read maps, coordinates, bearings, and containment areas."
+    text="Your kits are ready"
+    teaser="Learn which survival job comes first, and why."
     url="/merit-badges/search-and-rescue/guide/req3/" >}}

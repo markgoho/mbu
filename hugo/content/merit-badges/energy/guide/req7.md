@@ -1,59 +1,84 @@
 ---
-title: "Choose Five Energy Systems"
+title: "Energy of the Future"
 layout: "guide"
-group_title: "7. Choose Five Systems"
+group_title: "7. Future Energy Sources"
 req_number: "7"
 req_path: "7"
 prev: "/merit-badges/energy/guide/req6/"
-prev_title: "Energy by the Numbers"
-next: "/merit-badges/energy/guide/req7a/"
-next_title: "Biomass & Waste-to-Energy"
+prev_title: "Energy Use Today"
+next: "/merit-badges/energy/guide/req8/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7" />}}
 
-You must choose exactly **five** of the nine options in this requirement. This page is here to help you decide which five will give you the strongest comparison and the most interesting discussion with your counselor.
+Every energy source you know was once a strange new idea. Here you find out what engineers are working on, and then you take a turn.
 
-## Your Options
+## Requirement 7a
 
-- **[Req 7a — Biomass & Waste-to-Energy](/merit-badges/energy/guide/req7a/)**: Learn how plants, food waste, and garbage can become fuel, heat, or electricity — and why pollution control matters.
-- **[Req 7b — Combined Heat and Power](/merit-badges/energy/guide/req7b/)**: See how one fuel source can produce electricity and useful heat at the same time for greater overall efficiency.
-- **[Req 7c — Modern Fossil Fuel Plants](/merit-badges/energy/guide/req7c/)**: Explore how engineers squeeze more efficiency out of coal and natural gas systems while trying to reduce emissions.
-- **[Req 7d — Fuel Cells](/merit-badges/energy/guide/req7d/)**: Study a technology that makes electricity electrochemically instead of by burning fuel.
-- **[Req 7e — Geothermal Power](/merit-badges/energy/guide/req7e/)**: Investigate how Earth’s internal heat can be turned into useful power.
-- **[Req 7f — Nuclear Power](/merit-badges/energy/guide/req7f/)**: Compare how advanced reactor designs aim for high output with strong safety systems.
-- **[Req 7g — Solar Power Systems](/merit-badges/energy/guide/req7g/)**: Look at how panels, tracking systems, storage, and improved materials help capture more sunlight.
-- **[Req 7h — Ocean Energy Systems](/merit-badges/energy/guide/req7h/)**: Explore how tides, waves, and ocean temperature differences can be used — and why the ocean is such a tough engineering environment.
-- **[Req 7i — Wind Turbines](/merit-badges/energy/guide/req7i/)**: Learn how larger rotors, better controls, and smarter siting help turbines capture more energy from moving air.
+{{< drg/requirement number="7a" />}}
 
-## How to Choose
+*Emerging* means it is new and still being developed. The requirement asks about **two** jobs, so look for at least one technology for each.
 
-{{< drg/checklist title="Choosing your five" subtitle="Compare the options before you commit" >}}
-- **Time and familiarity**: Solar, wind, fossil fuel plants, and nuclear often have lots of easy-to-find background information.
-- **Most different from each other**: Choosing a mix like solar, nuclear, biomass, fuel cells, and ocean energy gives you stronger comparison points than choosing five very similar systems.
-- **What you will gain**: Some options teach grid-scale power generation, some teach waste reduction, and some teach cutting-edge technology.
-- **Where trade-offs stand out**: Nuclear, fossil fuels, biomass, and ocean energy are especially strong if you want rich discussions about environment, safety, and cost.
-{{< /drg/checklist >}}
+### Generating energy
+
+- **Small modular reactors:** nuclear plants built from factory-made parts
+- **Fusion:** joining atoms, the way the Sun does. Laboratories have done it for an instant, but nobody has a power plant yet.
+- **Enhanced geothermal:** making cracks in hot, dry rock so that geothermal works in more places
+- **Floating wind turbines:** wind farms in water too deep for a tower on the bottom
+- **Wave and tidal machines:** power from the sea
+- **Better solar cells:** two layers that each catch different colors of light
+
+### Distributing energy
+
+- **Grid batteries:** store power when there is extra, and release it when people need it
+- **Smart grids:** sensors and computers that find problems and balance supply with demand
+- **Microgrids:** a hospital, a town, or a base that can run on its own when the main grid fails
+- **High-voltage direct current lines:** move power a long way with less loss
+- **Hydrogen:** made with electricity, then stored or piped to where it is needed
+- **Cars that give back:** electric cars that can power a house in an outage
+
+### What to find out
+
+For each one you choose, answer four questions:
+
+1. How does it work, in two or three sentences?
+2. What problem does it solve?
+3. What is still hard about it? Think of cost, safety, and the environment.
+4. Is anyone using it yet?
+
+{{< drg/video
+    title="Charting America's Energy Technology Future (video)"
+    url="https://youtu.be/RnMHLzFQljA" >}}
+
+{{< drg/external-link
+    title="Future Energy Technology: NSF (website)"
+    url="https://www.nsf.gov/focus-areas/energy"
+    description="Energy research supported by the U.S. National Science Foundation." >}}
 
 {{< drg/tip >}}
-If you are unsure, start with one familiar system, one renewable system, one nonrenewable system, one emerging technology, and one “wild card.” That gives you the clearest contrasts.
+Check the date on everything you read. In this field, an article from five years ago may describe something that is now in use, or that was given up.
 {{< /drg/tip >}}
 
-### A balanced set many Scouts could use
+## Requirement 7b
 
-One strong five-option mix is:
+{{< drg/requirement number="7b" />}}
 
-- solar power systems
-- wind turbines
-- nuclear power plants
-- combined heat and power
-- fuel cells
+There is no wrong idea here, but there should be real thinking behind it. Start with a **problem**, not a gadget. What energy around you goes unused? Who does not have enough?
 
-That group gives you a nice spread across mature systems, newer systems, renewable and nonrenewable sources, and very different engineering approaches.
+1. **Name the problem.** "Our camp runs a noisy generator all night."
+2. **Pick the source.** Sun, wind, water, waste heat, people walking, or something else.
+3. **Show how it works.** Draw it, and label each change in energy.
+4. **Say how the energy gets to people,** and where it is stored.
+5. **Be honest.** What would it cost? What could go wrong? What does it do to the environment?
 
-You have your menu of options. Next comes the first one: how biomass digesters and waste-to-energy plants try to turn materials people often throw away into useful power.
+A labeled drawing is enough. You could also make a model, a comic, or a slide.
+
+### An example
+
+*Problem:* The trail lights at camp need new batteries every month. *Solution:* Put a small solar panel and a rechargeable battery on each light, with a sensor that dims it when nobody is near. *Energy path:* light → electrical → chemical (stored) → electrical → light. *Hard part:* shade from the trees, so some panels go on poles in the clearing, with a wire.
 
 {{< drg/next-page
-    text="You have compared the nine options and can now pick the five that make the strongest set"
-    teaser="Start with biomass and waste-to-energy systems, where trash and organic material can become fuel, heat, or electricity."
-    url="/merit-badges/energy/guide/req7a/" >}}
+    text="You have designed an energy solution of your own."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/energy/guide/req8/" >}}

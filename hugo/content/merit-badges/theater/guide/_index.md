@@ -4,10 +4,10 @@ layout: guide
 badge_name: "Theater"
 group_title: "Getting Started"
 next: "/merit-badges/theater/guide/req1/"
-next_title: "Watching & Reviewing Plays"
+next_title: "Jobs in the Theater"
 ---
 
-The lights dim. The audience goes quiet. A single spotlight hits the stage — and a whole new world comes to life. That is the magic of theater, and it has been captivating people for thousands of years. The Theater merit badge invites you to step into that world, whether you want to perform under the lights, build the sets behind the scenes, or write the story that brings everyone together.
+The lights dim. The audience goes quiet. A single spotlight hits the stage — and a whole new world comes to life. That is the magic of theater, and it has been captivating people for thousands of years. The Theater merit badge invites you to step into that world, whether you want to perform under the lights, run the sound board, or find out who makes it all happen.
 
 Theater is one of the few art forms where everything happens live, right in front of you. There are no second takes, no editing, no filters. It takes teamwork, creativity, and courage — qualities that make you a better Scout and a better person.
 
@@ -34,7 +34,7 @@ Today, theater is everywhere. Broadway in New York City is the heart of American
 
 ---
 
-**Get Ready!** Whether you dream of standing in the spotlight, designing a dazzling set, or writing a story that moves people to tears, theater has a place for you. Every role matters — from the lead actor to the person running the sound board. Let's raise the curtain and get started!
+**Get Ready!** You will learn the jobs and how to stay safe, watch a play and a musical, and then do a real job on a real show. Whether you dream of the spotlight or would rather wear black and stay out of sight, theater has a place for you. Every role matters — from the lead actor to the person running the sound board. Let's raise the curtain and get started!
 
 {{< drg/image src="images/theater-stage-spotlight.avif" alt="A theater stage seen from the audience, framed by a wide arch and red curtains, with four young actors rehearsing on a living-room set" >}}
 
@@ -70,4 +70,4 @@ Some theater breaks all the rules. Experimental theater might use unusual stagin
 
 ---
 
-{{< drg/next-page text="Now that you know what theater is all about" teaser="Learn how to watch plays with a critical eye and write reviews that show real understanding." url="/merit-badges/theater/guide/req1/" >}}
+{{< drg/next-page text="Now that you know what theater is all about" teaser="Meet the people who make a show, from the writer to the crew." url="/merit-badges/theater/guide/req1/" >}}

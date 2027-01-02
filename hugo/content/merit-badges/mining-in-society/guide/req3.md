@@ -14,9 +14,37 @@ next_title: "Why Abandoned Mines Are Dangerous"
 
 This requirement is about matching a hazard to the tool or habit that reduces it. Mines can involve falling rock, moving equipment, dust, loud noise, low visibility, unstable ground, poor air, and emergency situations where every second matters. Good mine safety is not one single rule. It is layers of protection working together.
 
-## Requirement 3a
+## Requirement 3a: Three Hazards, Three Ways Each
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
+{{< drg/requirement number="3a" />}}
+
+Pick **three** hazards. For **each** one, find **three** ways to make it less risky. That makes nine ideas in all. A chart keeps them in order.
+
+Safety experts rank ways to reduce risk from the strongest to the weakest. They call it the **hierarchy of controls**:
+
+1. **Eliminate it:** Remove the hazard completely.
+2. **Substitute:** Use something less dangerous instead.
+3. **Engineering controls:** Put a machine, a wall, or a fan between people and the hazard.
+4. **Administrative controls:** Change how people work, with rules, training, signs, and shorter shifts.
+5. **PPE:** Protect the person with gear.
+
+Why is PPE last? The hazard is still there, and the gear only works if everyone wears it correctly every time.
+
+| Hazard | Stronger | In between | Weaker |
+|---|---|---|---|
+| **Falling rock** | Use remote-controlled machines, so nobody stands under the loose roof | Hold the roof up with long steel bolts | Wear a hard hat |
+| **Harmful dust** | Spray water where the rock is cut, or use fans to pull the dust away | Work in a closed cab with filtered air | Wear a respirator |
+| **Huge haul trucks** | Keep people and trucks on separate roads, with a bank of earth between them | Use sensors that warn the driver | Wear a high-visibility vest |
+
+Use these as a model, then work out at least some of your own. Other hazards to think about are noise, explosive gas, blasting, electricity, heat, water, and falls from high places.
+
+When you talk with your counselor, **compare** your ideas and say which would protect people **best**, and **why**. Most mines use several at the same time.
+
+{{< drg/external-link title="Identifying Hazard Control Options (OSHA)" url="https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf" description="A short guide to the hierarchy of controls, with examples." >}}
+
+## Requirement 3b: Protective Gear
+
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 ### Why miners wear layers of protection
 
@@ -44,11 +72,25 @@ PPE only helps if it is fitted, maintained, and worn the right way. Glasses hang
 - Self-rescue equipment goes with emergency escape situations.
 {{< /drg/checklist >}}
 
+### Compare it with your own gear
+
+The requirement also asks you to compare a miner's PPE with the gear **you** use in Scouting and other activities. Here are some ideas:
+
+| Miner | You |
+|---|---|
+| Hard hat | Bike, climbing, or ski helmet |
+| Safety glasses | Eye protection for woodworking, chemistry, or shooting sports |
+| Earplugs | Ear protection at a shooting range or when you mow the lawn |
+| High-visibility vest | Bright clothing for a road cleanup or a bike ride |
+| Self-rescue device | A life jacket: you wear it in case something goes wrong |
+
+What is the same? What is different? A miner wears the gear all day, and the law requires it.
+
 {{< drg/image src="images/miner-ppe-labeled.avif" alt="Miner wearing hard hat, safety glasses, hearing protection, respirator, self-rescue device, gloves, boots, and high-visibility vest with labels" >}}
 
-## Requirement 3b
+## Requirement 3c: Hands and Feet
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 ### Hand protection for impact, pinch, and vibration
 
@@ -66,9 +108,9 @@ Not every injury comes from a dramatic accident. Hoses left across a walkway, sp
 When you discuss this part with your counselor, do not stop at “wear gloves and boots.” Explain what those items protect against and how work practices such as cleanup, guards, and careful tool use reduce the hazard before an injury happens.
 {{< /drg/tip >}}
 
-## Requirement 3c
+## Requirement 3d: Warnings and Rescue
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 ### How monitoring equipment warns miners
 
@@ -85,6 +127,21 @@ Technology helps, but it does not replace training. Rescue plans, escape routes,
 {{< drg/safety-first >}}
 Mine emergencies are handled by trained workers and rescue teams using strict procedures. Technology supports those teams, but it does not make mining casual or low-risk. Safety depends on following procedures every day, not only when something goes wrong.
 {{< /drg/safety-first >}}
+
+## Requirement 3e: Automation and Technology
+
+{{< drg/requirement number="3e" />}}
+
+**Automation** means that machines do a job with little or no help from people. The biggest gain in safety is simple: if nobody is in the dangerous place, nobody can be hurt there. Here are some examples to discuss:
+
+- **Self-driving trucks and trains:** They do not get tired or distracted, and no driver is inside.
+- **Remote control:** An operator can run a drill or a loader from a safe room, sometimes many miles away.
+- **Collision warnings:** Sensors on a machine warn the driver, or stop the machine, when a person or another vehicle is too close.
+- **Drones:** They inspect high walls and measure rock piles, so people do not have to climb.
+- **Trackers and sensors:** They show where each miner is, and they watch air, heat, and ground movement all the time.
+- **Fans that adjust themselves:** They send more fresh air to where people and machines are working.
+
+Technology also brings new questions. Workers need training for new jobs, machines can fail, and people must still know what to do when they do.
 
 {{< drg/external-link
     title="MSHA Safety and Health"

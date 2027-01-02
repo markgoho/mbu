@@ -6,7 +6,7 @@ req_number: "5b"
 prev: "/merit-badges/wilderness-survival/guide/req5a/"
 prev_title: "Exposure Conditions"
 next: "/merit-badges/wilderness-survival/guide/req5c/"
-next_title: "Wildlife Protection"
+next_title: "Survival Shelters"
 ---
 
 {{< drg/requirement number="5b" />}}

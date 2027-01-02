@@ -1,242 +1,133 @@
 ---
-title: "Signal Mirror"
+title: "Signaling to Search Teams"
 layout: guide
-group_title: "Rescue & Signaling"
+group_title: "7. Signaling"
 req_number: "7b"
 prev: "/merit-badges/wilderness-survival/guide/req7a/"
-prev_title: "Ground Rescue Signals"
+prev_title: "Getting Noticed: Contrast"
 next: "/merit-badges/wilderness-survival/guide/req7c/"
-next_title: "Ground-to-Air Signals"
+next_title: "Phones & Locator Beacons"
 ---
 
 {{< drg/requirement number="7b" />}}
 
-A signal mirror is one of the most effective rescue tools you can carry. A small mirror, lighter and smaller than your whistle, can be seen by aircraft 10+ miles away on a clear day. It's silent (works in any weather), requires no fuel, and lasts forever.
+There are two halves to this requirement: how you **send** signals, and how you **respond** when searchers signal to you. Be ready to **show** both, not only talk about them.
 
-## How a Signal Mirror Works
+Two rules fit every kind of search:
 
-A signal mirror reflects sunlight toward a target—a rescuer, aircraft, or ship. The reflected beam is bright enough to catch attention across miles. Unlike a whistle, which they have to hear, rescuers are specifically trained to watch for mirror flashes.
+- **Three of anything means "help."** Three whistle blasts, three flashes, or three fires.
+- **Stay where you are,** if it's safe. Searchers start from your trip plan.
 
-**Why mirrors work:**
-- Signal mirrors are visible up to 10+ miles on clear days
-- Can reach aircraft at high altitudes
-- Water rescue teams specifically scan for mirror flashes
-- Works in daylight (any condition with sun)
-- Requires no energy after initial setup
+---
 
-**Limitations:**
-- Only works in daylight with clear sky
-- Requires visibility to your target (can't flash through dense fog)
-- Requires the sun to be positioned properly (not at night)
-- Takes practice to aim accurately
+## A Ground Search Team
 
-## Types of Signal Mirrors
+{{< drg/requirement number="7b1" />}}
 
-### Commercial Signal Mirror
+**Send:**
 
-Purpose-built signal mirrors are the ideal:
+- Blow three whistle blasts. Stop and listen for a minute. Repeat. A whistle carries farther than your voice and uses less energy.
+- At night, flash your light three times.
+- Hang bright clothing where people on a trail could see it.
+- Leave signs if you have to move, such as an arrow made of sticks that shows which way you went.
 
-**Features:**
-- Reflective surface (mirror) 2-3 inches square
-- Sighting hole or sight lines in the center
-- Durable, waterproof, compact
-- Cost: $5-20
+**Respond:**
 
-**The sighting hole system:**
-- Look through the sighting hole at your target
-- Adjust the mirror angle until the reflection passes through the hole
-- The reflection hits your target when you see the crosshair in the sighting hole
-- This simple system makes aiming easy
+- Search teams call your name or blow a whistle, then go quiet to listen. **Answer every time,** with your whistle or your voice.
+- Keep answering until someone is standing next to you. It's hard to tell where one sound came from.
+- **Answer even if you don't know the person.** Searchers are strangers, but they are there to help you. You won't be in trouble for getting lost.
+- Stay put and let them come to you. Walking toward a voice in the dark is how people get hurt.
 
-**Best choice:** A lightweight commercial signal mirror in your survival kit is ideal. It's cheap, reliable, and proven.
+{{< drg/external-link
+    title="How to Signal for Ground Rescue"
+    url="https://youtu.be/X8j5NC7Bqq4"
+    description="Practical techniques for ground-level search signaling." >}}
 
-### Improvised Signal Mirrors
+---
 
-If you don't have a mirror, improvise:
+## An Aircraft or Drone Search Team
 
-**Any reflective surface:**
-- Polished metal (belt buckle, compact mirror, watch face)
-- CD or DVD (reflective side)
-- Water in a container (tilt to reflect sunlight)
-- Foil from a food wrapper
-- Phone screen (less reflective but better than nothing)
+{{< drg/requirement number="7b2" />}}
 
-**Improvised aiming:**
-- Hold the reflective surface so the sun reflects toward your target
-- Tilt and adjust until you see the reflection heading toward your target
-- Landmarks help with aiming (aim at a nearby hill, then shift to your target)
+**Send:**
 
-**Less effective:** Improvised mirrors don't have sighting holes, so aiming takes trial and error. They work but require more practice.
+- **Get into the open.** Trees hide you from above.
+- **Be big and bright.** Lay out a tarp, a space blanket, or clothes. Lie down flat or wave both arms slowly, because a person standing still looks small from above.
+- **Flash a mirror** at an aircraft when the sun is out.
+- **Make a ground signal.** Straight lines and strong contrast matter more than neatness.
+- **Make smoke** by day, if a fire is safe and allowed.
+- **At night,** point a flashlight toward the aircraft and flash it three times. Don't hold it steadily on a helicopter that is coming in to land.
 
-## Basic Mirror Technique
+Drones carry cameras, and some have thermal cameras that see body heat. A drone is small and may be high up, so listen for a buzzing sound. Signal to it just as you would to a plane.
 
-### Setup
+### Aim a Mirror
 
-1. **Identify your target:** Where is the rescue asset? Aircraft overhead, ship on horizon, rescuer on distant ridge?
-
-2. **Position the sun:** It is easiest when the sun and the target are both in front of you. The wider the angle between them, the harder it gets, so turn your body until you can catch the sun and still see the target.
-
-3. **Hold the mirror:** Hold it next to your eye, with the shiny side facing the target. Never look straight at the sun, in the sky or in the mirror.
-
-### Aiming (with a Sighting Hole)
-
-1. **Look through the sighting hole** (center of the mirror) toward your target.
-
-2. **Adjust the mirror angle** until you see the reflected sunbeam (the "flash") appear in the sighting hole. This takes a few small adjustments.
-
-3. **When the flash appears in the sighting hole,** the reflection is pointing directly at your target. You've achieved aim.
-
-4. **Flash the signal:** Hold steady for a few seconds, let them see the bright reflection.
-
-5. **Release and re-aim:** Drop the mirror briefly, then re-aim and repeat. Intermittent flashing is more noticeable than a continuous beam.
-
-### Aiming (without a Sighting Hole)
-
-1. **Hold the mirror beside your eye.** Face so that you can see the target and the sun can reach the mirror.
-
-2. **Make a V with two fingers.** Stretch out your other arm and put the target between your two fingers.
-
-3. **Find the bright spot.** Tilt the mirror until the reflected light lands on your fingers.
-
-4. **Send the flash.** Keep the target between your fingers and move the light back and forth across the V.
+1. Hold the mirror beside one eye, with the shiny side facing out. Never look straight at the sun.
+2. Stretch out your other arm and make a **V** with two fingers. Put the target between them.
+3. Tilt the mirror until the spot of light lands on your fingers.
+4. Keep the target in the V, and rock the mirror so that it flashes.
 
 {{< drg/image src="images/mirror-aim-with-fingers.avif" alt="Two steps. First, a Scout holds a mirror close to one eye and stretches out the other arm. Sunlight bounces off the mirror, past two raised fingers, toward an aircraft. Second, the two fingers make a V with the aircraft between them and the bright spot on one finger" caption="1: The sun and the aircraft are both in front of you. 2: This is what you see past your outstretched hand. Move the light across the V to send the flash." >}}
 
-## Signaling Patterns
+Practice on a tree or a wall. **Never practice on aircraft or cars.** A pilot will think you need rescue.
 
-### Basic Flash
+### Know the Ground Signals
 
-A steady 1-2 second flash is the simplest signal. Repeat every 3-5 seconds. This gets attention and signals "I'm here."
+{{< drg/image src="images/ground-to-air-five-symbols.avif" alt="The five ground-to-air signals. V: require assistance. X: require medical help. N: no. Y: yes. An arrow: going this way. A tiny person beside a 30- to 40-foot line shows how big to make the long lines" caption="The tiny person is drawn to scale. Make the long lines 30 to 40 feet if you can, and make them stand out from the ground." >}}
 
-### Morse Code Flashing
+These five come from the code that the Federal Aviation Administration publishes. Make each one at least 10 feet tall, or bigger if you can. Use rocks, logs, clothing, or lines stamped in the snow. If you forget the code, write **SOS**.
 
-Send actual messages using mirror flashes:
+**Respond:**
 
-- **SOS (distress):** Quick-quick-quick (short flashes), PAUSE, slow-slow-slow (longer flashes), PAUSE, quick-quick-quick
-- **Help:** One slow flash per second, continuous
-- **OK (not in distress):** Two quick flashes per second, continuous
+- A plane may rock its wings to show that the pilot saw you. At night it may flash its lights. That means help is on the way, so **stay there**.
+- Answer yes with a **Y** on the ground and no with an **N**.
+- If a drone stops over you, wave and stay in the open. Some drones have a speaker. Do what the voice says.
+- If a helicopter lands, stay back, hold on to loose things, cover your eyes, and wait for the crew to come to you. **Never walk toward a helicopter on your own.**
 
-Most rescuers won't decode Morse—they'll recognize SOS or just see the flashing is intentional and directed at them.
+{{< drg/external-link
+    title="FAA: Emergency Services Available to Pilots"
+    url="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html"
+    description="Scroll to Search and Rescue for the ground-to-air code and body signals." >}}
 
-### Three Flashes Rule
+---
 
-Three flashes spaced evenly is a distress signal. Use this if you're in trouble:
+## A Water Search Team
 
-Flash-PAUSE-Flash-PAUSE-Flash ... wait 5 seconds ... repeat
+{{< drg/requirement number="7b3" />}}
 
-## Effective Mirror Signaling Strategy
+**Send:**
 
-### For Aircraft
+- **Keep your life jacket on,** and stay with your boat if it floats. A boat is much easier to see than a head.
+- **Raise and lower both arms slowly** at your sides, over and over. It's a distress signal that boaters know.
+- Blow your whistle. Sound carries well over water.
+- Flash a mirror by day and a light at night. Hold up a paddle or a bright cloth.
+- If an adult has flares, they can use them when a boat or aircraft is close enough to see. Don't practice with them.
+- **Stuck on shore?** Get into the open near the water, and lay out something bright.
 
-- Keep flashing at the aircraft until it acknowledges by waggling wings or circling back
-- Aircraft can see mirror flashes from incredible distances
-- The pilot isn't expecting the signal, so repetition helps them notice
-- Flash at intervals of 10-15 seconds so they see a pattern
+**Respond:**
 
-### For Ground Rescuers
+- Wave and answer with your whistle until the boat turns toward you.
+- Then stay still. **Don't swim to the boat** unless the crew tells you to. Let them come to you.
+- If they throw a rope or a float, hold it to your chest, turn onto your back, and let them pull.
 
-- Mirror flashing works for rescuers on ridges or high points nearby
-- Continuous flashing is better (they see you're trying to signal)
-- Combine with whistle or bright cloth so they notice your location
+{{< drg/external-link
+    title="Distress Signals for Water Emergencies"
+    url="https://youtu.be/0Y4pG_mN7Ek"
+    description="Water rescue signaling techniques." >}}
 
-### For Water Rescue
+{{< drg/checklist title="Show Your Counselor" subtitle="Practice each of these first" >}}
+- [ ] Three whistle blasts, a pause to listen, and an answer to a call
+- [ ] A mirror or flashlight aimed at a target
+- [ ] A ground signal made from sticks or clothing
+- [ ] Slow arm signals for a boat
+- [ ] What you would do once each team has seen you
+{{< /drg/checklist >}}
 
-- Mirror flashing over water is highly visible
-- Rescuers actively scan for this signal
-- Flash toward the horizon where you expect rescue to come from
-- The sun on calm water creates enough secondary reflection that your signal is visible even without a perfect reflection angle
-
-## Practice and Confidence
-
-### Before You Need It
-
-Practice aiming a mirror at targets:
-
-1. **Start close:** Aim at something 50 feet away. Keep adjusting until the reflection is obviously pointing at the target.
-
-2. **Increase distance:** Practice at 200 feet, then a distant hilltop.
-
-3. **Use obstacles:** Aim through trees at something beyond. It's harder—this is realistic.
-
-4. **Try without sighting hole:** If your mirror has a hole, cover it and practice aiming by eye.
-
-5. **Time yourself:** Efficient signaling means you can aim and flash in 10 seconds. Practice this.
-
-### Checking Your Aiming
-
-- **When light hits your face,** the reflection isn't hitting your target—adjust
-- **Aim is correct** when the reflected beam leaves your field of view toward the target
-- **Watch landmarks:** "The reflection is hitting the summit of that peak" = you're aiming correctly
-- **Ask someone to watch:** Have a friend watch from the target position and tell you when they see the flash
-
-{{< drg/video
-    title="How to Use a Signal Mirror"
-    url="https://youtu.be/kYN46GuZmpE" >}}
-
-## Troubleshooting
-
-**"I'm aiming but the flash isn't reaching my target"**
-- Sun position: Can sunlight reach the mirror while you face the target? The farther the sun is from the target, the more you need to turn
-- Angle: Tilt the mirror more or less steeply
-- Target distance: Closer targets are easier to hit—start there
-- Persistence: Try 10 different angles if needed
-
-**"The reflection hits my face"**
-- Your angle is off—move the mirror slightly upward or downward
-- This is actually useful feedback (you've found the reflection path)
-
-**"The target doesn't seem to notice"**
-- Visibility: Is the target looking in your direction? They might be searching elsewhere
-- Brightness: On hazy days or at long distances, the flash is dimmer
-- Repetition: Keep signaling every few seconds for several minutes
-- Change angle: The target might be moving—adjust aim as they move
-
-**"The sun is too low to use a mirror"**
-- Early morning or late evening: Sun at the horizon makes aiming harder
-- Wait for better sun angle (mid-morning to mid-afternoon is ideal)
-- Use alternative signals (whistle, bright cloth, fire)
-
-## When To Use Mirror vs. Other Signals
-
-**Use a mirror when:**
-- Sun is available and bright
-- Target is at distance or in the air
-- You want a long-range silent signal
-
-**Use whistle when:**
-- Overcast or insufficient sun
-- Target is relatively close
-- You want audible signal (ground rescuers)
-
-**Use bright cloth when:**
-- You need continuous visibility
-- Target is scanning generally but not specifically
-- You want a passive signal (doesn't require aiming)
-
-**Use all three when:**
-- You're genuinely lost/stranded
-- You want maximum chance of being found
-
-{{< drg/tip >}}
-A signal mirror in your survival kit is non-negotiable. It's small, weighs almost nothing, costs little, and is one of the most effective rescue tools available. Every Scout should carry one on outdoor trips. Keep it easily accessible (not at the bottom of your pack) so you can deploy it immediately.
-{{< /drg/tip >}}
-
-{{< drg/did-you-know >}}
-Mirror signals were used before radio and are still the standard for wilderness rescue signaling. During disasters, mirrors have successfully signaled rescuers from distances over 50 miles under ideal conditions. A small, cheap mirror in your pocket is worth more than an expensive radio if that radio's battery dies.
-{{< /drg/did-you-know >}}
-
-{{< drg/be-prepared title="Aircraft Overhead and You Need to Signal" >}}
-You hear a plane and realize rescuers might be searching.
-
-- **Grab your mirror immediately.** Don't delay—the plane is moving fast.
-- **Position the sun:** Turn so that sunlight hits the mirror while you can still see the plane.
-- **Aim quickly:** You don't have time for perfect aim. Get a rough fix on the aircraft and flash.
-- **Commit to signaling:** Flash repeatedly every 5-10 seconds. The pilot isn't expecting it, so repetition is critical.
-- **Continue even if it seems hopeless:** The plane might not see you, but multiple signal attempts make it more likely.
-- **Note the time and direction:** Tell your rescue team which aircraft and when you signaled.
-{{< /drg/be-prepared >}}
+{{< drg/safety-first >}}
+Before you practice, tell the people around you. Three whistle blasts can bring real rescuers.
+{{< /drg/safety-first >}}
 
 {{< drg/next-page
-    text="Signal mirrors and ground-level signals are combined with knowledge of actual aviation signals"
-    teaser="Pilots recognize specific ground patterns that communicate your status."
+    text="You can signal with things you can see and hear"
+    teaser="Next, call for help with a phone or a personal locator beacon."
     url="/merit-badges/wilderness-survival/guide/req7c/" >}}

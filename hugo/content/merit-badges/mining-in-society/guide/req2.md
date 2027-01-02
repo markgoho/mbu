@@ -52,6 +52,8 @@ Mining is as much about logistics as geology. A deposit may be valuable, but the
 - **Railroads** are especially important for bulk materials such as coal, stone, and ore concentrate.
 - **Rivers and ports** matter when heavy material can move more cheaply by barge or ship.
 
+Your counselor will also ask **why each one is located where it is**. The first answer is always the rock: a mine has to be where the mineral is. Then look for other reasons, such as a city that needs stone, a railroad, a river, or power.
+
 When you discuss how each resource is used, connect the use to the location. Limestone near a growing metro area may feed cement plants and road building. Sand and gravel near a river valley may supply construction. Copper or gold operations may be farther from cities but linked to roads and processing chains.
 
 ## How to talk through your findings
@@ -62,7 +64,7 @@ Your counselor conversation will go better if you organize your map into a short
 - **First**: Point out the region and why you chose it.
 - **Next**: For each site, explain the resource and whether it is surface or underground.
 - **Then**: Show the nearest transportation links.
-- **Finally**: Explain what the resource is used for and why that use makes sense in your region.
+- **Finally**: Explain what the resource is used for and why the mine is where it is.
 
 If you notice a pattern, say it out loud. Maybe quarries cluster near highways, or maybe underground mines appear where geology pushed the deposit deeper.
 {{< /drg/be-prepared >}}
@@ -79,6 +81,6 @@ If you notice a pattern, say it out loud. Maybe quarries cluster near highways, 
 Once you know where mines are and what they produce, the next question is obvious: how do miners work safely in such demanding places? That is where you are headed next.
 
 {{< drg/next-page
-    text="You have mapped mining enterprises and the routes that connect them"
+    text="You have mapped mines and quarries and the routes that connect them"
     teaser="Learn the hazards miners face and the protective equipment and technology that help keep them safe."
     url="/merit-badges/mining-in-society/guide/req3/" >}}

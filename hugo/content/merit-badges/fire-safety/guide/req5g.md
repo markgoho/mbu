@@ -11,6 +11,8 @@ next_title: "Gas, Smoke & Reporting Fires"
 
  {{< drg/requirement number="5g" />}}
 
+You can make this plan for your **own home** or for a **similar building**, such as a relative's home or a cabin at camp. Your drawings need two things: exit routes from **each room**, and a **meeting place outside**. Then hold a drill, and go over both the plan and the drill with your counselor.
+
 A fire escape plan is the difference between panicking and acting. When smoke is thick and disorientation sets in, you need to know exactly where to go.
 
 {{< drg/video
@@ -21,7 +23,7 @@ A fire escape plan is the difference between panicking and acting. When smoke is
 
 **Step 1: Identify all exits**
 
-- Walk through your home and mark every way out: front doors, back doors, windows (especially bedroom windows).
+- Walk through the building and mark every way out: front doors, back doors, windows (especially bedroom windows).
 - Note which exits are most accessible from each room.
 - Identify a window in every bedroom that's large enough to escape through. If a window is painted shut or blocked, that's a hazard to fix.
 
@@ -39,7 +41,7 @@ A fire escape plan is the difference between panicking and acting. When smoke is
 - If you can't get out, close the door, block the cracks and vents with cloth, call 911, and signal from the window with a light or a light-colored cloth.
 - Sleep with bedroom doors closed. A closed door slows fire and smoke.
 
-**Step 4: Establish a family meeting point**
+**Step 4: Choose a meeting place outside**
 
 - Choose a location outside your home where everyone will meet after evacuating.
 - It should be close enough to reach quickly (50–100 feet away).
@@ -60,7 +62,7 @@ Create a simple diagram of your home showing:
 1. **Layout:** Rooms, doors, windows, hallways. This doesn't need to be architectural—a sketch is fine.
 2. **Exits:** Mark all doors and windows in red or with an arrow pointing outward.
 3. **Two escape routes:** For each room, draw arrows showing two different paths to exit.
-4. **Meeting point:** The requirement also asks for a map. Draw your home, the street, and the place outside where your family will meet.
+4. **Meeting place:** Show the place outside where everyone will meet. If it doesn't fit on your floor plan, draw a second sketch with the building and the street.
 5. **Alarm locations:** Mark where smoke and CO alarms are installed.
 
 **Example legend:**
@@ -72,9 +74,9 @@ Create a simple diagram of your home showing:
 
 Your sketch doesn't need to be fancy. Its purpose is to make exit routes visible and memorable.
 
-## Fire Drill Schedule
+## Your Fire Drill
 
-Plan to conduct fire drills regularly:
+You need to hold **one** drill for this requirement. Then keep practicing:
 
 - **At minimum:** Twice a year
 - **Better:** Every two or three months, as the merit badge pamphlet recommends

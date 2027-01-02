@@ -3,14 +3,14 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/energy/guide/req8/"
-prev_title: "Req 8 — Energy Careers"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/energy/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
 
 ### A. Introduction
 
-Congratulations — you have finished the Energy merit badge. You have traced energy through devices and systems, studied waste and efficiency, looked at national data, and compared how different technologies try to produce more usable energy. That is already a big step toward understanding one of the most important systems in modern life.
+Congratulations — you have finished the Energy merit badge. You have traced energy through devices, built and tested sources of your own, looked at national data, audited a building, and designed a solution for the future. That is already a big step toward understanding one of the most important systems in modern life.
 
 But energy is not a finished topic. It keeps changing as engineers invent new tools, communities debate trade-offs, and families make practical decisions about cost, comfort, and reliability. These next sections will take you a little farther.
 

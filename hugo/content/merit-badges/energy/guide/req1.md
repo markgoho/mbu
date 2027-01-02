@@ -1,80 +1,85 @@
 ---
-title: "Reading Energy Stories"
+title: "Energy Through History"
 layout: "guide"
-group_title: "1. Start with Curiosity"
+group_title: "1. History of Energy"
 req_number: "1"
 req_path: "1"
 prev: "/merit-badges/energy/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/energy/guide/req2/"
-next_title: "Forms & Conversions"
+next_title: "Using Energy Safely"
 ---
 
 {{< drg/requirement number="1" />}}
 
-This requirement has two connected parts. First, you find one energy-related source and talk about what catches your attention. Later, after finishing the rest of the badge, you come back to that same source and explain what you understand better now.
+People have always needed energy. What changed is where they got it, and how much one person could use. In this requirement you tell that story, then turn it into a poster.
 
-- **Requirement 1a** helps you practice curiosity.
-- **Requirement 1b** helps you notice how much your understanding has grown.
-
-## Requirement 1a: Find a source and ask better questions
+## Requirement 1a
 
 {{< drg/requirement number="1a" />}}
 
-A good source for this requirement does not need to be perfect or advanced. It just needs to give you something real to react to. You might choose a news article about electric vehicles, a podcast about power outages, a website about solar panels, or a post about saving energy at home. The point is not to become an instant expert. The point is to notice what stands out, what seems important, and what you still do not understand.
+You could tell the story in five chapters. For each one, ask what people used energy **for**: food, warmth, light, moving things, or making things.
 
-When you read or listen, pay attention to specific claims. Does the source say one fuel is cheaper? Cleaner? More reliable? Does it mention efficiency, waste, storage, pollution, imports, or jobs? Those are clues that the source is talking about trade-offs. Energy stories are almost never about just one thing.
+| Time | Main sources | What people could do |
+|---|---|---|
+| Earliest times | Food and muscles, then fire | Stay warm, cook, see at night, and keep animals away |
+| Farming and early cities | Animals, wind, and falling water | Plow fields, sail, and grind grain |
+| The Industrial Revolution (1700s and 1800s) | Coal and steam | Run factories, trains, and ships, far from a river |
+| Oil and electricity (late 1800s on) | Oil, natural gas, dams, and electric wires | Drive, fly, light a home with a switch, and keep food cold |
+| Since the 1950s | Nuclear, solar cells, modern wind turbines, and large batteries | Make electricity without burning fuel, and carry power in a pocket |
 
-The best counselor discussion usually starts with details, not opinions. Instead of saying, “It was interesting,” say, “I noticed the article said most of the cost of running an appliance depends on how long it operates, not just how powerful it is.” That gives your counselor something concrete to talk through with you.
+Notice that new sources seldom replaced old ones completely. People still burn wood, and ships still carry coal. Each new source was **added** to the mix.
 
-{{< drg/checklist title="Choose a strong source" subtitle="Pick something that gives you enough to discuss" >}}
-- **Recent enough to matter**: Energy technology and prices change, so choose something fairly current when possible.
-- **Specific topic**: “How home insulation saves money” is easier to discuss than a vague article about “the environment.”
-- **Credible publisher**: Government agencies, science organizations, news outlets, and educational sites are better than random social posts.
-- **A little challenging**: It should raise at least one question you cannot answer yet.
-{{< /drg/checklist >}}
+{{< drg/video
+    title="History of Energy (video)"
+    url="https://youtu.be/caSnC5q9QFY" >}}
 
-### What to bring to your counselor conversation
+{{< drg/video
+    title="From Fire to Fusion (video)"
+    url="https://youtu.be/EJz-zpTQBGo" >}}
 
-Make a short set of notes as you read or listen:
-
-- one or two details that surprised you
-- two or three questions the source raised
-- one term or idea you do not fully understand yet
-- one claim you want to test later as you finish the badge
-
-{{< drg/tip >}}
-Do not try to sound impressive. A simple honest question like “Why does wasting energy as heat matter so much?” often leads to a better discussion than pretending you already understand everything.
-{{< /drg/tip >}}
-
-## Requirement 1b: Revisit the source after the badge
+## Requirement 1b
 
 {{< drg/requirement number="1b" />}}
 
-This is where the badge comes full circle. After you work through forms of energy, efficiency, home audits, waste, charts, energy systems, and careers, you return to the same source with a much stronger mental toolbox. You will probably notice that words like **conversion**, **efficiency**, **losses**, **renewable**, **nonrenewable**, **cost**, and **trade-off** now mean something more precise than they did at the start.
+A **milestone** is an event that changed what came after it. You need at least six, each with a drawing or a printed picture. Here are some to choose from:
 
-Suppose your original source was about electric vehicles. After Requirement 2, you can explain conversions from stored chemical energy in a battery to electrical energy to mechanical motion. After Requirement 3, you can talk about losses in the whole system. After Requirement 4 and 5, you might notice how charging habits or idling behavior connect to energy waste. After Requirement 6, you might understand where the electricity comes from. After Requirement 7, you can compare EVs to other energy systems with more confidence.
+- People learn to control fire.
+- **1800:** Alessandro Volta makes the first electric battery.
+- **1831:** Michael Faraday shows that a moving magnet can make electricity. Nearly every power plant still uses this idea.
+- **1859:** Edwin Drake drills an oil well in Pennsylvania, and the oil industry takes off.
+- **1879:** Thomas Edison's light bulb burns for about 40 hours.
+- **1882:** The Pearl Street station in New York City starts sending electricity to customers.
+- **1895–96:** A hydropower plant opens at Niagara Falls.
+- **1936:** The Rural Electrification Act helps bring electric lines to farms.
+- **1954:** Bell Labs invents the first practical solar cell.
+- **1957:** Shippingport, in Pennsylvania, becomes the first large U.S. nuclear plant to supply customers.
 
-Your goal is not to say the source was right or wrong in every detail. Your goal is to explain what you understand better now and how the badge changed the way you read it.
+### Make the poster
 
-{{< drg/be-prepared title="Your second conversation" >}}
-When you revisit your source, be ready to answer these kinds of questions:
+1. Pick milestones from different times, not six from the same 50 years.
+2. Draw a line, and put the dates on it in order. Use "about" when nobody knows the exact date.
+3. Add a picture and a few words for each.
+4. Under each one, write how life changed. That is the part you will talk about.
 
-- **What idea makes more sense now?** Name it clearly.
-- **What vocabulary do you understand better?** Efficiency, emissions, grid, storage, cost, conversion, and similar terms often come up.
-- **Did any question get answered by the badge?** Point to a requirement that helped.
-- **What still seems uncertain?** Real energy questions often stay open because they involve trade-offs.
-{{< /drg/be-prepared >}}
+{{< drg/tip >}}
+For each milestone, finish this sentence: "Before this, people had to ______. Afterward, they could ______." Some changes also caused new problems, such as smoky cities or oil spills. Those belong in the story too.
+{{< /drg/tip >}}
 
-{{< drg/did-you-know >}}
-One reason energy stories can feel confusing is that they often mix science questions with economics, engineering, environment, and politics all at once. That does not mean the topic is impossible. It means you need multiple tools to understand it well.
-{{< /drg/did-you-know >}}
+{{< drg/video
+    title="How To Make a Timeline (video)"
+    url="https://youtu.be/0PFlCPKIpRk" >}}
 
-{{< drg/external-link title="EIA — Energy Explained" url="https://www.eia.gov/energyexplained/" description="A reliable starting place for clear explanations of major energy topics, from fuels and electricity to conservation and prices." >}}
+{{< drg/external-link
+    title="Energy Kids: Electricity Timeline (website)"
+    url="https://www.eia.gov/kids/history-of-energy/timelines/electricity.php"
+    description="Dated events from the U.S. Energy Information Administration. The same site has timelines for oil, nuclear, and solar energy." >}}
 
-You have practiced reading about energy like a scientist instead of just a headline-skimmer. Next, you will dig into one of the biggest ideas in the whole badge: how energy changes form.
+### Talk about each stage
+
+Your counselor will ask how energy use changed **society**: where people lived, what work they did, how they traveled, and what they could do after dark. Practice with one milestone. For example, electric lines on farms meant pumps instead of carrying water by hand, and lights for evening reading.
 
 {{< drg/next-page
-    text="You have learned how to notice the important questions inside an energy source"
-    teaser="Now follow energy as it changes form in real devices and in a system you build yourself."
+    text="You know how people learned to use energy."
+    teaser="Next, find the energy hazards around you and show that you can use batteries, outlets, and heat safely."
     url="/merit-badges/energy/guide/req2/" >}}

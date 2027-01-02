@@ -12,37 +12,78 @@ next_title: "Mapping Mines and Resources"
 
 {{< drg/requirement number="1" />}}
 
-This requirement has three connected parts. You will build a mineral-to-product list, explain how mining supports things that are grown, and then trace the minerals you chose to the countries where they are found. Think of it as a chain: **mineral → product → place**.
+This requirement has four connected parts. Think of it as a chain: **item → minerals → places → people**.
 
-- **1a** helps you connect minerals to everyday objects.
-- **1b** shows that farming depends on mined materials too.
-- **1c** widens the view from your own list to the global supply of minerals.
+- **1a:** Draw the minerals behind one thing you use every day.
+- **1b:** Find out which countries those minerals come from, and why that matters.
+- **1c:** Explain how mining helps with things that are grown.
+- **1d:** Learn why some minerals are called "critical."
 
-## Requirement 1a: Minerals and the products they make possible
+## Requirement 1a: Ten Minerals in One Item
 
 {{< drg/requirement number="1a" />}}
 
-The trick here is not to memorize a random list. It is to choose minerals from several different categories so you can show your counselor how broad mining really is. If all 10 minerals come from electronics, you will miss the bigger story. Try mixing building materials, metals, agriculture minerals, and minerals used in technology.
+Pick **one manufactured item** that you use every day, such as a phone, a bicycle, a school bus, a refrigerator, or a pair of headphones. Something with many parts makes it easier to reach 10 minerals.
 
-A strong list usually includes some materials you can see easily and some that hide inside finished products. Copper is easy to spot in wire. Silica is less obvious until you remember that glass begins with sand rich in quartz. Gypsum hides in drywall. Graphite works inside pencils and batteries. Phosphate shows up in fertilizers that help crops grow.
+Look for minerals in three places:
 
-{{< drg/checklist title="Build a balanced mineral list" subtitle="Aim for variety so your examples show how wide mining reaches" >}}
-- **One or two construction minerals**: Think about stone, gypsum, limestone, clay, or silica.
-- **Several metal-related minerals**: Look for minerals that lead to metals used in wiring, tools, cans, vehicles, or electronics.
-- **One or two agriculture-related minerals**: Fertilizer and soil treatment often begin with mined materials.
-- **One technology example**: Batteries, chips, magnets, or screens are good places to look.
-- **One energy or transportation example**: Consider steelmaking materials, cement ingredients, or minerals used in fuel production and infrastructure.
+- **Manufacture:** What is the item made of? What is used to make it?
+- **Operation:** What does it need to run? Electricity, batteries, and fuel all start with something mined.
+- **Maintenance:** What keeps it working? Think of spare parts, grease, and cleaning powder.
+
+Here is how it might look for a **phone**:
+
+| Mineral | Its role |
+|---|---|
+| Quartz sand (silica) | Glass for the screen, and silicon for the chips |
+| Bauxite | Aluminum for the case |
+| Copper ore | Wires and circuit boards |
+| Gold | Thin contacts that do not rust |
+| Cassiterite (tin ore) | Solder that joins the parts |
+| Lithium | Battery |
+| Cobalt | Battery |
+| Graphite | Battery |
+| Rare earth minerals | Strong, tiny magnets in the speaker |
+| Potash | Makes the screen glass stronger |
+| Coal | In many places, it helps make the electricity that charges the phone |
+
+Choose your own item so that the diagram shows your own work.
+
+{{< drg/checklist title="Draw your diagram" subtitle="By hand or on a computer" >}}
+- Put a drawing or picture of your item in the middle.
+- Draw a line from each part to the mineral it comes from. Show at least **10** minerals.
+- Beside each one, write the **role** it plays.
+- Mark whether it helps with making, running, or fixing the item.
+- Keep the list of minerals. You need it for requirement 1b.
 {{< /drg/checklist >}}
 
-When you write your product for each mineral, be specific. “Electronics” is too broad. “Copper wiring in a house” is better. “Construction” is broad. “Drywall made from gypsum” is clear. Your counselor wants to see that you understand the connection between the mineral and a real use.
-
 {{< drg/tip >}}
-If you get stuck, walk through a room and ask what each object is made from. Walls, windows, pipes, lightbulbs, batteries, ceramics, and concrete all point back to mined materials.
+If you get stuck, search for "minerals in a" and the name of your item. Steel, brass, glass, and concrete are not minerals, but each one is made from minerals. Ask what went into it.
 {{< /drg/tip >}}
 
-## Requirement 1b: Mining and the things that are grown
+When you talk with your counselor, tell them what surprised you. Could your item exist without mining?
+
+## Requirement 1b: Where the Minerals Come From
 
 {{< drg/requirement number="1b" />}}
+
+Look up each of your 10 minerals, and write down the main countries where it is found. One good source for all of them makes it easier to compare.
+
+Minerals are spread unevenly because they form in different kinds of rock. Some, such as sand and gravel, are found almost everywhere. Others come mostly from one or two countries. That has effects on:
+
+- **Manufacturing:** A factory can only build what it has materials for. Some companies build near the mine or near a port.
+- **Trade:** Countries buy what they do not have and sell what they do. They may also tax or limit what they sell.
+- **Supply chains:** A supply chain is every step from the mine to the store. If one step stops, because of a storm, a war, a strike, or a new law, everything after it waits.
+
+{{< drg/checklist title="For each mineral on your list" subtitle="Capture the same details every time" >}}
+- The countries where it is found or produced
+- Whether it comes from many countries or only a few
+- What might happen to your item if the biggest producer stopped selling it
+{{< /drg/checklist >}}
+
+## Requirement 1c: Mining and Things That Are Grown
+
+{{< drg/requirement number="1c" />}}
 
 At first glance, farming may seem completely separate from mining. Plants grow in soil, not in tunnels or quarries. But modern agriculture depends on mined materials at almost every step.
 
@@ -58,25 +99,34 @@ A bag of fertilizer may look simple, but the nutrients inside can come from mine
 
 A good counselor discussion explains that mining supports growing in three ways: it provides **plant nutrients**, it provides **equipment and infrastructure**, and it provides **processing and packaging materials** after crops are harvested.
 
-## Requirement 1c: Where minerals are found
+## Requirement 1d: Critical Minerals
 
-{{< drg/requirement number="1c" />}}
+{{< drg/requirement number="1d" />}}
 
-Now you are taking your list from Req 1a and making it global. Different minerals occur in different geologic settings, so the world supply is spread unevenly. One country may produce a great deal of copper, another may dominate potash, and another may be known for bauxite, lithium, or phosphate. That matters because manufacturers and governments depend on reliable access to these materials.
+In the United States, a **critical mineral** is one that meets these tests:
 
-The easiest way to research this is to use one trusted source consistently so your information is easy to compare. Look up each mineral, note the major producing countries, and write one quick observation. You might notice that some minerals are found on several continents while others are strongly associated with just a few countries.
+1. It is **essential** to the economy or to national security.
+2. Its supply chain **could be disrupted**. For example, most of it may come from one country.
+3. It does an **important job** in making a product that we could not easily go without.
 
-{{< drg/checklist title="For each mineral on your list" subtitle="Capture the same details every time" >}}
-- Write the mineral name clearly.
-- Name one specific product it is used in.
-- Record several countries where the mineral is found or produced.
-- Add one sentence about what surprised you.
-- Be ready to discuss whether the supply seems widespread or concentrated.
-{{< /drg/checklist >}}
+The U.S. Geological Survey keeps the official list and updates it every few years. The 2025 list has 60 minerals. Choose **two** and find out how each one is used. Here are some ideas:
 
-If your counselor asks what you learned, good answers might include ideas like these: some products depend on international supply chains, some minerals are common while others are concentrated in fewer places, and mining decisions in one part of the world can affect prices and manufacturing in another.
+| Critical mineral | Where it is used |
+|---|---|
+| Lithium, cobalt, and graphite | Rechargeable batteries |
+| Rare earths, such as neodymium | Strong magnets in electric motors, wind turbines, and headphones |
+| Gallium | Chips for chargers, radar, and LED lights |
+| Titanium | Aircraft and medical implants |
+| Tungsten | Hard cutting tools and drill bits |
+| Potash and phosphate | Fertilizer |
+| Copper | Wires, motors, and power lines |
 
-In [Req 2](/merit-badges/mining-in-society/guide/req2/), you will shift from the world map to your own state or region. That makes this global research a useful warm-up.
+Then discuss what happens when these are **easy** or **hard** to get. Talk about at least one of the areas in the requirement: manufacturing, infrastructure, energy, agriculture, or national security. For example, without potash, farmers would grow less food. Without rare earth magnets, factories could not build many electric motors.
+
+{{< drg/external-link
+    title="USGS — 2025 List of Critical Minerals"
+    url="https://www.usgs.gov/news/science-snippet/interior-department-releases-final-2025-list-critical-minerals"
+    description="The official list, with the minerals that were added in 2025." >}}
 
 {{< drg/external-link
     title="USGS Mineral Commodity Summaries"
@@ -88,9 +138,9 @@ In [Req 2](/merit-badges/mining-in-society/guide/req2/), you will shift from the
     url="https://mineralseducationcoalition.org/mining-minerals-information/minerals-in-your-life/"
     description="Student-friendly examples of how mined minerals show up in everyday objects such as phones, homes, vehicles, and clean-energy technology." >}}
 
-You now have minerals, products, and producing countries connected in one picture. Next, you will put mining on a map and see how deposits, transportation, and communities fit together in a real region.
+You now have an item, its minerals, and the countries they come from in one picture. Next, you will put mining on a map and see how deposits, transportation, and communities fit together in a real region.
 
 {{< drg/next-page
-    text="You have connected minerals to products and global supply"
-    teaser="Map five mining enterprises in your state or region and see how resource locations link to roads, rivers, railroads, and cities."
+    text="You have traced one everyday item back to the ground"
+    teaser="Map five mines or quarries in your state or region and see how resource locations link to roads, rivers, railroads, and cities."
     url="/merit-badges/mining-in-society/guide/req2/" >}}

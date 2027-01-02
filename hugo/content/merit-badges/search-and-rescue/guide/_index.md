@@ -4,7 +4,7 @@ layout: "guide"
 badge_name: "Search and Rescue"
 group_title: "Getting Started"
 next: "/merit-badges/search-and-rescue/guide/req1a/"
-next_title: "Field Injuries and Conditions"
+next_title: "Hazards & Risks in SAR Training"
 ---
 
 A lost hiker, a missing child, a flood evacuation, or a capsized boat can turn an ordinary day into a race against time. Search and rescue is the work of finding people, protecting rescuers, and bringing order to a confusing situation with planning, observation, and teamwork. This merit badge helps you think like a prepared Scout who can avoid becoming lost and can also understand how trained teams respond when something goes wrong.
@@ -70,9 +70,9 @@ A single incident may involve dog teams, mounted teams, drone pilots, dive teams
 As you work through this guide, keep asking two questions: "How do I avoid becoming the subject?" and "How do trained teams shrink the problem?" Those two ideas connect almost every requirement in this badge.
 {{< /drg/tip >}}
 
-Now that you know what SAR is and why it takes both prevention and teamwork, start with the field injuries and conditions that can slow a searcher or put a lost person in greater danger.
+Now that you know what SAR is and why it takes both prevention and teamwork, start with the hazards that can hurt a searcher.
 
 {{< drg/next-page
-    text="Start with the hazards that can turn a manageable outing into an emergency."
-    teaser="Learn how to prevent and respond to the injuries and conditions SAR teams watch for first."
+    text="Start with the hazards that can turn an outing into an emergency"
+    teaser="Learn which hazards you are most likely to meet in training."
     url="/merit-badges/search-and-rescue/guide/req1a/" >}}

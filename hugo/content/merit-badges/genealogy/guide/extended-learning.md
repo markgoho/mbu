@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/genealogy/guide/req9/"
-prev_title: "Req 9 — What You Learned About Family"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Keep Following the Story

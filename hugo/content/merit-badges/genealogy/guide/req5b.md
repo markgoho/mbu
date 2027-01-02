@@ -36,7 +36,7 @@ Many professionals specialize. One might focus on military records, another on A
 
 A strong professional genealogist needs more than curiosity. They need patience, research planning, source evaluation, report writing, and ethics. They must separate evidence from guesses and explain uncertainty honestly.
 
-That connects directly to [Req 4c–4d](/merit-badges/genealogy/guide/req4cd/), where you learned to evaluate a document instead of trusting it automatically. Professionals do that kind of analysis every day.
+That connects directly to [Req 4b](/merit-badges/genealogy/guide/req4b/), where you learned to evaluate a document instead of trusting it automatically. Professionals do that kind of analysis every day.
 
 They also need strong communication skills. If they find a possible answer but cannot explain why it is convincing, the client cannot make good use of the research. Good genealogy is not magic. It is careful reasoning.
 

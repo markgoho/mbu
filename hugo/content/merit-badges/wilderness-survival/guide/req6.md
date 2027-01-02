@@ -1,12 +1,12 @@
 ---
 title: "Fire Building"
 layout: guide
-group_title: "6. Signaling & Water"
+group_title: "6. Fire"
 req_number: "6"
-prev: "/merit-badges/wilderness-survival/guide/req5e/"
+prev: "/merit-badges/wilderness-survival/guide/req5d/"
 prev_title: "Building & Testing a Shelter"
 next: "/merit-badges/wilderness-survival/guide/req7a/"
-next_title: "Ground Rescue Signals"
+next_title: "Getting Noticed: Contrast"
 ---
 
 {{< drg/requirement number="6" />}}
@@ -265,6 +265,6 @@ You can start a fire with sunlight. A magnifying lens focuses the sun into one t
 {{< /drg/did-you-know >}}
 
 {{< drg/next-page
-    text="Now that you can build fires, you're ready to learn how to signal rescuers using those fires and other methods"
-    teaser="Ground-to-air signals are critical when rescue is needed."
+    text="You can start a fire without matches"
+    teaser="Learn what makes a signal stand out."
     url="/merit-badges/wilderness-survival/guide/req7a/" >}}

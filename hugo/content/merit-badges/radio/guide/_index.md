@@ -33,7 +33,7 @@ Amateur radio operators ("hams") still provide critical emergency communication 
 
 Radio is a badge that rewards curiosity. You'll draw diagrams, sketch charts, listen to stations you've never heard before, and learn a vocabulary that lets you talk like an operator. Several requirements ask you to "explain" or "discuss" — these are counselor conversations where depth of understanding matters more than memorization. Come ready to think about *why* radio works the way it does, not just *what* the rules are.
 
-For Requirement 8, you'll choose one of five hands-on options — from amateur radio operation to broadcasting to fox hunting with a directional antenna. Read through all five options before committing so you pick the one that fits your interests and available resources.
+For Requirement 9, you'll choose one of six hands-on options — from amateur radio operation to broadcasting to fox hunting with a directional antenna. Read through all six options before committing so you pick the one that fits your interests and available resources.
 
 ## Kinds of Radio
 

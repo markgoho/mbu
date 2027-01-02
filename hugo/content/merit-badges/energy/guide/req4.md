@@ -1,81 +1,74 @@
 ---
-title: "Home Energy Audit"
+title: "Electricity to Your Home"
 layout: "guide"
-group_title: "4. Home Energy Audit"
+group_title: "4. Electricity"
 req_number: "4"
 req_path: "4"
 prev: "/merit-badges/energy/guide/req3/"
-prev_title: "Following Energy Through a System"
+prev_title: "Energy & How It Changes"
 next: "/merit-badges/energy/guide/req5/"
-next_title: "Community Energy Waste"
+next_title: "Choose Three Energy Sources"
 ---
 
 {{< drg/requirement number="4" />}}
 
-This requirement turns the badge from theory into real life. You are not just talking about energy anymore. You are observing how your household uses it, where it costs money, and what changes actually make a difference.
+Electricity is not a source of energy. It is a way to **carry** energy from a source to you. This requirement follows it backward: what made it, and how did it get to your house?
 
-You have four jobs here:
-
-- **The audit:** walk through your home and look at how it uses energy.
-- **The 14-day log:** write down what you and your family did to use less energy.
-- **Requirement 4a:** list your home's energy types, how they are delivered and measured, and what they cost, **or** record the fuel, miles, and trips of a vehicle.
-- **Requirement 4b:** describe wiser ways to use energy, and explain sustainable energy sources, reuse, and recycling.
-
-You need the audit and the log whichever path you choose in 4a.
-
-{{< drg/download title="Energy Audit Log Worksheet" url="/merit-badges/energy/guide/energy-audit-log/" type="printable" description="Print this worksheet to track energy sources, bill details, transportation fuel, and your 14-day energy-saving log." >}}
-
-## Requirement 4a: Identify the energy you use and how it is measured
+## Requirement 4a
 
 {{< drg/requirement number="4a" />}}
 
-A home energy audit starts with noticing inputs. Many homes use more than one kind of energy. Electricity may power lights, refrigerators, computers, and air conditioning. Natural gas might heat water or air. Some homes use propane, heating oil, wood, or other fuels. For 4a, you can record a vehicle's fuel use, mileage, and trips instead of listing home energy. You still do the home audit and the log.
+Your answer has two parts: your **home** and your **community**.
 
-For household energy, look at a recent bill with permission from your parent or guardian. Electricity is commonly measured in **kilowatt-hours (kWh)**. Natural gas may be measured in **therms** or **cubic feet**. Propane and heating oil are often measured by the gallon. The bill also shows cost, which matters because efficiency is not just about science. It also affects family budgets.
+For most people the two are the same, because a power company supplies the whole area. To find out:
 
-If you choose the transportation path, track practical data: what fuel the vehicle uses, how many miles it was driven, approximate miles per gallon, and what kinds of trips were taken. Short repeated trips, long highway drives, and idling all change the story.
+1. Look at the electric bill with a parent or guardian, or ask them for the company's name.
+2. Visit the company's website and search for "energy mix" or "power sources."
+3. Put your ZIP code in the EPA **Power Profiler** and see the mix for your region.
 
-{{< drg/checklist title="What to record" subtitle="Use one of these two paths" >}}
-- **Home path**: energy types, how they arrive, how they are measured, and current cost.
-- **Vehicle path**: fuel type, miles driven, miles per gallon, and the kinds of trips made.
-- **Either path**: note patterns, not just numbers. Where is the biggest use? What seems frequent? What seems wasteful?
-{{< /drg/checklist >}}
+Write down the sources and about how much each one supplies. You may find natural gas, nuclear, coal, wind, solar, and hydropower. If your home has solar panels or a generator, or your town has its own power plant, add that.
 
-## Your 14-day log and requirement 4b: Wiser use
+{{< drg/tip >}}
+The Power Profiler shows a large region, not your street. Once electricity is on the grid it all mixes together, so nobody can say which plant lit your lamp.
+{{< /drg/tip >}}
+
+{{< drg/external-link
+    title="Power Profiler (website)"
+    url="https://www.epa.gov/egrid/power-profiler#/SRVC"
+    description="Enter a ZIP code to see what makes electricity in that region." >}}
+
+{{< drg/external-link
+    title="Measure the Impact of Your Energy Use on the Environment (website)"
+    url="https://www.epa.gov/energy/measure-impact-your-energy-use-environment"
+    description="EPA tools that connect the electricity you use with its effects." >}}
+
+## Requirement 4b
 
 {{< drg/requirement number="4b" />}}
 
-This part is about habits. You do not need a giant home renovation. Small repeatable actions matter because households do the same things over and over: lighting rooms, heating water, washing clothes, driving, and running electronics.
+Draw boxes and arrows, and label each one. Include these steps:
 
-Good examples for a 14-day log include turning off lights in empty rooms, shortening showers, washing clothes in cold water, unplugging unused chargers, using a power strip, adjusting the thermostat a little, air-drying some laundry, combining errands into one trip, or shutting down a computer instead of leaving it awake all night.
+1. **Power plant** (or wind or solar farm): a generator or solar panel makes electricity.
+2. **Step-up transformer:** raises the voltage, because high voltage loses less energy over a long distance.
+3. **Transmission lines:** the tall towers that carry power across the country.
+4. **Substation:** lowers the voltage for your town.
+5. **Distribution lines:** poles along the street, or cables underground.
+6. **Transformer near your home:** the gray can on a pole or the green box on the ground. It lowers the voltage again, to 120 and 240 volts.
+7. **Meter:** counts the kilowatt-hours your home uses.
+8. **Electrical panel:** splits the power into circuits, each with a breaker.
+9. **Outlets and switches.**
 
-A **sustainable energy source** is one that can keep being used over the long term without running out quickly or causing the kind of damage that makes the system impossible to continue. Sustainability is not only about “renewable” versus “nonrenewable.” It also includes land use, pollution, reliability, materials, and long-term impacts.
+Use real places. Look for the substation, the lines, and the transformer near you, and put their names or streets on your diagram.
 
-Reuse and recycling also connect to energy. Making new aluminum, steel, glass, paper, and plastic usually takes more energy than reusing an item or making a new product from recycled material. When you reuse a bottle or recycle a can, you are not creating energy, but you may be reducing how much energy has to be spent upstream.
+{{< drg/safety-first >}}
+Look from a public place. Never climb a pole or a tower, go inside a substation fence, or open a green transformer box. Do not fly a kite or a drone near power lines.
+{{< /drg/safety-first >}}
 
-{{< drg/tip >}}
-Pick actions your family can actually repeat for two weeks. A small change done 14 times teaches you more than an ambitious plan that lasts one day.
-{{< /drg/tip >}}
-
-{{< drg/did-you-know >}}
-Heating water is often one of the bigger energy uses in a home. That means a habit as ordinary as shower length can affect energy use more than people expect.
-{{< /drg/did-you-know >}}
-
-{{< drg/be-prepared title="Talking with your counselor after 14 days" >}}
-Be ready to explain:
-
-- which changes were easiest to keep doing
-- which changes were hardest
-- what your family noticed about convenience
-- whether any actions probably saved only a little and which likely mattered more
-- what you would keep doing even after the requirement is done
-{{< /drg/be-prepared >}}
-
-{{< drg/external-link title="Energy Saver Guide (PDF)" url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" description="Practical guidance from the Department of Energy on home energy use, bills, appliances, insulation, and everyday ways to save energy." >}}
-
-You have looked closely at your own household. Next, you will zoom out and look for waste in your school or community, where the biggest patterns can be even easier to spot.
+{{< drg/video
+    title="How Electricity Works in a House From Start to Finish (video)"
+    url="https://youtu.be/S0MGyBCMJw0" >}}
 
 {{< drg/next-page
-    text="You have measured energy use where you live and tracked real changes for two weeks"
-    teaser="Now look outward and identify waste in your school or community, along with the trade-offs behind fixing it."
+    text="You can trace the electricity in your home back to its source."
+    teaser="Next, choose three of nine sources of energy to explain, build, or test."
     url="/merit-badges/energy/guide/req5/" >}}

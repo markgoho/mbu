@@ -1,121 +1,114 @@
 ---
-title: "Seawater, Currents & Climate"
+title: "Drawing the Seafloor & Shore"
 layout: "guide"
-group_title: "2. How the Ocean Works"
+group_title: "2. Geological Oceanography"
 req_number: "2"
 req_path: "2"
 prev: "/merit-badges/oceanography/guide/req1/"
-prev_title: "Branches of Oceanography"
+prev_title: "Safety Near the Water"
 next: "/merit-badges/oceanography/guide/req3/"
-next_title: "Waves, Breakers & Rip Currents"
+next_title: "Choose How the Ocean Moves"
 ---
 
-{{< drg/requirement number="2" />}}
+{{< drg/requirement number="2" children="false" />}}
 
-A glass of ocean water may look simple, but it holds clues about heat, salt, motion, and weather. This requirement is about the basic properties that help oceanographers explain why some water sinks, some rises, and some travels across whole ocean basins.
+You will make **three drawings**. You do not have to be an artist. Clear shapes and clear labels are what count. Use a pencil, and give each drawing its own sheet.
 
-## Three Key Properties of Seawater
+- **2a:** the seafloor, from the side
+- **2b:** a beach, from the side
+- **2c:** a coast, from above. You choose sandy **or** rocky.
 
-### Salinity
+## Requirement 2a
 
-**Salinity** is the amount of dissolved salts in water. Ocean water is salty because minerals from rocks wash into rivers and eventually reach the sea. Water can evaporate, but the salts stay behind. Places with heavy evaporation often become saltier, while places with lots of rain, melting ice, or river input can become less salty.
+{{< drg/requirement number="2a" />}}
 
-### Temperature
+A **cross-section** is what you would see if you could slice the ocean and look at it from the side. Start at the coast and work outward. You need all **eight** labels.
 
-**Temperature** tells how warm or cold the water is. Surface water is usually warmed by sunlight, but deeper water can stay much colder. Temperature matters because it affects density, weather, and which organisms can live in different parts of the ocean.
+| Feature | What it is | How to draw it |
+|---|---|---|
+| **Continental shelf** | The flooded edge of the continent, shallow and nearly flat | A gentle line just off the coast |
+| **Continental slope** | The drop from the shelf to the deep | A steep line down |
+| **Continental rise** | Sand and mud that slid down and piled up at the bottom of the slope | A gentle ramp |
+| **Abyssal plain** | The wide, flat floor, more than 10,000 feet deep | A long, flat line |
+| **Seamount** | An underwater mountain, usually an old volcano | A cone that does **not** reach the surface |
+| **Mid-ocean ridge** | A mountain chain where two plates pull apart | A wide, high ridge with a notch on top |
+| **Volcano** | Lava builds up from the seafloor. Some grow into islands, such as Hawaii | A cone with a vent. It may break the surface |
+| **Trench** | A deep, narrow valley where one plate slides under another | A sharp V, the lowest point on the page |
 
-### Density
-
-**Density** means how much mass is packed into a certain volume. In the ocean, colder water is usually denser than warmer water, and saltier water is denser than fresher water. Dense water tends to sink below less-dense water.
+{{< drg/image src="images/ocean-floor-cross-section.avif" alt="Cross-section of the seafloor labeled with continental shelf, continental slope, abyssal plain, seamount, guyot, ridge, rift valley, canyon, and trench" caption="This diagram has most of the labels you need. Add the continental rise, at the bottom of the slope, and a volcano. You do not need the guyot, the rift valley, or the canyon." >}}
 
 {{< drg/tip >}}
-A good memory trick is: **cold + salty = more dense**. That is not the whole story in every case, but it is a strong rule of thumb.
+Real slopes are much gentler than any drawing. Everyone stretches the drawing upward so that the shapes show up.
 {{< /drg/tip >}}
 
-## How Oceanographers Measure These Properties
+{{< drg/external-link
+    title="Diagram of Sea Floor (website)"
+    url="https://www.visualdictionaryonline.com/earth/geology/ocean-floor.php"
+    description="A labeled picture of the seafloor." >}}
 
-Oceanographers use instruments, not guesswork.
+## Requirement 2b
 
-- **Salinity** is often measured with conductivity sensors. Saltier water carries electricity better, so conductivity helps scientists calculate salinity.
-- **Temperature** is measured with accurate electronic thermometers or temperature probes.
-- **Density** is usually calculated from temperature, salinity, and pressure rather than measured by one simple handheld tool.
+{{< drg/requirement number="2b" />}}
 
-One common package of instruments is called a **CTD**, which stands for conductivity, temperature, and depth. A CTD can be lowered from a research ship and record conditions from the surface to deep water.
+This one is also from the side, but much closer. Walk from the grass into the water, and draw the **five** parts in order:
 
-{{< drg/video
-    title="Temperature and Salinity (video)"
-    url="https://youtu.be/jKWc5oy0NCQ?si=2B4crDCxvuYbGQce" >}}
+1. **Dune:** a hill of sand behind the beach, built by the wind. Plants hold it in place.
+2. **Berm:** the flat, dry shelf of sand where people put their towels. Waves build it in calm weather.
+3. **Beach face:** the sloping part where waves run up and back.
+4. **Trough:** a low place just offshore, between the beach and the bar.
+5. **Offshore bar:** a ridge of sand under the water. Waves often break over it.
 
-{{< drg/image src="images/ctd-and-temperature-profile.avif" alt="A ship lowers a frame on a cable. The frame holds water bottles above a set of sensors. Beside it, a graph shows temperature against depth: warm at the top, cooling fast in the middle, then cold and steady below" caption="A common pattern in warm oceans. Near the poles, the water is cold from top to bottom. The layer that cools fast is called the thermocline." >}}
+Add the high-tide and low-tide lines if you like. They help you explain why the beach face is wet.
 
-## Currents and Circulation
-
-The ocean does not sit still. Surface winds push water, Earth's rotation bends moving water, and differences in density help drive deep circulation.
-
-### Surface currents
-
-Surface currents are driven mostly by wind. They form large circular patterns called **gyres** in major ocean basins. These currents help move warm water away from the equator and cooler water toward it.
-
-### Deep circulation
-
-Deep circulation is driven mainly by density differences. In cold regions near the poles, very dense water can sink and begin long, slow journeys through the deep ocean. This global movement is sometimes called the **global conveyor belt**.
-
-### Why currents matter
-
-Currents move heat, nutrients, organisms, and even floating debris. They can make one coast milder, another foggier, and another more productive for fishing.
+A beach changes with the seasons. Storm waves pull sand off the berm and pile it on the bar. Gentle summer waves bring it back.
 
 {{< drg/video
-    title="An Ocean in Motion (video)"
-    url="https://youtu.be/R5-s6O8qyvE" >}}
+    title="Coastal Geomorphology: Berm & Berm Crest (video)"
+    url="https://youtu.be/Zp-p1RViu4Q" >}}
 
-{{< drg/checklist title="What Drives Ocean Circulation?" subtitle="Four forces to remember" >}}
-- **Wind** pushes surface water.
-- **Earth's rotation** bends moving water through the Coriolis effect.
-- **Density differences** make some water sink and other water rise.
-- **Continents and seafloor shape** steer currents into patterns instead of straight lines.
-{{< /drg/checklist >}}
+## Requirement 2c
 
-## How the Ocean Affects Weather and Climate
+{{< drg/requirement number="2c" children="false" />}}
 
-The ocean stores enormous amounts of heat. Water warms and cools more slowly than land, so the sea acts like a giant temperature buffer.
+An **overhead view** is a map, as if you were a gull looking straight down. Pick **one** coast and label all five features.
 
-That means the ocean can:
+### Choice 1: a sandy shoreline (2c1)
 
-- make coastal climates less extreme than inland climates
-- feed moisture into storms
-- strengthen or weaken hurricanes depending on sea-surface temperature
-- influence droughts, rainfall, and seasonal weather patterns
-- shape long-term climate patterns such as El Niño and La Niña
+{{< drg/requirement number="2c1" />}}
 
-Warm ocean water adds energy and moisture to the atmosphere. Cold currents can cool nearby air and even help create fog. Because the ocean covers so much of Earth, changes in ocean temperature can influence weather far from the coast.
+- **Spit:** a finger of sand that sticks out from the land, built by sand moving along the shore.
+- **Barrier island:** a long, thin island of sand that runs beside the coast.
+- **Lagoon:** the calm, shallow water between the barrier island and the mainland.
+- **Inlet:** a gap between barrier islands where the tide flows in and out.
+- **Bay:** a wide curve in the coast, partly surrounded by land.
+
+The Outer Banks of North Carolina have all five. Look at them on a satellite map.
+
+### Choice 2: a rocky shoreline (2c2)
+
+{{< drg/requirement number="2c2" />}}
+
+- **Headland:** a point of hard rock that sticks out into the sea.
+- **Cliff:** a steep wall of rock cut by waves at the bottom.
+- **Arch:** a hole that waves have worn all the way through a headland.
+- **Stack:** a tower of rock left standing in the water after an arch falls.
+- **Pocket beach:** a small beach tucked between two headlands.
+
+From above, a cliff is only an edge. Draw a line with short ticks that point toward the sea, and label it. An arch looks like a bridge.
+
+The coast of Oregon has many of these.
 
 {{< drg/video
-    title="Oceans and Climate (video)"
-    url="https://youtu.be/zO2153cJORI" >}}
+    title="Coastal Landforms: Cliffs, Arches, Stacks, and Spits (video)"
+    url="https://youtu.be/oD9GRPXAgVM" >}}
 
-{{< drg/video
-    title="How Do Ocean Currents Affect the Weather Pattern? (video)"
-    url="https://youtu.be/T9LTtqcKDw0?si=qNZusyjB_bPjS0UQ" >}}
+## Requirement 2d
 
-{{< drg/did-you-know >}}
-The top few meters of the ocean can store more heat than the entire atmosphere above it. That is one reason ocean temperature changes matter so much.
-{{< /drg/did-you-know >}}
+{{< drg/requirement number="2d" />}}
 
-## How to Explain This to Your Counselor
-
-If you want a clear discussion, try this sequence:
-
-1. Define salinity, temperature, and density.
-2. Explain that salinity and temperature help determine density.
-3. Show how density differences help drive circulation.
-4. Connect circulation to heat transport.
-5. Connect heat transport to weather and climate.
-
-That gives your explanation a chain of cause and effect instead of a list of unrelated facts.
-
-Now that you understand how water properties and circulation work, you are ready to look at one of the ocean's most visible forms of motion: waves.
+Take your counselor on a tour. Put your finger on the coast and move it across the page. For each feature, say what it is and one thing about how it got there: **plates** moving, **lava**, **sediment** sliding, **wind**, or **waves**.
 
 {{< drg/next-page
-    text="You now know how seawater properties drive circulation and influence weather."
-    teaser="Next, study waves, dangerous surf conditions, and rip currents."
+    text="You can draw the shape of the sea and its edges."
+    teaser="Next, choose two of three ways the ocean moves."
     url="/merit-badges/oceanography/guide/req3/" >}}

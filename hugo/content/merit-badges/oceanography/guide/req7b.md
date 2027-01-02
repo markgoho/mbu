@@ -1,7 +1,7 @@
 ---
 title: "Build a Coral Reef Model"
 layout: "guide"
-group_title: "7. Hands-On Investigation"
+group_title: "7. Oceanographic Studies"
 req_number: "7b"
 req_path: "7.b"
 prev: "/merit-badges/oceanography/guide/req7a/"
@@ -14,9 +14,9 @@ next_title: "Track Water Conditions"
 
 This option is about slow change over a very long time. Your model should show how a coral reef can begin around a volcanic island and end up as a ring-shaped atoll after the island sinks or erodes away.
 
-## Darwin's Basic Idea
+## How an Atoll Develops
 
-Charles Darwin proposed that coral reefs can grow upward while the volcanic island beneath them slowly subsides. In his model:
+In the 1830s, Charles Darwin proposed that coral reefs can grow upward while the volcanic island beneath them slowly subsides. In his idea:
 
 1. a volcanic island rises above sea level
 2. corals grow around the shore, forming a **fringing reef**

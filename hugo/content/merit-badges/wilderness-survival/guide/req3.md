@@ -1,191 +1,148 @@
 ---
-title: "Avoiding Panic & Maintaining Morale"
+title: "Seven Priorities of Survival"
 layout: guide
-group_title: "2. Survival Foundations"
+group_title: "3. Survival Foundations"
 req_number: "3"
 prev: "/merit-badges/wilderness-survival/guide/req2/"
-prev_title: "Seven Priorities of Survival"
+prev_title: "First-Aid & Scout Essentials Kits"
 next: "/merit-badges/wilderness-survival/guide/req4/"
-next_title: "First Aid & Survival Kits"
+next_title: "Panic, Morale & Breathing"
 ---
 
 {{< drg/requirement number="3" />}}
 
-Panic can turn a small problem into a deadly one. A panicked person makes reckless decisions—they wander deeper into the wilderness instead of staying put, they waste energy on activities that don't help, they become unable to think clearly. Survivors of wilderness emergencies consistently credit staying calm and maintaining morale as the reason they made it out alive.
+When something goes wrong in the wilderness, it is easy to feel that you must do everything at once. The seven priorities tell you what to do first and what can wait. Here they are, in the order the *Wilderness Survival* merit badge pamphlet gives them:
 
-## Why Panic Is Dangerous
+1. **STOP** (Stop, Think, Observe, Plan)
+2. **Provide first aid**
+3. **Seek shelter**
+4. **Build a fire**
+5. **Signal for help**
+6. **Drink water**
+7. **Don't worry about food**
 
-Panic triggers your fight-or-flight response. Your heart races, breathing becomes rapid and shallow, and rational thinking shuts down. In the wilderness, where every decision matters, panic is deadly.
-
-### Panic's Consequences
-
-**Poor decisions:** A panicked person might hike off-trail in darkness, get more lost. They might abandon shelter to "get help," wandering until exhausted.
-
-**Wasted energy:** Rushing around burns energy and makes you sweat. You're using up resources on fear instead of survival.
-
-**Injury:** In panic, people trip, fall, and hurt themselves. Reckless movement causes accidents.
-
-**Giving up:** Panic can flip to despair. Someone who was panicked may suddenly give up hope entirely.
-
-## Recognizing Your Own Panic
-
-Panic doesn't always look like screaming or thrashing. Early signs are subtle:
-
-- Difficulty focusing (racing thoughts, can't concentrate)
-- Rapid heartbeat or breathing
-- Feeling detached or unrealistic ("this isn't really happening")
-- Intense fear disproportionate to actual danger
-- Urge to do *something* right now, even if it makes no sense
-- Inability to make decisions
-
-## Techniques to Avoid Panic
-
-### 1. **Stop, Sit Down, and Breathe**
-
-The first step is literally stopping. Sit down. Close your eyes if it helps.
-
-**Box breathing** is a technique used by military personnel and first responders:
-- Breathe in for 4 counts
-- Hold for 4 counts
-- Breathe out for 4 counts
-- Hold for 4 counts
-- Repeat 5-10 times
-
-This slows your heart rate and activates your parasympathetic nervous system (the calm-down system). It works. Practice it at home so it's automatic when you need it.
+Your counselor will ask why each one is important, so learn the reasons as well as the order.
 
 {{< drg/video
-    title="Box Breathing | The Breathing Exercise Used By Navy SEALs"
-    url="https://www.youtube.com/watch?v=UC6HUrneIWI" >}}
+    title="Seven Priorities of Survival"
+    url="https://www.youtube.com/watch?v=eckfD4gfgj0" >}}
 
-### 2. **Accept What Happened**
+## Priority 1: STOP
 
-You're lost. That's the reality. Fighting against it ("this can't be happening," "I shouldn't be here") wastes mental energy. Accept it, then move forward.
+**Why it's important:** Fear makes people rush. They walk farther from the trail, get hurt, or wear themselves out. Stopping gives you time to think, and it keeps you near the place where rescuers will look.
 
-**The STOP method:**
-- **S**top moving. Sit down and breathe.
-- **T**hink about what really happened and where you last knew your location.
-- **O**bserve injuries, weather, daylight, and gear.
-- **P**lan what to do, using the seven priorities.
+If there is danger right now, such as an approaching bear, a tipped boat, or a life-threatening injury, take care of that first. Then use the letters:
 
-### 3. **Focus on What You Can Control**
+- **S — Stop.** Sit down. Take slow breaths. Drink some water and eat a snack. You have time.
+- **T — Think.** What really happened? Look at your map. What was the last landmark you were sure of? Don't go anywhere yet.
+- **O — Observe.** Is anyone hurt? How is the weather? How much daylight is left? What is in your packs and pockets? What is around you that you could use?
+- **P — Plan.** Decide with your group what to do next, based on what you saw. A careful plan is better than a fast one.
 
-You can't control being lost. You *can* control:
-- Whether you stay calm
-- Whether you build shelter
-- Whether you signal rescuers
-- Whether you drink water
-- Whether you take care of cuts and blisters
+Did you leave a trip plan with someone? Then a search will start when you don't come home on time. Most people are found within 24 hours.
 
-Focus on these. Ignore things you can't control (whether rescuers arrive today or tomorrow, whether the weather changes, etc.).
+## Priority 2: Provide First Aid
 
-### 4. **Use the Seven Priorities as an Action Plan**
+**Why it's important:** Some injuries can kill in minutes, faster than cold or thirst. Smaller ones get worse if you ignore them, and you will need everyone as strong as possible.
 
-Action combats panic. Instead of thinking "I'm lost and going to die," think "I need to build a shelter. I'll gather branches for one hour, then get wood for a fire."
+- **Treat life-threatening problems right away.** These include heavy bleeding, trouble breathing, a severe allergic reaction, shock, heatstroke, and hypothermia.
+- **For heavy bleeding, press hard and steadily** on the wound with a clean cloth or dressing.
+- **Then check everyone carefully.** People who are scared may not notice that they are hurt.
+- **Take care of small problems too.** Clean cuts, cover blisters, and wrap sprains.
+- **Call 911** or use an emergency beacon if you can.
 
-Having a concrete plan—and following it—keeps you grounded and reduces panic.
+[Requirement 1c](/merit-badges/wilderness-survival/guide/req1c/) covers first aid for the injuries and illnesses you are most likely to see.
 
-### 5. **Talk to Yourself**
+## Priority 3: Seek Shelter
 
-Positive self-talk sounds silly, but it works. Instead of "I'm going to die," think "I'm prepared for this. Rescuers know where to look. I can do this."
+**Why it's important:** Your body has to stay close to its normal temperature. Cold, wind, rain, and strong sun can all make you dangerously cold or hot in a few hours. Shelter slows that down.
 
-Repeat affirmations:
-- "I am calm and focused"
-- "Rescuers are looking for me"
-- "I can handle this"
-- "One step at a time"
+Your clothing is your first shelter. Put on dry layers and rain gear before you get chilled. Then look for or build something that fits the conditions:
 
-### 6. **Maintain Routines**
+- **Cold:** Block the wind, and put thick padding between you and the ground.
+- **Wet:** Keep the rain off, and keep your dry clothes dry.
+- **Hot:** Find shade, rest during the hottest hours, and check for snakes before you sit down.
+- **Windy:** Get to the calm side of a boulder, a hill, or a thick stand of living trees.
 
-Create structure in your survival situation. Routine is comforting and keeps your mind occupied:
-- Wake at a set time
-- Drink water at regular intervals
-- Check your shelter
-- Maintain your signal
-- Eat at "meal times"
-- Sleep at a set time
+Keep it small. A small shelter takes less work and is easier to keep warm. Stay away from dead trees and branches that could fall, and from low spots that could flood. [Requirement 5c](/merit-badges/wilderness-survival/guide/req5c/) shows you how to build one.
 
-Routine keeps you from dwelling on fear.
+## Priority 4: Build a Fire
 
-{{< drg/video
-    title="Lost? Stop Panic & Think Clearly"
-    url="https://www.youtube.com/watch?v=_mt0BtDDImU" >}}
+**Why it's important:** One fire does many jobs.
 
-## Maintaining High Morale
+- Keeps you warm and dries your clothes
+- Boils water and melts snow
+- Makes smoke by day and light by night, so rescuers can see you
+- Lifts your spirits
 
-Morale isn't about being happy—it's about staying focused and hopeful despite difficult circumstances. High morale keeps you making good decisions.
+Gather three or four times as much wood as you think you need before you light it. Clear the ground around it, keep it outside your shelter, and never leave it alone. In hot, dry weather, a fire may be more of a danger than a help. [Requirement 6](/merit-badges/wilderness-survival/guide/req6/) covers how to light one without matches.
 
-### Factors That Improve Morale
+## Priority 5: Signal for Help
 
-**Hope:** Remind yourself that rescuers are looking. Your trip plan ensures they'll find you. Most people are found within 24 hours.
+**Why it's important:** Searchers can walk or fly close by and still miss you. Signals help them find you sooner, and being found is what ends the emergency.
 
-**Control:** Every action you take (building shelter, signaling, collecting water) is under your control. Each action improves your situation and builds confidence.
+- **Whistle:** Three blasts mean "I need help." It carries farther than your voice and takes less energy.
+- **Mirror or anything shiny:** On a sunny day, a flash can be seen from far away.
+- **Bright colors:** Spread out a tent, tarp, or clothing where it can be seen from above.
+- **Smoke or firelight:** Three fires in a row or a triangle is a distress signal.
+- **Ground-to-air signals:** Make large shapes in an open area. **V** means "require assistance" and **X** means "require medical assistance."
 
-**Purpose:** You have concrete goals—build shelter, signal rescuers, treat water. Working toward goals feels productive and reduces despair.
+Set up your signals early, so they are ready when someone comes by. Then stay near them. [Requirement 7b](/merit-badges/wilderness-survival/guide/req7b/) covers how.
 
-**Psychological comfort:** Small comforts matter. Cleaning up your camp, organizing your gear, or creating a comfortable sleeping area feels good and improves morale.
+## Priority 6: Drink Water
 
-**Social connection:** If you're with others, talk. Share your fears. Support each other. Isolation is psychologically damaging.
+**Why it's important:** You can live for days without food. In hot weather without water, you may have only hours. Even a small shortage of water can make you tired, dizzy, and slow to think. You lose water in cold weather, too, even when you don't feel thirsty.
 
-### The Morale Cycle
+- **Drink the water you have.** Don't save it until you are in trouble. Keep looking for more.
+- **Look for** streams, lakes, rain, dew, melted snow, and pools in rocks.
+- **Treat it first** by boiling, filtering, or using tablets. See [Requirement 8](/merit-badges/wilderness-survival/guide/req8/).
+- **If you can't treat it** and you have nothing else to drink, drink it anyway. In a real emergency, dehydration is the bigger danger.
+- **Never drink salt water.** It dries you out faster.
 
-High morale → better decisions → improved situation → higher morale (positive cycle)
+## Priority 7: Don't Worry About Food
 
-Low morale → poor decisions → worsening situation → lower morale (negative cycle)
+**Why it's important:** Knowing that food can wait keeps you from wasting energy and taking risks. You can live for days or even weeks without eating, and you will probably be found long before that.
 
-Breaking the negative cycle starts with one good decision. Build shelter. Signal rescuers. Treat water. One success leads to another.
+- Eat the food you brought, and share it.
+- Leave wild plants, mushrooms, and animals alone. A mistake could make you very sick.
+- Spend your energy on shelter, fire, signals, and water.
 
-### Avoiding Despair
+[Requirement 9](/merit-badges/wilderness-survival/guide/req9/) explains why eating wild food is dangerous.
 
-Despair happens when someone stops trying. Prevention is the antidote:
+## Using the Priorities Together
 
-**Don't catastrophize:** Your mind wants to imagine worst-case scenarios. Recognize this and redirect: "I'm in a challenging situation, but I have skills and a plan."
+The order is a guide, not a rule for every minute. You may do two jobs at once, and some conditions change what comes next. In a desert at noon, shade and water matter more than a fire. If a plane flies over while you are gathering wood, signal now.
 
-**Celebrate small wins:** Built a shelter? That's a win. Found clean water? Win. Survived another night? Big win.
+**Here's an example.** You and two friends are on a day hike. One friend slips and cuts a leg, it starts to rain, and you realize you have lost the trail.
 
-**Don't dwell on time:** Don't count hours or days obsessively. Focus on the present moment and what needs doing now.
+1. **STOP.** Everyone sits down. You breathe, look at the map, and check the packs. Your parents have your trip plan.
+2. **First aid.** You press on the cut until the bleeding stops, clean it, and cover it.
+3. **Shelter.** Everyone puts on rain gear and dry layers. You pitch a tarp low, in a safe spot out of the wind, and pile up dry leaves to sit on.
+4. **Fire.** You find dry twigs near the base of a tree and build a small fire in a cleared spot outside the shelter.
+5. **Signal.** You blow three blasts on the whistle every few minutes and spread a bright poncho in an open area close by.
+6. **Water.** You drink what you have and boil more from a nearby stream.
+7. **Food.** You share your trail mix. Nobody goes looking for berries.
 
-**Keep perspective:** You're uncomfortable, but you're not in mortal danger if you follow the priorities. Most people who are lost are found within 24 hours.
+{{< drg/be-prepared title="You Think You're Lost" safety="true" >}}
+You are walking alone back to camp when the trail fades out. Nothing looks familiar.
 
-## Group Dynamics and Morale
-
-If you're in a group, morale is a shared responsibility:
-
-**Assign roles:** Give each person a specific task (building shelter, collecting water, maintaining fire, signaling). Responsibility keeps people engaged.
-
-**Check on each other:** Regularly ask how others are doing. Isolation breeds despair.
-
-**Make decisions together:** Involve the group in planning. People support decisions they helped make.
-
-**Manage the pessimist:** Every group has someone who's convinced things will go badly. Don't dismiss them, but don't let their negativity dominate. Acknowledge their concerns and refocus on the plan.
-
-**Celebrate together:** Meal time, completing a shelter, spotting a potential rescuer—celebrate these moments together.
-
-{{< drg/be-prepared title="You're Stuck in Your Shelter During Heavy Rain" >}}
-It's been raining for 18 hours. You're trapped in your shelter, bored and starting to feel hopeless.
-
-- **Breathe:** Use box breathing if panic starts creeping in.
-- **Maintain routine:** It's "breakfast time." Eat your rations. Stay on schedule.
-- **Occupy your mind:** Organize gear, memorize the seven priorities, plan future trips.
-- **Maintain your shelter:** Check for leaks, reinforce weak spots. Productive activity improves morale.
-- **Remind yourself:** Rain doesn't last forever. This is temporary. Your shelter is working—you're dry and safe.
-- **Signal when possible:** When rain lightens, blow your whistle, check your signal.
-- **Stay focused on priorities:** You have shelter, you're signaling (when possible), you're hydrated. You're doing everything right.
+- **Stop.** Don't walk on in the hope that it will look right soon.
+- **Think.** When did you last see a trail marker? Look at your map.
+- **Observe.** Check yourself for injuries. How much daylight is left? What do you have with you?
+- **Plan.** Stay where you are, unless you are in danger there.
+- **Get warm and dry.** Put on extra layers and find shelter close by.
+- **Signal.** Blow three blasts on your whistle, wait and listen, then repeat.
+- **Drink your water.** Don't worry about food.
 {{< /drg/be-prepared >}}
 
-{{< drg/did-you-know >}}
-STOP works for a group, too. When everyone sits down, has a drink and a snack, and talks through the plan together, people calm each other. A leader who speaks slowly and quietly helps the whole group slow down.
-{{< /drg/did-you-know >}}
-
 {{< drg/tip >}}
-Practice staying calm before you need to. Meditating, box breathing, or deliberate breathing exercises in everyday life train your nervous system. When a real emergency hits, your body will default to calm.
+Practice the list out loud until you can say it in order: STOP, first aid, shelter, fire, signal, water, food. Then try to give one reason for each. That is just what your counselor will ask for.
 {{< /drg/tip >}}
 
-{{< drg/external-link
-    title="Lost? Stop Panic & Think Clearly (video)"
-    url="https://www.youtube.com/watch?v=_mt0BtDDImU"
-    description="Practical guidance on staying calm when lost." >}}
+{{< drg/did-you-know >}}
+STOP is first because your brain is your best survival tool, and you always have it with you. A person who stops and thinks can often find a trail, a shelter, or a forgotten jacket that a frightened person would walk right past.
+{{< /drg/did-you-know >}}
 
 {{< drg/next-page
-    text="With panic managed and morale maintained, you're ready to prepare the tools that keep you alive"
-    teaser="Build and organize your first aid kit and survival kit."
+    text="Knowing the priorities is one thing; staying calm enough to use them is another"
+    teaser="Learn how to avoid panic and keep up morale in a crisis."
     url="/merit-badges/wilderness-survival/guide/req4/" >}}

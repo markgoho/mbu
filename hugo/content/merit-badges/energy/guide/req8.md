@@ -1,76 +1,87 @@
 ---
-title: "Energy Careers"
-layout: "guide"
-group_title: "8. Energy Careers"
+title: "Careers & Hobbies"
+layout: guide
+group_title: "8. Careers & Hobbies"
 req_number: "8"
-req_path: "8"
-prev: "/merit-badges/energy/guide/req7i/"
-prev_title: "Wind Turbines"
+prev: "/merit-badges/energy/guide/req7/"
+prev_title: "Energy of the Future"
 next: "/merit-badges/energy/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
 {{< drg/requirement number="8" />}}
 
-Energy is not one career field. It is a huge collection of jobs involving science, construction, maintenance, policy, transportation, utilities, data analysis, manufacturing, and public safety. That means you can approach this requirement from many directions.
+You choose **one** of these two options. Read both before you decide. Each one ends with a talk with your counselor.
 
-Three examples of energy-related careers are:
+---
 
-- **Electrical engineer** — designs power systems, electronics, controls, and grid-related equipment.
-- **Wind turbine technician** — installs, maintains, and repairs wind turbines.
-- **Energy auditor or building performance specialist** — studies how buildings use energy and recommends improvements.
+## Option A: Explore Careers
 
-You could also explore nuclear engineer, solar installer, utility lineworker, environmental engineer, HVAC technician, power plant operator, fuel cell researcher, or battery engineer.
+{{< drg/requirement number="8a" />}}
 
-## How to research one career well
+Start by looking at several careers. Here are some that use what you learned in this badge:
 
-Do not stop with a job title. Build a profile that answers the real-life questions someone would ask before entering the field.
+- **Solar installer:** puts solar panels on roofs and in fields and connects them
+- **Wind turbine technician:** climbs towers to inspect and repair turbines
+- **Power plant operator:** runs the machines that make electricity and keeps them safe
+- **Line worker:** builds and repairs power lines, often after storms
+- **Energy auditor:** finds out where buildings waste energy
+- **Electrical or nuclear engineer:** designs power systems, batteries, and reactors
+- **Heating and cooling technician:** installs and repairs furnaces, air conditioners, and heat pumps
 
-### Training and education
+Then choose **one** to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-Some careers require a four-year degree or more. Others rely on apprenticeships, technical schools, certifications, or on-the-job training. A utility engineer and a solar installer both work in energy, but their pathways can be very different.
+### What to Cover
 
-### Certification and experience
-
-Some jobs need licenses, safety certifications, or supervised field hours. Others care most about technical skill, internships, or work experience. Pay attention to what is legally required versus what makes someone more competitive.
-
-### Costs of entry
-
-College tuition, trade school fees, tools, testing fees, and relocation costs can all matter. This part of the requirement is important because the path into a career has its own trade-offs.
-
-### Employment outlook and advancement
-
-A strong career research summary includes job outlook, starting pay, chances to move up, and what long-term goals might look like. Could the person become a crew leader, project manager, licensed engineer, plant supervisor, or business owner?
-
-{{< drg/checklist title="Career research checklist" subtitle="Gather facts you can explain clearly" >}}
-- **Job description**: What does the person actually do day to day?
-- **Education or training**: Degree, apprenticeship, certificate, or license?
-- **Entry costs**: Tuition, tools, exams, travel, or other expenses.
-- **Pay and outlook**: Starting salary and expected job growth.
-- **Advancement**: What can the career lead to later?
-- **Your reaction**: Would you enjoy the work environment, schedule, and responsibilities?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-Pick one career that genuinely interests you, even if you are not sure you would choose it. Your counselor discussion will be stronger if you can honestly explain what sounds appealing and what does not.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
-{{< drg/be-prepared title="Questions to ask yourself" >}}
-When deciding whether a career fits you, think about:
+---
 
-- Do you like working indoors, outdoors, or both?
-- Do you want hands-on field work or more design and analysis?
-- Are you comfortable with safety rules, heights, shift work, or travel if the job requires them?
-- Do you enjoy solving technical problems over long periods of time?
-{{< /drg/be-prepared >}}
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
-{{< drg/external-link title="Bureau of Labor Statistics — Architecture and Engineering Occupations" url="https://www.bls.gov/ooh/architecture-and-engineering/home.htm" description="Reliable government information on training, salary, and outlook for many engineering and energy-related careers." >}}
+{{< drg/requirement number="8b" />}}
 
-{{< drg/external-link title="Bureau of Labor Statistics — Installation, Maintenance, and Repair Occupations" url="https://www.bls.gov/ooh/installation-maintenance-and-repair/home.htm" description="Useful for researching technician and hands-on careers related to energy systems." >}}
+Think about how your skills could be part of your life after this badge.
 
-You have now worked through the whole badge. Next, head to Extended Learning to see where Energy merit badge ideas connect to bigger questions, real experiences, and future paths.
+- **Hobby:** ['Building small solar, wind, or battery projects', 'Joining a solar car or robotics team']
+- **Volunteer activity:** ['Helping a school or a place of worship find ways to save energy', 'Teaching younger Scouts how circuits work']
+- **Healthy lifestyle:** ['Biking or walking for short trips instead of riding in a car']
+
+You only need one.
+If your hobby uses electricity, work with batteries or small solar panels, and never with a wall outlet unless a qualified adult is helping.
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Build a solar charger for our troop's campouts before summer."
+- **Long-term:** "Help my school cut its energy use before I graduate."
+
+### Explore More Resources
+
+{{< drg/external-link title="Occupational Outlook Handbook" url="https://www.bls.gov/ooh/" description="The U.S. government's guide to hundreds of jobs: what people do, how they train, and what they earn." >}}
+
+{{< drg/external-link title="Careers in Energy and Natural Resources (video)" url="https://youtu.be/jBZ3vurfhXM" description="An overview of jobs in energy." >}}
+
+{{< drg/external-link title="7 Nuclear Careers that Don't Require an Engineering Degree (website)" url="https://www.energy.gov/ne/articles/7-nuclear-careers-dont-require-engineering-degree" description="Jobs at nuclear plants for people with many kinds of training." >}}
+
+{{< drg/external-link title="Solar and Wind Generation Occupations (website)" url="https://www.bls.gov/opub/btn/volume-10/solar-and-wind-generation-occupations-a-look-at-the-next-decade.htm" description="Pay, duties, and growth for solar and wind jobs." >}}
 
 {{< drg/next-page
-    text="You have finished the requirements and connected energy concepts to real career paths"
-    teaser="Go beyond the badge with deeper topics, real-world experiences, and organizations worth exploring next."
+    text="You have now covered all 8 requirements for the Energy merit badge."
+    teaser="Ready to go further? Explore ideas and organizations that can take you beyond the badge."
     url="/merit-badges/energy/guide/extended-learning/" >}}

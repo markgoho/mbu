@@ -1,48 +1,32 @@
 ---
-title: "Choose Your Career Path"
+title: "Search Procedures and Terms"
 layout: "guide"
-group_title: "8. Future Paths"
+group_title: "8. Search Procedures"
 req_number: "8"
 req_path: "8"
 prev: "/merit-badges/search-and-rescue/guide/req7/"
-prev_title: "Plan and Run a Practice Search"
+prev_title: "Who Does What on SAR Teams"
 next: "/merit-badges/search-and-rescue/guide/req8a/"
-next_title: "Research an SAR Career"
+next_title: "Search vs. Rescue"
 ---
 
-{{< drg/requirement number="8" />}}
+{{< drg/requirement number="8" children="false" />}}
 
-You must choose exactly one option from this requirement.
+You explain all eight parts of this requirement to your counselor, so learn the ideas well enough to say them in your own words.
 
-This final requirement helps you look past the badge and ask where these skills can lead. One path focuses on a professional career. The other focuses on volunteer service roles that often grow from training, teamwork, and community commitment.
-
-## Your Options
-
-- **[Req 8a — Research an SAR Career](/merit-badges/search-and-rescue/guide/req8a/)**: Investigate one real career connected to search and rescue or emergency management, including training, costs, pay, duties, and advancement.
-- **[Req 8b — Volunteer Response Paths](/merit-badges/search-and-rescue/guide/req8b/)**: Explore how the badge could prepare you for volunteer work on a disaster relief team, wilderness rescue team, or ski patrol.
-
-## How to Choose
-
-{{< drg/checklist title="Which option fits you best?" subtitle="Pick the path that matches what you most want to learn" >}}
-
-- **Choose 8a if:** You want to compare job duties, education, salary, and long-term career options.
-- **Choose 8b if:** You want to see how ordinary people grow into skilled volunteers who serve their communities.
-- **What you gain from 8a:** A clearer picture of one profession and the steps needed to enter it.
-- **What you gain from 8b:** A realistic view of service, training, and short-term goals you can start building now.
-  {{< /drg/checklist >}}
-
-| Option | Focus | Best for | What you gain |
-| --- | --- | --- | --- |
-| 8a | Career research | Scouts thinking about jobs and education | A detailed picture of one profession |
-| 8b | Volunteer pathways | Scouts interested in service and practical next steps | A plan for building experience over time |
+- **[Req 8a: Search vs. Rescue](/merit-badges/search-and-rescue/guide/req8a/)** Finding someone, and getting them out safely.
+- **[Req 8b: PLS and LKP](/merit-badges/search-and-rescue/guide/req8b/)** The two starting points on the map.
+- **[Req 8c: Clear Communication](/merit-badges/search-and-rescue/guide/req8c/)** Reports that keep a search moving.
+- **[Req 8d: Lost Person Behavior](/merit-badges/search-and-rescue/guide/req8d/)** How age changes where you look.
+- **[Req 8e to 8h: Urgency, Clues, and Search Types](/merit-badges/search-and-rescue/guide/req8e/)** How fast to go, what to do with clues, and ten ways to search.
 
 {{< drg/tip >}}
-If you already know you enjoy planning, leadership, medicine, aviation, weather, or outdoor response, option 8a may give you the sharper research project. If you want a realistic next step you could begin in your teens, option 8b may feel more immediate.
+Make up one story, such as an eight-year-old who isn't back from the lake. Use it for all eight parts. One story is easier to remember than a list of definitions.
 {{< /drg/tip >}}
 
-Finish the badge by looking first at the career-research path.
+Now start with the simplest distinction in the set: the difference between finding the subject and safely recovering the subject.
 
 {{< drg/next-page
-    text="Start with the professional path."
-    teaser="Research one search-and-rescue or emergency-management career in depth."
+    text="Start with the mission basics."
+    teaser="Learn why finding a person and rescuing a person are related but not identical jobs."
     url="/merit-badges/search-and-rescue/guide/req8a/" >}}

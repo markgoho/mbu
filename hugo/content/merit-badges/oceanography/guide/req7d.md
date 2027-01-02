@@ -1,7 +1,7 @@
 ---
 title: "Model Sediment Movement"
 layout: "guide"
-group_title: "7. Hands-On Investigation"
+group_title: "7. Oceanographic Studies"
 req_number: "7d"
 req_path: "7.d"
 prev: "/merit-badges/oceanography/guide/req7c/"
@@ -16,7 +16,7 @@ Coastlines are always moving, even when they look still. This option helps you m
 
 ## What Your Model Should Demonstrate
 
-Your model should show that sediment is not fixed in one place. Waves move it up and down the shore. Littoral currents move it along the shore. Tides change where water reaches. Big storm waves pull sand off the beach and build up bars offshore. Gentle waves in calm weather slowly tear those bars down and carry the sand back to the beach.
+Your model should show that sediment is not fixed in one place. Waves move it up and down the shore. Longshore currents move it along the shore. Tides change where water reaches. Big storm waves pull sand off the beach and build up bars offshore. Gentle waves in calm weather slowly tear those bars down and carry the sand back to the beach.
 
 ### Key features to include
 
@@ -33,7 +33,7 @@ Your model should show that sediment is not fixed in one place. Waves move it up
 
 ## Useful Terms
 
-A **littoral current** moves parallel to the shore and can carry sand along the beach.
+A **longshore current**, also called a littoral current, moves parallel to the shore and can carry sand along the beach.
 
 A **berm** is the raised ridge of sand or gravel built by wave action above the normal waterline.
 

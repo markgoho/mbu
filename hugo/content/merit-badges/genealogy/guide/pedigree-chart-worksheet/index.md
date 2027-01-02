@@ -4,9 +4,9 @@ layout: printable
 group_title: "Printable Worksheet"
 ---
 
-<a href="/merit-badges/genealogy/guide/req6/" class="req-worksheet__back-link">
+<a href="/merit-badges/genealogy/guide/req6a/" class="req-worksheet__back-link">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-  Back to Requirement 6
+  Back to Requirement 6a
 </a>
 
 <button class="req-worksheet__print-btn" onclick="window.print()">
@@ -15,13 +15,13 @@ group_title: "Printable Worksheet"
 </button>
 
 <h2 class="req-worksheet__title">Pedigree Chart Worksheet</h2>
-<p class="req-worksheet__subtitle">Genealogy Merit Badge — Requirement 6</p>
+<p class="req-worksheet__subtitle">Genealogy Merit Badge — Requirement 6a</p>
 
 <div class="req-worksheet__section">
   <h3 class="req-worksheet__section-title">Starting Person</h3>
 
   <div class="req-worksheet__field">
-    <span class="req-worksheet__label">Your full name</span>
+    <span class="req-worksheet__label">Primary person: you or someone else</span>
     <span class="req-worksheet__line"></span>
   </div>
 
@@ -37,7 +37,7 @@ group_title: "Printable Worksheet"
 </div>
 
 <div class="req-worksheet__section">
-  <h3 class="req-worksheet__section-title">Two Additional Generations</h3>
+  <h3 class="req-worksheet__section-title">Parents and Both Sets of Grandparents</h3>
 
   <table class="req-worksheet__table">
     <thead>

@@ -1,72 +1,87 @@
 ---
-title: "What You Learned About Family"
+title: "Careers & Hobbies"
 layout: guide
-group_title: "8. Technology and Reflection"
+group_title: "9. Careers & Hobbies"
 req_number: "9"
-prev: "/merit-badges/genealogy/guide/req8abc/"
-prev_title: "Technology Changes Genealogy"
+prev: "/merit-badges/genealogy/guide/req8/"
+prev_title: "What You Learned and What You Wonder"
 next: "/merit-badges/genealogy/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
 {{< drg/requirement number="9" />}}
 
-After all the charts, records, and interviews, this requirement brings you back to the real point of genealogy: understanding people. Family history is not just about collecting facts. It is about seeing how those facts reveal lives, choices, challenges, traditions, and connections.
+You choose **one** of these two options. Read both before you decide. Each one ends with a talk with your counselor.
 
-By this point in the badge, you may have discovered patterns in where your relatives lived, what work they did, how they moved, what hardships they faced, or how they supported one another. You may also have noticed how some stories were remembered clearly while others almost disappeared.
+---
 
-## What Genealogical Research Can Teach You
+## Option A: Explore Careers
 
-Genealogical research often teaches lessons in several areas at once.
+{{< drg/requirement number="9a" />}}
 
-### Identity and Belonging
+Start by looking at several careers. Here are some that use what you learned in this badge:
 
-You may learn more about where your family came from geographically, culturally, or historically. That can deepen your sense of identity, not by locking you into one label, but by showing the many paths that came together in your family.
+- **Archivist:** saves and organizes records in an archive, museum, or library so that people can use them
+- **Professional genealogist:** is paid to trace families and write reports about what the records show
+- **Genetic genealogist:** uses DNA matches and records to work out how people are related
+- **Librarian:** helps people find books, newspapers, and local history
+- **Historian:** studies records to explain how people lived
+- **Probate researcher:** finds missing heirs when someone has died
+- **Records manager or county clerk:** keeps birth, marriage, and land records safe and easy to find
 
-### Change Over Time
+Then choose **one** to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-A family tree stretches across different decades and generations. When you compare those generations, you may see changes in jobs, education, travel, family size, housing, or opportunities. Those comparisons help you understand that your own life sits inside a much larger story.
+### What to Cover
 
-### Character and Resilience
-
-Many family histories include examples of perseverance. A relative may have immigrated, served in the military, survived illness, rebuilt after loss, or worked difficult jobs to support others. Learning those stories can build respect and gratitude.
-
-### Unfinished Questions
-
-Genealogy also teaches humility. Not every question gets answered right away. Some records are missing. Some memories conflict. Some branches are still unclear. That does not mean the research failed. It means family history is an ongoing project.
-
-## How to Have the Discussion
-
-When you talk with your counselor, focus on what genuinely surprised, interested, or moved you. Maybe you learned that several generations lived in one place longer than you expected. Maybe you discovered a relative's career or military service. Maybe the biggest lesson was how much everyday records can reveal.
-
-Try to discuss both facts and meaning. Facts answer questions like who, where, and when. Meaning answers why the discovery matters to you.
-
-{{< drg/checklist title="Ideas for Your Discussion" subtitle="Use these prompts to organize what you want to share" >}}
-- **One thing that surprised you** about a family member or branch of your family
-- **One pattern you noticed** across generations, such as movement, jobs, or traditions
-- **One source that taught you a lot**, like an interview, obituary, census record, or photo
-- **One question you still want to answer** in future research
-- **One reason genealogy matters** to you now that you have done some of it yourself
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-## Respect What You Learn
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
-Some discoveries may be joyful. Others may be complicated. A family history can include loss, secrets, migration, poverty, conflict, or unexpected relationships. Discuss those findings with maturity and care, especially when living relatives are involved.
+---
 
-That respectful attitude is part of being a good genealogist. You are not just solving puzzles. You are handling real people's stories.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
-{{< drg/tip >}}
-Before meeting with your counselor, write down three discoveries and one unanswered question. That gives your discussion a clear shape and helps you remember the most meaningful points.
-{{< /drg/tip >}}
+{{< drg/requirement number="9b" />}}
 
-{{< drg/external-link
-    title="Smithsonian — Preserving Family History"
-    url="https://www.si.edu/spotlight/preserving-family-history"
-    description="Ideas for thinking about family records, memories, and why preserving them matters." >}}
+Think about how your skills could be part of your life after this badge.
 
-You have reached the end of the requirements, but family history is never really finished. Keep going with ideas for deeper research, real-world experiences, and organizations on the Extended Learning page.
+- **Hobby:** ['Tracing another branch of your family each year', 'Photographing gravestones or local history']
+- **Volunteer activity:** ['Indexing old records so that others can search them', 'Helping at a historical society, library, or cemetery cleanup']
+- **Healthy lifestyle:** ['Spending regular time with older relatives and writing down their stories']
+
+You only need one.
+Contact organizations together with a parent or guardian, and keep living relatives' details private.
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Interview two more relatives before the end of summer."
+- **Long-term:** "Build a family history book to give to my cousins when I finish high school."
+
+### Explore More Resources
+
+{{< drg/external-link title="Occupational Outlook Handbook" url="https://www.bls.gov/ooh/" description="The U.S. government's guide to hundreds of jobs: what people do, how they train, and what they earn." >}}
+
+{{< drg/external-link title="The Role of a Genetic Genealogist (video)" url="https://youtu.be/mcDlVGrz1YY" description="What a genetic genealogist does and how the job works." >}}
+
+{{< drg/external-link title="Family History Hobby Helps Preserve Memories, Discover Connections (video)" url="https://youtu.be/6RhK59nnd5M" description="How people enjoy family history as a hobby." >}}
+
+{{< drg/external-link title="Association of Professional Genealogists" url="https://www.apgen.org/" description="Learn how professionals work and find events near you." >}}
 
 {{< drg/next-page
-    text="You have finished the badge requirements and reflected on what your research revealed."
-    teaser="Go beyond the badge with deeper research ideas, real-world genealogy experiences, and organizations to explore next."
+    text="You have now covered all 9 requirements for the Genealogy merit badge."
+    teaser="Ready to go further? Explore ideas and organizations that can take you beyond the badge."
     url="/merit-badges/genealogy/guide/extended-learning/" >}}

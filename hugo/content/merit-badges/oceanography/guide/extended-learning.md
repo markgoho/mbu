@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/oceanography/guide/req9/"
-prev_title: "Tools of Ocean Science"
+prev: "/merit-badges/oceanography/guide/req10/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/oceanography/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

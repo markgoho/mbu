@@ -4,7 +4,7 @@ layout: "guide"
 badge_name: "Oceanography"
 group_title: "Getting Started"
 next: "/merit-badges/oceanography/guide/req1/"
-next_title: "Branches of Oceanography"
+next_title: "Safety Near the Water"
 ---
 
 The ocean covers more than 70 percent of Earth, shapes weather on every continent, feeds millions of people, and hides mountain ranges, trenches, and living things that scientists are still discovering. Oceanography is the science of all of that together — water, seafloor, chemistry, weather, and life.
@@ -57,9 +57,9 @@ The longest mountain range on Earth is underwater. The global mid-ocean ridge sy
 As you work through this badge, keep asking one question: "How is this connected to everything else?" In oceanography, waves, chemistry, weather, and life rarely stay in separate boxes.
 {{< /drg/tip >}}
 
-Now that you know the main branches of oceanography, you are ready to start with the big picture: what oceanographers study and why learning about the ocean matters.
+You will meet each of these branches in its own requirement. First comes the part that every ocean scientist learns before the first trip: how to stay safe.
 
 {{< drg/next-page
     text="You have the big-picture view of what oceanography includes."
-    teaser="Start by naming the four branches of oceanography and explaining why the oceans matter so much to people."
+    teaser="Start with safety, because every good ocean trip begins there."
     url="/merit-badges/oceanography/guide/req1/" >}}

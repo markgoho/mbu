@@ -1,13 +1,13 @@
 ---
 title: "Build a Wave Tank"
 layout: "guide"
-group_title: "7. Hands-On Investigation"
+group_title: "7. Oceanographic Studies"
 req_number: "7e"
 req_path: "7.e"
 prev: "/merit-badges/oceanography/guide/req7d/"
 prev_title: "Model Sediment Movement"
-next: "/merit-badges/oceanography/guide/req7f/"
-next_title: "Track Satellite Images"
+next: "/merit-badges/oceanography/guide/req8/"
+next_title: "Watching a Coast from Space"
 ---
 
 {{< drg/requirement number="7e" />}}
@@ -68,6 +68,22 @@ In your model, use blocks or barriers to represent these structures and watch ho
     title="Coastal Erosion and the Methods Used to Reduce It (video)"
     url="https://youtu.be/_eeKpz8oD7E" >}}
 
+## Add Sand
+
+Now turn your tank into a beach. This part shows why people build these structures, and what they can cost the beach next door.
+
+1. Build a sloping beach of damp sand at the far end.
+2. Send waves at an angle, and let them run for a few minutes. Take a picture before and after.
+3. Push in a **groin**, run the waves again, and compare.
+4. Try a pair of **jetties**, then a **breakwater**.
+
+Look for two things:
+
+- **Deposition:** where sand piles up. It usually builds on the side of a groin that the waves come from, and in the calm water behind a breakwater.
+- **Erosion:** where sand washes away. Look on the far side of the groin.
+
+Mark both places with a toothpick flag or a label so you can show your counselor.
+
 {{< drg/checklist title="What to Watch in the Tank" subtitle="Notice these pattern changes as you test structures" >}}
 - Do waves bounce straight back or scatter?
 - Does the wave front bend when it reaches shallow water?
@@ -79,9 +95,9 @@ In your model, use blocks or barriers to represent these structures and watch ho
 Record short video clips of each setup. It is much easier to explain reflection and refraction to your counselor if you can replay the wave pattern you created.
 {{< /drg/tip >}}
 
-The final Req 7 option steps away from tanks and models and uses satellite images to study change from above.
+You have seen how waves and sand work together. Next, look at a real coastline from space.
 
 {{< drg/next-page
     text="You can now demonstrate reflection, refraction, and the impact of shoreline structures."
-    teaser="Next, learn how to track one location over time using satellite images."
-    url="/merit-badges/oceanography/guide/req7f/" >}}
+    teaser="Next, use satellite images to follow a real coast through ten years of change."
+    url="/merit-badges/oceanography/guide/req8/" >}}

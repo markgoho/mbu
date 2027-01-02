@@ -4,7 +4,7 @@
   "images": [
     {
       "id": "tick-pull-straight-up",
-      "file": "req1a.md",
+      "file": "req1c.md",
       "style": "diagram",
       "drawn": true,
       "description": "A tick on skin, from the side. Fine-tipped tweezers hold its head right at the skin, and an arrow points straight up",
@@ -14,19 +14,8 @@
       "v": "ec59326f"
     },
     {
-      "id": "bear-camp-triangle",
-      "file": "req5c.md",
-      "style": "diagram",
-      "drawn": true,
-      "description": "A camp seen from above. The cooking area and the food are each at least 200 feet from the tents, and the tents are at least 200 feet from the stream. The wind blows from the tents toward the cooking area",
-      "value": "Shows how the 200-foot distances and the wind direction fit together in one camp",
-      "width": 1300,
-      "height": 1240,
-      "v": "bee133b4"
-    },
-    {
       "id": "bear-bag-two-trees",
-      "file": "req5c.md",
+      "file": "req1b.md",
       "style": "diagram",
       "drawn": true,
       "description": "A bear bag hangs from the middle of a rope between two trees, at least 12 feet above the ground and at least 6 feet from each trunk. The rope goes over a branch on each tree and is tied to the trunks. A person stands below for scale",
@@ -37,7 +26,7 @@
     },
     {
       "id": "lean-to-side-view",
-      "file": "req5d.md",
+      "file": "req5c.md",
       "style": "diagram",
       "drawn": true,
       "description": "A lean-to from the side. Branches slope from a waist-high crossbeam down to the ground on the side the wind comes from, under 6 to 12 inches of leaves. A sleeper lies on a deep bed under the roof",
@@ -48,7 +37,7 @@
     },
     {
       "id": "snow-cave-cutaway",
-      "file": "req5d.md",
+      "file": "req5c.md",
       "style": "diagram",
       "drawn": true,
       "description": "A snow cave cut open from the side. A tunnel slants up from a low entrance to a sleeping floor that is higher. Two air holes go through the roof, which is at least 18 inches thick. A marker stands on top. A label says no flames inside",
@@ -90,7 +79,7 @@
     },
     {
       "id": "debris-shelter-cutaway",
-      "file": "req5e.md",
+      "file": "req5d.md",
       "style": "diagram",
       "drawn": true,
       "description": "A debris shelter cut along its length. A ridgepole runs from a forked prop down to the ground, with 8 to 12 inches of leaves on top. The sleeper lies on a deep bed with their feet in the low end. The wind hits the closed end, and there is a gap to crawl in at the other end",
@@ -112,7 +101,7 @@
     },
     {
       "id": "ground-to-air-five-symbols",
-      "file": "req7c.md",
+      "file": "req7b.md",
       "style": "diagram",
       "drawn": true,
       "description": "The five ground-to-air signals. V: require assistance. X: require medical help. N: no. Y: yes. An arrow: going this way. A tiny person beside a 30- to 40-foot line shows how big to make the long lines",

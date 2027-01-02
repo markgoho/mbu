@@ -12,7 +12,21 @@ next_title: "Smart Online Safety"
 
 {{< drg/requirement number="6" />}}
 
-This requirement uses an inherited-action pattern. The main verbs are **avoid** and **prevent**, so each section below is organized around choices that lower risk before a situation turns dangerous. None of this shifts blame to a victim. Responsibility always belongs to the person who chooses to harm someone. Your job is to learn the habits that make you harder to target and quicker to act.
+Most of what keeps you safe happens early: you notice something, and you move. This page gives you ideas to talk over with your parents for three kinds of places. None of this shifts blame to a victim. Responsibility always belongs to the person who chooses to harm someone.
+
+{{< drg/tip >}}
+**Discuss this one with your parents.** You could do it on a walk or a drive. Ask what they do to stay aware, and agree on a plan for getting home from anywhere, no questions asked. Then tell your counselor you had the talk.
+{{< /drg/tip >}}
+
+### What "aware of your surroundings" means
+
+Try this the next time you walk into a room or onto a street. Ask yourself:
+
+- Who is here, and is anyone acting in a way that does not fit?
+- How would I get out?
+- Who could I go to for help?
+
+It takes a few seconds, and you do not have to be afraid to do it.
 
 ## Requirement 6a
 
@@ -49,41 +63,14 @@ A slightly longer route with open businesses, lighting, and visible people is of
 
 {{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
-### How to stay aware in a busy social setting
-
-Restaurant events, team banquets, dances, and celebrations can feel safe because they are public. But distractions, noise, crowding, and people coming and going make it easier to lose track of friends or miss warning signs.
-
-### Prevention habits for public events
-
-- arrive with people you trust
-- know how you are getting home before the event starts
-- keep your phone charged
-- do not leave food or drinks unattended
-- pay attention if someone is trying to separate you from your group
-- leave early if the mood or behavior around you changes in a bad way
-
-### Use your group on purpose
-
-Friends are a safety system. Check in with each other. If someone seems uncomfortable, help them leave the conversation or move to a different space. If a person is pressuring someone, trying to isolate them, or interfering with their ride home, that is a red flag.
-
-{{< drg/be-prepared title="If an event stops feeling safe" safety="true" >}}
-
-- **Move toward people you trust.**
-- **Tell a friend or responsible adult what is happening.**
-- **Leave with your group or arrange a safe ride.**
-- **Do not worry about seeming rude.** Your safety matters more than politeness.
-  {{< /drg/be-prepared >}}
-
-## Requirement 6c
-
-{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
-
 ### Prevention starts with boundaries and planning
 
 A safe dating or party situation depends on respect, communication, and the freedom to say no at any time. Pressure, isolation, manipulation, intoxication, and secrecy make situations less safe.
 
 ### Habits that reduce risk
 
+- go with people you trust, and check on each other
+- keep your phone charged
 - make your own transportation plan before you go
 - stay connected with a friend or trusted adult
 - avoid being isolated with someone you do not fully trust
@@ -102,6 +89,34 @@ If you or a friend are in danger, focus on getting to a safer place and contacti
 {{< drg/tip >}}
 A good line to remember is: "I am leaving now." You do not owe a long explanation when your safety is on the line.
 {{< /drg/tip >}}
+
+{{< drg/be-prepared title="If an event stops feeling safe" safety="true" >}}
+
+- **Move toward people you trust.**
+- **Tell a friend or responsible adult what is happening.**
+- **Leave with your group or arrange a safe ride.**
+- **Do not worry about seeming rude.** Your safety matters more than politeness.
+  {{< /drg/be-prepared >}}
+
+## Requirement 6c
+
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
+
+You spend more time at school, and later at work, than almost anywhere else. You also know most of the people there. That makes warning signs easier to see, because you notice when something changes.
+
+### At school
+
+- Know which halls, stairwells, and parking lots are empty, and when. Walk there with a friend.
+- Stay out of a fight, and away from the crowd around it. Get an adult.
+- Take threats seriously, in person or online. Tell a teacher, a counselor, or your parents the same day.
+- If someone keeps pushing, grabbing, or cornering you, it is not "just joking." Tell an adult, and keep telling until someone acts.
+
+### At work
+
+- Ask how the business handles an angry customer or a robbery. **No job is worth a fight.** Hand over what they want and get away.
+- Try not to open, close, or take out the trash alone. Ask for a coworker to be there.
+- Park in a lit spot, or have your ride wait where you can see it.
+- A boss or coworker who touches you, makes sexual comments, or always finds a reason to be alone with you is breaking the rules. Tell your parents, and report it. You can leave.
 
 Personal safety depends on awareness, boundaries, and acting early. Next, you will move into online safety, where criminals and abusers often use the same tactics — distraction, pressure, secrecy, and false trust.
 

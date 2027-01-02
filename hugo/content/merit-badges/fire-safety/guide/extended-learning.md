@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/fire-safety/guide/req10b/"
-prev_title: "Research a Fire Safety Career"
+prev: "/merit-badges/fire-safety/guide/req11/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Climate, Wildfires, and the Future

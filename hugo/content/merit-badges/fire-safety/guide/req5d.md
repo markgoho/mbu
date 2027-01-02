@@ -21,7 +21,7 @@ This is hands-on learning. You'll walk through a real home (your own, a relative
 
 **Get approval:** Work with your merit badge counselor to decide which building you'll inspect. It could be your home, a grandparent's house, a church, a school building, or a camp facility. If you're inspecting someone else's home, get permission from the owner first.
 
-**Get the checklist:** The official Fire Safety merit badge pamphlet includes a Home Fire Safety Checklist. If you don't have the pamphlet, ask your counselor for a copy or use one approved by them.
+**Get the checklist:** The Fire Safety merit badge has its own [Home Fire Safety Checklist](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Fire%20Safety/Home%20Fire%20Safety%20Checklists.pdf) that you can print. You can also use another checklist if your counselor approves it.
 
 **Recruit an adult:** You cannot do this inspection alone. You need an adult, such as a parent or the facility manager, to go with you. Never be alone with your counselor or any other adult who is not your parent or guardian. They'll help you understand what you're looking at and can open locked areas if needed.
 

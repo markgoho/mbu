@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/safety/guide/req9b/"
-prev_title: "Req 9b — Safety in Service and Lifestyle"
+prev: "/merit-badges/safety/guide/req11b/"
+prev_title: "Hobbies, Volunteering & Healthy Living"
 next: "/merit-badges/safety/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

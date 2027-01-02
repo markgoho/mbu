@@ -1,84 +1,40 @@
 ---
-title: "Basic Essentials That Keep You Alive"
+title: "Managing the Risks"
 layout: "guide"
-group_title: "1. Field Safety and Self-Care"
+group_title: "1. Hazards & First Aid"
 req_number: "1b"
-req_path: "1.b"
 prev: "/merit-badges/search-and-rescue/guide/req1a/"
-prev_title: "Field Injuries and Conditions"
+prev_title: "Hazards & Risks in SAR Training"
 next: "/merit-badges/search-and-rescue/guide/req1c/"
-next_title: "What Goes in an SAR Pack"
+next_title: "First Aid for Four Injuries"
 ---
 
 {{< drg/requirement number="1b" />}}
 
-Most lost-person incidents start with a chain of small mistakes: no light, not enough water, poor navigation, bad clothing choices, or no way to signal. The Scout Basic Essentials break that chain. They are not just a packing checklist. They are a hazard-control system that helps you prevent trouble, stay functional if plans change, and give searchers a better chance of finding you quickly.
+For each hazard, ask three questions, in this order:
 
-There are ten Scout Basic Essentials: a pocketknife, first-aid kit, extra clothing, rain gear, water bottle, flashlight, trail food, matches and fire starters, sun protection, and a map and compass. Each one covers a predictable outdoor problem. Add a whistle and a signal mirror so searchers can find you.
+1. **Can we eliminate it?** Get rid of the hazard, or stay away from it. Draw the search area so it stops before the road or the river.
+2. **Can we reduce it?** Make it less likely to hurt you, or make the harm smaller. Wear boots, gloves, and eye protection.
+3. **Can we manage it?** Some risk is left over. Be ready with a first-aid kit, a buddy, and a plan to get help.
 
-## Match the essential to the hazard
+| Hazard | Eliminate | Reduce | Manage |
+|---|---|---|---|
+| Heat | Search in the cool of the morning | Rest in the shade, drink often | Know the signs of heatstroke and how to cool someone |
+| Cold and wet | Pick another day | Wear layers and rain gear | Carry dry clothes, and know the signs of hypothermia |
+| Cliffs, water, and roads | Leave them out of the search area | Post a leader at the edge | Agree on a call that stops everyone |
+| Branches near your eyes | Keep off thick brush | Wear safety glasses, and keep space between people | Know eye first aid |
+| Getting separated | Nobody searches alone | Use buddies and set check-in times | Carry a whistle, and agree on a meeting point |
+| Lightning | Cancel if storms are coming | Watch the sky and the forecast | Go to a building or hard-topped vehicle at the first thunder, and wait 30 minutes after the last |
+| Ticks and stings | Stay out of tall grass when you can | Long sleeves, long pants, repellent | Check for ticks afterward, and carry your allergy medicine |
 
-| Essential | Hazard it addresses | How it helps a lost Scout stay safe |
-| --- | --- | --- |
-| Map and compass | Wrong turns, poor visibility, confusion | They help you work out where you are before the problem grows. A GPS device helps too, but its battery can die. |
-| Sun protection | Sunburn, overheating, dehydration | Hat, sunscreen, sunglasses, and shade habits reduce heat stress. |
-| Extra clothing | Cold and wind | Extra layers help you stay warm even after delays or weather changes. |
-| Flashlight | Darkness, low visibility, slow travel | A headlamp or flashlight helps you move safely or signal after sunset. |
-| First-aid kit | Blisters, cuts, bites, sprains | Small treatments early can keep a bad day from turning into an emergency. |
-| Matches and fire starters | Cold and morale problems | When allowed and safe, fire can add warmth, signaling, and comfort. |
-| Pocketknife | Gear failure | It cuts cord, tape, and cloth to fix boots, packs, shelters, and clothing. |
-| Trail food | Fatigue, poor judgment | Extra food helps maintain energy during delays. |
-| Water bottle | Dehydration, heat illness | Water is one of the first limits in a search situation. |
-| Rain gear | Rain, wind, and hypothermia | Staying dry is the best way to stay warm while you wait. |
-
-{{< drg/did-you-know >}}
-Many outdoor emergencies do not begin with a dramatic injury. They begin with fatigue and bad decisions caused by being cold, thirsty, sunburned, or behind schedule.
-{{< /drg/did-you-know >}}
-
-## Why these items matter specifically in SAR
-
-A lost Scout usually needs to do three things well: stay safe, stay where rescuers can find them, and avoid turning discomfort into panic. The essentials help with all three.
-
-- **They buy time.** Extra insulation, water, and shelter help you stay stable long enough for help to arrive.
-- **They protect decision-making.** A fed, hydrated, warmer Scout is more likely to make smart choices.
-- **They improve visibility.** A whistle, light, mirror, and bright gear make you easier to locate.
-- **They prevent secondary emergencies.** Search teams should be looking for one subject, not a subject and an unprepared buddy.
-
-{{< drg/tip >}}
-If you ever feel pressure to leave behind an essential because your pack feels heavy, ask which hazard you are now choosing to accept. That question usually makes the right answer obvious.
-{{< /drg/tip >}}
-
-## Staying safe before rescuers arrive
-
-A lost Scout does not need to solve the entire situation alone. The better goal is to avoid making the situation worse.
-
-- Stop moving once you realize you are truly lost unless immediate danger forces you to relocate.
-- Put on extra clothing and rain gear early rather than waiting until you are cold and shaky.
-- Ration effort, not necessarily water. Slow down, rest in shade, and reduce sweating.
-- Keep signaling tools ready in the open, not buried at the bottom of the pack.
-- Make yourself easier to find by staying near clear features when safe and by using signals at the right moments.
-
-{{< drg/checklist title="Quick self-check before an outing" subtitle="These questions catch many preventable SAR problems" >}}
-
-- **Can I navigate?** I have the right tools and know the route.
-- **Can I handle weather?** My clothing matches the forecast and the backup forecast.
-- **Can I spend an unplanned night out?** I have enough extra clothing, rain gear, food, and water to stay safe.
-- **Can I signal?** I have light, whistle, and other attention-getting tools where I can reach them quickly.
-  {{< /drg/checklist >}}
+Real teams do this every time. They can also decide **not** to go, or to wait for daylight. Turning back is a good decision when the risk is too high.
 
 {{< drg/external-link
-    title="National Park Service — The 10 Essentials"
-    url="https://www.nps.gov/articles/10essentials.htm"
-    description="A clear explanation of the outdoor safety categories behind the essentials and why each one matters." >}}
-
-{{< drg/external-link
-    title="NOAA Weather Safety"
-    url="https://www.weather.gov/safety/"
-    description="Forecast and weather-hazard guidance that helps you match your essentials to real conditions before an outing." >}}
-
-The Scout Basic Essentials focus on what any individual should carry. Next, shift to the extra safety gear SAR team members pack because they are entering the field to help others in harder conditions.
+    title="Scouting America: The PAUSE Safety Moment (PDF)"
+    url="https://filestore.scouting.org/filestore/healthsafety/pdf/680-046.pdf"
+    description="A short check to do right before any activity." >}}
 
 {{< drg/next-page
-    text="From personal essentials to team response gear."
-    teaser="See how SAR field packs are built around real hazards, not just convenience."
+    text="You know how to lower the risks"
+    teaser="Some injuries still happen. Learn first aid for the most likely ones."
     url="/merit-badges/search-and-rescue/guide/req1c/" >}}

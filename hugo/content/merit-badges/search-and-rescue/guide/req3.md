@@ -1,104 +1,59 @@
 ---
-title: "Reading the Map Like a Searcher"
+title: "Staying Found"
 layout: "guide"
-group_title: "2. Staying Found and Navigating"
+group_title: "3. Staying Found"
 req_number: "3"
 req_path: "3"
 prev: "/merit-badges/search-and-rescue/guide/req2/"
-prev_title: "Staying Found and Getting Found"
+prev_title: "First-Aid & Scout Essentials Kits"
 next: "/merit-badges/search-and-rescue/guide/req4/"
-next_title: "How the Command System Works"
+next_title: "Emergency Signaling"
 ---
 
 {{< drg/requirement number="3" />}}
 
-This requirement is about turning a flat sheet of paper or a phone screen into a search picture. Searchers use maps to understand where the subject was last seen, how far that person could travel, what terrain might slow or attract them, and which boundaries can help contain the search.
+A search that never has to happen is the best kind. Two habits keep most Scouts from ever needing one: a real plan with a buddy, and a plan that changes with the weather.
 
-- **Req 3a:** Read the most important information printed on the map.
-- **Req 3b:** Record one location in several coordinate systems.
-- **Req 3c:** Orient the map, take a bearing, and estimate distance and terrain.
-- **Req 3d:** Mark a place last seen and think like a planner about containment.
-
-In the [Orienteering merit badge](/merit-badges/orienteering/), you build many of these navigation habits in a sport setting. In SAR, the same skills help teams decide where to look first.
+{{< drg/tip >}}
+When counselors hear "staying found," they are usually listening for prevention. Say how each tool helps you **stay** found, and how it helps you **get** found.
+{{< /drg/tip >}}
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
+{{< drg/requirement number="3a" />}}
 
-The 5 D's help you read the map before you start walking.
+A trip plan is a written answer to the question, "Where are we going, when should we be back, and what should someone do if we are late?" It helps you stay found because it forces you to think ahead. It helps you get found because it gives rescuers a starting point.
 
-| D | What to look for | Why searchers care |
-| --- | --- | --- |
-| **Date** | When the map was made or updated | Roads, trails, and buildings may have changed. |
-| **Description** | What area and map type it shows | You need to know whether it is a trail map, topo map, or another format. |
-| **Details** | Symbols, contour lines, water, roads, structures | These clues shape search planning and route choices. |
-| **Direction / Declination** | North references and magnetic declination | Bearings only work if map and compass agree on north. |
-| **Distance** | Scale bar and contour spacing | This tells you how far subjects or teams can actually move. |
+A good trip plan usually includes route, destination, departure time, expected return time, who is going, emergency contacts, and any alternate plans. If you change the plan, tell the person holding it. A perfect plan that stays in your backpack does not help anyone.
+
+The buddy system adds a second safety net. Buddies notice if one person is lagging, getting confused, overheating, or wandering off. They also give rescuers better information if someone does go missing.
+
+{{< drg/checklist title="What belongs in a trip plan" subtitle="The clearer the plan, the smaller the search area if something goes wrong" >}}
+
+- **Where:** Trail, route, destination, and likely turn-around point.
+- **When:** Departure time, checkpoints if useful, and expected return time.
+- **Who:** Everyone in the group plus emergency contacts.
+- **What if delayed:** The time when the home contact should start calling for help.
+  {{< /drg/checklist >}}
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
+{{< drg/requirement number="3b" />}}
 
-Latitude and longitude describe a position on the earth using angular measurement. US National Grid uses letters and numbers in square grid form, which many responders find faster to communicate and plot during land operations.
+Weather changes where you can travel, how fast you can move, what gear you need, and how visible you will be. A route that feels easy on a cool spring morning can become dangerous in afternoon heat, winter ice, monsoon lightning, or an early sunset.
 
-Altitude adds the vertical piece. Two points can share similar map positions but feel very different on the ground if one is deep in a drainage and the other is on a ridge.
+Seasonal weather affects larger choices: snowpack, swollen creeks, hunting seasons, fire restrictions, heat risk, and daylight hours. Daily weather affects tactical choices: when to start, whether to take exposed ridges, how much water to carry, and whether fog or storms may block visibility.
 
-A good explanation sounds something like this: latitude and longitude are a global geographic system, while USNG is a grid reference system that breaks the map into easier-to-measure squares. Both can describe the same place, but they look and sound different when spoken over a radio.
+The merit badge pamphlet warns Scouts to know the weather where they are going and to understand how quickly it can change. That is why trip plans should include forecast checks and backup decisions, not just a destination.
 
-## Requirement 3c
-
-{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
-
-Orienting the map means turning it so the map matches the real world around you. Once the map is aligned, bearings and terrain features make much more sense.
-
-When you estimate the route between two points, do more than measure straight-line distance. Ask:
-
-- Is there a creek crossing?
-- Does the route climb sharply?
-- Are there trails, roads, or drainages that could attract a lost person?
-- Would brush, cliffs, or swamp slow the team down?
-
-{{< drg/tip >}}
-Searchers do not just ask, "How far is it?" They ask, "How hard is it to travel, how easy is it to miss clues there, and what terrain would naturally pull a subject in that direction?"
-{{< /drg/tip >}}
-
-{{< drg/video
-    title="In and Out Navigation: The Easiest Way to Use a Compass — Coalcracker Bushcraft"
-    url="https://www.youtube.com/watch?v=mZF-RKJcODQ" >}}
-
-## Requirement 3d
-
-{{< drg/requirement number="3d" />}}
-
-This is where map reading becomes SAR planning. A place last seen is your starting point. From there, planners think about where the subject could go and what boundaries might stop, channel, or reveal that movement.
-
-Natural boundaries might include rivers, ridges, lakes, cliffs, or canyon walls. Human-made boundaries might include roads, fences, rail lines, neighborhoods, campgrounds, or trailheads.
-
-The merit badge pamphlet explains confinement as creating a search perimeter that likely contains the subject. It describes plotting the PLS or LKP, then building a search circle and looking for roads, trails, streams, or ridges that can serve as boundaries.
-
-{{< drg/be-prepared title="You are marking containment on a practice map" >}}
-Do not just draw a big circle and stop there. Look for features that searchers can actually use.
-
-- **First:** Mark the place last seen clearly.
-- **Next:** Estimate how far the subject could have moved.
-- **Then:** Highlight roads, drainages, ridges, streams, or other edges that could hold or reveal movement.
-  {{< /drg/be-prepared >}}
-
-{{< drg/image src="images/containment-four-edges.avif" alt="A map with the place last seen in the middle of a shaded area. A dashed circle around it shows how far the person could have gone. The shaded area ends at a ridge, a road, a trail and a stream" caption="The dashed circle is how far the person could have gone. The shaded area ends at features that searchers can find and watch." >}}
-
-{{< drg/external-link
-    title="USGS — Reading Topographic Maps"
-    url="https://www.usgs.gov/media/files/topographic-map-symbols"
-    description="Official symbols and map-reading help for understanding terrain and man-made features." >}}
-
-{{< drg/external-link
-    title="FGDC — United States National Grid"
-    url="https://www.fgdc.gov/usng"
-    description="Official introduction to the US National Grid system used in many land-based response settings." >}}
-
-With the map picture in mind, you are ready to see how SAR missions organize people and decisions through the Incident Command System.
+| Condition | Trip-plan change it may require |
+| --- | --- |
+| Hot weather | Earlier start, more water, more shade breaks |
+| Thunderstorms | Avoid ridges, lakes, and exposed high ground |
+| Cold rain | Add insulation, rain gear, and emergency shelter |
+| Short winter daylight | Shorter route and firmer turnaround time |
 
 {{< drg/next-page
-    text="Move from navigation tools to mission organization."
-    teaser="Learn how ICS keeps search teams, plans, and agencies working together."
+    text="You know how to stay found"
+    teaser="Learn how lost Scouts and search teams signal to each other."
     url="/merit-badges/search-and-rescue/guide/req4/" >}}
