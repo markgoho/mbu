@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/veterinary-medicine/guide/req7e/"
-prev_title: "Req 7e — Learning Never Stops"
+prev: "/merit-badges/veterinary-medicine/guide/req7/"
+prev_title: "Explore a Veterinary Career"
 next: "/merit-badges/veterinary-medicine/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

@@ -6,7 +6,7 @@ req_number: "6"
 prev: "/merit-badges/insect-study/guide/req5b2/"
 prev_title: "Reading a Bee Hive"
 next: "/merit-badges/insect-study/guide/req7/"
-next_title: "Bees, Crops, and Pest Control"
+next_title: "Bees, Crops, and Disease"
 ---
 
 {{< drg/requirement number="6" />}}

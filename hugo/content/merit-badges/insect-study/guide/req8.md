@@ -4,7 +4,7 @@ layout: guide
 group_title: "8. Protecting Insect Species"
 req_number: "8"
 prev: "/merit-badges/insect-study/guide/req7/"
-prev_title: "Bees, Crops, and Pest Control"
+prev_title: "Bees, Crops, and Disease"
 next: "/merit-badges/insect-study/guide/req9/"
 next_title: "Careers or Hobbies"
 ---

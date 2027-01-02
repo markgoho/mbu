@@ -12,9 +12,17 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
 Plumbing is not just one job title. It is a trade with many paths, from residential service work to large commercial projects to inspection and business ownership. This requirement is your chance to look past the badge and ask, “What would it really be like to build a future in this field?”
 
-Three career directions you could explore include:
+Career directions you could explore include:
 
 ## Residential Service Plumber
 
@@ -36,40 +44,53 @@ Some experienced plumbers move into code inspection, project estimating, sales, 
     title="Plumbing Jobs Explained: From Odd Jobs to Owning a Small Business (video)"
     url="https://youtu.be/vIr4tUV9YNk?si=Gq8NZD-MQVrOokGr" >}}
 
-## What to research for your chosen career
+### Research One Career
 
-For the career you pick, gather information about:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- **Training path** — apprenticeship, trade school, community college, or employer-based training
-- **Licensing or certification** — what your state or local area requires
-- **Entry costs** — tuition, tools, transportation, work clothes, and exam fees
-- **Experience** — how many years or hours of work you need before you can move up or get a license
-- **Job prospects** — whether employers expect to hire more people in this career
-- **Starting pay** — apprentice wages or entry-level salary
-- **Future growth** — journeyman, master plumber, supervisor, estimator, inspector, or owner
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-{{< drg/checklist title="Questions to Answer in Your Career Research" subtitle="Bring useful details to your counselor discussion" >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
-- **What does a beginner need to do first?**
-- **How long does training usually take?**
-- **What tools or gear would you need to buy?**
-- **What kind of work setting is most common?**
-- **What would make this career appealing or unappealing to you?**
-- **What career goals could you set, and does this job fit them?**
-  {{< /drg/checklist >}}
+---
 
-{{< drg/tip >}}
-If possible, interview a real plumber, plumbing instructor, or inspector. A short conversation can teach you more than a long list of job postings because you can ask what the work is actually like day to day.
-{{< /drg/tip >}}
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
-{{< drg/be-prepared title="How to decide whether this career fits you" >}}
+{{< drg/requirement number="7b" />}}
 
-- **Think about the work environment**: Do you like solving hands-on problems in changing locations?
-- **Think about the schedule**: Some plumbing work includes emergency calls or early starts.
-- **Think about the satisfaction**: Many plumbers like work where they can see a real result at the end of the day.
-  {{< /drg/be-prepared >}}
+Plumbing skills are useful for life, even if it never becomes your job.
 
-You have reached the end of the badge requirements. The next page looks beyond them with more ways to keep learning about the trade, water systems, and the future of plumbing.
+- **Hobby:** fix leaks and drips at home with an adult, or build a drip system or rain barrel for a garden.
+- **Volunteer activity:** help an adult with simple repairs for a neighbor, or help a group that fixes up homes.
+- **Healthy lifestyle:** grow vegetables with a watering system you built.
+
+You only need one.
+
+{{< drg/safety-first >}}
+Work with an adult who knows plumbing. Leave gas lines, water heaters, and work that needs a permit to a licensed professional.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Find and fix one dripping faucet at home with an adult."
+- **Long-term:** "Learn enough to handle the everyday repairs in my own home."
+
+{{< drg/external-link title="Habitat for Humanity: Youth Programs" url="https://www.habitat.org/volunteer/near-you/youth-programs" description="Ways young people can help with home building and repair, with the age limits for each kind of work." >}}
 
 {{< drg/next-page
     text="You have explored where plumbing skills can lead in the real world."

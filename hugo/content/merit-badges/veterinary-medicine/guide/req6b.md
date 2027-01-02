@@ -7,7 +7,7 @@ req_path: "6.b"
 prev: "/merit-badges/veterinary-medicine/guide/req6a/"
 prev_title: "Observe a Veterinary Facility"
 next: "/merit-badges/veterinary-medicine/guide/req7/"
-next_title: "Choose a Career Reflection"
+next_title: "Explore a Veterinary Career"
 ---
 
 {{< drg/requirement number="6b" />}}
@@ -71,7 +71,7 @@ At the end of your visit, ask this direct question: **"How does your work help t
     url="https://www.aphis.usda.gov/"
     description="Examples of how veterinarians work in inspection, disease control, wildlife, and federal service." >}}
 
-By this point, you have explored many branches of veterinary medicine. The final requirement now asks you to choose one career path and reflect on whether it fits your interests, strengths, and expectations.
+By this point, you have explored many branches of veterinary medicine. The last requirement asks you to research one career in depth.
 
 {{< drg/next-page
     text="You know how to study a public-service veterinary career in the field."

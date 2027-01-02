@@ -11,11 +11,12 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9b" />}}
 
-{{< drg/tip >}}
-**The official text looks like a mistake.** Requirement 9 is called "Careers and Hobbies" and gives you a choice, but on scouting.org the words of 9b repeat the career requirement in 9a. Similar badges, such as Mammal Study, make the second choice a hobby or healthy lifestyle, so this page covers a hobby. Ask your counselor before you start which one they expect for 9b. If you'd rather research a career, use [Req 9a](/merit-badges/insect-study/guide/req9a/).
-{{< /drg/tip >}}
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one.
 
-A hobby is one of the best outcomes of a merit badge because it keeps going after the requirement is done. Insect study can grow into several hobbies, and they do not all require the same level of cost or commitment.
+
+A hobby that lasts is one of the best outcomes of a merit badge because it keeps going after the requirement is done. Insect study can grow into several hobbies, and they do not all require the same level of cost or commitment.
+
+Volunteers count pollinators, plant native gardens, and help at nature centers. For a healthy lifestyle, a daily insect walk gets you outdoors and moving.
 
 Some possible hobby paths include:
 
@@ -39,18 +40,18 @@ Research the practical side too. A photography hobby may require a camera or pho
 
 {{< drg/checklist title="Build a realistic hobby plan" subtitle="What your counselor will want to hear" >}}
 
-- **What hobby would you pursue?** Be specific.
+- **What would you pursue?** Be specific.
 - **What would you need to learn next?** Courses, guides, mentoring, or club meetings.
 - **What would it cost?** Starter gear, plants, books, association dues, or travel.
 - **Who could help you?** Local clubs, nature centers, beekeeping associations, or online communities.
-- **What are your goals?** One short-term goal and one long-term goal make your plan stronger.
+- **What are your goals?** You need both short-term and long-term goals.
   {{< /drg/checklist >}}
 
 {{< drg/tip >}}
 Keep your goals concrete. “Take photos of ten pollinators this summer” or “Plant a native pollinator patch by fall” is much stronger than “learn more about insects someday.”
 {{< /drg/tip >}}
 
-This is a great place to mention organizations that could help you keep going, such as local native plant societies, beekeeping clubs, youth naturalist programs, or community science projects. You do not have to become an expert right away. You just need a next step that is realistic and exciting enough to continue.
+You also research organizations that promote or support your activity, such as local native plant societies, beekeeping clubs, youth naturalist programs, or community science projects. You do not have to become an expert right away. You just need a next step that is realistic and exciting enough to continue.
 
 {{< drg/next-page
     text="You have finished the guide requirements and can see how insect study might continue as a real part of your life."

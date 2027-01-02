@@ -11,9 +11,9 @@ next_title: "Turn Insect Study into a Hobby"
 
 {{< drg/requirement number="9a" />}}
 
-Not every insect-study career looks like a scientist with a butterfly net. Some careers happen in labs, some in crop fields, some in forests, and some in public-health work. This requirement is really about connecting the badge to real-world jobs.
+Not every insect-study career looks like a scientist with a butterfly net. Some careers happen in labs, some in crop fields, some in forests, and some in public-health work. Look at a few of them, then choose one to research.
 
-Three career directions you could name include:
+Careers to look at include:
 
 - **Entomologist** — studies insects in research, agriculture, ecology, or public health
 - **Beekeeper or apiculture specialist** — manages bee colonies for honey, pollination, or breeding
@@ -21,7 +21,20 @@ Three career directions you could name include:
 - **Agricultural inspector** — helps prevent harmful species from spreading through trade and travel
 - **Conservation biologist** — protects habitats and species, including insects and pollinators
 
-After naming three, pick one and go deeper. Good research usually covers five areas: training, cost, job outlook, pay, and what daily work is actually like.
+### Research One Career
+
+Then choose **one** career. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 For example, an entomologist often needs a college degree in biology, entomology, ecology, or agriculture. Some research jobs require graduate school. A beekeeper may learn through mentoring, courses, state associations, or hands-on work rather than a single formal degree path. A pest management specialist may need licensing or certification depending on the state and the type of work.
 
@@ -32,15 +45,6 @@ For example, an entomologist often needs a college degree in biology, entomology
 {{< drg/video
     title="Occupational Video - Entomologist ( video)"
     url="https://www.youtube.com/watch?v=bQ0yAZQF0mE" >}}
-
-{{< drg/checklist title="Questions to answer for your chosen career" subtitle="Bring these notes to your counselor" >}}
-
-- **What education is needed?** High school, college, trade training, licensing, or graduate school?
-- **What does it cost to prepare?** Tuition, tools, gear, travel, or exam fees?
-- **What is the starting point?** Internships, apprenticeships, seasonal jobs, or entry-level positions?
-- **What are the prospects?** Is demand growing, steady, or limited?
-- **What could advancement look like?** Supervising, specializing, teaching, or running your own business?
-  {{< /drg/checklist >}}
 
 {{< drg/tip >}}
 Do not just research salary. Also find out what the person actually does all day. A job can sound exciting in a title but feel very different once you learn how much fieldwork, lab work, writing, travel, or customer interaction it involves.
