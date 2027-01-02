@@ -59,6 +59,19 @@ Plan your meals in chronological order. Use perishable items (fresh meat, eggs, 
 - Trail mix you make, homemade granola bars, cut-up fruit
 - Dutch oven cobbler, banana boats in foil, s'mores, campfire popcorn
 
+### Matching the Menu to the Group's Needs
+
+Use the current USDA guidelines from [Req 2a](/merit-badges/cooking/guide/req2a/), then ask what the group will be **doing**. You need to explain how your menu meets its nutritional needs for the planned activities.
+
+- **A busy day** of hiking, swimming, or climbing takes more food. Plan bigger portions, and add whole grains and protein.
+- **Hot weather** means people need more water. Salty snacks help replace what they sweat out.
+- **Cold weather** calls for extra calories and hot meals.
+- **Across the trip,** look for all five food groups, even if one meal misses one.
+
+For example: "We're hiking six miles on Saturday, so breakfast has oatmeal, eggs, and fruit for energy that lasts, and the snack has nuts."
+
+Ask everyone about food allergies and other special dietary needs **before** you finish the menu.
+
 ### Cooking Methods at Camp
 
 Remember — [Req 5d](/merit-badges/cooking/guide/req5d/) requires specific cooking methods:
@@ -72,7 +85,7 @@ Build your menu around these requirements. Map each meal to its required cooking
 
 ### Food Safety at Camp
 
-Camp food safety requires extra attention because you do not have the convenience of a kitchen.
+Camp food safety requires extra attention because you do not have the convenience of a kitchen. Be ready to **explain** your plan, including how you will prevent cross-contamination.
 
 {{< drg/safety-first >}}
 Keep your cooler at 40°F or below. Use a thermometer to check. Pack coolers tight — a full cooler stays cold longer than a half-empty one. Keep the cooler in the shade and open it as infrequently as possible. Use separate coolers for drinks (opened frequently) and food (opened less often).

@@ -1,60 +1,50 @@
 ---
-title: "NIMS, ICS and your community"
-group_title: "Serving the community"
+title: "Careers and hobbies"
+group_title: "Finishing up"
 req_number: "7"
-description: "Describe the two systems responders use, find out how the community manages and trains for disasters, and discuss where a troop fits."
-glance: "Describe NIMS and ICS in plain words, find out how the community prepares, and discuss how a troop would fit in."
+description: "One of two: research a career, or plan a hobby, volunteer activity or healthy lifestyle."
+glance: "**One** of two: one career researched, with every listed item covered, or a hobby, volunteer activity or healthy lifestyle with short-term and long-term goals. Then a talk."
 weight: 7
 ---
-If the initials are new to you too, read [FEMA's short review](https://training.fema.gov/emiweb/is/icsresource/assets/ICS%20Review%20Document.pdf) first. Pages 5 to 14 are plenty.
+**You can't ask for:** both options, a written report or slides, an interview, or an interest in the career.
 
-**You can't ask for:** an organization chart from memory, a FEMA course certificate, or a meeting with an official.
+{{< mbc/expect path="7" children="false" >}}
+One option, start to finish. The Scout picks it.
+{{< /mbc/expect >}}
 
 {{< mbc/expect path="7.a" >}}
-- **NIMS:** a national system that lets governments, and groups like the Red Cross, work the same way in an emergency, with the same words and methods
-- **ICS:** the part used at the scene. One person or team in command, a clear chain below them, and a structure that grows or shrinks with the emergency
-- How it's used **locally:** who would be in command at a house fire near them, and who'd join for something bigger
+A look at careers that use this badge, then **one** researched. Every item in the list:
 
-**Ask:** "A fire crew from three towns away turns up to help. How does everyone know who's in charge?"
+- training and education needed, and what they cost
+- job prospects, salary, job duties and career advancement
+
+Then a talk with you about what they found **and** what might make it an interesting career. The ways of researching are only examples; a parent or guardian gives permission.
+
+**Ask:** "What does that person do on a day when nothing goes wrong?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.b" >}}
-What they found out about their own town or county, covering both halves:
+A hobby, a volunteer activity or a healthy lifestyle that uses these skills, such as amateur radio, a teen CERT team, a Red Cross shelter or backpacking. They look into:
 
-- **Manage:** who runs emergencies, how people are warned, where shelters or evacuation routes are
-- **Train:** drills, exercises or classes, such as a Community Emergency Response Team (CERT)
+- any training needed
+- the cost
+- organizations that promote or support it
 
-**Ask:** "What did you find out that your neighbors probably don't know?"
+Then a talk that includes short-term **and** long-term goals they might have.
+
+**Ask:** "If you went for this, what would you do this year? In five years?"
 {{< /mbc/expect >}}
-
-{{< mbc/expect path="7.c" >}}
-A job a troop could really do, and how it fits the chain: the troop goes when it's **asked**, one leader reports to someone in the incident's structure, and patrols work under that leader.
-
-**Ask:** "Your troop is asked to help at a shelter after a flood. Who tells you what to do? Who do you tell when you're done?"
-{{< /mbc/expect >}}
-
-## The five parts of ICS
-
-For your own reference. A Scout doesn't have to name all five.
-
-{{< mbc/terms >}}
-Command | Decides what has to happen, and is responsible for all of it. Safety, public information and contact with other agencies sit here.
-Operations | Does the work.
-Planning | Tracks what's happening and plans the next stretch.
-Logistics | Gets the people, food, equipment and places.
-Finance and administration | Tracks the costs and the hours.
-{{< /mbc/terms >}}
 
 ## Situations
 
 {{< mbc/qa >}}
-7a: NIMS and ICS mixed up | Try "NIMS is the rulebook, ICS is the team on the field." Then ask them to say it their own way.
-7a: The pamphlet doesn't say much | It has a page or so on NIMS and little on ICS. The Scout's guide and FEMA's pages cover the rest.
-7a: "Local ICS" can't be found online | They can ask at a fire station or the county emergency office. Many towns use the county's.
-7b: The Scout emailed and got no answer | A town or county website counts. It says find out, not interview.
-7b: Only the national picture | Not met yet. It says **your community**.
-7b: Managing covered, training not | Not met yet. Ask "How do they practice?" A search for the county's name and "CERT" often finds it.
-7b: You work in emergency management | You can be a source. Let the Scout do the asking.
-7c: "We'd go and start helping" | Turning up uninvited gets in the way. FEMA's rule is that people deploy only when asked. Ask who would ask for them.
-7c: The Scout's troop has never done this, or the Scout is in a Venturing crew or a Sea Scout ship | It says how a troop **can** help. An imagined one is fine.
+Either option: Notes or a slideshow, and no talk | Not met yet. Both options end with a discussion. Use the notes to start it.
+7a: The Scout isn't interested in the career | An honest "no" is fine. They still say what might make it interesting, even to someone else.
+7a: They looked at only one career | Look at another together. Then it's done.
+7a: An interview covered some of the list | Good. They look up the rest.
+7a: Who's with the Scout for an interview or a visit | A parent or guardian, in the room or on the call. No one-on-one contact, in person or online.
+7a: Salary figures don't match yours | They vary by place and year. Ask where they looked.
+7b: "I'd keep a kit at home" | A good start. Ask what training would come next, what it costs and who offers it.
+7b: It costs nothing | Fine, if they looked. Ask about travel, a uniform or a class.
+7b: Volunteering they already do | Fine. They still cover training, cost, an organization and both kinds of goal.
 {{< /mbc/qa >}}

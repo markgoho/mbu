@@ -1,12 +1,12 @@
 ---
-title: "Signaling for Help"
+title: "Incident Command System"
 layout: guide
-group_title: "5. Signaling for Help"
+group_title: "5. Incident Command System"
 req_number: "5"
 prev: "/merit-badges/emergency-preparedness/guide/req4/"
-prev_title: "Dangerous Situations"
+prev_title: "Emergency Signaling"
 next: "/merit-badges/emergency-preparedness/guide/req6/"
-next_title: "Moving an Injured Person"
+next_title: "First Aid Merit Badge"
 ---
 
 {{< drg/requirement number="5" />}}
@@ -17,109 +17,103 @@ next_title: "Moving an Injured Person"
 
 {{< drg/requirement number="5c" />}}
 
-When you are lost, stranded, or injured, being found is everything. Signaling is the art of making yourself visible, audible, or detectable to the people searching for you. The right signal at the right time can save your life.
+When a disaster strikes, many groups respond: fire departments, police, ambulance crews, utility companies, the Red Cross, and more. Without one way of organizing everyone, the response would be chaos. The Incident Command System (ICS) is that way.
 
 ---
 
-### Requirement 5a: Signaling Rescue Aircraft and Drones
+### Requirement 5a: How ICS Works, and How It Compares with Your Patrol
 
-From the air, you are very small. A person standing in a forest or on a mountainside is almost invisible to a pilot flying overhead. Your signals need to be big, bright, and different from the natural surroundings.
+ICS is the system emergency teams use to manage a response. Every incident has an **Incident Commander (IC)** who is responsible for the overall management of the response. Under the IC, the response is organized into five major functions:
 
-**Three methods for signaling aircraft:**
-
-**1. Signal Fire (or Smoke)**
-
-Build a fire in an open area. During the day, add green branches or damp leaves to create thick white smoke — this contrasts against the ground and is visible for miles. At night, a bright fire is the most visible signal from the air. Three fires in a triangle mean distress. Clear the ground around each fire, and don't light one if the area is so dry that it could start a wildfire.
-
-**2. Ground-to-Air Signals**
-
-Use rocks, logs, clothing, or any contrasting material to create large symbols on the ground. The international ground-to-air signals are recognized by pilots worldwide:
-
-| Symbol | Meaning |
+| Function | Responsibility |
 |---|---|
-| **V** | Need assistance |
-| **X** | Need medical help |
-| **N** | No |
-| **Y** | Yes |
-| **→** (arrow) | Traveling this direction |
-
-If you can't remember the code, spell out **SOS**.
-
-Make symbols at least **10 feet long** using materials that contrast with the ground — dark rocks on light sand, bright fabric on dark earth.
-
-**3. Signal Mirror**
-
-A signal mirror can be seen from over 50 miles away on a clear day. Even a reflective surface like a phone screen, a piece of foil, or a belt buckle can work. Aim the reflected sunlight at the aircraft by sighting along your outstretched fingers.
-
-{{< drg/tip >}}
-The universal distress signal is any signal repeated three times — three fires, three whistle blasts, three mirror flashes. If you can only remember one thing about signaling, remember: three means "I need help."
-{{< /drg/tip >}}
-
-{{< drg/video title="Ground to Air Signals" url="https://youtu.be/JgNVuxOMOF8" >}}
-
-The same signals work for a rescue drone, because its camera looks down like a pilot does. If you hear an aircraft or drone, move to a safe open spot. Lie on your back with your arms and legs spread to look bigger. Learn the body signals in the pamphlet, too.
-
-
-{{< drg/image src="images/ground-to-air-signals.avif" alt="Overhead view of large ground-to-air signal symbols made from rocks on a sandy clearing" >}}
-
----
-
-### Requirement 5b: Ground Rescue Signals
-
-When searchers are looking for you on the ground, they are using their eyes and ears. Sound carries farther than you think in the wilderness, and anything out of place visually will catch a trained searcher's eye.
-
-**Methods for attracting ground searchers:**
-
-**Whistle:** A whistle is louder than your voice, carries farther, and takes almost no energy to use. Three short blasts is the universal distress signal. Keep blowing every few minutes — searchers may be just out of range.
-
-**Bright clothing or markers:** Hang brightly colored clothing, a space blanket, or flagging tape on trees at eye level near your position. These catch the light and stand out against natural colors.
-
-**Noise makers:** Bang rocks together, clap sticks, or yell at regular intervals. Any rhythmic, repeating sound that is not natural will attract attention.
-
-**Trail markers:** If you are moving, leave markers along your path — stacked rocks (cairns), broken branches, arrows scratched in the dirt, or strips of cloth tied to branches. Make it easy for searchers to follow your route.
-
-**Stay put:** If you are truly lost, the best thing you can do is stop moving. Searchers work from your last known position. Every step you take makes their search area larger.
-
-{{< drg/safety-first >}}
-If you are lost in the wilderness, remember **STOP**: **S**tay calm, **T**hink, **O**bserve, **P**lan. Staying in one visible location is almost always safer than wandering. Make yourself visible and audible, and wait for help to come to you.
-{{< /drg/safety-first >}}
-
-{{< drg/video title="Ways to Signal for Help in the Wilderness" url="https://youtu.be/4BHi5lBYwro" >}}
-
----
-
-### Requirement 5c: Water Rescue Signals
-
-Being stranded on the water presents unique challenges. You may be low in the water, making you hard to see. Waves, glare, and distance all work against you. Water rescue signals must be highly visible and repetitive.
-
-**Methods for attracting water searchers:**
-
-**Stay with the boat:** If it capsizes, hang on to it or climb onto it, unless it is on fire. Do not swim for shore. Rescuers can see a boat far more easily than one swimmer. Keep your life jacket on.
-
-**Radio or phone:** If a radio works, say "Mayday" three times, then give your location and problem. Or call 911 from a phone kept in a waterproof bag.
-
-**Distress flag:** An orange distress flag is the standard visual signal on the water. If you do not have one, wave any brightly colored cloth or clothing.
-
-**Signal mirror:** Extremely effective on the water because the flat, reflective surface of the water already catches light. Aim the mirror at any vessel or aircraft you see.
-
-**Whistle or horn:** Sound carries well over water. Sound it rapidly, again and again. At night, flash SOS with a light: three short, three long, three short.
-
-**Flares:** If your boat carries flares (required on many vessels), an adult should fire them up into the sky, never at a boat or a person. Save them for when you can see or hear a boat or aircraft.
-
-**Dye marker:** Sea dye creates a large, brightly colored patch on the water surface that is visible from aircraft. It can last for hours in calm water.
-
-**EPIRB / PLB:** An Emergency Position-Indicating Radio Beacon (EPIRB) or Personal Locator Beacon (PLB) transmits your GPS coordinates to rescue satellites. If your boat has one, activate it immediately when you are in distress. These devices alert Coast Guard and rescue teams worldwide.
+| **Command** | Overall incident management, safety, and communication |
+| **Operations** | Carrying out the response (fighting the fire, rescuing people, etc.) |
+| **Planning** | Collecting and analyzing information, developing the action plan |
+| **Logistics** | Providing resources — food, water, equipment, facilities, transportation |
+| **Finance/Administration** | Tracking costs, contracts, and personnel time |
 
 {{< drg/did-you-know >}}
-An EPIRB signal is picked up by a global satellite network and routed to the nearest rescue coordination center within minutes. Since the system was implemented, it has helped save over 50,000 lives worldwide. PLBs are the personal, portable version and can be carried in a pocket or clipped to a life jacket.
+ICS was developed in the 1970s after devastating wildfires in Southern California revealed that different agencies could not communicate or coordinate effectively. The system has since been adopted nationwide and is now used for everything from natural disasters to large public events like the Super Bowl.
 {{< /drg/did-you-know >}}
 
-{{< drg/video title="Signaling Devices for a Water Rescue" url="https://www.youtube.com/shorts/-0euvnZe_OM" >}}
+{{< drg/video title="ICS" url="https://youtu.be/phcKeMWaN3o?si=UJEgaKfVdkod4Yd2" >}}
 
-{{< drg/video title="Water Rescue Signaling" url="https://youtu.be/mQUXLU4bQkE?si=vlr7MfwEZ4DGzzpB" >}}
+{{< drg/image src="images/incident-command-chart.avif" alt="A chart with the Incident Commander at the top and four equal boxes below: Operations, do the work; Planning, make the plan; Logistics, get supplies; Finance, track costs" caption="The four section chiefs report to the Incident Commander. The full name of the last section is Finance/Administration." >}}
 
-{{< drg/video title="How does an EPIRB work?" url="https://youtu.be/xwbgU9envik" >}}
+**In your area:** At a house fire, the first fire officer to arrive is usually the Incident Commander. If the emergency grows, command can pass to someone more senior, and more sections are added. A small incident may need only a few people. A flood that covers a county may need every section. When more than one agency is in charge, their leaders can share command.
 
-{{< drg/video title="PLB and EPIRB Emergency Beacons" url="https://youtu.be/CGLDG7n7g5U?si=AEWhOs7SVf-2zWCR" >}}
+**How it compares with the patrol method:**
 
-{{< drg/next-page text="You now know how to signal for help by air, on the ground, and on the water." teaser="Learn how to safely transport an injured person using improvised stretchers." url="/merit-badges/emergency-preparedness/guide/req6/" >}}
+| ICS | The patrol method |
+|---|---|
+| One Incident Commander | One senior patrol leader |
+| Section chiefs, each with a job | Patrol leaders and other youth leaders, each with a job |
+| Each leader looks after about three to seven people | A patrol has about six to eight Scouts |
+| Everyone reports to one person | Scouts report to their patrol leader |
+| A plan for each period of work | A patrol or troop plan for each activity |
+| Grows and shrinks with the emergency | Stays about the same size |
+| Trained adults run it | Scouts lead it, with adults to guide them |
+
+Look for differences as well as similarities. Your counselor asked how they **compare**.
+
+{{< drg/tip >}}
+ICS is part of a bigger set of rules called the National Incident Management System (NIMS). NIMS lets agencies from different towns and states use the same words and the same structure, so they can work together.
+{{< /drg/tip >}}
+
+---
+
+### Requirement 5b: Using ICS for Scouting Events and Projects
+
+ICS is not only for disasters. Cities use it to run parades and marathons, and Scouts can use it for a campout, a troop fundraiser, or a service project.
+
+Here is how the jobs might look for a troop campout:
+
+| ICS job | At a campout |
+|---|---|
+| **Command** | The senior patrol leader sets the goals. A safety officer watches for hazards |
+| **Operations** | Patrols run the activities |
+| **Planning** | A Scout makes the schedule and watches the weather |
+| **Logistics** | The quartermaster gets tents, food, and water there |
+| **Finance** | The treasurer or scribe tracks who has paid and what was spent |
+
+Try it with a real event your troop has coming up. Who would have each job? Who reports to whom? What would be easier, and what would be harder?
+
+{{< drg/safety-first >}}
+Troops should never show up at a real emergency on their own. Wait until officials ask for help. If a troop does serve, the Scoutmaster reports to one person in the incident's command, and adults stay in charge of the Scouts.
+{{< /drg/safety-first >}}
+
+{{< drg/video title="Scouts Help at a Disaster" url="https://youtu.be/TJvKmS-tZ5I" >}}
+
+---
+
+### Requirement 5c: How Local Agencies Work Together
+
+Every community has an emergency management structure. Your task is to explain how the agencies near you **train** for emergencies and **manage** them together. Here are some ways to find out:
+
+**Who to contact:**
+
+- Your city or county **Emergency Management Agency** (EMA)
+- Your local **fire department** or **police department** (they often coordinate with the EMA)
+- Your **city or county government website** — most have an emergency preparedness section
+
+**Questions to ask:**
+
+- Who is the local emergency management coordinator?
+- What types of disasters does your community plan for?
+- How does the community alert residents about emergencies? (Sirens, text alerts, radio broadcasts?)
+- Does your community conduct disaster drills or exercises? How often?
+- Are there Community Emergency Response Team (CERT) programs in your area?
+- What shelters or evacuation routes have been identified?
+
+{{< drg/tip >}}
+Many communities publish their emergency operations plans online. Search for "[your city/county] emergency management plan" or visit your local government website. Reading even a summary of this plan will give you a strong foundation for your discussion with your counselor.
+{{< /drg/tip >}}
+
+**Ways agencies train together:** practice drills with pretend victims, "tabletop" exercises where leaders talk through a made-up disaster, and classes for volunteers such as CERT.
+
+**Ways they work together in an emergency:** one dispatch center that sends help, agreements for towns to share crews and trucks, a shared command post, and the Red Cross or other groups running shelters.
+
+{{< drg/video title="Agency Cooperation in an ICS" url="https://youtu.be/P-dPBso2xPM" >}}
+
+{{< drg/next-page text="You can explain ICS, compare it with your patrol, and describe how local agencies work together." teaser="Complete the First Aid merit badge." url="/merit-badges/emergency-preparedness/guide/req6/" >}}

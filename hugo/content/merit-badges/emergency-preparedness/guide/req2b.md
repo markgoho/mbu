@@ -1,106 +1,56 @@
 ---
-title: "Home Fire Escape Plan"
+title: "Fireworks Dangers"
 layout: guide
-group_title: "2. Planning for Family Emergencies"
+group_title: "2. Family & Home Emergencies"
 req_number: "2b"
 prev: "/merit-badges/emergency-preparedness/guide/req2a/"
-prev_title: "Family Emergency Plans"
+prev_title: "Preventing Home Injuries"
 next: "/merit-badges/emergency-preparedness/guide/req2c/"
-next_title: "Family Disaster Kit"
+next_title: "Preventing Home Fires"
 ---
 
 {{< drg/requirement number="2b" />}}
 
-A home fire gives you very little time. You may have as little as two minutes to get out safely once a smoke alarm sounds. That is why every family needs a fire escape plan that is practiced, not just discussed.
+Fireworks are fun to watch, but they are explosives. In 2025, emergency rooms in the United States treated about 13,000 people for fireworks injuries, and at least 15 people died.
 
-This requirement asks you to do three specific things: draw a floor plan, mark escape routes, and identify a safe meeting place. Then practice the plan with your family.
-
----
-
-### Drawing Your Floor Plan
-
-Start with a simple sketch of your home. It does not need to be to scale or architecturally perfect — it just needs to show:
-
-- **Every room** in the house (bedrooms, kitchen, living room, bathrooms, basement)
-- **Every door and window** that could be used as an exit
-- **Hallways and stairways**
-
-Label each room so anyone looking at the plan can quickly understand the layout.
+This requirement asks you to **discuss** the dangers with your counselor. You do not need to use any fireworks.
 
 ---
 
-### Marking Escape Routes
+### What Can Go Wrong
 
-For each room — especially bedrooms — identify **two ways out**:
-
-1. **Primary route:** Usually through the door and down the hallway to the nearest exit.
-2. **Secondary route:** Usually through a window. This matters if the hallway is blocked by fire or smoke.
-
-Draw arrows on your floor plan showing both routes for each room. Use different colors or line styles (solid vs. dashed) to distinguish primary from secondary routes.
-
-{{< drg/image src="images/home-escape-plan.avif" alt="A one-floor plan with two bedrooms, a bath, a kitchen and a living room. Solid lines go from every room through the hall and out the front door. Dashed lines go out a window in every room and around the house. All of them end at a tree marked Meet here, well away from the house" caption="Two ways out of every room, and one meeting place." >}}
-
-{{< drg/safety-first >}}
-If your secondary escape route is through a second-story window, your family should consider purchasing a collapsible escape ladder that hooks over the windowsill. Practice deploying it before an emergency — the middle of a fire is not the time to read instructions.
-{{< /drg/safety-first >}}
-
-### Key Fire Escape Rules
-
-{{< drg/checklist title="Fire Escape Rules" subtitle="Rules every family member should know" >}}
-
-- When the smoke alarm sounds, get out immediately. Do not stop to gather belongings.
-- Feel doors with the back of your hand before opening them. If the door is hot, do not open it — use your secondary exit.
-- Stay low to the ground. Smoke and toxic gases rise, so the cleanest air is near the floor.
-- Once you are out, stay out. Never go back into a burning building for any reason.
-- Go to the meeting place and make sure everyone is accounted for.
-- Call 911 from outside the house using a cell phone or a neighbor's phone.
-{{< /drg/checklist >}}
-
----
-
-### Choosing a Safe Meeting Place
-
-Your meeting place should be:
-
-- **Outside your home** but close enough that everyone can reach it quickly
-- **Easy to identify** — a specific spot like the mailbox, a large tree, or a neighbor's driveway
-- **Away from the building** — far enough that falling debris, heat, or smoke will not reach you
-
-Make sure every family member knows the meeting place. Mark it clearly on your floor plan.
-
-{{< drg/tip >}}
-Why does the meeting place matter so much? Because without one, firefighters may risk their lives searching a burning building for someone who is actually standing safely across the street. Knowing that everyone is accounted for saves time and saves lives.
-{{< /drg/tip >}}
-
----
-
-### Practice Your Plan
-
-A plan on paper is only as good as the practice behind it. Hold a family fire drill at least twice a year — once during the day and once at night.
-
-**During your practice drill:**
-
-- Sound the smoke alarm (press the test button) so everyone knows what it sounds like
-- Time how long it takes for everyone to reach the meeting place
-- Practice using the secondary escape routes at least once
-- Make sure young children and elderly family members can navigate the routes
+- **Burns.** These are the most common injury. Hands, fingers, and the head are hurt most often.
+- **Eye and hearing injuries.** Flying sparks and pieces can blind someone, and a loud blast close by can damage hearing.
+- **Lost fingers or worse.** A firework that goes off in someone's hand can cause a permanent injury.
+- **Fires.** A spark can light dry grass, a roof, or a trash can full of used fireworks.
+- **Duds.** A firework that did not go off can still explode when someone walks up to it.
+- **Harm to others.** People watching can be hit. Loud bangs can frighten pets, wildlife, and people who have lived through violence.
 
 {{< drg/did-you-know >}}
-The National Fire Protection Association (NFPA) recommends practicing your home fire escape plan at least twice a year. The merit badge pamphlet says at least once a year. Twice is safer, and one of the drills should be at night.
+A sparkler burns at more than 2,000°F. That is hot enough to cause a serious burn in seconds. Sparklers alone sent about 1,300 people to emergency rooms in 2025.
 {{< /drg/did-you-know >}}
 
 ---
 
-### Smoke Detectors: Your Early Warning System
+### How People Lower the Risk
 
-Your escape plan depends on early warning. Make sure your home has working smoke detectors:
+The safest choice is to watch a public show run by professionals. When adults use fireworks where they are legal, the U.S. Consumer Product Safety Commission gives this advice:
 
-- On every level of the home (including the basement)
-- Inside every bedroom
-- Outside each sleeping area
+- Buy only legal fireworks, and never make or change one
+- Keep children away from fireworks, including sparklers
+- Keep a bucket of water or a hose close by
+- Light one at a time, then move back quickly
+- Never point or throw a firework at anyone
+- Never relight a dud. Wait at least 20 minutes, then soak it in water
 
-Test smoke detectors monthly and replace batteries at least once a year (or when the alarm chirps). Replace the entire unit every 10 years.
+{{< drg/safety-first >}}
+Do not bring fireworks to a Scouting activity or set them off there. Laws about fireworks are different in every state and many towns, so an adult should check before buying any.
+{{< /drg/safety-first >}}
 
-{{< drg/image src="images/smoke-detector-test.avif" alt="A Scout reaching up to press the test button on a smoke detector mounted on a ceiling" >}}
+{{< drg/video title="The Health Risks of Fireworks" url="https://youtu.be/_d5EsAw881M" >}}
 
-{{< drg/next-page text="You have created and practiced a home fire escape plan with your family." teaser="Now prepare a family disaster kit for both sheltering in place and evacuation." url="/merit-badges/emergency-preparedness/guide/req2c/" >}}
+{{< drg/video title="Fireworks Safety" url="https://youtu.be/8HxuUMoJyGA" >}}
+
+{{< drg/external-link title="Fireworks Safety — CPSC" url="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks" description="Injury numbers and safety tips from the U.S. Consumer Product Safety Commission." >}}
+
+{{< drg/next-page text="You are ready to discuss the dangers of fireworks." teaser="Now learn what starts most home fires, and how to stop them." url="/merit-badges/emergency-preparedness/guide/req2c/" >}}

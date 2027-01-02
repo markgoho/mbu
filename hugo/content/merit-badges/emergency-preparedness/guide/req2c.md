@@ -1,122 +1,45 @@
 ---
-title: "Family Disaster Kit"
+title: "Preventing Home Fires"
 layout: guide
-group_title: "2. Planning for Family Emergencies"
+group_title: "2. Family & Home Emergencies"
 req_number: "2c"
 prev: "/merit-badges/emergency-preparedness/guide/req2b/"
-prev_title: "Home Fire Escape Plan"
-next: "/merit-badges/emergency-preparedness/guide/req3/"
-next_title: "Preventing Accidents"
+prev_title: "Fireworks Dangers"
+next: "/merit-badges/emergency-preparedness/guide/req2d/"
+next_title: "Home Safety Inspection"
 ---
 
 {{< drg/requirement number="2c" />}}
 
-A disaster kit is your family's lifeline when normal systems fail. When the power is out, the water is off, and the stores are closed, your kit is what keeps your family safe, fed, and sheltered.
-
-This requirement asks you to **prepare or inspect** a kit that covers two needs: sheltering in place (staying home) and evacuation (leaving home). One kit can cover both, or you can keep two. The lists below treat them separately, because each need calls for different contents.
+Most home fires start with something ordinary: a pan left on the stove, a heater too close to a blanket, a candle that was forgotten. If you know the causes, you know what to check.
 
 ---
 
-### Shelter-in-Place Kit
+### Common Causes and How to Prevent Them
 
-Your shelter-in-place kit is designed to sustain your family at home for at least **five days** without power, running water, or access to stores. This kit stays in your home in an accessible location.
-
-{{< drg/checklist title="Shelter-in-Place Kit Essentials" subtitle="Enough supplies for your family for five days" >}}
-
-- Water: One gallon per person per day (5 gallons per person minimum)
-- Food: Non-perishable items that do not require cooking (canned goods, granola bars, peanut butter, dried fruit)
-- Manual can opener
-- Flashlights and extra batteries (at least two flashlights)
-- Battery-powered or hand-crank NOAA weather radio
-- First aid kit
-- Medications: A 7-day supply of any prescription medications
-- Whistle to signal for help
-- Dust masks and plastic sheeting with duct tape (for sealing a room during chemical emergencies)
-- Moist towelettes, garbage bags, and plastic ties (for sanitation)
-- Wrench or pliers to turn off utilities (gas, water)
-- Cell phone charger (battery pack or solar charger)
-- Important documents in a waterproof container (IDs, insurance, medical records)
-- Cash in small bills (ATMs may be offline)
-- Blankets or sleeping bags
-- Portable stove and fuel, if you have one. Use it only outdoors, away from windows and the garage, because it gives off carbon monoxide
-- Soap or hand sanitizer, toilet paper, and a bucket with bags for an emergency toilet
-- Change of clothes for each family member
-- Entertainment for children (books, cards, games)
-- Pet supplies if applicable (food, water, leash, carrier)
-{{< /drg/checklist >}}
-
-{{< drg/external-link title="Checklist for Sheltering in Place (PDF)" url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklist%20for%20Sheltering%20in%20Place.pdf" description="Official BSA checklist for building your shelter-in-place disaster kit." >}}
-
----
-
-### Evacuation Kit (Go Bag)
-
-Your evacuation kit — often called a "go bag" — is a portable kit you can grab and carry on foot or load into a car within minutes. The Scouting America checklist asks for three days of supplies, so plan to load the heavy items, such as water, into the car. Keep a smaller bag that each person can carry if you have to walk.
-
-{{< drg/checklist title="Evacuation Kit (Go Bag) Essentials" subtitle="Ready to grab in 5 minutes or less" >}}
-
-- Water: Three-day supply, one gallon per person per day, plus a bottle for each person to carry
-- Food: Three-day supply that doesn't need cooking, plus a manual can opener
-- Family first aid kit
-- Battery-powered or hand-crank radio
-- Blanket or sleeping bag for each person
-- Medications: 3-day supply of prescriptions
-- Flashlight and extra batteries
-- Portable phone charger (fully charged)
-- Copies of important documents in a waterproof bag
-- Cash in small bills
-- Change of clothes and sturdy shoes
-- Rain poncho or lightweight jacket
-- Whistle
-- Multi-tool or pocket knife
-- Emergency blanket (space blanket)
-- Local map (paper — do not rely on your phone)
-- N95 masks
-- Comfort items for children
-- Pet supplies if applicable
-{{< /drg/checklist >}}
-
-{{< drg/external-link title="Checklist for Evacuation (PDF)" url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklist%20for%20Evacuation.pdf" description="Official BSA checklist for building your evacuation go bag." >}}
-
-{{< drg/image src="images/disaster-kit-spread.avif" alt="A family disaster kit laid out on a table showing water, food, flashlights, first aid kit, radio, and documents" >}}
-
----
-
-### Key Differences Between the Two Kits
-
-| Feature | Shelter-in-Place Kit | Evacuation Kit (Go Bag) |
+| Cause | How it starts | How to prevent it |
 |---|---|---|
-| **Location** | Stored at home | Stored near the door or in the car |
-| **Weight** | Can be heavy — not meant to carry | Heavy items go in the car; each person has a light bag |
-| **Duration** | At least five days of supplies | Three days of supplies |
-| **Water supply** | 1 gallon per person per day | 1 gallon per person per day |
-| **Food** | Canned goods, bulk items | Compact, lightweight items |
+| **Cooking** | Food or grease left alone on a hot stove | Stay in the kitchen while you cook. Keep towels and paper away from the burners |
+| **Heating** | A space heater near a bed, curtain, or laundry; a dirty chimney | Keep anything that burns 3 feet away. Turn space heaters off at bedtime. Have chimneys cleaned |
+| **Electrical** | Damaged cords, too many things on one outlet | Replace worn cords, and don't run cords under rugs. Plug heaters straight into the wall |
+| **Smoking** | Cigarettes that fall on furniture or bedding | Smoke outside, use a deep ashtray, and never smoke in bed |
+| **Candles** | Left burning alone or near something that burns | Blow them out when you leave the room or go to sleep |
+| **Matches and lighters** | Children playing with them | Store them up high or locked away |
+| **Dryers** | Lint that builds up and overheats | Clean the lint filter every time |
+| **Flammable liquids** | Gasoline or paint thinner near heat | Keep them in proper containers, outside the home and away from flames |
 
----
+{{< drg/did-you-know >}}
+Cooking causes about half of all home fires in the United States, more than any other cause. Smoking causes far fewer fires, but it is one of the leading causes of deaths in home fires.
+{{< /drg/did-you-know >}}
 
-### Maintaining Your Kit
+### When Prevention Fails
 
-A kit you build and forget is a kit that will fail you. Schedule a check-up at least every six months.
-
-{{< drg/checklist title="Kit Maintenance Checklist" subtitle="Review every 6 months" >}}
-
-- Check expiration dates on food and water — rotate as needed
-- Replace expired medications
-- Test flashlight batteries — replace if weak
-- Charge battery packs and solar chargers
-- Update copies of important documents
-- Adjust clothing for current season and sizes (especially for growing children)
-- Check that the kit is in its designated location and easy to access
-{{< /drg/checklist >}}
+Working smoke alarms give people time to get out. Put them on every level of the home, inside every bedroom, and outside each sleeping area. Test them every month.
 
 {{< drg/tip >}}
-Set a reminder on your phone or calendar to check your disaster kits every six months. Many families do this when they change their clocks for daylight saving time — the same day they test their smoke detectors.
+Take a slow walk through your own kitchen before you meet with your counselor. What is closest to the stove? A real example from home makes your explanation stronger, and it gets you ready for the inspection in Requirement 2d.
 {{< /drg/tip >}}
 
-### Build a Kit — Ready.gov
+{{< drg/video title="Causes of House Fires Ranked: 16 Hidden Dangers in Your Home and How to Stop Each One" url="https://youtu.be/IKM1wZ_xyEQ" >}}
 
-FEMA's Ready.gov website provides detailed guidance on building and maintaining emergency kits for all types of disasters.
-
-{{< drg/external-link title="Build a Kit — Ready.gov" url="https://www.ready.gov/kit" description="FEMA's comprehensive guide to building your family emergency kit." >}}
-
-{{< drg/next-page text="You have built or inspected family disaster kits for both sheltering in place and evacuation." teaser="Learn how to prevent accidents and emergencies before they happen — at home and during family activities." url="/merit-badges/emergency-preparedness/guide/req3/" >}}
+{{< drg/next-page text="You can explain what causes most home fires and how to prevent them." teaser="Use what you know to inspect your own home with your family." url="/merit-badges/emergency-preparedness/guide/req2d/" >}}

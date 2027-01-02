@@ -21,6 +21,36 @@
           "type": 301
         },
         {
+          "source": "/merit-badges/emergency-preparedness/guide/req8{,/}",
+          "destination": "/merit-badges/emergency-preparedness/guide/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/guide/req9{,/}",
+          "destination": "/merit-badges/emergency-preparedness/guide/req6/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/guide/req10{,/}",
+          "destination": "/merit-badges/emergency-preparedness/guide/req7/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/counselor/req8{,/}",
+          "destination": "/merit-badges/emergency-preparedness/counselor/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/counselor/req9{,/}",
+          "destination": "/merit-badges/emergency-preparedness/counselor/req6/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/emergency-preparedness/counselor/req10{,/}",
+          "destination": "/merit-badges/emergency-preparedness/counselor/req7/",
+          "type": 301
+        },
+        {
           "source": "/contact-us{,/**}",
           "destination": "/",
           "type": 301

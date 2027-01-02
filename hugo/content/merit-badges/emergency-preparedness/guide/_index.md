@@ -72,7 +72,7 @@ Never attempt to handle a technological emergency on your own. Gas leaks, chemic
 Not every emergency makes the news. Food poisoning, a kitchen fire, a family member's medical crisis, or getting lost in the backcountry — these personal emergencies demand the same level of preparedness and clear thinking as any large-scale disaster.
 
 {{< drg/safety-first >}}
-Every family should have an emergency plan and a disaster kit. You will build both during this merit badge. These are not just requirements — they are tools your family will keep and use long after you earn the badge.
+Every family should have an emergency plan and a disaster kit. You will work on both during this merit badge. These are not just requirements — they are tools your family will keep and use long after you earn the badge.
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}

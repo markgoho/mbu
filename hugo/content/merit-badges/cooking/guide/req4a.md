@@ -27,16 +27,16 @@ Before you plan a single meal, talk to the adult (or adults) you will be serving
 
 Write these down and keep them visible while you plan.
 
-**Step 2: Use MyPlate as Your Framework**
+**Step 2: Use the USDA Guidelines as Your Framework**
 
-For each meal, make sure your plate includes:
+For each meal, think about including:
 
 - A serving of **protein** (meat, fish, eggs, beans, or nuts)
-- A serving of **grains** (preferably whole grains)
-- A serving of **fruits** and/or **vegetables** (aim for half your plate)
+- A serving of **whole grains**
+- **Vegetables**, **fruits**, or both
 - A serving of **dairy** (milk, yogurt, cheese, or a fortified alternative)
 
-Not every single meal needs to be perfectly balanced, but your overall daily intake should cover all five food groups in the recommended amounts you learned in [Req 2a](/merit-badges/cooking/guide/req2a/).
+Not every single meal needs to be perfectly balanced, but your overall daily intake should cover all five food groups in the amounts for your calorie level from [Req 2a](/merit-badges/cooking/guide/req2a/).
 
 **Step 3: Plan for Variety**
 

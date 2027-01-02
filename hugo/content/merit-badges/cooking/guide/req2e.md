@@ -19,7 +19,7 @@ Here is what each term on the label means and why it matters:
 
 **Calorie** — A unit of energy. The number on the label tells you how much energy one serving of that food provides. Your body uses calories for every function, from breathing to running. Too many calories leads to weight gain; too few leaves you without energy.
 
-**Fat** — The total amount of fat in one serving, measured in grams. Fat is essential for absorbing vitamins and protecting organs, but the type of fat matters more than the total amount.
+**Total Fat** — The total amount of fat in one serving, measured in grams. Fat is essential for absorbing vitamins and protecting organs, but the type of fat matters more than the total amount.
 
 **Saturated Fat** — A type of fat found mainly in animal products (meat, butter, cheese) and some plant oils (coconut, palm). Eating too much saturated fat raises LDL cholesterol, which increases heart disease risk. The general guideline is to keep saturated fat below 10% of your daily calories.
 
@@ -33,11 +33,13 @@ Here is what each term on the label means and why it matters:
 The Daily Value for sodium on a food label is less than 2,300 milligrams per day — that is about one teaspoon of salt. A single serving of canned soup can contain over 800 milligrams, and a fast-food meal can exceed the entire daily limit in one sitting.
 {{< /drg/did-you-know >}}
 
-**Carbohydrate** — Your body's primary source of energy. Carbohydrates are broken down into glucose (sugar), which fuels your muscles and brain. This number includes all types of carbohydrates: fiber, sugar, and starches.
+**Total Carbohydrate** — Your body's primary source of energy. Carbohydrates are broken down into glucose (sugar), which fuels your muscles and brain. This number includes all types of carbohydrates: fiber, sugar, and starches.
 
 **Dietary Fiber** — A type of carbohydrate your body cannot digest. Fiber helps your digestive system work properly, keeps you feeling full, and helps control blood sugar levels. Most teens should aim for about 25–30 grams of fiber per day. Whole grains, fruits, vegetables, and beans are excellent sources.
 
-**Sugar** — Listed as "Total Sugars" and "Added Sugars" on modern labels. Total sugars include both natural sugars (from fruit, milk) and added sugars. Added sugars are the ones to limit — they provide calories with no nutritional benefit.
+**Total Sugars** — All the sugar in one serving, both the kind that is naturally in the food (from fruit or milk) and the kind that was added.
+
+**Added Sugars** — The part of the total that was put in when the food was made. The label lists it as "Includes 10g Added Sugars" under Total Sugars. This is the number to keep low.
 
 **Protein** — Essential for building and repairing muscles, bones, skin, and blood. The label tells you how many grams of protein are in one serving. Active teens need protein from a variety of sources throughout the day.
 
@@ -63,10 +65,14 @@ Here is where math meets nutrition. The values on a food label are for **one ser
 | Serving size | 15 chips | 30 chips |
 | Calories | 150 | 300 |
 | Total fat | 10g | 20g |
+| Saturated fat | 1.5g | 3g |
+| Trans fat | 0g | 0g |
+| Cholesterol | 0mg | 0mg |
 | Sodium | 170mg | 340mg |
 | Total carbohydrate | 15g | 30g |
 | Dietary fiber | 1g | 2g |
 | Total sugars | 1g | 2g |
+| Added sugars | 0g | 0g |
 | Protein | 2g | 4g |
 
 The math is simple — multiply each value by the number of servings. But many people do not realize they are eating more than one serving. A bottle of soda that looks like a single drink might actually be listed as 2 or 2.5 servings. That means the calories, sugar, and sodium are 2 to 2.5 times what you see on the label.
@@ -80,7 +86,7 @@ Before looking at any other number on the label, always check the serving size f
 Pick up three packaged foods from your kitchen right now and practice:
 
 1. Find the serving size.
-2. Identify the calories, fat, sodium, carbohydrates, fiber, sugar, and protein per serving.
+2. Find all eleven items in the requirement: calories, total fat, saturated fat, trans fat, cholesterol, sodium, total carbohydrate, dietary fiber, total sugars, added sugars, and protein.
 3. Calculate the values for two servings.
 4. Check the %DV — is the food high or low in sodium? Fiber? Added sugars?
 

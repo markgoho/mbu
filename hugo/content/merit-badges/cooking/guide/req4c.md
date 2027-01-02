@@ -19,7 +19,7 @@ Gather all of your planning materials and organize them so you can present them 
 
 {{< drg/checklist title="Counselor Meeting Prep" subtitle="Have these ready before your meeting" >}}
 - Your three-day menu plan showing every meal (3 breakfasts, 3 lunches, 3 dinners, 1 dessert)
-- The food groups covered by each meal (mapped to MyPlate)
+- The food groups covered by each meal (from the USDA guidelines)
 - The cooking methods you plan to use (at least five different methods from Req 3a)
 - Complete recipes for each meal
 - Your shopping list organized by store section with quantities

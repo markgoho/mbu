@@ -62,11 +62,15 @@ The "GORP" formula (Good Old Raisins and Peanuts) is the classic trail snack for
 
 ### Meeting Nutritional Needs on the Trail
 
-Even though trail food is different from home food, you should still aim for nutritional balance:
+Even though trail food is different from home food, you should still aim for nutritional balance, using the current USDA guidelines:
 
 - **Carbohydrates** provide quick energy for hiking (oatmeal, pasta, crackers, dried fruit)
 - **Fats** provide sustained energy and calorie density (nuts, peanut butter, olive oil, cheese)
 - **Protein** supports muscle recovery (jerky, tuna, peanut butter, nuts, dried beans)
+
+Be ready to **explain** how your menu meets the group's needs for the hike you have planned. Think about how far you are going, how steep it is, and how heavy the packs are. A short day hike and a ten-mile day with full packs need very different amounts of food.
+
+Ask about food allergies and other special dietary needs before you choose. On the trail there is no other food to fall back on.
 
 It is harder to get adequate fruits and vegetables on the trail, but dried fruit, dehydrated vegetables (added to soups and dinners), and vitamin-rich snacks help fill the gap.
 

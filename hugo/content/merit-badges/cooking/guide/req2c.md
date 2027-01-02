@@ -4,7 +4,7 @@ layout: guide
 group_title: "2. Nutrition"
 req_number: "2c"
 prev: "/merit-badges/cooking/guide/req2b/"
-prev_title: "Oils & Sugars"
+prev_title: "Fats & Sugars"
 next: "/merit-badges/cooking/guide/req2d/"
 next_title: "Healthy Eating Habits"
 ---
@@ -25,7 +25,7 @@ For most teens, the goal is not to count every calorie obsessively, but to under
 
 ### Estimating Your Daily Caloric Needs
 
-Your caloric needs depend on your age, sex, and activity level. Here are general guidelines for teens:
+Your caloric needs depend on your age, how fast you are growing, and how active you are. Your sex, height, and weight matter too. During a growth spurt you may need noticeably more food. Here are general guidelines for teens:
 
 | Activity Level | Description | Estimated Daily Calories (Ages 14–18) |
 |---|---|---|
@@ -33,7 +33,14 @@ Your caloric needs depend on your age, sex, and activity level. Here are general
 | **Moderately active** | 30–60 minutes of moderate exercise daily | 2,000–2,600 |
 | **Active** | 60+ minutes of vigorous exercise daily | 2,400–3,200 |
 
-These are estimates. Your own number depends on your age, height, weight, and activity level. Once you have it, the USDA chart below shows how many servings of each food group fit.
+These are estimates, and younger Scouts usually need less. The USDA calculator gives you a closer number from your age, height, weight, and activity level. Keep that number to yourself if you like: your counselor needs to hear how you made the estimate, not what you weigh.
+
+{{< drg/external-link
+    title="USDA — DRI Calculator"
+    url="https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator"
+    description="Estimates daily calories from your age, height, weight, and activity level." >}}
+
+Once you have your number, the chart below shows how many servings of each food group fit.
 
 {{< drg/external-link
     title="USDA — Daily Servings by Calorie Level (PDF)"
@@ -57,12 +64,12 @@ Track a mix of weekdays and weekend days. Most people are more active on some da
 
 ### Planning a One-Day Meal Plan
 
-After you have tracked your activity for five days, use the table above to estimate your daily caloric need. Then plan one full day of meals (breakfast, lunch, dinner, and snacks) that meets your needs.
+After you have tracked your activity for five days, look at the log and pick the activity level that fits you. Use it to estimate your daily caloric needs. Then plan one full day of **meals and snacks** using the current USDA guidelines.
 
 **A good meal plan includes:**
 
 - Foods from all five food groups
-- The right number of servings for your calorie level
+- The right number of servings for your calorie level, from the Daily Servings Guide
 - Meals that are realistic — foods you would actually eat and could actually prepare
 - A balance of nutrients throughout the day (do not save all your vegetables for dinner)
 
@@ -74,7 +81,7 @@ When you meet with your counselor, bring your five-day activity log and your one
 
 - How active you were on each of the five days
 - What your estimated daily caloric need is, based on your activity level
-- How your meal plan addresses each food group
+- How your plan meets your nutritional needs: the servings in each food group, and how added sugars and saturated fat stay low
 - What adjustments you might make on a more active day (like a camping trip) versus a sedentary day
 
 {{< drg/did-you-know >}}
