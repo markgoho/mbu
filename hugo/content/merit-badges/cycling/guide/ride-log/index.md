@@ -4,9 +4,9 @@ layout: printable
 group_title: "Printable Worksheet"
 ---
 
-<a href="/merit-badges/cycling/guide/req6a/" class="req-worksheet__back-link">
+<a href="/merit-badges/cycling/guide/req5a/" class="req-worksheet__back-link">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
-  Back to Requirement 6
+  Back to Requirement 5
 </a>
 
 <button class="req-worksheet__print-btn" onclick="window.print()">
@@ -15,8 +15,8 @@ group_title: "Printable Worksheet"
 </button>
 
 <h2 class="req-worksheet__title">Ride Log</h2>
-<p class="req-worksheet__subtitle">Cycling Merit Badge — Requirement 6</p>
-<p style="font-size: var(--step--1); color: var(--gray-600); margin-top: 0;">Record each ride for your chosen option. Space for up to 10 rides (road option needs 7, trail option needs 7).</p>
+<p class="req-worksheet__subtitle">Cycling Merit Badge — Requirement 5</p>
+<p style="font-size: var(--step--1); color: var(--gray-600); margin-top: 0;">Record each ride for your chosen option. Every option needs four rides and then one long ride. There is space for extra rides too.</p>
 
 <div class="req-worksheet__section">
   <h3 class="req-worksheet__section-title">Ride Records</h3>
@@ -28,31 +28,28 @@ group_title: "Printable Worksheet"
         <th style="width: 10%">Date</th>
         <th style="width: 22%">Route</th>
         <th style="width: 10%">Distance</th>
-        <th style="width: 8%">Time</th>
-        <th style="width: 10%">Avg Speed</th>
-        <th style="width: 10%">Weather</th>
-        <th style="width: 10%">Terrain</th>
-        <th style="width: 15%">Notes</th>
+        <th style="width: 28%">Challenges encountered</th>
+        <th style="width: 25%">Interesting things seen</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>7</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>8</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>9</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
-      <tr><td>10</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>7</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>8</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>9</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>10</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
     </tbody>
   </table>
 </div>
 
 <div class="req-worksheet__section">
-  <h3 class="req-worksheet__section-title">Interesting Things Seen</h3>
-  <p style="font-size: var(--step--1); color: var(--gray-600); margin-top: 0;">Use this space to describe highlights from your rides — landmarks, wildlife, scenic views, or anything noteworthy.</p>
+  <h3 class="req-worksheet__section-title">More About Your Rides</h3>
+  <p style="font-size: var(--step--1); color: var(--gray-600); margin-top: 0;">Use this space if a challenge or something interesting needs more room.</p>
 
   <div class="req-worksheet__writing-area" style="min-height: 140px;"></div>
 </div>

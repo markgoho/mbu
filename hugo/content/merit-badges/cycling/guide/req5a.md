@@ -1,86 +1,89 @@
 ---
 title: "Road Biking Option"
 layout: guide
-group_title: "6. Your Rides (Choose One Option)"
-req_number: "6a"
-prev: "/merit-badges/cycling/guide/req5/"
+group_title: "5. Your Rides (Choose One Option)"
+req_number: "5a"
+prev: "/merit-badges/cycling/guide/req4/"
 prev_title: "Basic Bike Handling"
-next: "/merit-badges/cycling/guide/req6b/"
-next_title: "Trail Biking Option"
+next: "/merit-badges/cycling/guide/req5b/"
+next_title: "Mountain Biking Option"
 ---
 
-{{< drg/requirement number="6" option="Option A—Road Biking" />}}
+{{< drg/requirement number="5" option="Option A—Road Biking" />}}
 
-If you prefer trail or mixed-surface riding, see [Req 6b — Trail Biking Option](/merit-badges/cycling/guide/req6b/). You only need to complete **one** of the two options.
+Requirement 5 has three options, and you complete only **one**. This page covers road biking: a safety test, four rides, and one 50-mile ride. That adds up to 110 miles. If this isn't your kind of riding, see [mountain biking](/merit-badges/cycling/guide/req5b/) or [mixed trails, paths, and streets](/merit-badges/cycling/guide/req5c/).
 
 {{< drg/safety-first >}}
-All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. A buddy pair can't be one boy and one girl: add a third youth, or ride with your own parent or guardian. Plan your routes in advance and share them with a responsible adult.
+All rides for Requirement 5 must be done using the Scouting America buddy system. Never ride alone. A buddy pair can't be one boy and one girl: add a third youth, or ride with your own parent or guardian. Get your counselor's approval for your roads before you ride, and share your route with a responsible adult.
 {{< /drg/safety-first >}}
 
 ---
 
-### Requirement 6a.1 — Road Safety Test
+### Requirement 5a.1 — Road Safety Test
 
-{{< drg/requirement number="6a.1" req_path="6.a.1" />}}
+{{< drg/requirement number="5a.1" req_path="5.a.1" />}}
 
 Your counselor will ride with you (or observe you) on public streets to evaluate your road-riding skills. A parent or guardian must be there too, or, if other Scouts are riding, at least two registered leaders. This is a practical test — you will need to demonstrate each skill listed below in real traffic conditions.
 
-#### 6a.1.a — Left Turns
+#### 5a.1.a — Left Turns
 
-{{< drg/requirement number="6a.1.a" req_path="6.a.1.a" />}}
+{{< drg/requirement number="5a.1.a" req_path="5.a.1.a" />}}
 
-**Standard vehicular left turn:**
+You **do** the left turn from the center of the street. Then you **explain** the crosswalk method.
+
+**Left turn from the center of the street:**
 1. Scan behind you for traffic.
 2. Signal left with your left arm extended.
 3. When safe, merge to the center of the lane (or into the left-turn lane if one exists).
 4. Yield to oncoming traffic.
 5. Complete the turn into the proper lane.
 
-**Box turn (pedestrian-style left turn) for heavy traffic:**
-1. Ride straight through the intersection in the right lane.
-2. Stop on the far-right corner, staying out of the crosswalk.
-3. Reposition your bike to face the new direction of travel.
-4. Wait for the green signal, then proceed across the intersection.
+**Walking across in the crosswalk:**
+1. Ride to the corner, stop, and get off your bike.
+2. Walk your bike. Wait for the walk signal, then cross in the crosswalk.
+3. Cross again if you need to, until you reach the street you want.
+4. Look for traffic, get back on, and ride on the right.
 
 {{< drg/tip >}}
-The box turn is your safest option on busy multi-lane roads. You never have to merge into fast traffic or cross multiple lanes. Practice both techniques so you can choose the right one for each situation.
+Why walk? In heavy traffic, you may have to cross several lanes of fast cars to reach the center. In the crosswalk you are a pedestrian, you cross one street at a time, and drivers expect to see people there.
 {{< /drg/tip >}}
 
-#### 6a.1.b — Right Turns
+#### 5a.1.b — Right Turns
 
-{{< drg/requirement number="6a.1.b" req_path="6.a.1.b" />}}
+{{< drg/requirement number="5a.1.b" req_path="5.a.1.b" />}}
 
 1. Scan behind you.
 2. Signal right with your right arm.
 3. Check for pedestrians in the crosswalk.
 4. Make the turn from the right side of the lane, staying in control.
 
-#### 6a.1.c — Right-Turn-Only Lanes
+#### 5a.1.c — Next to a Right-Turn-Only Lane
 
-{{< drg/requirement number="6a.1.c" req_path="6.a.1.c" />}}
+{{< drg/requirement number="5a.1.c" req_path="5.a.1.c" />}}
 
-When a right-turn-only lane appears and you need to go straight:
+Here the car lane on your right must turn, and you are going straight.
 
-1. Well before the intersection, scan behind you and signal left.
-2. When there is a safe gap, move left out of the right-turn-only lane.
-3. Position yourself in the through-traffic lane.
-4. Proceed straight through the intersection.
+1. Well before the intersection, look for signs and arrows that show which lanes turn.
+2. Scan behind you and signal left. When there is a safe gap, move out of the right-turn-only lane.
+3. Ride in the lane that goes straight, or in the bike lane if there is one to the left of the turn lane.
+4. Watch for drivers crossing your path to reach the turn lane. Hold a straight line.
+5. Go straight through the intersection.
 
 {{< drg/safety-first >}}
 This maneuver requires you to merge into traffic. Scan, signal, and make eye contact with drivers behind you. If traffic is heavy and you cannot merge safely, use the sidewalk or crosswalk as a pedestrian — dismount and walk your bike across.
 {{< /drg/safety-first >}}
 
-#### 6a.1.d — Curbside and Road-Edge Riding
+#### 5a.1.d — Curbside and Road-Edge Riding
 
-{{< drg/requirement number="6a.1.d" req_path="6.a.1.d" />}}
+{{< drg/requirement number="5a.1.d" req_path="5.a.1.d" />}}
 
 - Ride at least 4 feet from parked cars to stay outside the "door zone."
 - Maintain a straight, predictable line — don't weave in and out of gaps between parked cars.
 - Scan for signs that a car door may open: brake lights, people sitting inside, or movement in side mirrors.
 
-#### 6a.1.e — Railroad Tracks
+#### 5a.1.e — Railroad Tracks
 
-{{< drg/requirement number="6a.1.e" req_path="6.a.1.e" />}}
+{{< drg/requirement number="5a.1.e" req_path="5.a.1.e" />}}
 
 - Approach railroad tracks at a right angle (perpendicular). If the tracks cross the road diagonally, adjust your line so you cross them straight-on.
 - Rise slightly off the saddle to absorb the bump.
@@ -92,11 +95,11 @@ Railroad tracks are one of the most common causes of cycling crashes. A tire tha
 
 ---
 
-### Requirement 6a.2 — Building Your Miles
+### Requirement 5a.2 — Building Your Miles
 
-{{< drg/requirement number="6a.2" req_path="6.a.2" />}}
+{{< drg/requirement number="5a.2" req_path="5.a.2" />}}
 
-This is where the real adventure begins. Six rides totaling 100 miles will build your endurance, confidence, and love of cycling. The rides get progressively longer, giving your body time to adapt.
+You take four rides: two of 10 miles, one of 15, and one of 25. They get longer as you go, which gives your body time to adapt. Ride only on roads your counselor has approved.
 
 {{< drg/download
     title="Ride Log"
@@ -107,6 +110,7 @@ This is where the real adventure begins. Six rides totaling 100 miles will build
 
 {{< drg/checklist title="Ride Planning" subtitle="Set yourself up for success" >}}
 - Map your route in advance using a cycling app or a paper map. Stay on secondary roads, bike lanes, and multi-use paths — avoid main highways.
+- Show the route to your counselor and get it approved.
 - Share your route and estimated return time with an adult.
 - Ride with your buddy — it's required, and it makes the ride safer and more fun.
 - Check the weather and plan accordingly.
@@ -127,25 +131,26 @@ Start your longer rides early in the morning when temperatures are cooler, traff
 
 #### Ride Reports
 
-Your report for each ride should include:
+Share a report of **each ride** with your counselor. It needs:
 
-- Date of the ride
-- Route taken (description or map)
+- The date of the ride
+- The route you traveled (a description or a map)
+- **Challenges** you met, such as a steep hill, a flat tire, wind, or a busy crossing, and how you handled them
 - Interesting things you saw
 
-You can also note the distance, time, weather, and anything you learned. That's useful for you, but it isn't required.
+Write it down the same day, while you remember. You can also note the distance, time, and weather. That's useful for you, but it isn't required.
 
 ---
 
-### Requirement 6a.3 — The Capstone Ride
+### Requirement 5a.3 — The 50-Mile Ride
 
-{{< drg/requirement number="6a.3" req_path="6.a.3" />}}
+{{< drg/requirement number="5a.3" req_path="5.a.3" />}}
 
-This is the final challenge of the road biking option. Choose **one** of these two sub-options:
+Finish all four rides first. Then choose **one** of these two ways to ride 50 miles.
 
-#### Option 6a.3.a — Plan and Ride a 50-Mile Route
+#### Option 5a.3.a — Plan and Ride a 50-Mile Route
 
-{{< drg/requirement number="6a.3.a" req_path="6.a.3.a" />}}
+{{< drg/requirement number="5a.3.a" req_path="5.a.3.a" />}}
 
 A 50-mile ride (often called a "half-century") is a major accomplishment. Planning is everything.
 
@@ -157,9 +162,9 @@ A 50-mile ride (often called a "half-century") is a major accomplishment. Planni
 - Bring your map and follow your planned route. Navigation is part of the skill.
 {{< /drg/checklist >}}
 
-#### Option 6a.3.b — Organized Bike Tour
+#### Option 5a.3.b — Organized Bike Tour
 
-{{< drg/requirement number="6a.3.b" req_path="6.a.3.b" />}}
+{{< drg/requirement number="5a.3.b" req_path="5.a.3.b" />}}
 
 Organized rides provide rest stops, route markings, and safety support, making them an excellent way to complete your first 50-mile ride. After the ride, you will use the event's cue sheet (turn-by-turn directions) to create a map showing the route you followed.
 
@@ -171,11 +176,15 @@ A "cue sheet" is a turn-by-turn direction list used in organized cycling events.
 
 {{< drg/video title="Advanced Techniques for Urban Riding | Scouting America" url="https://vimeo.com/1125028086" >}}
 
-{{< drg/external-link title="MapMyRide" url="https://www.mapmyride.com/" description="Plan and track your cycling routes. Great for mapping your required rides." >}}
+{{< drg/video title="Riding on the Street: Navigating Intersections | BikeSafe" url="https://youtu.be/j8zkpZVmyww" >}}
 
-{{< drg/external-link title="Bikeability Checklist (NHTSA)" url="https://www.nhtsa.gov/sites/nhtsa.gov/files/bikabilitychecklist1.pdf" description="Evaluate the bikeability of your community — useful for planning safe routes." >}}
+{{< drg/video title="Take the Lane: Avoid the Door Zone" url="https://youtu.be/MWGeHacCNwI" >}}
+
+{{< drg/video title="How to Cross Railroad Tracks" url="https://youtu.be/62jc3-6Jgdw" >}}
+
+{{< drg/external-link title="MapMyRide" url="https://www.mapmyride.com/" description="Plan and track your cycling routes. Great for mapping your required rides." >}}
 
 {{< drg/next-page
     text="That covers the road biking option."
-    teaser="Check out the trail biking option to see the other path you can choose."
-    url="/merit-badges/cycling/guide/req6b/" >}}
+    teaser="See what the mountain biking option involves."
+    url="/merit-badges/cycling/guide/req5b/" >}}

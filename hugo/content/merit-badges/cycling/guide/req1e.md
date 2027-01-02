@@ -1,49 +1,35 @@
 ---
-title: "Bicycle Laws"
+title: "Four Ways to Ride Safely"
 layout: guide
-group_title: "2. Rules of the Road"
-req_number: "2"
-prev: "/merit-badges/cycling/guide/req1b/"
-prev_title: "First Aid for Cyclists"
-next: "/merit-badges/cycling/guide/req3/"
-next_title: "Clothing, Gear & Helmets"
+group_title: "1. Cycling Hazards"
+req_number: "1e"
+prev: "/merit-badges/cycling/guide/req1d/"
+prev_title: "What to Carry"
+next: "/merit-badges/cycling/guide/req2a/"
+next_title: "Bicycle Laws"
 ---
 
-{{< drg/requirement number="2" />}}
+{{< drg/requirement number="1e" />}}
 
-Bicycles are not toys in the eyes of the law — in most states, a bicycle is a **vehicle**. That means when you ride on the road, you have many of the same rights *and* responsibilities as someone driving a car. Understanding these laws is essential for your safety and for earning this merit badge.
+Hazards are easier to handle when you ride in a way that prevents them. The requirement names four habits. Your counselor will ask how **you** will do each one, so think about your own bike and your own routes.
 
-### Bicycles as Vehicles
+{{< drg/checklist title="The Four Principles" subtitle="Your cycling safety framework" >}}
+- Ride predictably: Travel in a straight line, obey traffic signals, use hand signals, and avoid sudden swerves. When drivers and other cyclists can predict what you will do next, everyone stays safer.
+- Be conspicuous: Make yourself visible. Wear bright colors during the day and reflective gear at dusk or night. Use front and rear lights. Ride where drivers expect to see you — not hidden behind parked cars.
+- Think ahead: Scan the road 100–200 feet in front of you. Look for potholes, debris, turning cars, opening doors, and pedestrians. The earlier you spot a hazard, the more time you have to react.
+- Ride ready: Check your bike before you go: tires firm, brakes working, chain running smoothly, wheels held tight. Wear your helmet and carry the tools and supplies you need for this ride.
+{{< /drg/checklist >}}
 
-In nearly every state, traffic laws classify bicycles as vehicles. That single fact changes everything about how you should think about riding. You are not just "a kid on a bike" — you are an operator of a vehicle, and other road users are required to treat you that way.
+### Make It Your Own
 
-{{< drg/did-you-know >}}
-In most states, cyclists can be cited for traffic violations just like drivers. Running a red light or a stop sign on your bike can result in a fine — and more importantly, it puts you in real danger.
-{{< /drg/did-you-know >}}
+For each habit, finish the sentence with something you will really do:
 
-### What's the Same as Driving a Car?
+- "I will **ride predictably** by …" looking back and signaling before every turn.
+- "I will **be conspicuous** by …" wearing my yellow jersey and turning on my lights.
+- "I will **think ahead** by …" watching for people in parked cars.
+- "I will **ride ready** by …" checking my tires and brakes before I leave.
 
-Many traffic laws apply equally to bikes and motor vehicles:
-
-- **Obey traffic signals and signs.** Stop at red lights and stop signs. Yield at yield signs.
-- **Ride with the flow of traffic.** Always ride in the same direction as cars on your side of the road.
-- **Use hand signals.** Signal your turns and stops so other road users know what you plan to do.
-- **Yield to pedestrians.** Pedestrians in crosswalks always have the right-of-way.
-- **No riding under the influence.** Operating a bicycle while impaired is illegal in many states.
-
-### What's Different from Driving a Car?
-
-There are some rules that apply specifically to cyclists:
-
-- **Riding position.** In most states, you must ride as far to the right as is safe and practicable — but you are allowed to "take the lane" when it is too narrow to share, when you are turning left, or when there are hazards near the right edge.
-- **Helmet laws.** Many states and cities require helmets for riders under a certain age (often 16 or 18). Even where helmets are not legally required, Scouting America requires all Scouts to wear a properly fitted helmet.
-- **Sidewalk riding.** Some cities allow bicycles on sidewalks; others prohibit it. Always check your local rules.
-- **Lighting requirements.** Most states require a white front light and a red rear light or reflector when riding at night.
-- **Earbuds and headphones.** Some states restrict or ban wearing headphones while cycling because they block your ability to hear traffic.
-
-{{< drg/tip >}}
-Before your counselor meeting, look up your specific state and local bicycle laws. A great starting point is your state's Department of Transportation website or the League of American Bicyclists' state law database. Your counselor will want you to discuss the laws where *you* ride, not just general rules.
-{{< /drg/tip >}}
+The next sections show what predictable riding looks like in traffic. You will use these skills if you choose road or street riding in Requirement 5.
 
 ### Lane Position
 
@@ -104,15 +90,28 @@ Hand signals are your turn signals. Make them clearly and hold them long enough 
 - **Right turn:** Right arm extended straight out to the side (or left arm bent upward at the elbow — both are legal, but the straight right arm is easier for drivers to understand).
 - **Stopping or slowing:** Left arm extended downward with palm facing behind you.
 
+### Scouting America's Bike Safety Tips
+
+Scouting America has six bike safety guidelines. You can read them in full in the *Cycling* pamphlet and in the [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss08/). They cover the same habits.
+
+{{< drg/checklist title="Scouting America Bike Safety Guidelines" subtitle="The six, in short" >}}
+- **Wear a properly fitted helmet.** Protect your brain.
+- **Adjust your bicycle to fit.** Make sure you can stand over the top tube.
+- **Make sure your bicycle is ready.** All parts secure and working well, tires fully inflated, brakes working.
+- **See and be seen.** Wear bright, fluorescent or reflective clothing. Avoid riding at night.
+- **Watch for and avoid road hazards.** Stay alert. If you're riding in the lead, call out and point to hazards for the riders behind you.
+- **Follow the rules of the road.** Obey local traffic laws. Ride on the right, in the same direction as other vehicles. Yield to traffic and watch for parked cars.
+{{< /drg/checklist >}}
+
 ### Explore More Resources
 
-{{< drg/video title="Bicycle Laws and Safe Road Riding | Scouting America" url="https://vimeo.com/1125028107" >}}
+{{< drg/video title="Bicycle Safer Journey" url="https://youtu.be/XMj_95C5ihk" >}}
 
-{{< drg/video title="Rules of the Road" url="https://youtu.be/-Jp0SSAeCiY" >}}
+{{< drg/video title="Avoiding Road Hazards" url="https://www.youtube.com/watch?v=dcRpBP9WvKg" >}}
 
-{{< drg/external-link title="League of American Bicyclists — State Bike Laws" url="https://bikeleague.org/bike-laws/state-bike-laws/" description="Highlights 13 areas of state bicycle law so you can discuss them with your counselor." >}}
+{{< drg/external-link title="League of American Bicyclists — Smart Cycling" url="https://bikeleague.org/ridesmart/" description="Learn the principles of safe, confident cycling from the nation's leading bicycle advocacy organization." >}}
 
 {{< drg/next-page
-    text="Now that you understand the rules of the road for cyclists"
-    teaser="learn about the clothing and gear that will keep you safe and comfortable on every ride."
-    url="/merit-badges/cycling/guide/req3/" >}}
+    text="You can explain the four habits of a safe rider."
+    teaser="Look up the bike laws in your state and town."
+    url="/merit-badges/cycling/guide/req2a/" >}}

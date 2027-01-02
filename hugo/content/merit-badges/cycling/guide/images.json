@@ -28,7 +28,7 @@
     },
     {
       "id": "cyclist-scanning-road",
-      "file": "req5.md",
+      "file": "req4.md",
       "description": "A Scout in a bright yellow jersey and a helmet looks over a shoulder while riding, with both hands on the handlebars",
       "width": 800,
       "height": 447,
@@ -46,24 +46,15 @@
     },
     {
       "id": "cycling-first-aid-kit",
-      "file": "req1b.md",
+      "file": "req1d.md",
       "description": "An open compact first-aid kit sitting on a park bench next to a bicycle wheel, showing bandages, nitrile gloves, antiseptic wipes, moleskin, and gauze pads neatly organized",
       "width": 800,
       "height": 447,
       "v": "759b06ba"
     },
     {
-      "id": "trail-hazard-plants",
-      "file": "req1b.md",
-      "style": "illustrated",
-      "description": "An illustrated field guide showing poison ivy, poison oak, and poison sumac leaves side by side with labels, set against a natural forest background",
-      "width": 800,
-      "height": 447,
-      "v": "65883c1d"
-    },
-    {
       "id": "helmet-fit-2-v-1",
-      "file": "req3.md",
+      "file": "req1c.md",
       "drawn": true,
       "description": "Side view of a bicycle helmet fitted by the 2-V-1 method",
       "value": "Shows where to measure the two fingers, the V and the one finger",
@@ -73,7 +64,7 @@
     },
     {
       "id": "cyclist-gear-layout",
-      "file": "req3.md",
+      "file": "req1d.md",
       "description": "Flat-lay photograph of essential cycling gear arranged neatly on a wooden surface: helmet, padded gloves, water bottle, bike multi-tool, spare tube, mini pump, and a reflective vest",
       "width": 800,
       "height": 447,
@@ -81,7 +72,7 @@
     },
     {
       "id": "abc-quick-check",
-      "file": "req4.md",
+      "file": "req3.md",
       "description": "A Scout crouches beside a bicycle and presses the front tire to check that it is firm, while another Scout watches",
       "width": 800,
       "height": 447,
@@ -89,7 +80,7 @@
     },
     {
       "id": "emergency-stop-position",
-      "file": "req5.md",
+      "file": "req4.md",
       "drawn": true,
       "description": "Side view of a rider stopping hard: hips behind the saddle, pedals level, both brakes squeezed",
       "value": "Shows how far back the hips go in a hard stop",
@@ -99,7 +90,7 @@
     },
     {
       "id": "ready-position-side-view",
-      "file": "req6b.md",
+      "file": "req5b.md",
       "drawn": true,
       "description": "Side view of a mountain biker in the ready position",
       "value": "Shows how the hips, elbows, pedals and head line up in the ready position",
@@ -109,7 +100,7 @@
     },
     {
       "id": "trail-biking-group",
-      "file": "req6b.md",
+      "file": "req5b.md",
       "description": "Two Scouts mountain biking together on a scenic trail through an open meadow with mountains visible in the background, both wearing helmets and smiling",
       "width": 800,
       "height": 447,
@@ -117,7 +108,7 @@
     },
     {
       "id": "door-zone-lane-position",
-      "file": "req2.md",
+      "file": "req1e.md",
       "drawn": true,
       "description": "A two-lane road from above: a cyclist rides with traffic, 4 feet out from parked cars, clear of an open car door",
       "value": "Shows how far 4 feet is from a parked car and which way the cyclist goes",
@@ -127,7 +118,7 @@
     },
     {
       "id": "hand-signals-from-behind",
-      "file": "req2.md",
+      "file": "req1e.md",
       "drawn": true,
       "description": "Four riders from behind showing left turn, right turn with the right arm, right turn with the left arm, and stop",
       "value": "Shows each signal the way a driver behind you sees it",
