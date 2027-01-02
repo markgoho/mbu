@@ -11,6 +11,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="5" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="5a" />}}
+
 ## Careers in Architecture
 
 Architecture is much more than just one job. The field includes a wide range of career paths — some focused on design, others on technology, construction, or the environment. Here are careers to explore for this requirement.
@@ -81,23 +89,20 @@ A **construction manager** oversees the actual building process. They coordinate
 Architecture is one of the few professions that combines art and science in equal measure. Architects must be creative enough to imagine a building that has never existed — and technical enough to make sure it will not fall down.
 {{< /drg/did-you-know >}}
 
-## Choosing One to Explore
+### Research One Career
 
-After you have identified three careers, pick the one that interests you most and dig deeper. Use these questions to guide your research:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Deep Dive" subtitle="Questions to answer about your chosen career" >}}
-- What degree or certification is required?
-- How long does the education and training take from start to finish?
-- What does a typical workday look like?
-- What are the most rewarding parts of this job?
-- What are the biggest challenges?
-- What is the job outlook — is demand for this career growing?
-- Why does this career interest you personally?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-If you can, talk to someone who actually works in the career you chose. A 15-minute conversation with a working professional will teach you more than hours of reading. Your merit badge counselor, parents, or local AIA chapter may be able to connect you with someone.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Architects"
@@ -109,21 +114,34 @@ If you can, talk to someone who actually works in the career you chose. A 15-min
     url="https://www.aia.org/resource-center/k-12-initiatives"
     description="Architecture and design resources for students from kindergarten through high school." >}}
 
-## Preparing for Your Counselor Discussion
-
-When you meet with your counselor, be ready to share:
-
-1. **Three careers** you researched (with a brief description of each)
-2. **One career in depth** — the education, training, and experience it requires
-3. **Why it interests you** — connect it to your own skills, interests, or experiences
-
-Your counselor is not looking for a memorized list of facts. They want to hear your genuine thinking about what draws you to this career and whether you can see yourself pursuing it.
-
 ---
 
-Congratulations — you have worked through all five requirements. But the learning does not have to stop here.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="5b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** sketch or photograph buildings, build models, or design houses with free software.
+- **Volunteer activity:** help at a historic house or museum, or join a Habitat for Humanity project open to your age.
+- **Healthy lifestyle:** take regular walks to explore the buildings in your town, with a sketchbook along.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Sketch one building in my town every week this month."
+- **Long-term:** "Lead a walking tour of our town's historic buildings."
 
 {{< drg/next-page
-    text="You have explored careers in architecture and identified one that interests you."
+    text="You have explored where architecture could take you."
     teaser="Go beyond the badge with deeper dives, real-world experiences, and organizations that can fuel your passion for architecture."
     url="/merit-badges/architecture/guide/extended-learning/" >}}

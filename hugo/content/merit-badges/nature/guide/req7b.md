@@ -12,11 +12,20 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7b" />}}
 
-Not every passion needs to become a career. Nature skills can grow into hobbies that keep you outdoors, sharpen your observation, and connect you to a community for years.
+Not every passion needs to become a career. Nature skills can grow into a hobby, a volunteer activity, or a healthy lifestyle. Any one of them can keep you outdoors, sharpen your observation, and connect you to a community for years.
 
 ### Good hobbies connected to this badge
 
 Birding, wildlife photography, nature journaling, native plant gardening, fishing, shell collecting where allowed, rockhounding, herping with safety and ethics, and community-science observation are all possible paths.
+
+### Volunteer, or build a healthy habit
+
+- **Volunteer activity:** help at a nature center, pull invasive plants in a park, or count birds or butterflies for a science project.
+- **Healthy lifestyle:** walk, hike, or paddle outdoors every week, and notice what changes with the seasons.
+
+### Find out about training
+
+What would you need to learn? A nature center, a club, or a park may offer a class or a guided walk.
 
 ### Research the real cost of participation
 

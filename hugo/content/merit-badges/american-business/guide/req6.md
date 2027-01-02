@@ -11,19 +11,13 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6" />}}
 
-**Choose the option that interests you most.** Both paths will deepen your understanding of business careers and leadership.
-
----
-
-## Option A: Research a Business Career
-
-{{< drg/requirement number="6a" />}}
+Business has room for people who like numbers, people, ideas, or building things. Look around, then choose one career to research.
 
 ### Step 1: Pick an Area
 
 Go back to the five primary areas of business you learned in [Req 1c](/merit-badges/american-business/guide/req1c/): accounting, finance, economics, marketing, or management. Which one sounds most interesting to you? That is your starting point.
 
-### Step 2: Identify Three Careers
+### Step 2: Look at Several Careers
 
 Each area of business offers many career paths. Here are some examples to get you thinking:
 
@@ -35,16 +29,20 @@ Each area of business offers many career paths. Here are some examples to get yo
 | **Marketing** | Marketing manager, brand strategist, social media manager, market research analyst, public relations specialist |
 | **Management** | Operations manager, project manager, human resources manager, supply chain manager, entrepreneur |
 
-### Step 3: Deep Dive Into One Career
+### Research One Career
 
-Once you have identified three careers, pick the one that excites you most and research these details:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- **Education:** What degree or training is typically required? Do you need a college degree, or are there alternative paths?
-- **Training:** Are there certifications, apprenticeships, or on-the-job training programs?
-- **Experience:** How do people typically start in this career? What entry-level positions lead to it?
-- **Salary range:** What can someone in this career expect to earn?
-- **Day-to-day work:** What does a typical workday look like?
-- **Growth outlook:** Is this career field growing, stable, or shrinking?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/tip >}}
 The Bureau of Labor Statistics Occupational Outlook Handbook is the best free resource for career research. It covers hundreds of careers with data on education, pay, job outlook, and what workers actually do. The link is below.
@@ -56,21 +54,6 @@ The Bureau of Labor Statistics Occupational Outlook Handbook is the best free re
     description="Search for any career to find detailed information on education requirements, salary, job outlook, and daily responsibilities." >}}
 
 ---
-
-## Option B: Interview a Business Leader
-
-{{< drg/requirement number="6b" />}}
-
-### Finding a Business Leader to Interview
-
-You do not need to interview a Fortune 500 CEO. A "business leader" can be anyone who runs or manages a business:
-
-- A local business owner — a restaurant owner, shop manager, or service company operator
-- A professional in your community — a dentist, lawyer, or accountant who runs their own practice
-- A family member or family friend who holds a leadership role in a company
-- A manager or executive you connect with through your troop, school, or community
-
-Get your parent or guardian's permission before you contact anyone. Bring them or another adult they choose to the interview, or have them on the call. Never meet anyone alone.
 
 ### Preparing for the Interview
 
@@ -103,28 +86,10 @@ Approaching a business leader can feel intimidating. Here is how to set up the i
 - **Step four**: Prepare your questions in advance and bring them written down. This shows you are serious and organized.
 {{< /drg/be-prepared >}}
 
-### The Ethics Question
-
-The requirement specifically asks you to discuss the role of ethics in business decisions. This connects back to what you learned in [Req 3c — Business Ethics](/merit-badges/american-business/guide/req3c/). Ask the business leader for a real example of when they faced an ethical dilemma and how they handled it. Their answer will bring the concept of business ethics to life in a way that textbooks cannot.
-
-{{< drg/checklist title="Interview Prep Checklist" subtitle="Get ready for a great conversation" >}}
-- Identify a business leader and schedule the interview
-- Write out 6–8 questions in advance, including one about ethics
-- Bring a notebook and pen to record answers
-- Dress appropriately and arrive on time
-- Listen actively and ask follow-up questions
-- Send a thank-you note afterward
-- Prepare a summary of what you learned for your counselor
-{{< /drg/checklist >}}
-
 {{< drg/external-link
     title="SCORE Mentors — Free Business Mentoring"
     url="https://www.score.org/find-a-mentor"
     description="SCORE connects people with experienced business mentors. Many SCORE mentors are happy to talk with young people interested in business." >}}
-
----
-
-You have completed all six requirements. But the world of business has so much more to offer. Head to the Extended Learning section for deeper dives and real-world opportunities.
 
 {{< drg/next-page
     text="You have explored business careers and leadership."

@@ -14,9 +14,9 @@ next_title: "Nature as a Lifelong Hobby"
 
 This requirement asks you to think like both a naturalist and a planner. Nature knowledge can lead to work in science, education, conservation, outdoor leadership, parks, land management, agriculture, environmental policy, and more.
 
-### Start with three different career types
+### Look at several careers
 
-Choose three careers that are genuinely different from one another. For example:
+Look at careers that are different from one another. For example:
 
 - Wildlife biologist or ecologist
 - Park ranger or interpreter
@@ -24,20 +24,20 @@ Choose three careers that are genuinely different from one another. For example:
 
 That variety helps you compare what each path requires.
 
-### What to research for your chosen career
+### Research one career
 
-Look for the training level, degrees or certificates, early experience, licenses if any, and costs. Some jobs require college degrees. Others begin with seasonal work, technical training, internships, or certifications.
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-Also look at the day-to-day work. Does the person spend time outdoors? In labs? Writing reports? Teaching the public? The more concrete your research is, the stronger your discussion will be.
-
-{{< drg/checklist title="Career research checklist" subtitle="Topics to cover for your counselor" >}}
-- What the job actually does
-- Training or education needed
-- Certifications or licenses if any
-- Typical starting pay and employment outlook
-- Advancement possibilities over time
-- Why this path does or does not fit your interests
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/video
     title="10+ Wildlife biology careers (video)"
@@ -51,11 +51,9 @@ Also look at the day-to-day work. Does the person spend time outdoors? In labs? 
     title="10+ Outdoor & Nature Job Ideas With NO Degree! (video)"
     url="https://youtu.be/Q-3KseGxoOw?si=qn8G2GE_wnzwTI6B" >}}
 
-### Turn information into a judgment
+### What might make it interesting?
 
-The requirement does not stop at research. You also need to discuss whether you might be interested in the field. That means comparing the real demands of the job with your own strengths.
-
-Maybe you love field work but not long report writing. Maybe you like teaching others outdoors. Maybe you want a job that mixes science with public service. Those are the kinds of thoughts worth sharing.
+The talk with your counselor covers more than facts. Compare the real work with what you enjoy. Maybe you love field work but not long reports. Maybe you like teaching others outdoors. Those are the kinds of thoughts worth sharing.
 
 {{< drg/tip >}}
 If salary numbers vary, give a reasonable range and cite where you found it. Pay often depends on state, employer, seasonality, and experience.

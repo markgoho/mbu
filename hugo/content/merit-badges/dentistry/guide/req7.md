@@ -15,7 +15,7 @@ Dentistry is not just one job — it is an entire ecosystem of careers. Some req
 
 ## Career Options in Dentistry
 
-Here are more than three career paths to consider. Pick the ones that interest you, then choose one for your deep-dive research. The pay figures come from the U.S. Bureau of Labor Statistics. Median means half earned more and half earned less, so a first job usually pays less.
+Here are several careers to explore. Later you will choose one to research. The pay figures come from the U.S. Bureau of Labor Statistics. Median means half earned more and half earned less, so a first job usually pays less.
 
 ### Dentist (DDS or DMD)
 
@@ -79,23 +79,20 @@ These professionals work at the population level — designing community program
 
 {{< drg/image src="images/dental-training-years.avif" alt="Bar chart of years of training after high school. Dental assistant 1, lab technician 2, hygienist 2 to 4, dentist 8, orthodontist 10 to 11, oral surgeon 12 to 14" caption="Typical years, from the careers above. Some assistants and lab technicians train on the job." >}}
 
-## Researching Your Chosen Career
+### Research One Career
 
-For the career you choose to research in depth, gather information on these topics:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Guide" subtitle="Information to discuss with your counselor" >}}
-- Training and education required (degrees, years of schooling)
-- Certification or licensure requirements
-- Estimated cost of education (tuition, books, equipment)
-- Typical entry-level experience required
-- Employment outlook (is demand growing, stable, or declining?)
-- Starting salary and mid-career salary
-- Advancement opportunities (specialization, management, teaching, private practice)
-- Day-to-day work environment (office, hospital, lab, community settings)
-- What you personally find interesting or challenging about this career
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-### Where to Research
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Dentists"
@@ -106,10 +103,6 @@ For the career you choose to research in depth, gather information on these topi
     title="ADA — Careers in Dentistry"
     url="https://www.ada.org/resources/careers"
     description="The American Dental Association's career exploration resources, including information on dental school, specialties, and related careers." >}}
-
-{{< drg/tip >}}
-The best research often comes from talking to people who do the job. If you met a dentist, hygienist, or assistant during your [Req 3](/merit-badges/dentistry/guide/req3/) visit, ask if they would be willing to answer a few questions about their career path, what they enjoy, and what surprised them about the profession.
-{{< /drg/tip >}}
 
 {{< drg/image src="images/dental-professional-at-work.avif" alt="A dental professional in scrubs and a white coat examining a digital X-ray on a wall-mounted screen in a modern dental office" >}}
 

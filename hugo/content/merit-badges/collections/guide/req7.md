@@ -11,6 +11,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="7a" />}}
+
 The skills you are building as a collector — research, evaluation, preservation, organization — are the same skills used by professionals who work with collections every day. For some people, what starts as a childhood hobby becomes a lifelong career.
 
 ## Career Paths in the Collecting World
@@ -77,30 +85,54 @@ Conservators repair and preserve damaged collectibles, artwork, and artifacts. T
 When researching your chosen career, try to find someone who actually does the job. A local museum curator, a dealer at a show, or an appraiser at a collector event can give you real-world insight that no website can match. Most professionals love talking about how they got started.
 {{< /drg/tip >}}
 
-## Preparing for Your Counselor Discussion
+### Research One Career
 
-Pick one career that genuinely interests you and be prepared to explain:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-1. **What the job involves** day to day
-2. **Education required** — degrees, certifications, or specialized training
-3. **How to get started** — internships, entry-level positions, volunteer opportunities
-4. **Why it appeals to you** — connect it to your personal interests and collecting experience
-
-{{< drg/checklist title="Career Research" subtitle="Cover these points for your chosen profession" >}}
-- Job description: What does a typical day or week look like?
-- Education: What degree or certification is needed?
-- Training path: How do people break into this field?
-- Salary range: What can you expect to earn?
-- Connection to collecting: How do your current skills apply?
-- Why it interests you: A genuine, personal reason.
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Bureau of Labor Statistics — Archivists, Curators, and Museum Workers"
     url="https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm"
     description="Official career information including job outlook, median pay, and education requirements for museum and archival careers." >}}
 
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** keep growing your collection, start a second one, or join a collectors' club.
+- **Volunteer activity:** help a local museum, library, or historical society sort, label, or display objects.
+- **Healthy lifestyle:** join walks, swap meets, or outings where you find things and meet people, instead of only shopping online.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Go to one club meeting or show in the next two months."
+- **Long-term:** "Display my collection at a library or a show."
+
 {{< drg/next-page
-    text="You have explored how collecting can become a career"
+    text="You have explored where collecting could take you"
     teaser="dive deeper into the world of collecting with resources and experiences that go beyond the badge requirements."
     url="/merit-badges/collections/guide/extended-learning/" >}}
