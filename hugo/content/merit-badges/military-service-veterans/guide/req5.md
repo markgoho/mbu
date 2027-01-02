@@ -66,7 +66,7 @@ Every branch has several uniforms, and most fall into three groups. A **working*
 Uniforms change often, so check dates on pictures. Many websites still show the Navy's blue camouflage, which sailors stopped wearing in 2019.
 
 {{< drg/tip >}}
-Make flash cards. Print a photo of each uniform from an official branch website, and write the branch and uniform on the back. Look for three clues: the name tape on the chest, the color, and the hat.
+Make flash cards. Print a photo of each uniform from an official branch website, and write the branch and uniform on the back. Look for three clues: the branch tape on the chest (the strip that says U.S. ARMY or U.S. NAVY), the color, and the hat.
 {{< /drg/tip >}}
 
 ## Requirement 5c: Every Rank in One Branch
