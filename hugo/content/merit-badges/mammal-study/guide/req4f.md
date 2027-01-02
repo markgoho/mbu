@@ -35,6 +35,8 @@ A useful report often includes:
 4. the habitat and survival challenges it faces
 5. what you found interesting, surprising, or important
 
+When it is done, share your report with your counselor and discuss it.
+
 ## Move Beyond Plot Summary
 
 If the book tells a story, do not spend all 500 words retelling events. Keep the focus on what the book taught you about the mammal itself.

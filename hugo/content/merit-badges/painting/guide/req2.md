@@ -47,17 +47,16 @@ Even a clear finish with no added color is still a coating. Its job may be prote
     title="Epoxy Resin Coatings (video)"
     url="https://www.youtube.com/watch?v=A-ERekKoohI" >}}
 
-## Requirement 2b: Oil-based, acrylic-based, and water-based paints
+## Requirement 2b: Oil-based and acrylic-based paints
 
 {{< drg/requirement number="2b" />}}
 
-These names describe how the paint is made and how it behaves. They affect drying time, cleanup, smell, flexibility, and durability. The groups overlap: most acrylic paints are water-based, and so are latex paints. "Acrylic" names the binder that holds the paint together, and "water-based" names the liquid that thins it.
+These names describe how the paint is made and how it behaves. They affect drying time, cleanup, smell, flexibility, and durability. Most acrylic paints are water-based. "Acrylic" names the binder that holds the paint together, and "water-based" names the liquid that thins it.
 
 | Paint type | Main strengths | Watch-outs | Typical uses |
 |---|---|---|---|
 | **Oil-based** | Hard, durable finish; smooth leveling | Stronger odor, slower drying, solvent cleanup | Some trim, specialty surfaces, older restoration work |
-| **Acrylic-based** | Good adhesion, flexibility, durability | Must still be matched to the right surface | High-quality interior and exterior jobs |
-| **Water-based** | Easier cleanup, lower odor, faster drying | Some formulas may be less durable than premium products | Walls, ceilings, many common home projects |
+| **Acrylic-based** | Sticks well, stays flexible, dries faster, less odor, usually soap-and-water cleanup | Must still be matched to the right surface | Walls, ceilings, and many interior and exterior jobs |
 
 ### Oil-based paint
 
@@ -67,12 +66,10 @@ Oil-based paint usually dries to a hard finish and can level out smoothly, which
 
 Acrylic paint is a common modern choice because it sticks well, stays flexible, and often handles temperature changes better than older formulas. That flexibility matters outdoors, where surfaces expand and contract.
 
-### Water-based paint
-
-Many modern interior wall paints are water-based. They usually have easier soap-and-water cleanup, dry faster, and produce less odor than oil-based products. For many Scout-sized projects, they are simpler to use and easier to clean up safely.
+Most acrylic paints clean up with soap and water, dry faster, and smell less than oil-based products. For many Scout-sized projects, they are simpler to use and easier to clean up safely.
 
 {{< drg/tip >}}
-Do not assume "water-based" means "works everywhere." Always match the product to the surface, the primer, and the conditions listed on the label.
+Do not assume "acrylic" means "works everywhere." Always match the product to the surface, the primer, and the conditions listed on the label.
 {{< /drg/tip >}}
 
 {{< drg/video

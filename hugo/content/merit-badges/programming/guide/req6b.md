@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 Programming does not have to become your job to become an important part of your life. It can support hobbies, creative projects, outdoor activities, and personal goals. This option is about asking, "How could coding make something I already enjoy even better?"
 
+Your path can be a hobby, a volunteer activity, or part of a healthy lifestyle. You might build a simple webpage for a food pantry or help younger students learn to code.
+
 ## Ways programming can connect to hobbies and healthy living
 
 Here are a few strong directions:

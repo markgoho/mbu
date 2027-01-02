@@ -14,7 +14,7 @@ next_title: "Extended Learning"
 This final requirement asks you to look beyond the badge and imagine where composites knowledge could take you — either as a career or as a lifelong hobby. Choose **one** of the two options below.
 
 - **Option A:** Research a composites-related career
-- **Option B:** Explore a composites-related hobby or interest
+- **Option B:** Explore a composites-related hobby, volunteer activity, or healthy lifestyle
 
 ## Option A: Careers in Composites
 
@@ -81,7 +81,7 @@ When discussing your findings with your counselor, cover these points:
 
 ## Option B: Composites as a Hobby
 
-Composites skills open up a world of making, building, and customizing. Many people who learn composites through their profession — or through Scouting — turn it into a lifelong hobby.
+Composites skills open up a world of making, building, and customizing. Many people who learn composites through their profession — or through Scouting — turn it into a lifelong hobby. A volunteer activity or a healthy lifestyle counts too, such as patching canoes for a camp, or paddling a kayak you built.
 
 ### Custom Sporting Equipment
 

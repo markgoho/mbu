@@ -15,16 +15,16 @@ next_title: "Research a Programming Career"
 You must choose exactly **one** option for this requirement. Both choices ask you to look beyond the badge, but they point in different directions:
 
 - one path focuses on a **career** in programming or a related field
-- the other focuses on using programming as a **hobby or healthy long-term interest**
+- the other focuses on using programming as a **hobby, volunteer activity, or healthy lifestyle**
 
 ## Your Options
 
 - **[Req 6a — Research a Programming Career](/merit-badges/programming/guide/req6a/)**: Investigate a real job in programming, including training, costs, duties, salary, and advancement. This option is best if you want to see what professional life in technology can look like.
-- **[Req 6b — Build a Programming Hobby](/merit-badges/programming/guide/req6b/)**: Explore how programming skills can support a hobby, creative project, or healthy lifestyle goal. This option is best if you want to keep coding in your life even if you are not ready to think about a job yet.
+- **[Req 6b — Build a Programming Hobby](/merit-badges/programming/guide/req6b/)**: Explore how programming skills can support a hobby, volunteer activity, or healthy lifestyle. This option is best if you want to keep coding in your life even if you are not ready to think about a job yet.
 
 ## How to Choose
 
-| Factor | Req 6a — Career | Req 6b — Hobby or healthy lifestyle |
+| Factor | Req 6a — Career | Req 6b — Hobby, volunteer activity, or healthy lifestyle |
 |---|---|---|
 | Main focus | professional path | personal growth and enjoyment |
 | Best for Scouts who want to... | learn what a real tech job involves | connect coding to a current interest |

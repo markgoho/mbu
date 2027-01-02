@@ -72,7 +72,7 @@ Ethics and safety often work together. Staying on appropriate routes, respecting
 
 {{< drg/requirement number="8c" />}}
 
-The report is where your expedition becomes a finished exploration project. A good report is honest, specific, and organized.
+The report is where your expedition becomes a finished exploration project. A good report is honest, specific, and organized. When it is finished, share it with your counselor and discuss it.
 
 ## A Simple Report Structure
 

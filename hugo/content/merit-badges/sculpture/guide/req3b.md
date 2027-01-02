@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 Not every meaningful skill has to become a career. Sculpture can be a hobby that helps you observe more carefully, work with your hands, solve design problems, and make space in your life for patience and creativity. This requirement is about proving that a hobby can still be serious, structured, and worth growing.
 
+Your path can be a hobby, a volunteer activity, or part of a healthy lifestyle. You might help with a children's art class or a museum family day, or use quiet time with clay to relax. This page says "hobby," but the same questions fit all three.
+
 ## Think About the Kind of Hobby You Want
 
 "Sculpture as a hobby" can mean very different things. One Scout may want to make small clay figures at home. Another may want to take weekend classes at a community arts center. Another may be excited by digital sculpting and 3D printing. Another may mainly want to visit sculpture parks, study artists, and make one or two larger projects each year.

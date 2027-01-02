@@ -12,7 +12,7 @@ next_title: "Explore Pet Careers"
 
 {{< drg/requirement number="5" />}}
 
-This final requirement asks you to look beyond the badge itself. You must choose exactly **one** option: either explore a pet-related career or explore how pet knowledge could become a hobby or healthy lifestyle.
+This final requirement asks you to look beyond the badge itself. You must choose exactly **one** option: either explore a pet-related career or explore how pet knowledge could become a hobby, volunteer activity, or healthy lifestyle.
 
 ## Your Options
 

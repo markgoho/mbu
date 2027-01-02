@@ -86,12 +86,14 @@ Focus on using word processing features like headers, bold/italic text, bulleted
 - Include a title slide and a conclusion or summary slide
 - Pick a topic you are passionate about — it will show in your presentation
 
+When it is done, share your report with your counselor and discuss it.
+
 ## Option E: Digital Photography
 
 {{< drg/requirement number="6e" />}}
 
 **What you will demonstrate:**
-- Taking a clear, well-composed photograph of a real troop activity
+- Taking a clear, well-composed photograph of a real Scouting activity, such as a troop campout, a pack event, or a district event
 - Transferring the photo from one device to another (phone to computer, for example)
 - Methods: email attachment, AirDrop or Quick Share, USB cable, cloud upload, or messaging app
 
@@ -133,6 +135,8 @@ If you choose to publish your blog publicly, you must get approval from **both**
 - At least **two photographs or illustrations**
 - At least **one external link** to a relevant website
 - A clean, organized layout that is easy to navigate
+
+Share your webpage with your counselor and discuss it, even if you never put it online.
 
 The same safety rules apply — get parent and counselor approval before publishing online.
 

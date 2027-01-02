@@ -6,7 +6,7 @@ req_number: "1"
 prev: "/merit-badges/fingerprinting/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/fingerprinting/guide/req2a/"
-next_title: "AFIS and Biometric Systems"
+next_title: "NGI and Biometric Systems"
 ---
 
 {{< drg/requirement number="1" />}}

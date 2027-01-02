@@ -11,12 +11,12 @@ next_title: "Exploring a Home Repair Career"
 
 {{< drg/requirement number="7" />}}
 
-This final requirement asks you to choose one future-facing path. You can either explore a **career** related to home repairs or think about how these skills could support a **hobby or healthy lifestyle**. Both options are about seeing this badge as the beginning of something larger, not the end of a checklist.
+This final requirement asks you to choose one future-facing path. You can either explore a **career** related to home repairs or think about how these skills could support a **hobby, volunteer activity, or healthy lifestyle**. Both options are about seeing this badge as the beginning of something larger, not the end of a checklist.
 
 ## Your Options
 
 - **[Req 7a — Exploring a Home Repair Career](/merit-badges/home-repairs/guide/req7a/)**: Research a job in maintenance, trades, or repair work. You will learn about training, duties, pay, and advancement.
-- **[Req 7b — Building a DIY Hobby or Lifestyle](/merit-badges/home-repairs/guide/req7b/)**: Think about how repair skills can become a practical hobby and a long-term habit of caring for your surroundings.
+- **[Req 7b — Building a DIY Hobby or Lifestyle](/merit-badges/home-repairs/guide/req7b/)**: Think about how repair skills can become a practical hobby, a way to volunteer, and a long-term habit of caring for your surroundings.
 
 ## How to Choose
 

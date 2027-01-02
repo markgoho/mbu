@@ -14,17 +14,18 @@ next_title: "Read and Report"
 
 If a friend had to care for your pet for one week, could you hand them clear instructions that would keep the animal healthy and safe? That is the real test behind this requirement. Your writing should show that you understand not only *what* you do, but *why* your pet needs it.
 
-## Organize Your 200+ Words Around Five Questions
+## Organize Your 200+ Words Around Six Questions
 
-The requirement asks for 200 words or more on three things: care, feeding, and housing. Make sure those three reach 200 words by themselves. The interesting facts, your reason, and the local laws can go in your writing too, or you can tell your counselor about them.
+The requirement asks for 200 words or more on three things: care, feeding, and housing. Make sure those three reach 200 words by themselves. The interesting facts, your reason, and the local laws can go in your writing too, or you can tell your counselor about them. Then plan to talk with your counselor about what you wrote.
 
 A strong response is easier to write when you break it into clear parts.
 
-{{< drg/checklist title="What Your Write-Up Should Cover" subtitle="Use these five buckets to organize your ideas" >}}
+{{< drg/checklist title="What Your Write-Up Should Cover" subtitle="Use these six buckets to organize your ideas" >}}
 - **Care:** What daily, weekly, and monthly tasks keep your pet healthy?
 - **Feeding:** What does your pet eat, how much, how often, and what foods should be avoided?
 - **Housing:** What kind of space, temperature, bedding, lighting, or equipment does your pet need?
-- **Interesting facts:** What makes this species unique in behavior, body design, senses, or habits?
+- **Interesting facts:** What have you noticed, learned, or been surprised by while living with your pet?
+- **Your reason:** Why do you have this pet?
 - **Local laws:** Are there leash laws, licensing rules, exotic-pet restrictions, vaccination requirements, or housing rules that apply where you live?
 {{< /drg/checklist >}}
 
@@ -74,9 +75,9 @@ When you write about housing, mention the details that matter most for your kind
 
 ## Interesting Facts Should Show Real Curiosity
 
-This section should be fun, but it still needs substance. Choose facts that help explain your pet's behavior or needs.
+The facts should be about your own experience with your pet. What have you seen it do? What surprised you? Facts about the species are most useful when they explain something you have noticed.
 
-Examples of useful facts:
+Examples of species facts to connect with what you have seen:
 
 - Rabbits have teeth that keep growing, which is why chewing materials matter.
 - Many reptiles rely on outside heat sources because they do not regulate body temperature like mammals do.
@@ -110,7 +111,7 @@ Do not skip the personal part. This is where your writing becomes yours. Maybe y
 
 Being honest makes your discussion better. You are not trying to prove your pet is the "best" kind. You are showing that you understand what kind of care this animal needs and why you chose to meet that challenge.
 
-Once you can explain your pet clearly in writing, the next step is learning from an approved expert source and discussing what you discovered.
+Bring your writing to your counselor and be ready to discuss it. Once you can explain your pet clearly, the next step is learning from an approved expert source and discussing what you discovered.
 
 {{< drg/next-page
     text="You can now explain how your pet's care fits together."

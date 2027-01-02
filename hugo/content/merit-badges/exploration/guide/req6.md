@@ -121,7 +121,7 @@ A team can be well supplied and still fail if it cannot coordinate or call for h
 
 ### Hazards and prevention
 
-List real hazards, not vague ones. Heat, cold, slips, traffic, wildlife, lightning, contaminated water, allergic reactions, and fatigue are all examples depending on the expedition.
+List real hazards, not vague ones. Heat, cold, slips, traffic, wildlife, lightning, contaminated water, allergic reactions, and fatigue are all examples depending on the expedition. For each one, plan how you will prevent it, avoid it, or make it less harmful if it happens.
 
 ### First aid and evacuation
 

@@ -17,7 +17,7 @@ You must choose exactly one option from this requirement. Both options ask you t
 ## Your Options
 
 - **[Req 4a — Research a Film Career](/merit-badges/moviemaking/guide/req4a/)**: Investigate a real job in film or television and learn what training, duties, cost, and advancement look like. This option helps you explore moviemaking as a profession.
-- **[Req 4b — Build a Film Hobby](/merit-badges/moviemaking/guide/req4b/)**: Research how moviemaking could become a long-term hobby or healthy creative outlet. This option helps you think about realistic goals, expenses, and communities that support the activity.
+- **[Req 4b — Build a Film Hobby](/merit-badges/moviemaking/guide/req4b/)**: Research how moviemaking could become a long-term hobby, a volunteer activity, or part of a healthy lifestyle. This option helps you think about realistic goals, expenses, and communities that support the activity.
 
 ## How to Choose
 

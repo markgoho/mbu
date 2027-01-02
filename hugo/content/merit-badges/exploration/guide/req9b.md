@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 A hobby is one of the best ways to keep exploration alive after the badge is finished. Hobbies give you repeated chances to practice the habits you have been learning: planning, observation, documentation, and reflection.
 
+Your path can be a hobby, a volunteer activity, or part of a healthy lifestyle. You might help a park count birds or test stream water, or hike new trails to stay fit. This page says "hobby," but the same questions fit all three.
+
 ## Hobbies That Fit This Badge Well
 
 A good exploration hobby usually has three parts:

@@ -11,7 +11,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9" />}}
 
-This requirement asks you to look ahead — either toward a potential career in digital technology or toward a hobby you could pursue using the skills you have built throughout this badge. Choose **one** of the two options below.
+This requirement asks you to look ahead — either toward a potential career in digital technology or toward a hobby, volunteer activity, or healthy lifestyle you could pursue using the skills you have built throughout this badge. Choose **one** of the two options below.
 
 ## Option A: Explore a Tech Career
 
@@ -78,7 +78,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 {{< drg/requirement number="9b" />}}
 
-The skills from this badge open doors to hobbies that are creative, social, and technically rewarding. Here are some ideas:
+The skills from this badge open doors to hobbies that are creative, social, and technically rewarding. Here are some ideas. A volunteer activity or a healthy lifestyle counts too, such as helping older neighbors with their phones, or tracking your runs with an app.
 
 ### Coding and App Development
 

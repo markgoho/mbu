@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 Not every badge has to become a career. Sometimes the best outcome is a hobby that gets you outdoors, keeps you active, and gives you a lifelong reason to pay attention to the natural world. Mammal Study can lead naturally into wildlife photography, tracking, nature journaling, trail walking, habitat volunteering, citizen science, and wildlife rehabilitation support.
 
+Your path can be a hobby, a healthy lifestyle, or a volunteer activity. Pick one.
+
 ## Good Hobby or Lifestyle Ideas
 
 A few strong directions include:

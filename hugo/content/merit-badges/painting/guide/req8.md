@@ -12,12 +12,12 @@ next_title: "Research a Painting Career"
 
 {{< drg/requirement number="8" />}}
 
-For this requirement, you choose **exactly one** option. One option focuses on painting as a career. The other focuses on painting as a hobby, creative outlet, or healthy long-term interest.
+For this requirement, you choose **exactly one** option. One option focuses on painting as a career. The other focuses on painting as a hobby, volunteer activity, or healthy lifestyle.
 
 ## Your Options
 
 - **[Req 8a — Research a Painting Career](/merit-badges/painting/guide/req8a/)**: Explore a real job connected to painting, such as residential painter, industrial coating specialist, scenic painter, mural artist, or finishing technician. You will research training, costs, duties, pay, and advancement.
-- **[Req 8b — Make Painting Part of Your Life](/merit-badges/painting/guide/req8b/)**: Explore how painting skills can support a hobby or healthy lifestyle, such as mural work, home improvement, creative painting, set painting, or volunteer beautification projects. You will think about training, expenses, support organizations, and your own goals.
+- **[Req 8b — Make Painting Part of Your Life](/merit-badges/painting/guide/req8b/)**: Explore how painting skills can support a hobby, volunteer activity, or healthy lifestyle, such as mural work, home improvement, creative painting, set painting, or volunteer beautification projects. You will think about training, expenses, support organizations, and your own goals.
 
 ## How to Choose
 

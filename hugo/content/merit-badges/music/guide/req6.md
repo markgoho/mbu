@@ -17,7 +17,7 @@ You must choose exactly **one** option here. Both choices ask you to think beyon
 ## Your Options
 
 - **[Req 6a — Research a Music Career](/merit-badges/music/guide/req6a/)**: Study one real career connected to music, including education, cost, job duties, advancement, and salary. This option helps you understand what professional life in music can actually look like.
-- **[Req 6b — Turn Music into a Hobby](/merit-badges/music/guide/req6b/)**: Explore how music knowledge and skills could grow into a long-term hobby, including goals, costs, training, and organizations. This option helps you build a realistic personal plan.
+- **[Req 6b — Turn Music into a Hobby](/merit-badges/music/guide/req6b/)**: Explore how music knowledge and skills could grow into a long-term hobby, volunteer activity, or healthy lifestyle, including goals, costs, training, and organizations. This option helps you build a realistic personal plan.
 
 ## How to Choose
 
