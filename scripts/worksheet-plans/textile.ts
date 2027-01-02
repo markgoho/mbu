@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -28,9 +30,9 @@ const plan: WorksheetPlan = {
   "2.a": {
     prompt: "Where could you find the fiber content of a fabric?",
     fields: [
-      tick("Got swatches of two natural fiber fabrics, with no blends"),
-      tick("Got swatches of two synthetic fiber fabrics"),
-      tick("Got a sample of one cellulosic fabric"),
+      tick("Obtained swatches of two natural fiber fabrics, with no blends"),
+      tick("Obtained swatches of two synthetic fiber fabrics"),
+      tick("Obtained a swatch of one cellulosic fabric"),
     ],
   },
   "2.b": {
@@ -109,9 +111,7 @@ const plan: WorksheetPlan = {
   "3.f": { fields: [tick("Waterproofed a fabric")] },
   "3.g": {
     fields: [
-      tick(
-        "Demonstrated how to identify fibers, using microscope identification or the breaking test",
-      ),
+      tick("Identified fibers, using a microscope or the breaking test"),
     ],
   },
   "4": {
@@ -160,33 +160,7 @@ const plan: WorksheetPlan = {
       tick("Discussed at least four concerns with counselor"),
     ],
   },
-  "6": {
-    prompt:
-      "Pick one thing made of cloth. Whose work did it take before someone could use it?",
-    fields: [
-      grid(
-        "Five career possibilities",
-        n(5),
-        [
-          ["Career", 1],
-          ["About this career", 2.2],
-        ],
-        2,
-      ),
-      grid(
-        "The two positions that interest you the most",
-        ["Position", "Education", "Cost of training", "Specific duties"],
-        [
-          ["First", 1],
-          ["Second", 1],
-        ],
-        2.6,
-      ),
-      tick(
-        "Explained the five careers to counselor, aloud or in a written report",
-      ),
-      tick("Told counselor about the two positions"),
-    ],
-  },
+  "6.a": careers(undefined, "6a"),
+  "6.b": hobby(),
 };
 export default plan;

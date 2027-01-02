@@ -1,9 +1,10 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
-  pickedCareer,
   split,
   talk,
   tick,
@@ -202,13 +203,7 @@ const plan: WorksheetPlan = {
       tick("Welded the lap joint with a fillet weld on both sides"),
     ],
   },
-  "7.a": pickedCareer(),
-  "7.b": {
-    prompt:
-      "Look at the society's website. Who is it for, and what does it offer them?",
-    fields: [
-      talk("what the American Welding Society does for the profession", 5),
-    ],
-  },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

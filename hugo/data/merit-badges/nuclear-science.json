@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Nuclear%20Science.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -31,11 +31,11 @@
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain the ALARA principle. Explain what process you would go through to ensure your dose is kept ALARA when performing the requirements in this merit badge.",
+          "text": "Explain how radiation exposure can be reduced by limiting time near a radiation source, increasing distance from the source, and using appropriate shielding. Describe the steps you would take to minimize radiation exposure while completing the requirements for this merit badge.",
           "resources": [
             {
-              "title": "The ALARA Principle (website)",
-              "url": "https://www.cdc.gov/radiation-health/safety/alara.html"
+              "title": "Time, Distance and Shielding (website)",
+              "url": "https://www.cdc.gov/radiation-health/safety/index.html"
             }
           ]
         },
@@ -105,19 +105,15 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Explain the following terms: atom, nucleus, proton, neutron, electron, quark, isotope; alpha particle, beta particle, gamma ray, X-ray; ionization, radioactivity, radioisotope, and stability.",
+          "text": "Explain the following terms to your counselor in your own words: atom, X ray, radioactivity, radioisotope, and stability.",
           "resources": [
+            {
+              "title": "What are Isotopes? | Chemistry Basics (video)",
+              "url": "https://youtu.be/faB9Gb7bl9I"
+            },
             {
               "title": "Glossary of Nuclear Science Terms (website)",
               "url": "https://nplab.webspace.durham.ac.uk/glossary/"
-            },
-            {
-              "title": "What Are Isotopes? (video)",
-              "url": "https://youtu.be/faB9Gb7bl9I?si=Et7Yi1cp8zLvyppP"
-            },
-            {
-              "title": "Quarks Explained (video)",
-              "url": "https://youtu.be/LraNu_78sCw?si=o4zrlNUwhUT69eB6"
             }
           ]
         },
@@ -207,7 +203,7 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Build an electroscope. Show how it works. Place a radiation source near the electroscope ball and explain the effect it causes. Adults must handle radioactive materials.",
+          "text": "Build an electroscope. Show how it works. Place a radiation source near the electroscope ball and explain the effect it causes.",
           "resources": [
             {
               "title": "DIY Electroscope (video)",
@@ -218,7 +214,7 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Make a cloud chamber. Show how it can be used to see the tracks caused by radiation. Adults must handle radioactive materials and dry ice. Explain what is happening.",
+          "text": "Build a cloud chamber. Show how it can be used to see the tracks caused by radiation. Explain to your counselor what is happening. Adults must handle dry ice.",
           "resources": [
             {
               "title": "How To Build a Cloud Chamber! (video)",
@@ -237,15 +233,15 @@
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Perform an experiment demonstrating half-life using nonradioactive materials such as candy, coins, or other small items. Discuss decay chains.",
+          "text": "Perform an experiment demonstrating half-life using nonradioactive materials such as candy, coins, or other small items. Discuss decay chains with your counselor.",
           "resources": [
             {
               "title": "How Radioactive Decay Works | Decay Chains (video)",
-              "url": "https://youtu.be/fo1tgibNLss?si=K2DrEfEaGW5MSdOR"
+              "url": "https://youtu.be/fo1tgibNLss"
             },
             {
-              "title": "Skittles Half Life Lab | Radioactive Isotope Decay | Half Life Graph (video)",
-              "url": "https://youtu.be/mCSXJNVdK0Y?si=A3UPqOjowKtkSmxk"
+              "title": "Skittles Half-Life Lab | Radioactive Isotope Decay | Half-Life Graph (video)",
+              "url": "https://youtu.be/mCSXJNVdK0Y"
             }
           ]
         }
@@ -263,49 +259,49 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Using a radiation survey meter and a radioactive source, show how the counts per minute change as the source gets closer to or farther from the radiation detector. Adults must handle radioactive materials. Place three different materials between the source and the detector, then explain any differences in the measurements per minute. Explain how time, distance, and shielding can reduce an individual's radiation dose.",
+          "text": "Use a radiation survey meter and a radioactive source to show how the counts per minute change as the source gets closer to or farther from the radiation detector. Place three different materials between the source and the detector, then explain any differences in the counts per minute. Explain to your counselor how time, distance, and shielding can reduce an individual's radiation dose.",
           "resources": [
             {
-              "title": "How Materials Shield Radiation (PDF)",
+              "title": "How Materials Shield Radiation (pdf)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Nuclear%20Science/shutterstock_1169023357.pdf"
             },
             {
               "title": "Time, Distance and Shielding (video)",
-              "url": "https://youtu.be/bNSKIbRNy3c?si=3WqSseNb_EbOeZAx"
+              "url": "https://youtu.be/bNSKIbRNy3c"
             },
             {
               "title": "Measuring Radiation (video)",
-              "url": "https://youtu.be/GdZD_hJBdOE?si=p4mOulsJpBxDWH5j"
+              "url": "https://youtu.be/GdZD_hJBdOE"
             },
             {
-              "title": "Using a Survey Meter: CPM vs Distance (video)",
-              "url": "https://youtu.be/0-Yaeh3dOZk?si=Z1MokzEOznMdvlZD"
+              "title": "Using a Survey Meter: CPM vs Distance (video) (video)",
+              "url": "https://youtu.be/0-Yaeh3dOZk"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Describe how radon is detected in homes. Discuss the steps taken for the long-term and short-term test methods, tell how to interpret the results, and explain when each type of test should be used. Explain the health concerns related to radon gas and tell what steps can be taken to reduce radon in buildings.",
+          "text": "Describe how radon is detected in homes. Discuss the steps taken for the long-term and short-term test methods, tell how to interpret the results, and explain when each type of test should be used. Explain the health concerns related to elevated levels of radon gas and tell what steps can be taken to reduce radon in buildings.",
           "resources": [
             {
-              "title": "What is Radon, Anyway? (video)",
-              "url": "https://youtu.be/24aoot_CwoM?si=IYOyLpbVk2z2fb4R"
+              "title": "What Is Radon, Anyway? (video)",
+              "url": "https://youtu.be/24aoot_CwoM"
             },
             {
-              "title": "How Dangerous Is Radon to Your Health? (video)",
-              "url": "https://youtu.be/SlRVdKdTBFE?si=pJrBWumWDON3uPcG"
+              "title": "How Dangerous is Radon To Your Health? (video)",
+              "url": "https://youtu.be/SlRVdKdTBFE"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Visit a place where X-rays are used. Draw a floor plan of this room. Show where the unit, the unit operator, and the patient would be when the X-ray unit is operated. Explain the precautions taken and the importance of those precautions for the safety of the operator.",
+          "text": "Visit a place where X rays are used. Draw a floor plan of this room. Show where the unit, the unit operator, and the patient would be when the X-ray unit is operated. Explain the precautions taken and the importance of those precautions for the safety of the operator.",
           "resources": [
             {
-              "title": "X-Ray Room Tour || Ask the Rad Tech (video)",
-              "url": "https://youtu.be/-pwY3-7lJJg?si=qctALb5U-IM9vG-K"
+              "title": "Nuclear Energy (website)",
+              "url": "https://www.ans.org/nuclear/energy/"
             }
           ]
         }
@@ -348,7 +344,7 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Visit a local nuclear power plant or nuclear reactor either in person or online (with your parent or guardian's permission). Learn how a reactor works and how the plant generates electricity. Find out what percentage of electricity in the United States and in your state is generated by nuclear power plants and by other methods. Make a graph of the information you find.",
+          "text": "Visit a local nuclear power plant or nuclear reactor either in person or online (with your parent or guardian's permission). Learn how a reactor works and how the plant generates electricity. Find out what percentage of electricity in the United States and in your state is generated by nuclear power plants and by other methods. Make a graph showing fraction of energy produced by the different methods of energy production in the United States.",
           "resources": [
             {
               "title": "What Is Nuclear Energy? Shrink Down to an Atom and Find Out (video)",

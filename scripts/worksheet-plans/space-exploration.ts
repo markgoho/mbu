@@ -75,39 +75,50 @@ const plan: WorksheetPlan = {
     ],
   },
   "3": {
+    fields: [
+      tick(
+        "Researched local laws and regulations on launching model rockets, with counselor",
+      ),
+    ],
+  },
+  "3.a": {
     prompt:
-      "If you launch: what will you do differently the second time to find out something new?",
+      "What will you do differently the second time to find out something new?",
     fields: [
       tick(
         "Had supervision from an experienced or qualified person approved by counselor",
       ),
-      tick("Followed the Scouting rocket safety guidelines"),
       tick("Built, launched and recovered a model rocket"),
       line("Objective of your second launch"),
       tick("Made a second launch to accomplish that objective"),
       {
         kind: "grid",
-        label: "Rocket parts",
-        rows: "children",
-        cols: [{ name: "What it does", w: 1 }],
+        label: "Main parts of your rocket (3a)",
+        rows: 9,
+        cols: [
+          { name: "Part, described", w: 1 },
+          { name: "Its function", w: 1.6 },
+        ],
         lines: 2,
       },
-      tick("Identified all nine parts"),
-      tick(
-        "Alternative, only if local laws prohibit launching: made a model of a NASA rocket",
-      ),
-      line("Alternative only: NASA rocket"),
+    ],
+  },
+  "3.b": {
+    prompt: "What was this rocket built to carry, and where?",
+    fields: [
+      line("Real rocket you modeled (3b)"),
+      tick("Made a scale model of it"),
+      box("History of the rocket", 6),
       {
         kind: "grid",
-        label: "Alternative only: functions of the NASA rocket's parts",
-        rows: 6,
+        label: "Main parts of the real rocket (3b)",
+        rows: 7,
         cols: [
-          { name: "Part", w: 1 },
-          { name: "Its function", w: 2.2 },
+          { name: "Part, described", w: 1 },
+          { name: "Its function", w: 1.6 },
         ],
-        lines: 1.8,
+        lines: 2,
       },
-      box("Alternative only: history of the NASA rocket", 6),
     ],
   },
   "4.a": demo(
@@ -149,13 +160,13 @@ const plan: WorksheetPlan = {
   "5.b": {
     prompt: "What is the mission doing now? What do you hope it finds?",
     fields: [
-      line("Current planetary mission (5b)"),
+      line("Current mission (5b)"),
       box(
         "Plan for your pages, posts or slides (optional; keep personal details out of anything you put online)",
         4,
       ),
       tick(
-        "Created a blog, website or slide show with internet articles, photographs and text, or made a scrapbook with magazine photographs, news clippings and internet articles",
+        "Created a blog, website or slideshow with internet articles, photographs and text, or made a scrapbook with magazine photographs, news clippings and internet articles",
       ),
     ],
   },

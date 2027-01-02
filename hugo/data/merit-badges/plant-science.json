@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Agribusiness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Plant%20Science.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "If collecting is permitted, do so ethically and sustainably. Collect sparingly, only taking what you need, and ensure that your collection practices do not harm the surrounding environment. Be aware of and adhere to local laws regarding collection. Pictures or sketches may suffice for a collection and limit impacted disturbances."
   ],
@@ -48,18 +48,18 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Explain how honeybees and other pollinating insects are important to plant life.",
+      "text": "Explain how pollinating insects are important to plant life.",
       "resources": [
         {
           "title": "Animal Pollinators Other Than Bees (video)",
           "url": "https://youtu.be/gR3E2tGx2vc"
         },
         {
-          "title": "How do Bees Make Our Food? (video)",
+          "title": "How Do Bees Make Our Food? (video)",
           "url": "https://youtu.be/pRDcNhQGaeo"
         },
         {
-          "title": "Honeybees and Agriculture (video)",
+          "title": "Bees and Agriculture (video)",
           "url": "https://youtu.be/cwneYtj_Zk4"
         }
       ]
@@ -124,88 +124,43 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do ONE of the following:",
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "7.a",
-          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
-          "resources": [
-            {
-              "title": "A Day in the LIFE of an AGRONOMIST (video)",
-              "url": "https://youtu.be/sbyuwd1nDVo"
-            },
-            {
-              "title": "What's the Difference Between Horticulture and Agronomy (video)",
-              "url": "https://youtu.be/d1HGz04SA9U?si=zGMuF_gt8Tm5s368"
-            }
-          ]
-        },
-        {
-          "req_id": "b",
-          "path": "7.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
-          "resources": [
-            {
-              "title": "Fairy Gardens (video)",
-              "url": "https://youtu.be/ZuQ6SvmYjtw?si=WVlIAlraQrSiwYHj"
-            },
-            {
-              "title": "Bonzai Tree Hobby (video)",
-              "url": "https://youtu.be/ztx0fMF2rAA?si=08-Ef4YnEJsPHhvF"
-            },
-            {
-              "title": "Common Reasons for Keeping Honey Bees (video)",
-              "url": "https://youtu.be/DUM3o2b7NUA?si=1aXCsEnClarmfKpK"
-            }
-          ]
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "select",
-        "count": 1
-      }
-    },
-    {
-      "req_id": "8",
-      "path": "8",
       "text": "Choose ONE of the following options and complete each requirement:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "8.a",
+          "path": "7.a",
           "text": "Option A—Agronomy. Do ALL of the following:",
           "is_option": true,
           "subrequirements": [
             {
               "req_id": "1",
-              "path": "8.a.1",
+              "path": "7.a.1",
               "text": "Describe how to prepare a seedbed.",
               "resources": [
                 {
                   "title": "How To Prepare Your Seedbed For Spring Planting (video)",
-                  "url": "https://youtu.be/YYbzM7halC0?si=UYbTPYp_l47celkS"
+                  "url": "https://youtu.be/YYbzM7halC0"
                 },
                 {
-                  "title": "Plan Your Best Garden Ever: Testing Soil and Seeds (website)",
+                  "title": "Testing Soil and Seeds (website)",
                   "url": "https://www.growveg.com/guides/plan-your-best-garden-ever-testing-soil-and-seeds/"
                 }
               ]
             },
             {
               "req_id": "2",
-              "path": "8.a.2",
+              "path": "7.a.2",
               "text": "Make and use a seed germination tester to test 50 seeds of four of the following plants: corn, cotton, alfalfa, soybeans, clover, wheat, rice, rye, or barley. Determine the percentage of live seeds.",
               "resources": [
                 {
-                  "title": "How to Do Seed Germination Test (video)",
+                  "title": "How To Do a Seed Germination Test (video)",
                   "url": "https://youtu.be/MOphmTH-WIA"
                 }
               ]
             },
             {
               "req_id": "3",
-              "path": "8.a.3",
+              "path": "7.a.3",
               "text": "Explain one important insect pest and one important disease that damage each of the following: corn, small grains, and cotton. Collect and name five weeds that compete with crops in your locality. Tell how to control these weeds without harming people, wildlife, or useful insects.",
               "resources": [
                 {
@@ -220,36 +175,36 @@
             },
             {
               "req_id": "4",
-              "path": "8.a.4",
+              "path": "7.a.4",
               "text": "On a map of the United States, identify the chief regions where corn, cotton, forage crops, small grain crops, and oil crops grow. Tell how the climate and location of these regions make them leaders in the production of these crops.",
               "resources": [
                 {
-                  "title": "Major Crops of United States (video)",
+                  "title": "Major Crops of the U.S. (video)",
                   "url": "https://youtu.be/AHx27-1Qjxw"
                 },
                 {
-                  "title": "Major Agricultural Crops in United States (video)",
+                  "title": "Major Agricultural Crops in the U.S. (video)",
                   "url": "https://youtu.be/ulHKu0l0xds"
                 },
                 {
-                  "title": "USDA - National Agricultural Statistics Service - Charts and Maps - Field Crops (website)",
+                  "title": "NASS Charts and Maps for Field Crops (website)",
                   "url": "https://www.nass.usda.gov/Charts_and_Maps/Field_Crops/index.php"
                 }
               ]
             },
             {
               "req_id": "5",
-              "path": "8.a.5",
+              "path": "7.a.5",
               "text": "Do ALL of the requirements in ONE of the following alternatives:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "8.a.5.a",
+                  "path": "7.a.5.a",
                   "text": "Corn",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.a.5.a.1",
+                      "path": "7.a.5.a.1",
                       "text": "Grow a plot of corn and have your plot inspected by your counselor. Record seed variety or experimental code number.",
                       "resources": [
                         {
@@ -260,12 +215,12 @@
                     },
                     {
                       "req_id": "2",
-                      "path": "8.a.5.a.2",
+                      "path": "7.a.5.a.2",
                       "text": "Tell about modern methods of commercial corn farming and the contributions that corn makes to today's food and fuel supply."
                     },
                     {
                       "req_id": "3",
-                      "path": "8.a.5.a.3",
+                      "path": "7.a.5.a.3",
                       "text": "Tell about an insect that can damage corn, and explain how it affects corn production and how it is controlled.",
                       "resources": [
                         {
@@ -281,28 +236,28 @@
                 },
                 {
                   "req_id": "b",
-                  "path": "8.a.5.b",
+                  "path": "7.a.5.b",
                   "text": "Cotton",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.a.5.b.1",
+                      "path": "7.a.5.b.1",
                       "text": "Grow a plot of cotton and have your plot inspected by your counselor."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.a.5.b.2",
+                      "path": "7.a.5.b.2",
                       "text": "Tell about modern methods of commercial cotton farming, and about the uses of cotton fiber and seed and the economic value of this crop.",
                       "resources": [
                         {
-                          "title": "How American Farmers Produce 14.68 Million Bales Of Cotton - American Farming (video)",
+                          "title": "How American Farmers Produce 14.68 Million Bales Of Cotton (video)",
                           "url": "https://youtu.be/ODLRz9H_FLU"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.a.5.b.3",
+                      "path": "7.a.5.b.3",
                       "text": "Tell about an insect that can damage cotton, and explain how it affects cotton production and how it is controlled.",
                       "resources": [
                         {
@@ -310,8 +265,8 @@
                           "url": "https://youtu.be/Yt_Z3SJmw3c"
                         },
                         {
-                          "title": "Insect Lockdown Pest Profiles: The Cotton Fleahopper (video)",
-                          "url": "https://youtu.be/B0ApDCtkdQk?si=mmYbeVgPAk-9o9DL"
+                          "title": "The Cotton Fleahopper (video)",
+                          "url": "https://youtu.be/B0ApDCtkdQk"
                         }
                       ]
                     }
@@ -322,17 +277,17 @@
                 },
                 {
                   "req_id": "c",
-                  "path": "8.a.5.c",
+                  "path": "7.a.5.c",
                   "text": "Forage Crops",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.a.5.c.1",
-                      "text": "Collect, count, and label samples of each for display: perennial grasses, annual grasses, legumes, and broadleaf weeds. Indicate how each grass and legume is used. Keep a log of the site where you found each sample and share it with your counselor."
+                      "path": "7.a.5.c.1",
+                      "text": "Collect, count, and label samples of each of the following for display: perennial grasses, annual grasses, legumes, and broadleaf weeds. Indicate how each grass and legume is used. Keep a log of the site where you found each sample and share it with your counselor."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.a.5.c.2",
+                      "path": "7.a.5.c.2",
                       "text": "Explain how legumes can be used to enrich the soil and how they may deplete it under certain conditions. Explain how livestock may enrich or deplete the soil.",
                       "resources": [
                         {
@@ -340,18 +295,18 @@
                           "url": "https://youtu.be/fUJXV-lHDKk"
                         },
                         {
-                          "title": "The Science of Soil Health: Understanding the Value of Legumes and Nitrogen-Fixing Microbes (video)",
-                          "url": "https://youtu.be/0yRYdvEzXag?si=vcj8GD4Awd1EoLJZ"
+                          "title": "The Science of Soil Health (video)",
+                          "url": "https://youtu.be/0yRYdvEzXag"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.a.5.c.3",
+                      "path": "7.a.5.c.3",
                       "text": "Name five poisonous plants that are dangerous to livestock, and tell the different ways of using forage crops as feed for livestock.",
                       "resources": [
                         {
-                          "title": "Local Veterinarian Explains What Plants Are Toxic to Large Animals (video)",
+                          "title": "What Plants Are Toxic to Large Animals (video)",
                           "url": "https://youtu.be/vwrNGUx0TJ4"
                         }
                       ]
@@ -363,23 +318,23 @@
                 },
                 {
                   "req_id": "d",
-                  "path": "8.a.5.d",
+                  "path": "7.a.5.d",
                   "text": "Small Grains",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.a.5.d.1",
+                      "path": "7.a.5.d.1",
                       "text": "Give production figures for small grain crops listed in the U.S. Statistical Report or Agricultural Statistics Handbook for the latest year available.",
                       "resources": [
                         {
-                          "title": "USDA - National Agricultural Statistics Service - Charts and Maps - Field Crops (website)",
+                          "title": "NASS Charts and Maps for Field Crops (website)",
                           "url": "https://www.nass.usda.gov/Charts_and_Maps/Field_Crops/index.php"
                         }
                       ]
                     },
                     {
                       "req_id": "2",
-                      "path": "8.a.5.d.2",
+                      "path": "7.a.5.d.2",
                       "text": "Help in harvesting a crop of grain. Tell how to reduce harvesting losses and about modern methods of growing one small grain crop.",
                       "resources": [
                         {
@@ -387,27 +342,27 @@
                           "url": "https://youtu.be/RYn_yUUpwSQ"
                         },
                         {
-                          "title": "Reducing Soybean Harvest Losses | Michigan Soybean | Harvest Demonstration (video)",
+                          "title": "Reducing Soybean Harvest Losses (video)",
                           "url": "https://youtu.be/PEgONTJko6s"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.a.5.d.3",
-                      "text": "Visit a grain elevator, flour mill, cereal plant, feed or seed company. Talk with the operator. Take notes, and describe the processes used and tell your patrol, troop, or class about your visit.",
+                      "path": "7.a.5.d.3",
+                      "text": "Visit a grain elevator, flour mill, cereal plant, or feed or seed company. Talk with the operator. Take notes, describe the processes used, and tell your troop or another group approved by your counselor about your visit.",
                       "resources": [
                         {
                           "title": "The Journey: Wheat into Flour (video)",
-                          "url": "https://youtu.be/PYP6AnNQjNo?si=mL4eQyG6nOPebuk5"
+                          "url": "https://youtu.be/PYP6AnNQjNo"
                         },
                         {
                           "title": "Everything About Grain Bins (Farmers are Geniuses) (video)",
-                          "url": "https://youtu.be/ywBV6M7VOFU?si=ngV-w_iXGlnwjTox"
+                          "url": "https://youtu.be/ywBV6M7VOFU"
                         },
                         {
                           "title": "How Does a Seed Company Work? (video)",
-                          "url": "https://youtu.be/zFzQE7kKAck?si=TaPtU3MhtTWMCv_Q"
+                          "url": "https://youtu.be/zFzQE7kKAck"
                         }
                       ]
                     }
@@ -418,34 +373,34 @@
                 },
                 {
                   "req_id": "e",
-                  "path": "8.a.5.e",
+                  "path": "7.a.5.e",
                   "text": "Oil Crops",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.a.5.e.1",
+                      "path": "7.a.5.e.1",
                       "text": "Grow a plot of soybeans and have your plot inspected by your counselor.",
                       "resources": [
                         {
-                          "title": "How to Produce Millions Of Tons Of Soybeans | Modern Agricultural Technology | Soy milk Processing (video)",
+                          "title": "HowTo Produce Millions Of Tons Of Soybeans (video)",
                           "url": "https://youtu.be/1olmtb3MpME"
                         }
                       ]
                     },
                     {
                       "req_id": "2",
-                      "path": "8.a.5.e.2",
+                      "path": "7.a.5.e.2",
                       "text": "Tell about modern methods of growing soybeans on a commercial scale, and discuss the contributions soybeans make to our food supply.",
                       "resources": [
                         {
-                          "title": "Soybeans and Oil Crops - Oil Crops Sector at a Glance | Economic Research Service (website)",
+                          "title": "Soybeans and Oil Crops (website)",
                           "url": "https://www.ers.usda.gov/topics/crops/soybeans-and-oil-crops/oil-crops-sector-at-a-glance"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.a.5.e.3",
+                      "path": "7.a.5.e.3",
                       "text": "Explain why a hard frost can be dangerous to soybeans just after emergence.",
                       "resources": [
                         {
@@ -472,13 +427,13 @@
         },
         {
           "req_id": "b",
-          "path": "8.b",
+          "path": "7.b",
           "text": "Option B—Horticulture. Do ALL of the following:",
           "is_option": true,
           "subrequirements": [
             {
               "req_id": "1",
-              "path": "8.b.1",
+              "path": "7.b.1",
               "text": "Visit one of the following places and tell what you learned about horticulture there: public garden, arboretum, retail nursery, wholesale nursery, production greenhouse, or conservatory greenhouse.",
               "resources": [
                 {
@@ -489,15 +444,15 @@
             },
             {
               "req_id": "2",
-              "path": "8.b.2",
-              "text": "Explain the following terms: hardiness zone, shade tolerance, pH, moisture requirement, native habitat, texture, cultivar, ultimate size, disease resistance, habit, evergreen, deciduous, annual, and perennial. Find out what hardiness zone you live in and list 10 landscape plants you like that are suitable for your climate, giving the common name and scientific name for each.",
+              "path": "7.b.2",
+              "text": "Explain the following terms to your counselor in your own words: hardiness zone, shade tolerance, pH, moisture requirement, native habitat, texture, cultivar, ultimate size, disease resistance, habit, evergreen, deciduous, annual, and perennial. Find out what hardiness zone you live in and list 10 landscape plants you like that are suitable for your climate, giving the common name and scientific name for each.",
               "resources": [
                 {
-                  "title": "US Plant Zones: Explained // Garden Answer (video)",
+                  "title": "US Plant Zones: Explained (video)",
                   "url": "https://youtu.be/O6AM0pNiUOs"
                 },
                 {
-                  "title": "Glossary - Grow Native! (website)",
+                  "title": "Glossary—Grow Native! (website)",
                   "url": "https://grownative.org/learn/glossary/"
                 },
                 {
@@ -508,31 +463,31 @@
             },
             {
               "req_id": "3",
-              "path": "8.b.3",
+              "path": "7.b.3",
               "text": "Do ONE of the following:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "8.b.3.a",
+                  "path": "7.b.3.a",
                   "text": "Explain the difference between vegetative and sexual propagation methods, and tell some horticultural advantages of each. Grow a plant from a stem or root cutting or graft.",
                   "resources": [
                     {
-                      "title": "How to Propagate Plants: 4 Methods to Master (video)",
+                      "title": "How To Propagate Plants: 4 Methods To Master (video)",
                       "url": "https://youtu.be/WHiv1OvXGcI"
                     },
                     {
-                      "title": "Vegetative Propagation-Asexual Reproduction in Plants-Leaving Cert Biology (video)",
-                      "url": "https://youtu.be/7sr1Sd8T2YU?si=lJ1gbe9HuKIyzFim"
+                      "title": "Vegetative Propagation—Asexual Reproduction in Plants (video)",
+                      "url": "https://youtu.be/7sr1Sd8T2YU"
                     },
                     {
-                      "title": "Propagation Techniques for Prolific Plants - Growing Spaces Greenhouses (video)",
-                      "url": "https://youtu.be/qH1tJcoTxJM?si=eCtTyCOJHOmnAr4M"
+                      "title": "Propagation Techniques for Prolific Plants (video)",
+                      "url": "https://youtu.be/qH1tJcoTxJM"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
-                  "path": "8.b.3.b",
+                  "path": "7.b.3.b",
                   "text": "Transplant 12 seedlings or rooted cuttings to larger containers and grow them for at least one month.",
                   "resources": [
                     {
@@ -543,23 +498,23 @@
                 },
                 {
                   "req_id": "c",
-                  "path": "8.b.3.c",
+                  "path": "7.b.3.c",
                   "text": "Demonstrate good pruning techniques and tell why pruning is important.",
                   "resources": [
                     {
-                      "title": "Everything You Need to Know to Start Pruning | Gardening 101 (video)",
-                      "url": "https://youtu.be/nuF411tf1x0?si=yc53pSsJi6z2aQF7"
+                      "title": "Everything You Need To Know to Start Pruning (video)",
+                      "url": "https://youtu.be/nuF411tf1x0"
                     }
                   ]
                 },
                 {
                   "req_id": "d",
-                  "path": "8.b.3.d",
+                  "path": "7.b.3.d",
                   "text": "After obtaining permission, plant a tree or shrub properly in an appropriate site.",
                   "resources": [
                     {
-                      "title": "How to Properly Plant a Tree (video)",
-                      "url": "https://youtu.be/z30jQa8-Lvg?si=FJ4sW01BFP8g6kBH"
+                      "title": "How To Properly Plant a Tree (video)",
+                      "url": "https://youtu.be/z30jQa8-Lvg"
                     }
                   ]
                 }
@@ -571,34 +526,34 @@
             },
             {
               "req_id": "4",
-              "path": "8.b.4",
+              "path": "7.b.4",
               "text": "Do the following:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "8.b.4.a",
+                  "path": "7.b.4.a",
                   "text": "Explain the importance of good landscape design and selection of plants that are suitable for particular sites and conditions.",
                   "resources": [
                     {
-                      "title": "How to Pick the Right Plants for Stunning Landscaping - A Botanical Bliss Guide (video)",
-                      "url": "https://youtu.be/fpI_A_F7U50?si=r0VZS0UHwFOQ8ZiY"
+                      "title": "How To Pick the Right Plants for Stunning Landscaping (video)",
+                      "url": "https://youtu.be/fpI_A_F7U50"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
-                  "path": "8.b.4.b",
+                  "path": "7.b.4.b",
                   "text": "Tell why it is important to know how big a plant will grow.",
                   "resources": [
                     {
-                      "title": "How to Know the Height, Width & Size a Plant or Tree Will Grow to at Maturity (website)",
+                      "title": "How To Know the Height, Width & Size a Plant or Tree Will Grow to at Maturity (website)",
                       "url": "https://www.wilsonbrosgardens.com/how-to-know-how-tall-a-plant-will-grow-when-mature.html"
                     }
                   ]
                 },
                 {
                   "req_id": "c",
-                  "path": "8.b.4.c",
+                  "path": "7.b.4.c",
                   "text": "Tell why slower-growing landscape plants are sometimes a better choice than faster-growing varieties.",
                   "resources": [
                     {
@@ -614,44 +569,44 @@
             },
             {
               "req_id": "5",
-              "path": "8.b.5",
+              "path": "7.b.5",
               "text": "Do ALL of the requirements in ONE of the following alternatives:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "8.b.5.a",
+                  "path": "7.b.5.a",
                   "text": "Bedding Plants",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.b.5.a.1",
+                      "path": "7.b.5.a.1",
                       "text": "Grow bedding plants appropriate for your area in pots or flats from seed or cuttings in a manufactured soil mix. Explain why you chose the mix and tell what is in it."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.b.5.a.2",
+                      "path": "7.b.5.a.2",
                       "text": "Transplant plants to a bed in the landscape and maintain the bed until the end of the growing season. Record your activities, observations, materials used, and costs.",
                       "resources": [
                         {
-                          "title": "Transplanting Ferns & Other Plants: A Guide to Success (video)",
-                          "url": "https://youtu.be/vd3w_hmtm9A?si=ryWERSwz8LEQQssw"
+                          "title": "Transplanting Ferns & Other Plants (video)",
+                          "url": "https://youtu.be/vd3w_hmtm9A"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.b.5.a.3",
+                      "path": "7.b.5.a.3",
                       "text": "Demonstrate mulching, fertilizing, watering, weeding, and deadheading, and tell how each practice helps your plants.",
                       "resources": [
                         {
-                          "title": "The Big Five - Weeding, Pruning, Fertilizing, Mulching, Watering (video)",
+                          "title": "The Big Five—Weeding, Pruning, Fertilizing, Mulching, Watering (video)",
                           "url": "https://youtu.be/mgviGaoWO1w"
                         }
                       ]
                     },
                     {
                       "req_id": "4",
-                      "path": "8.b.5.a.4",
+                      "path": "7.b.5.a.4",
                       "text": "Tell some differences between gardening with annuals and perennials.",
                       "resources": [
                         {
@@ -659,8 +614,8 @@
                           "url": "https://youtu.be/-jQsd1fNFA8"
                         },
                         {
-                          "title": "Annuals or Perennials? Which Is Best, and How Do I Choose? (video)",
-                          "url": "https://youtu.be/nbJJMwsp0TM?si=eweSHAYVtUPc8cs4"
+                          "title": "Annuals or Perennials? (video)",
+                          "url": "https://youtu.be/nbJJMwsp0TM"
                         }
                       ]
                     }
@@ -671,17 +626,17 @@
                 },
                 {
                   "req_id": "b",
-                  "path": "8.b.5.b",
+                  "path": "7.b.5.b",
                   "text": "Fruit, Berry, and Nut Crops",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.b.5.b.1",
+                      "path": "7.b.5.b.1",
                       "text": "Plant five fruit or nut trees, grapevines, or berry plants that are suited to your area. Take full care of fruit or nut trees, grapevines, or berry plants through one season."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.b.5.b.2",
+                      "path": "7.b.5.b.2",
                       "text": "Prune a tree, vine, or shrub properly. Explain why pruning is necessary.",
                       "resources": [
                         {
@@ -692,7 +647,7 @@
                     },
                     {
                       "req_id": "3",
-                      "path": "8.b.5.b.3",
+                      "path": "7.b.5.b.3",
                       "text": "Demonstrate one type of graft and tell why this method is useful.",
                       "resources": [
                         {
@@ -703,16 +658,16 @@
                     },
                     {
                       "req_id": "4",
-                      "path": "8.b.5.b.4",
+                      "path": "7.b.5.b.4",
                       "text": "Describe how one fruit, nut, or berry crop is processed for use.",
                       "resources": [
                         {
-                          "title": "How Pecans Are Manufactured | How It's Made (video)",
-                          "url": "https://youtu.be/EhqW-eZ9Vtg?si=HBV3u_RDnqeAiGbI"
+                          "title": "How Pecans Are Manufactured (video)",
+                          "url": "https://youtu.be/EhqW-eZ9Vtg"
                         },
                         {
-                          "title": "How Are Raisins Made - Sun-Dried or Machine-Made? (video)",
-                          "url": "https://youtu.be/QfyUcGuc8ww?si=1hEFDzcQt-kf2uBA"
+                          "title": "How Are Raisins Made—Sun-Dried or Machine-Made? (video)",
+                          "url": "https://youtu.be/QfyUcGuc8ww"
                         }
                       ]
                     }
@@ -723,57 +678,57 @@
                 },
                 {
                   "req_id": "c",
-                  "path": "8.b.5.c",
+                  "path": "7.b.5.c",
                   "text": "Woody Ornamentals",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.b.5.c.1",
+                      "path": "7.b.5.c.1",
                       "text": "Plant five or more trees or shrubs in a landscape setting. Take full care of the trees or shrubs you have planted for one growing season."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.b.5.c.2",
+                      "path": "7.b.5.c.2",
                       "text": "Prune a tree or shrub properly. Explain why pruning is necessary.",
                       "resources": [
                         {
-                          "title": "Ask an Arborist: Why Do I Need to Prune? (video)",
-                          "url": "https://youtu.be/-RjCGdgF7Jo?si=TFYAJs23hB21ewOn"
+                          "title": "Why Do I Need to Prune? (video)",
+                          "url": "https://youtu.be/-RjCGdgF7Jo"
                         },
                         {
-                          "title": "Ask an Arborist: What Are the Rules of Pruning? (video)",
-                          "url": "https://youtu.be/O1UBV35JAxI?si=v9bsuqKs9l5Tdjj8"
+                          "title": "What Are the Rules of Pruning? (video)",
+                          "url": "https://youtu.be/O1UBV35JAxI"
                         },
                         {
-                          "title": "Ask an Arborist: The ABC's of Pruning (video)",
-                          "url": "https://youtu.be/IQhmIK-0HOc?si=owIKfbXa8G-lcX1q"
+                          "title": "The ABC's of Pruning (video)",
+                          "url": "https://youtu.be/IQhmIK-0HOc"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.b.5.c.3",
+                      "path": "7.b.5.c.3",
                       "text": "List 10 trees (in addition to those listed in general requirement 6 above) and tell your counselor how each is used in the landscape. Give the common and scientific names.",
                       "resources": [
                         {
                           "title": "10 Most Popular Ornamental Trees for Your Garden (video)",
-                          "url": "https://youtu.be/pTcQTifb6lI?si=JzJ9j6xsPbckdtjW"
+                          "url": "https://youtu.be/pTcQTifb6lI"
                         }
                       ]
                     },
                     {
                       "req_id": "4",
-                      "path": "8.b.5.c.4",
+                      "path": "7.b.5.c.4",
                       "text": "Describe the size, texture, color, flowers, leaves, fruit, hardiness, cultural requirements, and any special characteristics that make each type of tree or shrub attractive or interesting."
                     },
                     {
                       "req_id": "5",
-                      "path": "8.b.5.c.5",
+                      "path": "7.b.5.c.5",
                       "text": "Tell five ways trees help improve the quality of our environment.",
                       "resources": [
                         {
                           "title": "The Importance of Trees for Our Environment and Health (video)",
-                          "url": "https://youtu.be/E6VvooVLgq4?si=wpybhPMXwOSnZ8y5"
+                          "url": "https://youtu.be/E6VvooVLgq4"
                         },
                         {
                           "title": "6 Ways Trees Benefit All of Us (website)",
@@ -788,65 +743,65 @@
                 },
                 {
                   "req_id": "d",
-                  "path": "8.b.5.d",
+                  "path": "7.b.5.d",
                   "text": "Home Gardening",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.b.5.d.1",
+                      "path": "7.b.5.d.1",
                       "text": "Design and plant a garden or landscape that is at least 10 by 10 feet.",
                       "resources": [
                         {
-                          "title": "How to Design the Perfect Landscape | Landscape Design 101 (video)",
-                          "url": "https://youtu.be/e-wO-LqEQb4?si=_RjhdI1Bh7eIlgd-"
+                          "title": "How To Design the Perfect Landscape (video)",
+                          "url": "https://youtu.be/e-wO-LqEQb4"
                         },
                         {
-                          "title": "10 Plants for a Bird-Friendly Yard | Audubon (website)",
+                          "title": "10 Plants for a Bird-Friendly Yard (website)",
                           "url": "https://www.audubon.org/news/10-plants-bird-friendly-yard"
                         }
                       ]
                     },
                     {
                       "req_id": "2",
-                      "path": "8.b.5.d.2",
+                      "path": "7.b.5.d.2",
                       "text": "Plant 10 or more different types of plants in your garden. Tell why you selected particular varieties of vegetables and flowers. Take care of the plants in your garden for one season.",
                       "resources": [
                         {
-                          "title": "Caring for a Vegetable Garden | HowStuffWorks (website)",
+                          "title": "Caring for a Vegetable Garden (website)",
                           "url": "https://home.howstuffworks.com/caring-for-a-vegetable-garden.htm"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.b.5.d.3",
+                      "path": "7.b.5.d.3",
                       "text": "Demonstrate soil preparation, staking, watering, weeding, mulching, composting, fertilizing, pest management, and pruning. Tell why each technique is used.",
                       "resources": [
                         {
-                          "title": "Remove Weeds Using These Effective Methods | Gardening 101 (video)",
-                          "url": "https://youtu.be/3zNij-aGpVw?si=_alv-L6QxChk5Ukk"
+                          "title": "Remove Weeds Using These Effective Methods (video)",
+                          "url": "https://youtu.be/3zNij-aGpVw"
                         },
                         {
-                          "title": "How to Mulch Your Garden: A Step-by-Step Guide (video)",
-                          "url": "https://youtu.be/gy6q5f75O7k?si=HJltpHrtGxdpt2i_"
+                          "title": "How To Mulch Your Garden (video)",
+                          "url": "https://youtu.be/gy6q5f75O7k"
                         },
                         {
                           "title": "Composting For Beginners (video)",
-                          "url": "https://youtu.be/1LZzgi1k9aA?si=8UAYVwjNPRBB90g5"
+                          "url": "https://youtu.be/1LZzgi1k9aA?"
                         }
                       ]
                     },
                     {
                       "req_id": "4",
-                      "path": "8.b.5.d.4",
-                      "text": "Tell four types of things you could provide to make your home landscape or park a better place for birds and wildlife. List the common and scientific names of 10 kinds of native plants that are beneficial to birds and wildlife in your area.",
+                      "path": "7.b.5.d.4",
+                      "text": "Tell four types of things you could provide to make your home landscape or other residential landscape a better place for birds and wildlife. List the common and scientific names of 10 kinds of native plants that are beneficial to birds and wildlife in your area.",
                       "resources": [
                         {
                           "title": "Get to Know These 20 Common Types of Native Plants (website)",
                           "url": "https://www.audubon.org/news/get-know-these-20-common-types-native-plants"
                         },
                         {
-                          "title": "Native Plant Recommendations | United States Botanic Garden (website)",
+                          "title": "Native Plant Recommendations (website)",
                           "url": "https://www.usbg.gov/native-plant-recommendations"
                         }
                       ]
@@ -869,23 +824,23 @@
         },
         {
           "req_id": "c",
-          "path": "8.c",
+          "path": "7.c",
           "text": "Option C—Field Botany. Do ALL of the following:",
           "is_option": true,
           "subrequirements": [
             {
               "req_id": "1",
-              "path": "8.c.1",
+              "path": "7.c.1",
               "text": "Visit a park, forest, Scout camp, or other natural area near your home. While you are there:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "8.c.1.a",
+                  "path": "7.c.1.a",
                   "text": "Determine which species of plants are the largest and which are the most abundant. Note whether they cast shade on other plants."
                 },
                 {
                   "req_id": "b",
-                  "path": "8.c.1.b",
+                  "path": "7.c.1.b",
                   "text": "Using information from maps, textbooks, or the internet, describe the environmental factors that may influence the presence of plants on your site, including latitude, climate, air and soil temperature, soil type and pH, geology, hydrology, and topography.",
                   "resources": [
                     {
@@ -896,7 +851,7 @@
                 },
                 {
                   "req_id": "c",
-                  "path": "8.c.1.c",
+                  "path": "7.c.1.c",
                   "text": "Record any differences in the types of plants you see at the edge of a forest, near water, in burned areas, or near a road or railroad."
                 }
               ],
@@ -906,7 +861,7 @@
             },
             {
               "req_id": "2",
-              "path": "8.c.2",
+              "path": "7.c.2",
               "text": "Select a study site that is at least 100 by 100 feet. Make a list of 10 woody plants (trees and shrubs) and 10 non-woody plants in the study site. Find out which of these are native plants and which are exotic (or non-native).",
               "resources": [
                 {
@@ -917,7 +872,7 @@
             },
             {
               "req_id": "3",
-              "path": "8.c.3",
+              "path": "7.c.3",
               "text": "Tell how an identification key works and use a simple key to identify 10 kinds of plants (in addition to those in general requirement 5 above). Tell the difference between common and scientific names and tell why scientific names are important.",
               "resources": [
                 {
@@ -925,14 +880,14 @@
                   "url": "https://youtu.be/WVaxMwcPVEY"
                 },
                 {
-                  "title": "How to Key Out a Plant (video)",
-                  "url": "https://youtu.be/AAx3ZsNfoIM?si=3DATJ-glDsjVHJjM"
+                  "title": "How To Key Out a Plant (video)",
+                  "url": "https://youtu.be/AAx3ZsNfoIM"
                 }
               ]
             },
             {
               "req_id": "4",
-              "path": "8.c.4",
+              "path": "7.c.4",
               "text": "After gaining permission, collect, identify, press, mount, and label 10 different plants that are common in your area. Tell why voucher specimens are important for documentation of a field botanist's discoveries.",
               "resources": [
                 {
@@ -943,8 +898,8 @@
             },
             {
               "req_id": "5",
-              "path": "8.c.5",
-              "text": "Obtain a list of rare plants of your state. Tell what is being done to protect rare plants and natural areas in your state. Write a paragraph about one of the rare plants in your state.",
+              "path": "7.c.5",
+              "text": "Obtain a list of rare plants of your state. Tell what is being done to protect rare plants and natural areas in your state. Write a paragraph about one of the rare plants in your state and discuss it with your counselor.",
               "resources": [
                 {
                   "title": "Rare Plant Profiles (website)",
@@ -954,38 +909,38 @@
             },
             {
               "req_id": "6",
-              "path": "8.c.6",
+              "path": "7.c.6",
               "text": "Do ALL of the requirements in ONE of the following alternatives:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "8.c.6.a",
+                  "path": "7.c.6.a",
                   "text": "Tree Inventory",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.c.6.a.1",
+                      "path": "7.c.6.a.1",
                       "text": "Identify the trees of your neighborhood, a park, a section of your town, or a Scout camp.",
                       "resources": [
                         {
-                          "title": "How to Use Twigs to Identify Trees (video)",
-                          "url": "https://youtu.be/X2TDSiaqfbQ?si=h0rb2-D_5zUSTcgN"
+                          "title": "How To Use Twigs To Identify Trees (video)",
+                          "url": "https://youtu.be/X2TDSiaqfbQ"
                         }
                       ]
                     },
                     {
                       "req_id": "2",
-                      "path": "8.c.6.a.2",
+                      "path": "7.c.6.a.2",
                       "text": "Collect, press, and label leaves, flowers, or fruits to document your inventory."
                     },
                     {
                       "req_id": "3",
-                      "path": "8.c.6.a.3",
+                      "path": "7.c.6.a.3",
                       "text": "List the types of trees by scientific name and give common names. Note the number and size (diameter at 4½ feet above ground) of trees observed and determine the largest of each species in your study area."
                     },
                     {
                       "req_id": "4",
-                      "path": "8.c.6.a.4",
+                      "path": "7.c.6.a.4",
                       "text": "Show two or more people how to use a leaf or twig key to identify at least five species of trees or shrubs."
                     }
                   ],
@@ -995,38 +950,38 @@
                 },
                 {
                   "req_id": "b",
-                  "path": "8.c.6.b",
+                  "path": "7.c.6.b",
                   "text": "Transect Study",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.c.6.b.1",
+                      "path": "7.c.6.b.1",
                       "text": "Visit two sites, at least one of which is different from the one you visited for Field Botany requirement 1."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.c.6.b.2",
+                      "path": "7.c.6.b.2",
                       "text": "Use the transect method to study the two different kinds of plant communities. The transects should be at least 500 feet long.",
                       "resources": [
                         {
-                          "title": "Weekly Science Challenge #5: Create a Transect (video)",
-                          "url": "https://youtu.be/hbhR8hgFqG0?si=nlHaeSRLkK4NzRFs"
+                          "title": "Create a Transect (video)",
+                          "url": "https://youtu.be/hbhR8hgFqG0"
                         }
                       ]
                     },
                     {
                       "req_id": "3",
-                      "path": "8.c.6.b.3",
+                      "path": "7.c.6.b.3",
                       "text": "At each site, record observations about the soil and other influencing factors AND do the following. Then make a graph or chart to show the results of your studies.",
                       "subrequirements": [
                         {
                           "req_id": "a",
-                          "path": "8.c.6.b.3.a",
+                          "path": "7.c.6.b.3.a",
                           "text": "Identify each tree within 10 feet of the transect line."
                         },
                         {
                           "req_id": "b",
-                          "path": "8.c.6.b.3.b",
+                          "path": "7.c.6.b.3.b",
                           "text": "Measure the diameter of each tree at 4½ feet above the ground, and map and list each tree."
                         }
                       ],
@@ -1041,32 +996,32 @@
                 },
                 {
                   "req_id": "c",
-                  "path": "8.c.6.c",
+                  "path": "7.c.6.c",
                   "text": "Nested Plot",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.c.6.c.1",
+                      "path": "7.c.6.c.1",
                       "text": "Visit two sites, at least one of which is different from the one you visited for Field Botany requirement 1."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.c.6.c.2",
+                      "path": "7.c.6.c.2",
                       "text": "Mark off nested plots and inventory two different kinds of plant communities."
                     },
                     {
                       "req_id": "3",
-                      "path": "8.c.6.c.3",
+                      "path": "7.c.6.c.3",
                       "text": "At each site, record observations about the soil and other influencing factors AND do the following. Then make a graph or chart to show the results of your studies.",
                       "subrequirements": [
                         {
                           "req_id": "a",
-                          "path": "8.c.6.c.3.a",
+                          "path": "7.c.6.c.3.a",
                           "text": "Identify, measure, and map each tree in a 100-by-100-foot plot. (Measure the diameter of each tree larger than 3 inches in diameter at 4½ feet above the ground.)"
                         },
                         {
                           "req_id": "b",
-                          "path": "8.c.6.c.3.b",
+                          "path": "7.c.6.c.3.b",
                           "text": "Identify and count all trees and shrubs in a 10-by-10-foot plot within each of the larger areas.",
                           "resources": [
                             {
@@ -1077,8 +1032,8 @@
                         },
                         {
                           "req_id": "c",
-                          "path": "8.c.6.c.3.c",
-                          "text": "Identify and count all broad-leaved plants (trees, shrubs, vines, and herbaceous plants) and all plants (wildflowers, ferns, grasses, mosses, etc.) of a 4-by-4-foot plot within the 10-by-10-foot plot. Note: If individual plants like ferns, grasses, and mosses cannot be clearly distinguished, make a reasonable estimate of area (square inches of cover) for each species and record that as an estimate within the 4 x 4 subplot."
+                          "path": "7.c.6.c.3.c",
+                          "text": "Identify and count all plants (trees, shrubs, vines, wildflowers, ferns, grasses, mosses, etc.) of a 4-by-4-foot plot within the 10-by-10-foot plot. Note: If individual plants like ferns, grasses, and mosses cannot be clearly distinguished, make a reasonable estimate of area (square inches of cover) for each species and record that as an estimate within the 4 x 4 subplot."
                         }
                       ],
                       "subrequirement_mode": {
@@ -1092,28 +1047,28 @@
                 },
                 {
                   "req_id": "d",
-                  "path": "8.c.6.d",
+                  "path": "7.c.6.d",
                   "text": "Herbarium Visit",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.c.6.d.1",
+                      "path": "7.c.6.d.1",
                       "text": "Write ahead and arrange to visit an herbarium at a university, park, or botanical garden; OR, visit an herbarium website (with your parent or guardian's permission).",
                       "resources": [
                         {
-                          "title": "What Is a Herbarium? The Scientific and Historical Treasures of the Cambridge University Herbarium (video)",
-                          "url": "https://youtu.be/wQkEYZAlnGw?si=LnLjPuh2pyMQpdAF"
+                          "title": "What Is a Herbarium? (video)",
+                          "url": "https://youtu.be/wQkEYZAlnGw"
                         }
                       ]
                     },
                     {
                       "req_id": "2",
-                      "path": "8.c.6.d.2",
+                      "path": "7.c.6.d.2",
                       "text": "Tell how the specimens are arranged and how they are used by researchers. If possible, observe voucher specimens of a plant that is rare in your state."
                     },
                     {
                       "req_id": "3",
-                      "path": "8.c.6.d.3",
+                      "path": "7.c.6.d.3",
                       "text": "Tell how a voucher specimen is mounted and prepared for permanent storage. Tell how specimens should be handled so that they will not be damaged.",
                       "resources": [
                         {
@@ -1124,12 +1079,12 @@
                     },
                     {
                       "req_id": "4",
-                      "path": "8.c.6.d.4",
+                      "path": "7.c.6.d.4",
                       "text": "Tell about the tools and references used by botanists in an herbarium.",
                       "resources": [
                         {
-                          "title": "How Herbarium Specimens Are Prepared at the Cambridge University Herbarium (video)",
-                          "url": "https://youtu.be/fpfmfTZV4G4?si=W6olcrOUEL6u1VTA"
+                          "title": "How Herbarium Specimens Are Prepared (video)",
+                          "url": "https://youtu.be/fpfmfTZV4G4"
                         }
                       ]
                     }
@@ -1140,22 +1095,22 @@
                 },
                 {
                   "req_id": "e",
-                  "path": "8.c.6.e",
+                  "path": "7.c.6.e",
                   "text": "Plant Conservation Organization Visit",
                   "subrequirements": [
                     {
                       "req_id": "1",
-                      "path": "8.c.6.e.1",
+                      "path": "7.c.6.e.1",
                       "text": "Write ahead and arrange to visit a private conservation organization or government agency that is concerned with protecting rare plants and natural areas."
                     },
                     {
                       "req_id": "2",
-                      "path": "8.c.6.e.2",
+                      "path": "7.c.6.e.2",
                       "text": "Tell about the activities of the organization in studying and protecting rare plants and natural areas."
                     },
                     {
                       "req_id": "3",
-                      "path": "8.c.6.e.3",
+                      "path": "7.c.6.e.3",
                       "text": "If possible, visit a nature preserve managed by the organization. Tell about land management practices such as controlled burning, or measures to eradicate invasive (non-native) plants or other threats to the plants that are native to the area."
                     }
                   ],
@@ -1181,19 +1136,68 @@
       }
     },
     {
-      "req_id": "9",
-      "path": "9",
+      "req_id": "8",
+      "path": "8",
       "text": "Discuss the importance of the Leave No Trace Seven Principles and the Outdoor Code as they relate to plant science. Explain how you have followed the Leave No Trace Seven Principles and the Outdoor Code while in natural areas during field observation, specimen collection, and identification.",
       "resources": [
         {
           "title": "Leave No Trace Basics (video)",
-          "url": "https://vimeo.com/1115216743/63b20c0b33?share=copy"
+          "url": "https://vimeo.com/1115216743/63b20c0b33"
         },
         {
           "title": "Leave No Trace Outdoor Ethics (video)",
-          "url": "https://www.youtube.com/watch?v=jXO1uY0MvmQ"
+          "url": "https://youtu.be/jXO1uY0MvmQ"
         }
       ]
+    },
+    {
+      "req_id": "9",
+      "path": "9",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "9.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "A Day in the LIFE of an AGRONOMIST (video)",
+              "url": "https://youtu.be/sbyuwd1nDVo"
+            },
+            {
+              "title": "10 Botany Jobs (video)",
+              "url": "https://youtu.be/d1HGz04SA9U"
+            },
+            {
+              "title": "What's the Difference Between Horticulture and Agronomy (video)",
+              "url": "https://youtu.be/gvHAouhC_EQ"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "9.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Fairy Gardens (video)",
+              "url": "https://youtu.be/ZuQ6SvmYjtw"
+            },
+            {
+              "title": "Bonzai Tree Hobby (video)",
+              "url": "https://youtu.be/ztx0fMF2rAA"
+            },
+            {
+              "title": "Common Reasons for Keeping Honey Bees (video)",
+              "url": "https://youtu.be/DUM3o2b7NUA"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

@@ -19,7 +19,11 @@
 {{ $guide := .guide }}
 {{ $previewCount := .preview_count | default 0 }}
 {{ $nodes := slice }}
+{{/* A guide for an earlier edition gives no title or link to a requirement
+  that has changed since: its page covers another requirement. */}}
+{{ $changed := partial "merit-badges/edition.html" (dict "slug" $json.slug) }}
 {{ range $i, $req := $json.requirements }}
+  {{ $guide := cond (in $changed.ids (string $req.req_id)) nil $guide }}
   {{ $nodes = $nodes | append (partial "merit-badges/requirement-node.html" (dict "req" $req "depth" 1 "index" (add $i 1) "badge_name" $json.title "hide_resources" true "guide" $guide "preview_transition" (lt $i $previewCount))) }}
 {{ end }}
 {{ return $nodes }}

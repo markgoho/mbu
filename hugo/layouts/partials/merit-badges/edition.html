@@ -1,0 +1,17 @@
+{{- /* merit-badges/edition.html -- how a badge's guides and its current
+  requirements differ, from hugo/data/guide-requirements/<slug>.json.
+
+  Params (dict): slug. Returns: dict
+    held    - bool: the guides cover an earlier edition
+    edition - the edition they cover ("2026")
+    next    - the current edition ("2027")
+    changed - requirement numbers that read differently or are gone
+    added   - requirement numbers the earlier edition did not have
+    ids     - changed and added together */ -}}
+{{- $out := dict "held" false "changed" slice "added" slice "ids" slice -}}
+{{- with index (index hugo.Data "guide-requirements" | default dict) .slug -}}
+  {{- $changed := .edition.changed | default slice -}}
+  {{- $added := .edition.added | default slice -}}
+  {{- $out = dict "held" true "edition" .edition.covers "next" .edition.current "changed" $changed "added" $added "ids" ($changed | append $added) -}}
+{{- end -}}
+{{- return $out -}}

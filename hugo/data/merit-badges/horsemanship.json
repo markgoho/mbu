@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Horsemanship.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -319,7 +319,7 @@
         {
           "req_id": "b",
           "path": "12.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "United States Pony Club (video)",
@@ -328,6 +328,10 @@
             {
               "title": "Competitive Hobbyhorse Riding (video)",
               "url": "https://youtu.be/3Y0t0spC5Hg"
+            },
+            {
+              "title": "Finding a Place to Volunteer (video)",
+              "url": "https://youtu.be/Gmy5J8bULdo"
             }
           ]
         }

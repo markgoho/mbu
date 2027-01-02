@@ -1,6 +1,6 @@
 /** Digital Technology: sampling, the CPU cycle, and codes that scan. */
 import { type Diagram, INK, text } from "./draw";
-import { box, circle, curvedArrow, stroke } from "./shared/shop";
+import { circle, curvedArrow, stroke } from "./shared/shop";
 
 /** A real QR code for https://merit-badge.university, one digit a square. */
 const QR = [

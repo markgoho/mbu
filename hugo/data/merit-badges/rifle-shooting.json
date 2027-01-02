@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rifle%20Shooting.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -16,7 +16,7 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations.",
+          "text": "Explain what a projectile is and why any device that shoots a projectile at high speed must be handled with care and respect and used only in approved locations.",
           "resources": [
             {
               "title": "High-Speed Collisions in Space—Experiments with a Carrot Gun (video)",
@@ -46,12 +46,12 @@
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Describe how you would react if a friend visiting your home asked to see your or your family's firearm."
+          "text": "Describe how you would react if a friend visiting your home asked to see your firearm or your family's firearm."
         },
         {
           "req_id": "d",
           "path": "1.d",
-          "text": "Explain the need for, types, and use of eye protection and hearing protection."
+          "text": "Explain the need for, types of, and use of eye protection and hearing protection."
         },
         {
           "req_id": "e",
@@ -103,7 +103,13 @@
         {
           "req_id": "i",
           "path": "1.i",
-          "text": "Identify places in your community where you can join or be a part of range and target activities."
+          "text": "Identify and discuss with your counselor places in your community where you can join or be a part of range and target activities.",
+          "resources": [
+            {
+              "title": "NRA Youth Shooting Programs (website)",
+              "url": "https://explore.nra.org/programs/national-youth-shooting-sports-cooperative-program/"
+            }
+          ]
         },
         {
           "req_id": "j",
@@ -129,7 +135,7 @@
             {
               "req_id": "a",
               "path": "2.a.a",
-              "text": "Identify the three main parts of a rifle, and tell how they function.",
+              "text": "Identify the three main parts of a rifle and tell how they function.",
               "resources": [
                 {
                   "title": "Common Types of Rifle Actions (photo)",
@@ -163,7 +169,7 @@
             {
               "req_id": "c",
               "path": "2.a.c",
-              "text": "Identify the two types of cartridges, their parts, and how they function.",
+              "text": "Identify and show your counselor the two types of cartridges, their parts, and how they function.",
               "resources": [
                 {
                   "title": "Rimfire Cartridge (photo)",
@@ -245,7 +251,7 @@
             {
               "req_id": "c",
               "path": "2.b.c",
-              "text": "Identify the two most common types of air rifle ammunition.",
+              "text": "Identify and show your counselor the two most common types of air rifle ammunition.",
               "resources": [
                 {
                   "title": "Types of Air Rifle Ammunition (photo)",
@@ -286,7 +292,7 @@
             {
               "req_id": "j",
               "path": "2.b.j",
-              "text": "Adjust sights to center the group on the target and fire five groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed air rifle—you may explain (rather than doing) how to adjust the sights, and then fire five groups (five shots per group) in which all shots can be touched by a quarter. According to the target used, each shot in the group must meet the following minimum score: BB rifle at 15 feet (or 5 meters) using TQ-5 targets: 8; Pellet rifle at 25 feet using TQ-5 targets: 8; Pellet rifle at 33 feet (or 10 meters) using AR-1 targets: 6. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
+              "text": "Adjust sights to center the group on the target and fire five groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed air rifle—you may explain (rather than doing) how to adjust the sights, and then fire five groups (five shots per group) in which all shots can be touched by a quarter. According to the target used, each shot in the group must meet the following minimum score: BB rifle at 15 feet (or 5 meters) using TQ-5 targets: 8; pellet rifle at 25 feet using TQ-5 targets: 8; pellet rifle at 33 feet (or 10 meters) using AR-1 targets: 6. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
             }
           ],
           "subrequirement_mode": {
@@ -362,7 +368,7 @@
             {
               "req_id": "g",
               "path": "2.c.g",
-              "text": "Identify proper procedures and accessories used for safely loading a muzzleloading rifle."
+              "text": "Demonstrate to your counselor the proper procedures and accessories used for safely loading a muzzleloading rifle."
             },
             {
               "req_id": "h",
@@ -392,12 +398,12 @@
             {
               "req_id": "m",
               "path": "2.c.m",
-              "text": "Using a muzzleloading rifle of .45 or .50 caliber and shooting from a benchrest or supported prone position, fire three groups (three shots per group) at 50 feet that can be covered by the base of a standard-size soft drink can."
+              "text": "Using a muzzleloading rifle of .45 or .50 caliber and shooting from a benchrest or supported prone position, fire three groups (three shots per group) at 50 feet that can be covered by the base of a standard-size soft-drink can."
             },
             {
               "req_id": "n",
               "path": "2.c.n",
-              "text": "Adjust the sights to center the group on the target and fire three groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed muzzleloading rifle—you may explain (rather than doing) how to adjust the sights, and then fire three groups (five shots per group) in which all shots can be covered by the base of a standard-size soft drink can. According to the target used, each shot in the group must meet the following minimum score: at 25 yards using NRA A-23 or NMLRA 50-yard targets: 7; at 50 yards using NRA A-25 or NMLRA 100-yard targets: 7. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
+              "text": "Adjust the sights to center the group on the target and fire three groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed muzzleloading rifle—you may explain (rather than doing) how to adjust the sights, and then fire three groups (five shots per group) in which all shots can be covered by the base of a standard-size soft-drink can. According to the target used, each shot in the group must meet the following minimum score: at 25 yards using NRA A-23 or NMLRA 50-yard targets: 7; at 50 yards using NRA A-25 or NMLRA 100-yard targets: 7. Note: Other suitable NRA targets may be used if the specified targets are unavailable."
             }
           ],
           "subrequirement_mode": {

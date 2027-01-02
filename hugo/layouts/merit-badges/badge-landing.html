@@ -76,7 +76,7 @@
       {{ with $reqPage }}
         {{ $rows := slice }}
         {{ range $i, $req := $json.requirements }}
-          {{ $preview := partial "merit-badges/req-preview.html" (dict "guide" $guide "req" $req) }}
+          {{ $preview := partial "merit-badges/req-preview.html" (dict "guide" (cond (in (partial "merit-badges/edition.html" (dict "slug" $slug)).ids (string $req.req_id)) nil $guide) "req" $req) }}
           {{/* Only the first four carry the view-transition-names the
             requirements page pairs with (requirement-nodes.html's
             preview_count). */}}

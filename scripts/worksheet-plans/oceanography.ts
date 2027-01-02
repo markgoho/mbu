@@ -1,133 +1,229 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
+  talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
+const discussed = tick("Discussed with counselor");
+
 const plan: WorksheetPlan = {
-  "1": {
+  "1.a": {
     prompt:
-      "How might the ocean have touched your life today, even if you live far from it?",
+      "Think of a beach, lake or river you know. What there could surprise you?",
     fields: [
-      grid(
-        "Four branches of oceanography",
-        n(4),
-        [
-          ["Branch", 1],
-          ["What it studies (optional)", 1.6],
+      {
+        kind: "grid",
+        label: "Notes for your talk (optional)",
+        rows: 5,
+        cols: [
+          { name: "Likely hazard", w: 1 },
+          { name: "Anticipate and help prevent", w: 1.5 },
+          { name: "Mitigate and respond", w: 1.5 },
         ],
-        1.5,
-      ),
-      grid(
-        "Why it is important to learn about the oceans",
-        n(5),
-        [["Reason", 1]],
-        1.8,
-      ),
+        lines: 2.2,
+      },
+      discussed,
     ],
   },
-  "2": {
-    prompt:
-      "Is it easier to float in salt water or in fresh water? Why might that be?",
+  "1.b": {
+    prompt: "Which of these could happen on a mild, cloudy day?",
     fields: [
       grid(
-        "Three properties of seawater",
-        ["Salinity", "Temperature", "Density"],
+        "Notes for your talk (optional)",
         [
-          ["What it means", 1],
-          ["How an oceanographer measures it", 1.2],
+          "Cold-water shock and hypothermia",
+          "Dehydration",
+          "Heat-related illnesses",
+          "Sunburn",
+          "Stings",
+          "Sprains",
+          "Strains",
+          "Bites",
         ],
-        3,
+        [
+          ["Symptoms", 1],
+          ["How to prevent", 1],
+          ["First aid", 1.2],
+        ],
+        2.6,
       ),
-      box("Circulation and currents of the ocean (optional)", 4),
-      tick("Discussed circulation and currents with counselor"),
-      split(["Effects of the oceans on weather", "Effects on climate"], 5),
+      discussed,
     ],
   },
-  "3": {
-    prompt: "Picture a cork floating as a wave goes by. Where does it end up?",
-    fields: [box("Characteristics of ocean waves", 4)],
-  },
-  "3.a": {
-    prompt: "Which of these do you think the tide has a part in?",
+  "1.c": {
     fields: [
-      grid(
-        "The differences",
-        ["Storm surge", "Tsunami", "Tidal wave", "Tidal bore"],
-        [["How it differs from the others", 1]],
-        1.7,
-      ),
-    ],
-  },
-  "3.b": {
-    prompt:
-      "Follow a wave from far out at sea to the beach. How does it change?",
-    fields: [
-      grid(
-        "The difference",
-        ["Sea", "Swell", "Surf"],
-        [["What it is", 1]],
-        1.6,
+      split(
+        [
+          "What the Safety Afloat policy says",
+          "How it applies to ocean exploration activities",
+        ],
+        8,
       ),
     ],
   },
-  "3.c": {
-    prompt: "What does the bottom of a wave meet as it nears the shore?",
-    fields: [box("How breakers are formed", 3)],
-  },
-  "3.d": {
-    prompt:
-      "What would you feel like doing if you were caught in one? Would it help?",
-    fields: [
-      box("A rip current is", 2),
-      split(["How to avoid them", "What to do if you are caught in one"], 4),
-    ],
-  },
-  "4": {
+  "2.a": {
     list: true,
     prompt:
       "Imagine all the water were gone. What would you cross on a walk from one continent to another?",
     fields: [
-      draw(
-        ["Cross-section with all six named features and 4a, 4b and 4c"],
-        330,
-      ),
-      box("Depths in the oceans compared with heights of mountains on land", 4),
+      draw(["Underwater topography, with all eight features labeled"], 300),
     ],
   },
-  "5": {
-    prompt: "When seawater dries on your skin, what stays behind?",
+  "2.b": {
+    list: true,
+    prompt:
+      "Walk from the grass to deep water. Where does the ground rise and fall?",
+    fields: [draw(["Beach profile, with all five features labeled"], 200)],
+  },
+  "2.c.1": {
+    list: true,
+    prompt: "Where does moving water drop its sand?",
     fields: [
-      split(["Main salts", "Main gases", "Main nutrients"], 4),
-      box("Some important properties of water", 4),
+      draw(
+        ["Overhead view of a sandy shoreline, with all five features labeled"],
+        230,
+      ),
+    ],
+  },
+  "2.c.2": {
+    list: true,
+    prompt: "Which parts would waves wear away first?",
+    fields: [
+      draw(
+        ["Overhead view of a rocky shoreline, with all five features labeled"],
+        230,
+      ),
+    ],
+  },
+  "2.d": {
+    fields: [
+      tick("Shared the drawings with counselor"),
+      talk("the features you drew", 3),
+    ],
+  },
+  "3.a": {
+    prompt: "Picture a cork floating as a wave goes by. Where does it end up?",
+    each: [box("Notes for your talk (optional)", 3), discussed],
+  },
+  "3.a.1": {
+    fields: [
+      grid(
+        "Notes for your talk (optional)",
+        ["Wavelength", "Crest", "Trough", "Steepness"],
+        [["What it is", 1]],
+        1.4,
+      ),
+      discussed,
+    ],
+  },
+  "3.a.5": {
+    prompt:
+      "What would you feel like doing if you were caught in one? Would it help?",
+    fields: [
       split(
         [
-          "How ocean animals affect the chemical composition of seawater",
-          "How ocean plants affect it",
+          "What rip currents are (optional)",
+          "How to avoid them (optional)",
+          "What to do if caught (optional)",
+        ],
+        5,
+      ),
+      discussed,
+    ],
+  },
+  "3.a.6": {
+    fields: [
+      grid(
+        "What they are and what causes them",
+        ["Storm surges", "Tsunamis"],
+        [
+          ["What it is", 1],
+          ["What causes it", 1],
+        ],
+        2.6,
+      ),
+      discussed,
+    ],
+  },
+  "3.b.1": {
+    fields: [talk("the factors that drive surface currents", 3)],
+  },
+  "3.b.2": {
+    fields: [talk("how surface currents influence climate", 3)],
+  },
+  "3.b.3": {
+    prompt: "Where would a toy dropped in the ocean near you wash up?",
+    fields: [
+      box("The 1992 accident and what it showed (optional)", 3),
+      split(
+        [
+          "How currents affect where nutrients are (optional)",
+          "How currents affect where marine organisms are (optional)",
         ],
         4,
       ),
-      box(
-        "How differences in evaporation and precipitation affect the salt content",
+      discussed,
+    ],
+  },
+  "3.c.1": { fields: [split(["What tides are", "What causes them"], 4)] },
+  "3.c.2": { fields: [split(["Daily pattern", "Monthly pattern"], 4)] },
+  "4.a": {
+    prompt: "What would change if ice sank?",
+    fields: [
+      {
+        kind: "grid",
+        label: "Some important properties of water",
+        rows: 5,
+        cols: [
+          { name: "Chemical or physical property", w: 1 },
+          { name: "Why it is important for life", w: 1.5 },
+        ],
+        lines: 2,
+      },
+    ],
+  },
+  "4.b": {
+    prompt: "When seawater dries on your skin, what stays behind?",
+    fields: [split(["Main salts", "Main gases", "Main nutrients"], 4)],
+  },
+  "4.c": {
+    fields: [
+      box("How ocean organisms affect the chemical composition of seawater", 4),
+    ],
+  },
+  "4.d": {
+    fields: [
+      split(
+        [
+          "Effect of evaporation on salt content",
+          "Effect of precipitation on salt content",
+        ],
         4,
       ),
     ],
   },
-  "6": {
-    prompt:
-      "If you lived in the sea, what would you need from the water around you?",
+  "4.e": {
     fields: [
-      box("Some biologically important properties of seawater", 4),
+      box("The process of ocean acidification", 4),
+      split(["Its causes", "Its impacts"], 4),
+    ],
+  },
+  "5.a": {
+    prompt: "Where in the water does each one live, and how does it move?",
+    fields: [
       grid(
         "Three groups",
         ["Benthos", "Nekton", "Plankton"],
         [
-          ["Definition", 1],
+          ["What it is (optional)", 1],
           ["Some plants and animals in it", 1.2],
         ],
         3,
@@ -139,6 +235,43 @@ const plan: WorksheetPlan = {
         ],
         4,
       ),
+      discussed,
+    ],
+  },
+  "5.b": {
+    prompt: "How does each one eat, move and protect itself?",
+    fields: [
+      line("First group", "Second group"),
+      split(["How they are similar", "How they are different"], 6),
+      {
+        kind: "grid",
+        label: "Unique structures that perform the same functions",
+        rows: 4,
+        cols: [
+          { name: "Function", w: 1 },
+          { name: "Structure in the first group", w: 1.2 },
+          { name: "Structure in the second group", w: 1.2 },
+        ],
+        lines: 2,
+      },
+      line("Who you presented to"),
+      tick("Presented to your patrol or another group that counselor approved"),
+    ],
+  },
+  "6": {
+    prompt: "What was happening in the oceans when each one was passed?",
+    list: true,
+    fields: [
+      grid(
+        "Your two laws or treaties",
+        n(2),
+        [
+          ["Law or treaty", 0.8],
+          ["Its purpose in ocean conservation", 1.2],
+          ["Specific methods it uses to achieve it", 1.4],
+        ],
+        6,
+      ),
     ],
   },
   "7.a": {
@@ -149,7 +282,7 @@ const plan: WorksheetPlan = {
         "Towed it, waded with it or held it in a current for about 20 minutes",
       ),
       tick("Saved the sample"),
-      tick("Examined it under a microscope or high-power glass"),
+      tick("Examined it under a microscope or magnifying glass"),
       grid(
         "Three most common types of plankton in the sample",
         n(3),
@@ -167,7 +300,6 @@ const plan: WorksheetPlan = {
     fields: [
       tick("Made the series of models of a volcanic island"),
       tick("Showed an atoll growing from fringing reef through barrier reef"),
-      box("The Darwinian theory of coral reef formation", 4),
     ],
   },
   "7.c": {
@@ -216,7 +348,7 @@ const plan: WorksheetPlan = {
     prompt: "How might a beach look different after a big storm?",
     fields: [
       tick(
-        "Made a model showing sediment moved by littoral currents, tidal movement and wave action",
+        "Made a model showing sediment moved by currents, tidal movement and wave action",
       ),
       tick(
         "Included high and low waterlines, low-tide terrace, berm and coastal cliffs",
@@ -240,64 +372,47 @@ const plan: WorksheetPlan = {
       tick("Showed how groins, jetties and breakwaters affect these patterns"),
     ],
   },
-  "7.f": {
+  "8": {
     prompt:
-      "What could change there in three weeks that you could see from space?",
+      "Look at the same spot in two pictures. What is missing, and what is new?",
+    list: true,
     fields: [
-      tick("Had approval and permission from counselor and parent or guardian"),
-      line("Specific location"),
-      tick("Tracked and monitored the images for three weeks"),
+      line("Source of satellite images", "Major event"),
+      tick("Got counselor's approval of the source"),
+      grid(
+        "Changes to the coastline over 10 years (notes)",
+        ["Before the event", "After the event", "The full 10 years"],
+        [
+          ["Date of image (optional)", 0.8],
+          ["What you see", 2.2],
+        ],
+        2.4,
+      ),
       box("What you have learned", 5),
     ],
   },
-  "8": {
-    after: [
-      box(
-        "8a or 8b only: your 500-word report, if you don't use another sheet",
-        36,
-      ),
-      box("8a or 8b only: your 500-word report, continued", 16),
-    ],
-  },
-  "8.a": {
-    prompt: "What would you tell a friend about this book first?",
+  "9.a.1": {
     fields: [
       line("Book and author"),
       tick("Counselor approved the book"),
-      tick("Wrote the 500-word report (there is space for it after 8c)"),
+      tick("Read it"),
     ],
   },
-  "8.b": {
-    list: true,
-    prompt: "What were people there trying to find out or show?",
+  "9.a.2": {
     fields: [
-      line("Place you visited", "Date (optional)"),
-      tick("Visited the place"),
-      tick("Wrote the 500-word report (there is space for it after 8c)"),
+      line("Place you visited", "In person or virtually (optional)"),
+      tick("Visited it"),
     ],
   },
-  "8.c": {
-    prompt: "What would make your troop want to hear the next sentence?",
+  "9.b": {
+    prompt: "What would make your listeners want to hear the next sentence?",
     fields: [
-      line("Which of the two topics"),
-      box("Speech outline", 9),
-      tick("Counselor approved the outline before the speech"),
-      tick("Gave the five-minute prepared speech to your troop"),
+      box("Plan for your presentation (optional)", 7),
+      line("Who you presented to"),
+      tick("Gave the 3-5 minute presentation"),
     ],
   },
-  "9": {
-    prompt: "How could you learn about a place too deep and dark to visit?",
-    fields: [
-      grid(
-        "Four methods marine scientists use",
-        n(4),
-        [
-          ["Method", 0.9],
-          ["Description", 2.1],
-        ],
-        3,
-      ),
-    ],
-  },
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

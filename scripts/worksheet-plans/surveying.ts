@@ -1,11 +1,11 @@
 import {
   box,
+  careers,
   draw,
   grid,
   line,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -33,7 +33,10 @@ const plan: WorksheetPlan = {
       tick(
         "Showed that you know first aid for injuries that could occur while surveying, including all of these",
       ),
-      box("Why a surveyor should recognize poisonous plants and animals", 4),
+      box(
+        "Why a surveyor should recognize potentially hazardous plants and animals",
+        4,
+      ),
     ],
   },
   "2.a": {
@@ -189,6 +192,6 @@ const plan: WorksheetPlan = {
       tick("Discussed both with counselor"),
     ],
   },
-  "8": threeCareers(),
+  "8": careers(),
 };
 export default plan;

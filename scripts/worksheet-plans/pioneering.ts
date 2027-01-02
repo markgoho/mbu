@@ -1,4 +1,12 @@
-import { box, grid, line, split, tick } from "../lib/worksheet-plan-fields.ts";
+import {
+  box,
+  careers,
+  grid,
+  hobby,
+  line,
+  split,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const discussed = tick("Discussed with counselor");
@@ -174,10 +182,9 @@ const plan: WorksheetPlan = {
     ],
   },
   "9": {
-    list: true,
     prompt: "Which part has to be in place before anything else can go up?",
     fields: [
-      line("Another type of structure, if you picked it"),
+      line("Design you picked"),
       box("Your plan for the project (optional)", 6),
       {
         kind: "grid",
@@ -190,10 +197,12 @@ const plan: WorksheetPlan = {
         ],
         lines: 1.6,
       },
-      tick("If you picked another type: got counselor's approval in advance"),
+      tick(
+        "If you picked a structure that isn't in the pamphlet: got counselor's approval in advance",
+      ),
       tick("Carefully planned the project"),
       tick("Assembled and organized all the materials"),
-      tick("Referred to the points under Safe Pioneering"),
+      tick("Reviewed the Safe Pioneering guidelines"),
       tick(
         "Complied with the height restrictions in the Guide to Safe Scouting",
       ),
@@ -202,5 +211,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

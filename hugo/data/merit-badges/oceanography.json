@@ -6,110 +6,43 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Oceanography.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Name four branches of oceanography. Describe at least five reasons why it is important for people to learn about the oceans.",
-      "resources": [
-        {
-          "title": "What is Oceanography (video)",
-          "url": "https://youtu.be/NMM_GboBZyc?si=xq_9tR0kLLbCYoQo"
-        }
-      ]
-    },
-    {
-      "req_id": "2",
-      "path": "2",
-      "text": "Explain the following terms: salinity, temperature, and density. Describe how these important properties of seawater are measured by an oceanographer. Discuss the circulation and currents of the ocean. Describe the effects of the oceans on weather and climate.",
-      "resources": [
-        {
-          "title": "Temperature and Salinity (video)",
-          "url": "https://youtu.be/jKWc5oy0NCQ?si=2B4crDCxvuYbGQce"
-        },
-        {
-          "title": "An Ocean in Motion (video)",
-          "url": "https://youtu.be/R5-s6O8qyvE"
-        },
-        {
-          "title": "Oceans and Climate (video)",
-          "url": "https://youtu.be/zO2153cJORI"
-        },
-        {
-          "title": "How Do Ocean Currents Affect the Weather Pattern? (video)",
-          "url": "https://youtu.be/T9LTtqcKDw0?si=qNZusyjB_bPjS0UQ"
-        }
-      ]
-    },
-    {
-      "req_id": "3",
-      "path": "3",
-      "text": "Describe the characteristics of ocean waves and do the following:",
-      "resources": [
-        {
-          "title": "How Do Ocean Waves Work? (video)",
-          "url": "https://youtu.be/_LRc6k-clzE?si=_bP0nKjcposT5QV5"
-        }
-      ],
+      "text": "Safety and First Aid. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "3.a",
-          "text": "Point out the differences among the storm surge, tsunami, tidal wave, and tidal bore.",
+          "path": "1.a",
+          "text": "Discuss with your counselor your understanding of the most likely hazards you may encounter while participating in activities near the ocean or other bodies of water, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
           "resources": [
             {
-              "title": "Tsunami vs Tidal Wave: What's the Difference? (video)",
-              "url": "https://youtu.be/wk7RyUReaIA"
-            },
-            {
-              "title": "What is Storm Surge? (video)",
-              "url": "https://youtu.be/ZxYCB4VPVow"
+              "title": "10 Beach Safety Tips (video)",
+              "url": "https://youtu.be/Ne3gTAd9DlA"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "3.b",
-          "text": "Explain the difference between sea, swell, and surf.",
+          "path": "1.b",
+          "text": "Discuss the symptoms of, how to prevent, and how to administer first aid for the following injuries or illnesses that can occur while near bodies of water: cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, stings, sprains, strains, and bites.",
           "resources": [
             {
-              "title": "Weather Explained: What's the Difference Between Seas and Swell? (video)",
-              "url": "https://www.skynews.com.au/australia-news/weather-explained-whats-the-difference-between-seas-and-swell/video/836f58b40244e1a18c28b015033f9792"
-            },
-            {
-              "title": "Difference Between Swell and Surf (website)",
-              "url": "https://support.surfline.com/hc/en-us/articles/4410126820891-Difference-between-swell-and-surf"
-            },
-            {
-              "title": "The Difference Between SWELL and SURF (video)",
-              "url": "https://www.youtube.com/shorts/qcwAsh9TDvo"
+              "title": "First Aid MB (website)",
+              "url": "https://www.scouting.org/merit-badges/first-aid/"
             }
           ]
         },
         {
           "req_id": "c",
-          "path": "3.c",
-          "text": "Explain how breakers are formed.",
+          "path": "1.c",
+          "text": "Explain the Scouting America Safety Afloat policy. Tell how it applies to ocean exploration activities.",
           "resources": [
             {
-              "title": "How Do Waves Break? (video)",
-              "url": "https://www.youtube.com/watch?v=aXuQC1qRuEM"
-            }
-          ]
-        },
-        {
-          "req_id": "d",
-          "path": "3.d",
-          "text": "Explain what a rip current is, how to avoid them, and what to do if you are caught in one.",
-          "resources": [
-            {
-              "title": "New Guide to Spot and Escape a Rip Current (video)",
-              "url": "https://youtu.be/lofVgAzut6w"
-            },
-            {
-              "title": "Rip Current Survival Guide (website w/ video)",
-              "url": "https://www.noaa.gov/multimedia/video/video-heading-to-beach-see-our-rip-current-survival-guide-first"
+              "title": "Safety Afloat (website)",
+              "url": "https://www.scouting.org/health-and-safety/safety-moments/safety-afloat/"
             }
           ]
         }
@@ -119,38 +52,427 @@
       }
     },
     {
-      "req_id": "4",
-      "path": "4",
-      "text": "Draw a cross-section of underwater topography. Name and put on your drawing the following: seamount, guyot, rift valley, canyon, trench, and oceanic ridge. Compare the depths in the oceans with the heights of mountains on land. Show what is meant by:",
+      "req_id": "2",
+      "path": "2",
+      "text": "Geological Oceanography. Do the following:",
       "resources": [
         {
           "title": "Diagram of Sea Floor (website)",
           "url": "https://www.visualdictionaryonline.com/earth/geology/ocean-floor.php"
-        },
-        {
-          "title": "How Deep Does the Ocean Go? (video)",
-          "url": "https://youtu.be/mAwfTahzbtw"
-        },
-        {
-          "title": "How Deep the Ocean REALLY Is (video)",
-          "url": "https://youtube.com/shorts/DZ9v54D4mZ8?si=l4pnMMCRDzgxQOpF"
         }
       ],
       "subrequirements": [
         {
           "req_id": "a",
+          "path": "2.a",
+          "text": "Draw a cross-section (profile) of underwater topography and label each of the following:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "2.a.1",
+              "text": "Continental shelf"
+            },
+            {
+              "req_id": "2",
+              "path": "2.a.2",
+              "text": "Continental slope"
+            },
+            {
+              "req_id": "3",
+              "path": "2.a.3",
+              "text": "Continental rise"
+            },
+            {
+              "req_id": "4",
+              "path": "2.a.4",
+              "text": "Abyssal plain"
+            },
+            {
+              "req_id": "5",
+              "path": "2.a.5",
+              "text": "Trench"
+            },
+            {
+              "req_id": "6",
+              "path": "2.a.6",
+              "text": "Mid-ocean ridge"
+            },
+            {
+              "req_id": "7",
+              "path": "2.a.7",
+              "text": "Volcano"
+            },
+            {
+              "req_id": "8",
+              "path": "2.a.8",
+              "text": "Seamount"
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "b",
+          "path": "2.b",
+          "text": "Draw a cross-section of a beach profile and label each of the following:",
+          "resources": [
+            {
+              "title": "Coastal Geomorphology: Berm & Berm Crest (video)",
+              "url": "https://youtu.be/Zp-p1RViu4Q"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "2.b.1",
+              "text": "Dune"
+            },
+            {
+              "req_id": "2",
+              "path": "2.b.2",
+              "text": "Berm"
+            },
+            {
+              "req_id": "3",
+              "path": "2.b.3",
+              "text": "Beach face"
+            },
+            {
+              "req_id": "4",
+              "path": "2.b.4",
+              "text": "Trough"
+            },
+            {
+              "req_id": "5",
+              "path": "2.b.5",
+              "text": "Offshore bar"
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "2.c",
+          "text": "Do ONE of the following:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "2.c.1",
+              "text": "Draw and label an overhead view of a sandy shoreline showing the following:",
+              "resources": [
+                {
+                  "title": "Coastal Landforms: Cliffs, Arches, Stacks, and Spits (video)",
+                  "url": "https://youtu.be/oD9GRPXAgVM"
+                }
+              ],
+              "subrequirements": [
+                {
+                  "req_id": "a",
+                  "path": "2.c.1.a",
+                  "text": "Spit"
+                },
+                {
+                  "req_id": "b",
+                  "path": "2.c.1.b",
+                  "text": "Barrier island"
+                },
+                {
+                  "req_id": "c",
+                  "path": "2.c.1.c",
+                  "text": "Lagoon"
+                },
+                {
+                  "req_id": "d",
+                  "path": "2.c.1.d",
+                  "text": "Inlet"
+                },
+                {
+                  "req_id": "e",
+                  "path": "2.c.1.e",
+                  "text": "Bay"
+                }
+              ],
+              "subrequirement_mode": {
+                "type": "all"
+              }
+            },
+            {
+              "req_id": "2",
+              "path": "2.c.2",
+              "text": "Draw and label an overhead view of a rocky shoreline showing the following:",
+              "resources": [
+                {
+                  "title": "Coastal Landforms: Cliffs, Arches, Stacks, and Spits (video)",
+                  "url": "https://youtu.be/oD9GRPXAgVM"
+                }
+              ],
+              "subrequirements": [
+                {
+                  "req_id": "a",
+                  "path": "2.c.2.a",
+                  "text": "Cliff"
+                },
+                {
+                  "req_id": "b",
+                  "path": "2.c.2.b",
+                  "text": "Headland"
+                },
+                {
+                  "req_id": "c",
+                  "path": "2.c.2.c",
+                  "text": "Arch"
+                },
+                {
+                  "req_id": "d",
+                  "path": "2.c.2.d",
+                  "text": "Stack"
+                },
+                {
+                  "req_id": "e",
+                  "path": "2.c.2.e",
+                  "text": "Pocket beach"
+                }
+              ],
+              "subrequirement_mode": {
+                "type": "all"
+              }
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "select",
+            "count": 1
+          }
+        },
+        {
+          "req_id": "d",
+          "path": "2.d",
+          "text": "Share your drawings with your counselor and discuss the features you drew."
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "3",
+      "path": "3",
+      "text": "Physical Oceanography. Do TWO of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "3.a",
+          "text": "Waves. Discuss with your counselor EACH of the following:",
+          "resources": [
+            {
+              "title": "What Are Waves? (video)",
+              "url": "https://youtu.be/sWWFOvcfi3E"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "3.a.1",
+              "text": "The attributes of a wave—wavelength, crest, trough, steepness"
+            },
+            {
+              "req_id": "2",
+              "path": "3.a.2",
+              "text": "How ocean swells develop",
+              "resources": [
+                {
+                  "title": "Where Do Waves Come From? (video)",
+                  "url": "https://youtu.be/Fkwkn7vXpWI"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "3.a.3",
+              "text": "What happens to ocean swells as they approach the shore",
+              "resources": [
+                {
+                  "title": "How Do Waves Break? (video)",
+                  "url": "https://youtu.be/aXuQC1qRuEM"
+                }
+              ]
+            },
+            {
+              "req_id": "4",
+              "path": "3.a.4",
+              "text": "How breaking waves cause a longshore drift (current) and undertow to develop",
+              "resources": [
+                {
+                  "title": "Longshore Drift Explained (video)",
+                  "url": "https://youtu.be/QEZEjbvl_m4"
+                }
+              ]
+            },
+            {
+              "req_id": "5",
+              "path": "3.a.5",
+              "text": "What rip currents are, how to avoid them, and what to do if you are caught in one",
+              "resources": [
+                {
+                  "title": "New Guidance to Spot and Escape a Rip Current (video)",
+                  "url": "https://youtu.be/lofVgAzut6w"
+                }
+              ]
+            },
+            {
+              "req_id": "6",
+              "path": "3.a.6",
+              "text": "What storm surges and tsunamis are and explain what causes them",
+              "resources": [
+                {
+                  "title": "Tsunami vs Tidal Wave: What's the Difference? (video)",
+                  "url": "https://youtu.be/wk7RyUReaIA"
+                },
+                {
+                  "title": "What Is Storm Surge? (video)",
+                  "url": "https://youtu.be/ZxYCB4VPVow"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "b",
+          "path": "3.b",
+          "text": "Surface Currents. Do ALL of the following:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "3.b.1",
+              "text": "Discuss with your counselor the factors that drive surface currents.",
+              "resources": [
+                {
+                  "title": "How Do Ocean Currents Work? (video)",
+                  "url": "https://youtu.be/p4pWafuvdrY"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "3.b.2",
+              "text": "Discuss with your counselor how surface currents influence climate.",
+              "resources": [
+                {
+                  "title": "How Ocean Currents Shape Our Climate (video)",
+                  "url": "https://youtu.be/PELTLYOqH4Q"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "3.b.3",
+              "text": "Discuss with your counselor the 1992 accidental experiment involving rubber ducks and other bath toys. The discussion must include an analysis of how ocean currents affect the distribution of nutrients and marine organisms.",
+              "resources": [
+                {
+                  "title": "How Thousands of Rubber Ducks Helped Map Our Oceans (video)",
+                  "url": "https://youtube.com/shorts/ax7WrLEiXmw"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "3.c",
+          "text": "Tides. Do ALL of the following:",
+          "resources": [
+            {
+              "title": "Tides Explained (video)",
+              "url": "https://youtu.be/ut8c6Oo2UhM"
+            },
+            {
+              "title": "What Causes Tides? (video)",
+              "url": "https://youtu.be/tcGEjzt_4is"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "3.c.1",
+              "text": "Explain what tides are and what causes them."
+            },
+            {
+              "req_id": "2",
+              "path": "3.c.2",
+              "text": "Explain the daily and monthly patterns of tides."
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 2
+      }
+    },
+    {
+      "req_id": "4",
+      "path": "4",
+      "text": "Chemical Oceanography. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
           "path": "4.a",
-          "text": "Continental shelf"
+          "text": "Describe some important chemical and physical properties of water and tell why they are important for life.",
+          "resources": [
+            {
+              "title": "Properties of Water (video)",
+              "url": "https://youtu.be/VzJliO8URVM"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Continental slope"
+          "text": "List the main salts, gases, and nutrients in seawater.",
+          "resources": [
+            {
+              "title": "Seawater Composition (website)",
+              "url": "https://www.marinebio.net/marinescience/02ocean/swcomposition.htm"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Abyssal plain"
+          "text": "Tell how ocean organisms affect the chemical composition of seawater."
+        },
+        {
+          "req_id": "d",
+          "path": "4.d",
+          "text": "Explain how differences in evaporation and precipitation affect the salt content of the oceans.",
+          "resources": [
+            {
+              "title": "Why Is the Sea Salty? (video)",
+              "url": "https://youtu.be/ts8OOybc53I"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "4.e",
+          "text": "Explain to your counselor the process of ocean acidification, its causes, and its impacts.",
+          "resources": [
+            {
+              "title": "What Is Ocean Acidification? (video)",
+              "url": "https://youtu.be/gZGj0BbDT38"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -160,83 +482,176 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "List the main salts, gases, and nutrients in seawater. Describe some important properties of water. Tell how the animals and plants of the ocean affect the chemical composition of seawater. Explain how differences in evaporation and precipitation affect the salt content of the oceans.",
-      "resources": [
+      "text": "Biological Oceanography. Do the following:",
+      "subrequirements": [
         {
-          "title": "Seawater Composition (website)",
-          "url": "https://www.marinebio.net/marinescience/02ocean/swcomposition.htm"
+          "req_id": "a",
+          "path": "5.a",
+          "text": "Discuss with your counselor what benthos, nekton, and plankton are. Name some of the plants and animals that make up each of these groups. Describe the place and importance of phytoplankton in the oceanic food chain.",
+          "resources": [
+            {
+              "title": "Nekton, Benthos, and Plankton (video)",
+              "url": "https://youtu.be/4cguoY4qTXA"
+            }
+          ]
         },
         {
-          "title": "Why is the Sea Salty? (video)",
-          "url": "https://youtu.be/SPF6cSan6tc"
+          "req_id": "b",
+          "path": "5.b",
+          "text": "Choose two different groups of marine organisms from the following list: sponges, cnidarians, crustaceans, bivalves, cephalopods, echinoderms, and bony fishes. Present to your patrol or another group approved by your counselor how these two groups are similar and how they are different. Include unique structures each group has that perform the same functions.",
+          "resources": [
+            {
+              "title": "All About Cnidarians (video)",
+              "url": "https://youtu.be/k146Jk7Qk1k"
+            },
+            {
+              "title": "Sponge Facts (video)",
+              "url": "https://youtu.be/WiZa7FW7zLU"
+            },
+            {
+              "title": "ABCs of Cephalopods (video)",
+              "url": "https://youtu.be/EaOnTOhj-NU"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
     },
     {
       "req_id": "6",
       "path": "6",
-      "text": "Describe some of the biologically important properties of seawater. Define benthos, nekton, and plankton. Name some of the plants and animals that make up each of these groups. Describe the place and importance of phytoplankton in the oceanic food chain.",
-      "resources": [
+      "text": "Conservation. Choose TWO of the following laws or treaties and explain their purpose in ocean conservation and the specific methods they use to achieve it:",
+      "subrequirements": [
         {
-          "title": "Nekton, Benthos, and Plankton (video)",
-          "url": "https://youtu.be/4cguoY4qTXA"
+          "req_id": "a",
+          "path": "6.a",
+          "text": "National Environmental Policy Act (1970)",
+          "resources": [
+            {
+              "title": "What is the National Environmental Policy Act? (video)",
+              "url": "https://youtu.be/cH4ewiILthw"
+            }
+          ]
         },
         {
-          "title": "Feeding the Sea: Phytoplankton Fuel Ocean Life (video)",
-          "url": "https://youtu.be/AWfebk0_auY"
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Clean Water Act (1972)",
+          "resources": [
+            {
+              "title": "The Clean Water Act (video)",
+              "url": "https://youtu.be/DnrBlYE09Jc"
+            }
+          ]
         },
         {
-          "title": "NASA | Earth Science Week: The Ocean's Green Machines (video)",
-          "url": "https://youtu.be/H7sACT0Dx0Q"
+          "req_id": "c",
+          "path": "6.c",
+          "text": "Marine Mammal Protection Act (1972)",
+          "resources": [
+            {
+              "title": "Marine Mammal Protection Act (video)",
+              "url": "https://youtu.be/LyBusMbprMg"
+            }
+          ]
         },
         {
-          "title": "Open Ocean Food Chain (website)",
-          "url": "https://teara.govt.nz/en/video/5354/open-ocean-food-chain"
+          "req_id": "d",
+          "path": "6.d",
+          "text": "Marine Protection, Research, and Sanctuaries Act (1972)",
+          "resources": [
+            {
+              "title": "About the Marine Protection, Research, and Sanctuaries Act (website)",
+              "url": "https://www.epa.gov/marine-protection-permitting/about-marine-protection-research-and-sanctuaries-act"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "6.e",
+          "text": "Coastal Zone Management Act (1972)",
+          "resources": [
+            {
+              "title": "Coastal Zone Management (website)",
+              "url": "https://oceanservice.noaa.gov/tools/czm/"
+            }
+          ]
+        },
+        {
+          "req_id": "f",
+          "path": "6.f",
+          "text": "Magnuson-Stevens Fishery Conservation and Management Act (1976, 1996, 2006)",
+          "resources": [
+            {
+              "title": "Magnuson-Stevens Act: 50 Years of Abundant Fish, Thriving Coasts (video)",
+              "url": "https://youtu.be/5iC5kZu28wU"
+            }
+          ]
+        },
+        {
+          "req_id": "g",
+          "path": "6.g",
+          "text": "Law of the Sea (1982, 1994)",
+          "resources": [
+            {
+              "title": "UNCLOS Explained: Understanding the Law of the Sea (video)",
+              "url": "https://youtu.be/EVzS3x_LYKM"
+            }
+          ]
+        },
+        {
+          "req_id": "h",
+          "path": "6.h",
+          "text": "Oil Pollution Act (1990)",
+          "resources": [
+            {
+              "title": "Hindsight and Foresight: 20 Years After the Exxon Valdez Spill (video)",
+              "url": "https://youtu.be/qS2FbvfnNDw"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 2
+      }
     },
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do ONE of the following:",
+      "text": "Oceanographic Studies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Make a plankton net. Tow the net by a dock, wade with it, hold it in a current, or tow it from a rowboat. Do this for about 20 minutes. Save the sample. Examine it under a microscope or high-power glass. Identify the three most common types of plankton in the sample. Note: May be done in lakes or streams.",
+          "text": "Make a plankton net. Tow the net by a dock, wade with it, hold it in a current, or tow it from a boat. Do this for about 20 minutes. Save the sample. Examine it under a microscope or magnifying glass. Identify the three most common types of plankton in the sample. Note: May be done in lakes or streams.",
           "resources": [
             {
-              "title": "How to Make a Soda Bottle Plankton Net (video)",
-              "url": "https://youtu.be/e-MYhWcWWXw"
-            },
-            {
-              "title": "Make Your Own Plankton Net! (video)",
-              "url": "https://youtu.be/HBcuGbMc8cU?si=c6sGRZYkRXv9QDtE"
+              "title": "Sample Zooplankton at Home (video)",
+              "url": "https://youtu.be/2AhnyC40IMo"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Make a series of models (clay or plaster and wood) of a volcanic island. Show the growth of an atoll from a fringing reef through a barrier reef. Describe the Darwinian theory of coral reef formation.",
+          "text": "Make a series of physical models of a volcanic island that show the progressive development of an atoll from a fringing reef through a barrier reef.",
           "resources": [
             {
-              "title": "Coral Reefs: Types and Formation (video)",
-              "url": "https://youtu.be/mPA9Ze16lGw?si=pVw56hFgRlnPJtro"
-            },
-            {
-              "title": "How Coral Reefs are Formed (video)",
-              "url": "https://youtu.be/anDSRfSY7LQ"
+              "title": "Coral Reefs (video)",
+              "url": "https://youtu.be/mPA9Ze16lGw"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Measure the water temperature at the surface, midwater, and bottom of a body of water four times daily for five consecutive days. You may measure depth with a rock tied to a line. Make a Secchi disk to measure turbidity (how much suspended sedimentation is in the water). Measure the air temperature. Note the cloud cover and roughness of the water. Show your findings (air and water temperature, turbidity) on a graph. Tell how the water temperature changes with air temperature.",
+          "text": "Measure the water temperature at the surface, midwater, and bottom of a body of water four times daily for five consecutive days. You may measure depth with a rock tied to a line. Make a Secchi disk to measure turbidity (how much suspended sediment is in the water). Measure the air temperature. Note the cloud cover and roughness of the water. Show your findings on a graph. Tell how the water temperature changes with air temperature.",
           "resources": [
             {
-              "title": "How to Make and Use a Secchi Disk (video)",
+              "title": "How To Make and Use a Secchi Disk (video)",
               "url": "https://youtu.be/lr66G09PuKg"
             }
           ]
@@ -244,7 +659,7 @@
         {
           "req_id": "d",
           "path": "7.d",
-          "text": "Make a model showing the inshore sediment movement by littoral currents, tidal movement, and wave action. Include such formations as high and low waterlines, low-tide terrace, berm, and coastal cliffs. Show how offshore bars are built up and torn down.",
+          "text": "Make a physical model showing the inshore sediment movement by currents, tidal movement, and wave action. Include formations such as high and low waterlines, low-tide terrace, berm, and coastal cliffs. Show how offshore bars are built up and torn down.",
           "resources": [
             {
               "title": "Longshore Drift Model Demo (video)",
@@ -255,38 +670,15 @@
         {
           "req_id": "e",
           "path": "7.e",
-          "text": "Make a wave generator. Show reflection and refraction of waves. Show how groins, jetties, and breakwaters affect these patterns.",
+          "text": "Make a wave generator. Show reflection and refraction of waves. Show how groins, jetties, and breakwaters affect these patterns. Add sand to your model and show where erosion and deposition occur.",
           "resources": [
             {
-              "title": "DIY Ripple Tank (video)",
-              "url": "https://youtu.be/9l-tIvvtCPA"
-            },
-            {
-              "title": "Reflecting Waves in a Ripple Tank (video)",
-              "url": "https://youtu.be/iGuUKRmytLw"
-            },
-            {
-              "title": "Refraction of Waves in a Ripple Tank (video)",
-              "url": "https://youtu.be/7wfEczDapHA"
-            },
-            {
-              "title": "Coastal Erosion and the Methods Used to Reduce It (video)",
+              "title": "Coastal Erosion and the Methods Used To Reduce It (video)",
               "url": "https://youtu.be/_eeKpz8oD7E"
             },
             {
-              "title": "Wave Tank Demonstration (video)",
-              "url": "https://youtu.be/3yNoy4H2Z-o?si=spekLgWh6z3YHC8W"
-            }
-          ]
-        },
-        {
-          "req_id": "f",
-          "path": "7.f",
-          "text": "With your counselor's and parent or guardian's approval and permission, track and monitor satellite images available on the internet for a specific location for three weeks. Describe what you have learned to your counselor.",
-          "resources": [
-            {
-              "title": "Weather Satellite Images (website)",
-              "url": "https://www.nhc.noaa.gov/satellite.php"
+              "title": "DIY Ripple Tank (video)",
+              "url": "https://youtu.be/9l-tIvvtCPA"
             }
           ]
         }
@@ -299,64 +691,33 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Do ONE of the following:",
+      "text": "Geospatial Analysis. Using a source of satellite images approved by your counselor, track the changes to the coastline over a period of 10 years, including before and after a major event, of ONE of the following locations, and describe what you have learned to your counselor:",
+      "resources": [
+        {
+          "title": "World of Change (website)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Write a 500-word report on a book about oceanography approved by your counselor."
+          "text": "Cape Hatteras, North Carolina"
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Visit one of the following and write a 500-word report about your visit.",
-          "subrequirements": [
-            {
-              "req_id": "1",
-              "path": "8.b.1",
-              "text": "Oceanographic research ship",
-              "resources": [
-                {
-                  "title": "Tour of a Research Vessel (video)",
-                  "url": "https://youtu.be/LVDQi5iG99M"
-                }
-              ]
-            },
-            {
-              "req_id": "2",
-              "path": "8.b.2",
-              "text": "Oceanographic institute, marine laboratory, or marine aquarium",
-              "resources": [
-                {
-                  "title": "A Virtual Tour of Bodega Marine Laboratory (video)",
-                  "url": "https://youtu.be/DYI_gw72bk8?si=2GDdWk4RX68hyIK5"
-                },
-                {
-                  "title": "A Visit to Mote Marine Laboratory & Aquarium (video)",
-                  "url": "https://youtu.be/aaY1fwyjU1U"
-                }
-              ]
-            }
-          ],
-          "subrequirement_mode": {
-            "type": "select",
-            "count": 1
-          }
+          "text": "Columbia river mouth, Oregon-Washington border"
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Explain to your troop, in a five-minute prepared speech, \"Why Oceanography Is Important\" or describe \"Career Opportunities in Oceanography.\" (Before making your speech, show your speech outline to your counselor for approval.)",
-          "resources": [
-            {
-              "title": "Oceanography Careers (video)",
-              "url": "https://youtu.be/uFHREUrMLSY"
-            },
-            {
-              "title": "How To Work with the Ocean (video)",
-              "url": "https://youtu.be/N4d6YRKEaxg"
-            }
-          ]
+          "text": "Mississippi River delta, Louisiana"
+        },
+        {
+          "req_id": "d",
+          "path": "8.d",
+          "text": "Antarctic ice sheets or glaciers"
         }
       ],
       "subrequirement_mode": {
@@ -367,17 +728,87 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Describe four methods that marine scientists use to investigate the ocean, underlying geology, and organisms living in the water.",
-      "resources": [
+      "text": "Explore and Extend. Do the following:",
+      "subrequirements": [
         {
-          "title": "Studying the Ocean EXPLAINED (video)",
-          "url": "https://youtu.be/ibPuzpHuAgY"
+          "req_id": "a",
+          "path": "9.a",
+          "text": "Do ONE of the following:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "9.a.1",
+              "text": "Read a book about oceanography approved by your counselor.",
+              "resources": [
+                {
+                  "title": "Ocean-Themed Books (website)",
+                  "url": "https://fulcolibrary.bibliocommons.com/v2/list/display/1635787069/2123346779"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "9.a.2",
+              "text": "Visit, in person or virtually, an oceanographic research ship, oceanographic institute, marine laboratory, or marine aquarium.",
+              "resources": [
+                {
+                  "title": "Tour of a Research Vessel (video)",
+                  "url": "https://youtu.be/LVDQi5iG99M"
+                },
+                {
+                  "title": "A Virtual Tour of Bodega Marine Laboratory (video)",
+                  "url": "https://youtu.be/DYI_gw72bk8"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "select",
+            "count": 1
+          }
         },
         {
-          "title": "How do Scientists Explore the Deep Sea? (video)",
-          "url": "https://youtu.be/vKzgIyCTY8k?si=gAsNKqiPyHLcwXys"
+          "req_id": "b",
+          "path": "9.b",
+          "text": "Give a short (3-5 minute) presentation to your patrol or another group approved by your counselor explaining what you learned."
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "10",
+      "path": "10",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "10.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Oceanography: Job and Salary (video)",
+              "url": "https://youtu.be/5sTLBVMVm5M"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "10.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Become a Volunteer at Our Aquarium (video)",
+              "url": "https://youtu.be/XNI3aeMc0AI"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

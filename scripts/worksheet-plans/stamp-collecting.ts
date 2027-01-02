@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -265,5 +267,7 @@ const plan: WorksheetPlan = {
       tick("Included at least five different types listed in requirement 3"),
     ],
   },
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

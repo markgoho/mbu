@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Snow%20Sports.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -166,19 +166,19 @@
             {
               "req_id": "1",
               "path": "7.a.1",
-              "text": "Show how to wax and maintain your skis and use/maintain your release bindings. Explain the international DIN standard and what it means to skiers.",
+              "text": "Show how to wax and maintain your skis and use/maintain your release bindings. Explain the DIN setting and what it means to skiers.",
               "resources": [
                 {
-                  "title": "How to Wax Skis (video)",
+                  "title": "How To Wax Skis (video)",
                   "url": "https://youtu.be/1Xt1gZfZ2Rw"
                 },
                 {
-                  "title": "How to Test Ski Bindings (video)",
+                  "title": "How To Test Ski Bindings (video)",
                   "url": "https://youtu.be/Ix27SNEsRYM"
                 },
                 {
                   "title": "Ski Binding DIN Settings (video)",
-                  "url": "https://youtu.be/DkNAXgc2-rk?si=p-0U6YH1kIngZ47t"
+                  "url": "https://youtu.be/DkNAXgc2-rk"
                 }
               ]
             },
@@ -256,10 +256,10 @@
             {
               "req_id": "7",
               "path": "7.a.7",
-              "text": "On a moderate slope, demonstrate five to 10 christies.",
+              "text": "On a moderate slope, demonstrate five to 10 wedge christies.",
               "resources": [
                 {
-                  "title": "How to Do Christies (video)",
+                  "title": "How To Do Christies (video)",
                   "url": "https://youtu.be/x5q0yV14sas"
                 }
               ]
@@ -372,7 +372,7 @@
             {
               "req_id": "6",
               "path": "7.b.6",
-              "text": "List the items you would take on a one-day ski tour.",
+              "text": "List and discuss with your counselor the items you would take on a one-day ski tour.",
               "resources": [
                 {
                   "title": "Gear Checklist for a Day Tour (video)",
@@ -559,25 +559,6 @@
             {
               "req_id": "8",
               "path": "7.c.8",
-              "text": "On a moderate slope, demonstrate an ollie, a nose-end grab, and a wheelie.",
-              "resources": [
-                {
-                  "title": "How to Do an Ollie (video)",
-                  "url": "https://youtu.be/N4hCpTt30GE"
-                },
-                {
-                  "title": "How to Do a Nose-End Grab (video)",
-                  "url": "https://youtu.be/gZFWW4Vus-Q"
-                },
-                {
-                  "title": "How to Do a Wheelie (video)",
-                  "url": "https://youtu.be/ZDUHDwxqNuE"
-                }
-              ]
-            },
-            {
-              "req_id": "9",
-              "path": "7.c.9",
               "text": "Make a controlled run down an intermediate slope.",
               "resources": [
                 {
@@ -587,8 +568,8 @@
               ]
             },
             {
-              "req_id": "10",
-              "path": "7.c.10",
+              "req_id": "9",
+              "path": "7.c.9",
               "text": "Demonstrate your ability to ride in varied conditions, including changes in pitch, snow conditions, and moguls. Maintain your balance and ability to turn.",
               "resources": [
                 {
@@ -598,8 +579,8 @@
               ]
             },
             {
-              "req_id": "11",
-              "path": "7.c.11",
+              "req_id": "10",
+              "path": "7.c.10",
               "text": "Name the major snowboarding organizations in the United States and explain their functions.",
               "resources": [
                 {
@@ -628,17 +609,29 @@
             {
               "req_id": "1",
               "path": "7.d.1",
-              "text": "Name the parts of a snowshoe."
+              "text": "Name and explain to your counselor the parts of a snowshoe."
             },
             {
               "req_id": "2",
               "path": "7.d.2",
-              "text": "Explain how to choose the correct size of snowshoe."
+              "text": "Explain how to choose the correct size of snowshoe.",
+              "resources": [
+                {
+                  "title": "Snowshoe Size Selection (video)",
+                  "url": "https://youtu.be/vsco4SkXSTc"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "7.d.3",
-              "text": "Describe the different types of snowshoes and their specialized uses. Discuss factors to consider when choosing a snowshoe."
+              "text": "Describe the different types of snowshoes and their specialized uses. Discuss factors to consider when choosing a snowshoe.",
+              "resources": [
+                {
+                  "title": "Types of Snowshoes (video)",
+                  "url": "https://youtu.be/vsco4SkXSTc"
+                }
+              ]
             },
             {
               "req_id": "4",
@@ -658,14 +651,14 @@
             {
               "req_id": "5",
               "path": "7.d.5",
-              "text": "List the items you would take on a one-day snowshoe hike.",
+              "text": "List and discuss with your counselor the items you would take on a one-day snowshoe hike.",
               "resources": [
                 {
-                  "title": "What to Bring Snowshoeing (video)",
-                  "url": "https://youtu.be/_gA5VlgKnOI?si=80SyezhTHEGfun_S"
+                  "title": "What To Bring Snowshoeing (video)",
+                  "url": "https://youtu.be/_gA5VlgKnOI"
                 },
                 {
-                  "title": "What to Wear Snowshoeing (video)",
+                  "title": "What To Wear Snowshoeing (video)",
                   "url": "https://youtu.be/p-7UMYNP6s0"
                 }
               ]
@@ -745,6 +738,43 @@
           "subrequirement_mode": {
             "type": "all"
           }
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
+    },
+    {
+      "req_id": "8",
+      "path": "8",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "8.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Pursuing a Career Through Certification (video)",
+              "url": "https://youtu.be/3km0taDRCtQ"
+            },
+            {
+              "title": "Ski Resort Jobs (video)",
+              "url": "https://youtu.be/Ep8Bi8y-z2w"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "8.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Volunteering to Help Adaptive Skiers Enjoy the Sport (video)",
+              "url": "https://youtu.be/lnfssvr0kWM"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

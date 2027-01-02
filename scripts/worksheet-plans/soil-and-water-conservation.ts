@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -234,6 +236,7 @@ const plan: WorksheetPlan = {
         36,
       ),
       box("Report for 7a, continued", 17),
+      tick("Shared and discussed the report with counselor"),
     ],
   },
   "7.b": {
@@ -296,5 +299,7 @@ const plan: WorksheetPlan = {
       tick("Carried out the project"),
     ],
   },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

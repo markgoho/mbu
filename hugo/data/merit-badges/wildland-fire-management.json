@@ -5,7 +5,7 @@
   "url": "https://www.scouting.org/merit-badges/wildland-fire-management/",
   "eagle_required": false,
   "category": "Public Service",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -490,7 +490,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Taking Action. Do ONE of the following:",
+      "text": "Wildland Fire Preparedness & Prevention. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -536,7 +536,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Apply Your Learning to a Real Event. Research an historic catastrophic wildland fire incident that occurred in the United States. Discuss with your counselor and/or your troop or a group approved by your counselor the conditions that led to the incident, how the incident was managed, and how the incident could have been prevented. Explain what lessons were learned and how this incident affected future fire suppression policy or suppression tactics.",
+      "text": "Research Historical Wildland Fire Incident. Research an historic catastrophic wildland fire incident that occurred in the United States. Discuss with your counselor and/or your troop or a group approved by your counselor the conditions that led to the incident, how the incident was managed, and how the incident could have been prevented. Explain what lessons were learned and how this incident affected future fire suppression policy or suppression tactics.",
       "resources": [
         {
           "title": "The Tillamook Burn Forest Fire of August, 1933 (video)",

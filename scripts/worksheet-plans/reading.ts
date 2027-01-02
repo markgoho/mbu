@@ -1,12 +1,12 @@
 import {
   box,
+  careers,
   grid,
   line,
   log,
   n,
   split,
   talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -140,7 +140,7 @@ const plan: WorksheetPlan = {
   "3.c": {
     fields: [
       tick(
-        "Gave a book talk to your class, troop or patrol for each book you picked for 3c",
+        "Gave a book talk to your class, troop, patrol or an approved group for each book you picked for 3c",
       ),
     ],
   },
@@ -188,6 +188,6 @@ const plan: WorksheetPlan = {
       talk("your participation (no names or health details)", 5),
     ],
   },
-  "7": threeCareers(3, "7"),
+  "7": careers(),
 };
 export default plan;

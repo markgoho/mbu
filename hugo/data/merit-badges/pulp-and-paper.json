@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Business and Industry",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Pulp-Paper.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -147,7 +147,7 @@
       "text": "Explain what coated paper is and why it is coated. Describe the major uses for different kinds of coated papers. Describe one other way that paper is changed by chemical or mechanical means to make new uses possible.",
       "resources": [
         {
-          "title": "Coated vs. Uncoated Paper (video)",
+          "title": "Coated vs Uncoated Paper (video)",
           "url": "https://youtu.be/TCFpE6vtC4s"
         }
       ]
@@ -232,7 +232,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Find out about three career opportunities in the papermaking industry that interest you. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
+      "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
           "title": "Why a Career in Pulp and Paper Pays Off (video)",

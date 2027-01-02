@@ -5,7 +5,7 @@
   "url": "https://www.scouting.org/merit-badges/cybersecurity/",
   "eagle_required": false,
   "category": "Physical Science",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -142,19 +142,19 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Define the terms vulnerability, threat, and exploit, and give an example of each that might apply to a website or software product you use.",
+          "text": "Define these terms—vulnerability, threat, and exploit—and give an example of each that might apply to a website or software product you use.",
           "resources": [
             {
               "title": "The Internet: Cybersecurity & Crime (video)",
-              "url": "https://www.youtube.com/watch?v=AuYNXgO_f3Y"
+              "url": "https://youtu.be/AuYNXgO_f3Y"
             },
             {
-              "title": "Hackers & Cyber Attacks: Crash Course Computer Science #32 (video)",
-              "url": "https://www.youtube.com/watch?v=_GzE99AmAQU&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=33"
+              "title": "Hackers & Cyber Attacks (video)",
+              "url": "https://youtu.be/_GzE99AmAQU"
             },
             {
-              "title": "Protecting Your Digital Footprint - Keys to Cybersecurity (website)",
-              "url": "https://cyber.org/find-curricula/protecting-your-digital-footprint-keys-cybersecurity"
+              "title": "Protecting Your Digital Footprint (website)",
+              "url": "https://cyber.org/find-curricula/key-5"
             }
           ]
         },
@@ -199,26 +199,26 @@
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Describe what spoofing and phishing are, and how to recognize a message or website that might be trying to trick you. Explain what steps you should take to protect yourself and others if you come across one.",
+          "text": "Describe what spoofing and phishing are and how to recognize a message or website that might be trying to trick you. Explain what steps you should take to protect yourself and others if you come across one.",
           "resources": [
             {
-              "title": "Online Threats and Vulnerabilities - Keys to Cybersecurity (website)",
+              "title": "Online Threats and Vulnerabilities—Keys to Cybersecurity (website)",
               "url": "https://cyber.org/find-curricula/online-threats-and-vulnerabilities-keys-cybersecurity"
             },
             {
-              "title": "How Not to Get Hacked: Phishing (video)",
-              "url": "https://youtu.be/YfiM8rXg3ug?si=rA27tZlUPj9wrVfS"
+              "title": "How Not To Get Hacked: Phishing (video)",
+              "url": "https://youtu.be/YfiM8rXg3ug"
             },
             {
-              "title": "Be Internet Alert (website)",
-              "url": "https://beinternetawesome.withgoogle.com/"
+              "title": "Recognize and Report Phishing | CISA (website)",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
             }
           ]
         },
         {
           "req_id": "e",
           "path": "4.e",
-          "text": "Current Events. Do ONE of the following:",
+          "text": "Do ONE of the following:",
           "subrequirements": [
             {
               "req_id": "1",
@@ -257,11 +257,11 @@
         {
           "req_id": "f",
           "path": "4.f",
-          "text": "Create a list of what is part of your cyber attack surface including all the ways someone could try to access your personal information or devices—such as online accounts, apps, or home networks.",
+          "text": "Create a list of what is part of your cyberattack surface including all the ways someone could try to access your personal information or devices—such as online accounts, apps, or home networks.",
           "resources": [
             {
-              "title": "What Is an Attack Surface? | Cybersecurity Explained in 60 Seconds (video)",
-              "url": "https://youtu.be/70gFQXARYzA?si=wvC4SEU3IfYWuVgC"
+              "title": "What Is an Attack Surface? (video)",
+              "url": "https://youtu.be/70gFQXARYzA"
             }
           ]
         }
@@ -738,37 +738,25 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Careers. Do ONE of the following:",
-      "subrequirements": [
+      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+      "resources": [
         {
-          "req_id": "a",
-          "path": "9.a",
-          "text": "Identify three career opportunities that would use skills and knowledge in cybersecurity. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
-          "resources": [
-            {
-              "title": "Career Exploration Cards | Cyber.org (PDF)",
-              "url": "https://www.cybermission.tech/game"
-            },
-            {
-              "title": "Degrees & Certifications | Cyber.org (website)",
-              "url": "https://cyber.org/career-exploration/degrees-certifications"
-            },
-            {
-              "title": "Information Security and Forensics Analyst | What I Do (video)",
-              "url": "https://youtu.be/f_69UzSfBsA?si=yaS27J2ojq32wcj1"
-            }
-          ]
+          "title": "Cyber Career Profiles (website)",
+          "url": "https://cyber.org/career-exploration/cyber-career-profiles"
         },
         {
-          "req_id": "b",
-          "path": "9.b",
-          "text": "Visit a business or organization that does work in cybersecurity. Find out about different work roles, what they do, and how they acquired their knowledge through college degrees or certifications. Share what you learned with your counselor."
+          "title": "Degrees & Certifications | Cyber.org (website)",
+          "url": "https://cyber.org/career-exploration/degrees-certifications"
+        },
+        {
+          "title": "Information Security and Forensics Analyst | What I Do (video)",
+          "url": "https://youtu.be/f_69UzSfBsA"
+        },
+        {
+          "title": "Air Force Cyber and Intelligence Careers (website)",
+          "url": "https://www.airforce.com/careers/intelligence"
         }
-      ],
-      "subrequirement_mode": {
-        "type": "select",
-        "count": 1
-      }
+      ]
     }
   ]
 }

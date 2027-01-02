@@ -1,13 +1,14 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
   split,
   talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -272,15 +273,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "6.a": threeCareers(),
-  "6.b": {
-    prompt: "Which part of a sport would you still enjoy without a team?",
-    fields: [
-      line("Hobby or healthy lifestyle"),
-      box("How you might use your skills and knowledge", 3),
-      split(["Additional training", "Expenses", "Organizations"], 5),
-      talk("what you learned, and your short-term and long-term goals"),
-    ],
-  },
+  "6.a": careers(undefined, "6a"),
+  "6.b": hobby(),
 };
 export default plan;

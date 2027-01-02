@@ -167,9 +167,6 @@ const plan: WorksheetPlan = {
   "11.f": { fields: [tick("Backed up straight four paces")] },
   "11.g": { fields: [tick("Halted and dismounted")] },
   "12.a": careers(),
-  "12.b": {
-    ...hobby(),
-    prompt: "How could someone spend time around horses without owning one?",
-  },
+  "12.b": hobby(),
 };
 export default plan;

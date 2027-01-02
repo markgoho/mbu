@@ -70,6 +70,7 @@
   <div class="req-page-body">
     <div class="req-body-grid">
       <article class="req-content">
+        {{ partial "merit-badges/edition-notice.html" (dict "slug" $slug "badge" $badgePage "page" .) }}
         {{ .Content }}
 
 

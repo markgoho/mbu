@@ -3,6 +3,7 @@ import {
   careers,
   draw,
   grid,
+  hobby,
   line,
   split,
   talk,
@@ -327,6 +328,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "6": careers(),
+  "6.a": careers(undefined, "6a"),
+  "6.b": hobby(),
 };
 export default plan;

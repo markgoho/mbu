@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Fly-Fishing.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "Scouts should obey all local fishing regulations and property laws."
   ],
@@ -292,17 +292,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Catch one fish on a fly and identify it.",
-      "resources": [
-        {
-          "title": "Fish Identification Apps (app)",
-          "url": "https://freeappsforme.com/fish-identification-apps/"
-        },
-        {
-          "title": "How To Identify Common Freshwater Fish (video)",
-          "url": "https://youtu.be/mZ4M-AP6-iQ"
-        }
-      ]
+      "text": "Catch one fish using a fly rod and a fly and identify it."
     },
     {
       "req_id": "11",
@@ -334,6 +324,43 @@
           "url": "https://youtu.be/Tgv7tCx2NsA"
         }
       ]
+    },
+    {
+      "req_id": "12",
+      "path": "12",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "12.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Fly Fishing Jobs (website)",
+              "url": "https://www.ziprecruiter.com/career/Fly-Fishing/What-Is-How-to-Become"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "12.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Fly Fishing for Beginners (video)",
+              "url": "https://youtu.be/LeTB95chREQ"
+            },
+            {
+              "title": "Fly Fishing and Mental Health—Why Being on the Water Helps Us (video)",
+              "url": "https://youtu.be/ufkFWsJMujQ"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

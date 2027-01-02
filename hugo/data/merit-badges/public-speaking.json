@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Public%20Speaking.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Give a three- to five-minute introduction of yourself to an audience such as your troop, class at school, or some other group.",
+      "text": "Introduction Speech. Give a three- to five-minute introduction of yourself to an audience such as your troop, class at school, or some other group.",
       "resources": [
         {
           "title": "How To Introduce Yourself In A Speech (video)",
@@ -26,7 +26,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Prepare a three- to five-minute talk on a topic of your choice that incorporates body language and visual aids.",
+      "text": "Body Language and Visual Aids Speech. Prepare a three- to five-minute talk on a topic of your choice that incorporates body language and visual aids.",
       "resources": [
         {
           "title": "How Should I Pick My Speech Topic? (video)",
@@ -49,10 +49,10 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Give an impromptu talk of at least two minutes, either as part of a group discussion or before your counselor. Use a subject selected by your counselor that is interesting to you but that is not known to you in advance and for which you do not have time to prepare.",
+      "text": "Impromptu Talk. Give an impromptu talk of at least two minutes, either as part of a group discussion or before your counselor. Use a subject selected by your counselor that is interesting to you but that is not known to you in advance and for which you do not have time to prepare.",
       "resources": [
         {
-          "title": "What is Impromptu Speaking? (video)",
+          "title": "What Is Impromptu Speaking? (video)",
           "url": "https://youtube.com/shorts/cOObqPtUlNk"
         },
         {
@@ -68,7 +68,7 @@
           "url": "https://youtube.com/shorts/nsGHoxuH-VU"
         },
         {
-          "title": "How to Pick a Captivating Speech Topic (video)",
+          "title": "How To Pick a Captivating Speech Topic (video)",
           "url": "https://youtu.be/Rw2TZv56qO4"
         }
       ]
@@ -76,14 +76,14 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Select a topic of interest to your audience. Collect and organize information about the topic and prepare an outline. Write an eight- to 10-minute speech, practice it, then deliver it in a conversational way.",
+      "text": "Longer Speech. Select a topic of interest to your audience. Collect and organize information about the topic and prepare an outline. Write an eight- to 10-minute speech, practice it, then deliver it in a conversational way.",
       "resources": [
         {
-          "title": "How to Prepare a Speech (video)",
+          "title": "How To Prepare a Speech (video)",
           "url": "https://youtube.com/shorts/5G9FQ7Gkt1g"
         },
         {
-          "title": "The Easiest Way to Practice for a Speech or Presentation (video)",
+          "title": "The Easiest Way To Practice for a Speech or Presentation (video)",
           "url": "https://youtube.com/shorts/zNpPaeRXVIs"
         }
       ]
@@ -91,7 +91,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Show you know parliamentary procedure by leading a discussion or meeting according to accepted rules of order; or by answering questions on the rules of order.",
+      "text": "Parliamentary Procedure. Show you know parliamentary procedure by leading a discussion or meeting according to accepted rules of order; or by answering questions on the rules of order.",
       "resources": [
         {
           "title": "Robert's Rules (video)",
@@ -102,6 +102,47 @@
           "url": "https://youtu.be/gDfhNGMO_0g"
         }
       ]
+    },
+    {
+      "req_id": "6",
+      "path": "6",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Occupational Outlook Handbook (website)",
+              "url": "https://www.bls.gov/oes/"
+            },
+            {
+              "title": "Media and Communication Occupations (website)",
+              "url": "https://www.bls.gov/ooh/media-and-communication/"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Toastmasters International (website)",
+              "url": "https://toastmasters.org/"
+            },
+            {
+              "title": "Public Speaking Activities (video)",
+              "url": "https://youtu.be/qImBpYxW4os"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

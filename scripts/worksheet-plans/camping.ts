@@ -1,3 +1,4 @@
+import {} from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const plan: WorksheetPlan = {
@@ -290,16 +291,14 @@ const plan: WorksheetPlan = {
         kind: "log",
         id: "Camping nights",
         label: "Camping nights (optional record)",
-        rows: 12,
+        rows: "children",
         cols: [
-          { name: "Dates", w: 1.1 },
+          { name: "Date", w: 0.8 },
           { name: "Scouting activity or event", w: 2.6 },
           { name: "Slept in (tent, hammock, open sky …)", w: 1.7 },
           { name: "Long-term camp?", w: 0.8 },
-          { name: "Nights that count", w: 0.8, short: true },
-          { name: "Running total", w: 0.8, short: true },
         ],
-        lines: 1.7,
+        lines: 1.3,
       },
       { kind: "tick", label: "Completed" },
     ],

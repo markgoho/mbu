@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Public Service",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Safety.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -31,13 +31,23 @@
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain what hazards are and how people manage hazards to reduce risks of harm and to improve safety.",
+          "text": "Explain what hazards are, how they create risks, and how risks cause harm.",
           "resources": [
             {
               "title": "Hazard and Risk—What's the Difference? (video)",
               "url": "https://youtu.be/_GwVTdsnN1E?si=FyaKmgWPC4Hrod-P"
             }
           ]
+        },
+        {
+          "req_id": "c",
+          "path": "1.c",
+          "text": "Give TWO examples of specific hazards that you may encounter in Scouting, risks that they create, and the harm that they could cause."
+        },
+        {
+          "req_id": "d",
+          "path": "1.d",
+          "text": "Using TWO examples agreed to by your counselor, explain how risks can be eliminated, reduced, or managed."
         }
       ],
       "subrequirement_mode": {
@@ -52,7 +62,7 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Explain common causes of and prevention of home injuries.",
+          "text": "Explain common causes and prevention of home injuries.",
           "resources": [
             {
               "title": "Seven Common Home Injuries (website)",
@@ -82,7 +92,7 @@
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Explain common causes of and prevention of home fires.",
+          "text": "Explain common causes and prevention of home fires.",
           "resources": [
             {
               "title": "5 Most Common Causes of House Fires (website)",
@@ -93,11 +103,11 @@
         {
           "req_id": "d",
           "path": "2.d",
-          "text": "Using the Home Safety Checklist in the Safety merit badge pamphlet, or one approved by your counselor, inspect your home or a similar building for hazards with an adult. Review your checklist and findings with your counselor.",
+          "text": "Using the Home Safety Checklist linked in the Safety merit badge or one approved by your counselor, inspect your home or a similar building for hazards with an adult. Review your checklist and findings with your counselor.",
           "resources": [
             {
               "title": "Home Safety Checklist (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Home%20Safety%20Checklists%20%231%20%23%202%2001%202026.pdf"
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Home%20Safety%20Checklists%20%231%20%23%202_OCT2026.pdf"
             }
           ]
         },
@@ -119,23 +129,30 @@
         {
           "req_id": "f",
           "path": "2.f",
-          "text": "Develop a family emergency action plan for evacuation because of weather or other natural disasters that occur in your area. Using a checklist in the Safety merit badge pamphlet or one approved by your counselor, assemble or inspect an emergency supplies kit. Explain to your counselor how a family would use the plan and the kit supplies in an emergency.",
+          "text": "Discuss emergency situations when a family should shelter in place and when a family should evacuate their home.",
           "resources": [
             {
-              "title": "Checklist for a Family Emergency Evacuation Kit (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Family%20Emergency%20Kit%20Checklist%2001%202026.pdf"
-            },
-            {
               "title": "Wildfire Evacuation Planning (video)",
-              "url": "https://youtu.be/EOXSpBkH6zE?si=TgfY5UUhvGwcB8SP"
+              "url": "https://youtu.be/EOXSpBkH6zE"
             },
             {
-              "title": "How to Shelter in Place (video)",
+              "title": "How To Shelter in Place (video)",
               "url": "https://youtu.be/4NbejEMQ6cg"
             },
             {
               "title": "Evacuation Planning (website)",
               "url": "https://www.ready.gov/evacuation"
+            }
+          ]
+        },
+        {
+          "req_id": "g",
+          "path": "2.g",
+          "text": "Using the Family Disaster Kit Checklist linked in the Safety merit badge or one approved by your counselor, assemble or inspect an emergency supplies kit for evacuation or sheltering in place. Explain to your counselor how a family would use the kit supplies in an emergency.",
+          "resources": [
+            {
+              "title": "Family Disaster Kit Checklist (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Family%20Disaster%20Kit%20Checklist_Oct2026.pdf"
             }
           ]
         }
@@ -245,12 +262,12 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Safeguarding Youth. Do the following:",
+      "text": "Safeguarding Youth. Discuss the following with your parent or guardian:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Discuss Scouting America's Safeguarding Youth guidelines that adults and Scouts must follow so that everyone is safe at Scouting activities.",
+          "text": "Scouting America's Youth Protection and Barriers to Abuse policies that adults and Scouts must follow so that everyone is safe at Scouting activities",
           "resources": [
             {
               "title": "Youth Protection Policies (video)",
@@ -261,7 +278,7 @@
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Discuss with your counselor what situations and behaviors would prompt you to Recognize, Resist, and Report a possible abuse situation.",
+          "text": "What situations and behaviors would prompt you to Recognize, Resist, and Report a possible abuse situation",
           "resources": [
             {
               "title": "Personal Safety Awareness (website)",
@@ -272,7 +289,7 @@
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Discuss how you, other Scouts, leaders, and anyone can report situations suspicious for abuse through the Scouts First Helpline and other means.",
+          "text": "How you, other Scouts, leaders, and anyone can report situations that seem suspicious through the Scouts First Helpline and other means",
           "resources": [
             {
               "title": "When Bullying Becomes Serious (website)",
@@ -292,12 +309,12 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Safety from Assault. Explain how to avoid or prevent:",
+      "text": "Safety from Assault. Discuss with your parents how being aware of your surroundings and other practices can help you avoid or prevent assault:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Assault on a street",
+          "text": "On a street",
           "resources": [
             {
               "title": "Muggers Reveal How They Target Their Victims (video)",
@@ -308,12 +325,12 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Assault at a restaurant event"
+          "text": "At a party or on a date"
         },
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Sexual assault at a party or on a date"
+          "text": "At school or at work"
         }
       ],
       "subrequirement_mode": {
@@ -398,12 +415,16 @@
           "text": "How bullying, texting, and sharing photos can become crimes",
           "resources": [
             {
-              "title": "When Bullying Becomes a Crime (video)",
-              "url": "https://youtu.be/d9qpM85HhuM"
+              "title": "It's About Respect—Photo Permission (video)",
+              "url": "https://youtu.be/ldO7B98zi14"
             },
             {
-              "title": "Cyber-Bullying Facts—Top 10 Forms of Cyber Bullying (video)",
-              "url": "https://youtu.be/0Xo8N9qlJtk"
+              "title": "It's About Respect—Body Shaming (video)",
+              "url": "https://youtu.be/YOl-6hijjKg"
+            },
+            {
+              "title": "Their Name (PDF)",
+              "url": "https://doh.wa.gov/sites/default/files/legacy/Documents/2900/971-NonDOH-TheirName11x17.pdf"
             }
           ]
         }
@@ -415,7 +436,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Travel Safety. Explain guidelines for traveling safely:",
+      "text": "Travel Safety. Explain how being aware of your surroundings and other practices can help you travel safely:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -431,59 +452,114 @@
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "In a friend's car or truck",
+          "text": "As a hiker on a wilderness trail",
           "resources": [
             {
-              "title": "Passenger Responsibilities for Safety (website)",
-              "url": "https://www.fmins.com/blog/how-to-be-a-better-passenger/"
+              "title": "Backcountry Safety (video)",
+              "url": "https://home.nps.gov/media/video/view.htm?id=1BB33C00-022F-3F79-DEBC4FBE51956CEA"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "In a rideshare vehicle",
+          "text": "As a bicycle rider",
           "resources": [
             {
-              "title": "Rideshare Safety Tips (website)",
-              "url": "https://riskadvisory.ucsf.edu/tips-stay-safe-while-ridesharing"
-            },
-            {
-              "title": "Ride-Sharing Safety (video)",
-              "url": "https://youtu.be/3ElQynt6rV4?si=ZqpLU9aEY7P2SzLY"
+              "title": "Biking Safely (website w/ video)",
+              "url": "https://www.nhtsa.gov/bicycle-safety/learn-bike-safely"
             }
           ]
         },
         {
           "req_id": "d",
           "path": "8.d",
-          "text": "On a bus",
+          "text": "As a car or truck driver, including avoiding",
           "resources": [
             {
-              "title": "Riding a Bus Safely (video)",
-              "url": "https://youtu.be/fbsDdX7auRo?si=KB3o4EPoNUeZc2xQ"
+              "title": "Teen Driving (website w/ video)",
+              "url": "https://www.nhtsa.gov/road-safety/teen-driving"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "8.d.1",
+              "text": "Road rage",
+              "resources": [
+                {
+                  "title": "Speeding and Agressive Drivers (website w/ video)",
+                  "url": "https://www.nhtsa.gov/risky-driving/speeding"
+                }
+              ]
             },
             {
-              "title": "How to Ride a Bus Safely (video)",
-              "url": "https://youtu.be/YiI8bnDwkcE"
+              "req_id": "2",
+              "path": "8.d.2",
+              "text": "Driving while fatigued, distracted, or under the influence of alcohol, drugs, or herbal supplements",
+              "resources": [
+                {
+                  "title": "Drowsy Driving (website w/ video)",
+                  "url": "https://www.nhtsa.gov/risky-driving/drowsy-driving"
+                },
+                {
+                  "title": "Put the Phone Away or Pay (website w/ video)",
+                  "url": "https://www.nhtsa.gov/campaign/distracted-driving"
+                },
+                {
+                  "title": "Drive Sober or Get Pulled Ove (website w/ video)",
+                  "url": "https://www.nhtsa.gov/campaign/drive-sober-or-get-pulled-over"
+                },
+                {
+                  "title": "Drive High, Get a DUI (website w/ video)",
+                  "url": "https://www.nhtsa.gov/campaign/drive-high-dui"
+                }
+              ]
             }
-          ]
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
         },
         {
           "req_id": "e",
           "path": "8.e",
-          "text": "On a subway or train",
+          "text": "As a passenger in a friend's car or truck",
           "resources": [
             {
-              "title": "How to Ride a Train Safely (video)",
-              "url": "https://youtu.be/5w2X_16tuK4"
+              "title": "Passenger Responsibilites for Safety (website)",
+              "url": "https://www.fmins.com/blog/how-to-be-a-better-passenger/"
             }
           ]
         },
         {
           "req_id": "f",
           "path": "8.f",
-          "text": "On a commercial airplane",
+          "text": "As a passenger in a rideshare vehicle"
+        },
+        {
+          "req_id": "g",
+          "path": "8.g",
+          "text": "As a passenger on a bus, subway, or train",
+          "resources": [
+            {
+              "title": "Riding a Bus Safely (video)",
+              "url": "https://youtu.be/fbsDdX7auRo"
+            },
+            {
+              "title": "How To Ride a Bus Safely (video)",
+              "url": "https://youtu.be/YiI8bnDwkcE"
+            },
+            {
+              "title": "How To Ride a Train Safely (video)",
+              "url": "https://youtu.be/5w2X_16tuK4"
+            }
+          ]
+        },
+        {
+          "req_id": "h",
+          "path": "8.h",
+          "text": "As a passenger on a commercial airplane",
           "resources": [
             {
               "title": "Air Travel Do Not Do's (video)",
@@ -499,11 +575,108 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Careers. Do ONE of the following:",
+      "text": "Aquatics Safety. Explain the following to your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "9.a",
+          "text": "How Scouting America's Safe Swim Defense helps keep Scouts safe during swimming activities and how they eliminate, reduce, or manage risk",
+          "resources": [
+            {
+              "title": "Safe Swim Defense (website)",
+              "url": "https://www.scouting.org/health-and-safety/gss/gss02"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "9.b",
+          "text": "How Scouting America's Safety Afloat helps keep Scouts safe during boating activities and how they eliminate, reduce, or manage risk",
+          "resources": [
+            {
+              "title": "Safety Afloat (website)",
+              "url": "https://www.scouting.org/health-and-safety/safety-moments/safety-afloat/"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "10",
+      "path": "10",
+      "text": "Weather Safety. Explain how to eliminate, reduce, or manage risks associated with the following hazardous weather conditions:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "10.a",
+          "text": "Extreme cold",
+          "resources": [
+            {
+              "title": "Extreme Cold (website)",
+              "url": "https://www.weather.gov/safety/cold"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "10.b",
+          "text": "Extreme heat",
+          "resources": [
+            {
+              "title": "Heat Safety (website)",
+              "url": "https://www.weather.gov/safety/heat"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "10.c",
+          "text": "Flooding",
+          "resources": [
+            {
+              "title": "Turn Around Don't Drown® (website w/ video)",
+              "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "10.d",
+          "text": "Lightning storms",
+          "resources": [
+            {
+              "title": "When Thunder Roars, Go Indoors (website)",
+              "url": "https://www.weather.gov/safety/lightning-safety"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "10.e",
+          "text": "Tornadoes",
+          "resources": [
+            {
+              "title": "Tornado Safety (website)",
+              "url": "https://www.weather.gov/safety/tornado"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "11",
+      "path": "11",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "11.a",
           "text": "Explore careers related to Safety merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
@@ -518,8 +691,8 @@
         },
         {
           "req_id": "b",
-          "path": "9.b",
-          "text": "Explore how you could use knowledge and skills related to safety to pursue a hobby, lifestyle, or service as a volunteer. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursue this.",
+          "path": "11.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Volunteers in Mountain Rescue (video)",
@@ -527,7 +700,7 @@
             },
             {
               "title": "Safety Tips for Serving as Park Volunteer (video)",
-              "url": "https://youtu.be/ZlgAJHEWmeg?si=-sKGTI3ErflGOuA_"
+              "url": "https://youtu.be/ZlgAJHEWmeg"
             },
             {
               "title": "Safety as a Passion (website)",

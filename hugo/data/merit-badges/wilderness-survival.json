@@ -6,229 +6,59 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Wilderness%20Survival.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Hazards and First Aid. Do the following:",
+      "text": "Hazards, Risks, and First Aid. Explain the following to your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Show or explain first aid for, and prevention of, injuries and conditions that could occur in backcountry settings, including:",
-          "subrequirements": [
+          "text": "The hazards and risks that you are most likely to encounter while participating in a wilderness survival incident or training",
+          "resources": [
             {
-              "req_id": "1",
-              "path": "1.a.1",
-              "text": "Dehydration",
-              "resources": [
-                {
-                  "title": "Dehydration: Hiking in the Desert (video)",
-                  "url": "https://youtu.be/X-N7fALUncM?si=IduV7YMg2FgPfvHv"
-                },
-                {
-                  "title": "Symptoms, and Treatment of Dehydration (website)",
-                  "url": "https://www.cedars-sinai.org/health-library/diseases-and-conditions/d/dehydration.html"
-                }
-              ]
+              "title": "Preventative Search and Rescue (website w/ video)",
+              "url": "https://www.nps.gov/media/video/view.htm?id=D254F4A6-BB33-4F9C-827C-F7D0BD5213B9"
             },
             {
-              "req_id": "2",
-              "path": "1.a.2",
-              "text": "Heatstroke",
-              "resources": [
-                {
-                  "title": "Diagnosis and Treatment of Heat Stroke (video)",
-                  "url": "https://youtu.be/PpHM4DfPZQU"
-                }
-              ]
-            },
-            {
-              "req_id": "3",
-              "path": "1.a.3",
-              "text": "Hypothermia",
-              "resources": [
-                {
-                  "title": "Recognize the \"Umbles\" and Avoid Hypothermia (video)",
-                  "url": "https://youtu.be/aDAqWLpHXXU"
-                },
-                {
-                  "title": "Hypothermia (video)",
-                  "url": "https://youtu.be/my6JB41apTw"
-                },
-                {
-                  "title": "C.O.L.D. Guidelines for Staying Warm (website)",
-                  "url": "https://www.scouting.org/health-and-safety/safety-moments/winter-activity/"
-                }
-              ]
-            },
-            {
-              "req_id": "4",
-              "path": "1.a.4",
-              "text": "Shock",
-              "resources": [
-                {
-                  "title": "Shock (video)",
-                  "url": "https://youtu.be/BLfFYFr7sWY"
-                },
-                {
-                  "title": "Shock and Bleeding (video)",
-                  "url": "https://youtu.be/V4R9GSah93g?si=1QtB6-fDOoselWfZ"
-                }
-              ]
-            },
-            {
-              "req_id": "5",
-              "path": "1.a.5",
-              "text": "Blisters",
-              "resources": [
-                {
-                  "title": "How to Prevent and Treat Blisters (website)",
-                  "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters"
-                }
-              ]
-            },
-            {
-              "req_id": "6",
-              "path": "1.a.6",
-              "text": "Eye injuries",
-              "resources": [
-                {
-                  "title": "5 Ways To Safely Remove Something Stuck In Your Eye (video)",
-                  "url": "https://youtu.be/uJFZPFsHcCE?si=Of3K05cQ2-6Fesii"
-                }
-              ]
-            },
-            {
-              "req_id": "7",
-              "path": "1.a.7",
-              "text": "Ankle and knee sprains",
-              "resources": [
-                {
-                  "title": "First Aid for Ankle Sprains (video)",
-                  "url": "https://youtu.be/yrvqNh2q6Tc"
-                },
-                {
-                  "title": "Knee Sprains (website)",
-                  "url": "https://my.clevelandclinic.org/health/diseases/knee-sprain"
-                }
-              ]
-            },
-            {
-              "req_id": "8",
-              "path": "1.a.8",
-              "text": "Bug bites of chiggers, ticks, mosquitoes, and biting gnats",
-              "resources": [
-                {
-                  "title": "Chiggers 101 (video)",
-                  "url": "https://youtu.be/d6hneOG2RLA"
-                },
-                {
-                  "title": "Preventng and Treating Tick Bites (website)",
-                  "url": "https://www.aad.org/public/everyday-care/injured-skin/bites/remove-a-tick"
-                },
-                {
-                  "title": "Preventing and Treating Mosquito Bites (website)",
-                  "url": "https://www.aad.org/public/everyday-care/injured-skin/bites/prevent-treat-bug-bites"
-                },
-                {
-                  "title": "Biting Gnats (video)",
-                  "url": "https://youtu.be/QazaIwbtZHs?si=Vh6h3kct40JOQtKj"
-                }
-              ]
-            },
-            {
-              "req_id": "9",
-              "path": "1.a.9",
-              "text": "Bee stings",
-              "resources": [
-                {
-                  "title": "How to Treat a Bee Sting (video)",
-                  "url": "https://www.youtube.com/watch?v=01Po5RTNfhs"
-                }
-              ]
-            },
-            {
-              "req_id": "10",
-              "path": "1.a.10",
-              "text": "Bites of spiders",
-              "resources": [
-                {
-                  "title": "Black Widow and Brown Recluse Spider Bites (video)",
-                  "url": "https://youtu.be/fiV2bYzWH-o"
-                },
-                {
-                  "title": "Black Widow vs. Brown Recluse Spider Bites (video)",
-                  "url": "https://www.youtube.com/watch?v=cfh7XOc_hgc"
-                }
-              ]
-            },
-            {
-              "req_id": "11",
-              "path": "1.a.11",
-              "text": "Sting of a scorpion",
-              "resources": [
-                {
-                  "title": "Scorpion Stings—Symptoms and Causes (website)",
-                  "url": "https://www.mayoclinic.org/diseases-conditions/scorpion-stings/symptoms-causes/syc-20353859"
-                }
-              ]
-            },
-            {
-              "req_id": "12",
-              "path": "1.a.12",
-              "text": "Bite of a wild mammal",
-              "resources": [
-                {
-                  "title": "Treatment of Animal and Human Bites (video)",
-                  "url": "https://youtu.be/RSJzuk226RI?si=NU3LP-a1tzgH43gf"
-                }
-              ]
-            },
-            {
-              "req_id": "13",
-              "path": "1.a.13",
-              "text": "Bite of a venomous snake",
-              "resources": [
-                {
-                  "title": "Venomous Snake Bites (website)",
-                  "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites"
-                }
-              ]
+              "title": "Don't Get Carried Away (website w/ video)",
+              "url": "https://www.nps.gov/media/video/view.htm?id=F942423E-615E-4E76-8998-CA92E679C247"
             }
-          ],
-          "subrequirement_mode": {
-            "type": "all"
-          }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain how the Scout Basic Essentials address hazards of survival situations and are basic to a survival kit.",
+          "text": "What you can do to eliminate, reduce, or manage these risks",
           "resources": [
             {
-              "title": "The 10 Scout Basic Outdoor Essentials (website)",
-              "url": "https://scoutlife.org/outdoors/outdoorarticles/6976/scout-outdoor-essentials-checklist/"
-            },
-            {
-              "title": "Checklist for a Wilderness Survival Kit (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Wilderness%20Survival/Checklist%20for%20a%20Wilderness%20Survival%20Kit.pdf"
+              "title": "Risk Assessment (website)",
+              "url": "https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/risk-assessments/"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Explain how a trip plan could help prevent a wilderness survival situation.",
+          "text": "Select FOUR injuries that are most likely to occur during a wilderness survival incident or training and demonstrate to your counselor that you know how to apply effective first aid for each of them.",
           "resources": [
             {
-              "title": "How to Plan an Adventure | Plan a Camping Trip (video)",
-              "url": "https://youtu.be/79WYqkiExZU?si=sXXRKQGVE-ZNkU1p"
+              "title": "Understanding Limb Injuries: Strains, Sprains, Dislocations, Fractures (video)",
+              "url": "https://youtu.be/qi0YYFt5RCY"
             },
             {
-              "title": "Importance of a Float Plan (website)",
-              "url": "https://www.boatsmartexam.com/knowledge-base/article/using-a-trip-plan/"
+              "title": "Heat Exhaustion (website)",
+              "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion"
+            },
+            {
+              "title": "Severe Bleeding/Shock (website)",
+              "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
+            },
+            {
+              "title": "Hypothermia (website)",
+              "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia"
             }
           ]
         }
@@ -240,6 +70,38 @@
     {
       "req_id": "2",
       "path": "2",
+      "text": "First Aid and Scout Essentials Kits. Using checklists linked in the Wilderness Survival merit badge or ones approved by your counselor, assemble or inspect the following kits. Show how you could use the items in these kits during wilderness survival training:",
+      "resources": [
+        {
+          "title": "Personal, Family, and Troop First Aid Kit Checklist (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist%20Version%20Oct%202026.pdf"
+        }
+      ],
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "2.a",
+          "text": "A personal first-aid kit"
+        },
+        {
+          "req_id": "b",
+          "path": "2.b",
+          "text": "A Scout Essentials kit",
+          "resources": [
+            {
+              "title": "Scout Essentials (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Scout%20Essentials%20Oct26.pdf"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "3",
+      "path": "3",
       "text": "Priorities for Survival. Explain the importance of each of the seven priorities of survival in a wilderness location.",
       "resources": [
         {
@@ -249,42 +111,36 @@
       ]
     },
     {
-      "req_id": "3",
-      "path": "3",
-      "text": "Avoiding Panic. Describe ways to avoid panic and to maintain a high level of morale when lost, and explain why this is important.",
-      "resources": [
-        {
-          "title": "Lost? Stop Panic & Think Clearly. (video)",
-          "url": "https://youtu.be/_mt0BtDDImU"
-        },
-        {
-          "title": "Box Breathing | The Breathing Exercise Used By Navy SEALs (video)",
-          "url": "https://youtu.be/UC6HUrneIWI"
-        }
-      ]
-    },
-    {
       "req_id": "4",
       "path": "4",
-      "text": "First Aid Kits. Put together a personal first aid kit and a personal survival kit. Show how items in the kits are used.",
-      "resources": [
+      "text": "Avoiding Panic. Do the following:",
+      "subrequirements": [
         {
-          "title": "Personal Family Troop First Aid Kit Checklist (PDF)",
-          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Wilderness%20Survival/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist.pdf"
+          "req_id": "a",
+          "path": "4.a",
+          "text": "Describe ways to avoid panic and to maintain a high level of morale when lost and explain why this is important.",
+          "resources": [
+            {
+              "title": "Lost? Stop Panic & Think Clearly. (video)",
+              "url": "https://youtu.be/_mt0BtDDImU"
+            }
+          ]
         },
         {
-          "title": "First Aid Kit Checklists (website)",
-          "url": "https://scoutlife.org/video-audio/4937/first-aid-kit-buying-guide/"
-        },
-        {
-          "title": "Scout Basic Essentials for Wilderness Survival (website)",
-          "url": "https://troopleader.scouting.org/program-features/wilderness-survival/information/"
-        },
-        {
-          "title": "Survival Kit List (PDF)",
-          "url": "https://assets.kalkomey.com/hunter/pdfs/maine-survival-kit.pdf"
+          "req_id": "b",
+          "path": "4.b",
+          "text": "Explain how to manage hyperventilation associated with stress.",
+          "resources": [
+            {
+              "title": "Box Breathing | The Breathing Exercise Used By Navy SEALs (video)",
+              "url": "https://youtu.be/UC6HUrneIWI"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
     },
     {
       "req_id": "5",
@@ -318,15 +174,7 @@
               "resources": [
                 {
                   "title": "Building Fire in the Rain (video)",
-                  "url": "https://youtu.be/MmHkiHeoI3U?si=Q306ujTfQ3V2QHP4"
-                },
-                {
-                  "title": "Staying Warm and Dry in Wind and Rain (video)",
-                  "url": "https://youtu.be/t9NLAIxlWgE?si=prPrtr-kxSBLOsOH"
-                },
-                {
-                  "title": "Camping in the Rain (video)",
-                  "url": "https://www.youtube.com/watch?v=jzTHvpgHqCo"
+                  "url": "https://youtu.be/MmHkiHeoI3U"
                 }
               ]
             },
@@ -386,21 +234,6 @@
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Explain how to protect yourself from bears and raccoons.",
-          "resources": [
-            {
-              "title": "Preventing and Managing Bear Encounters (video)",
-              "url": "https://youtu.be/SHZ-prhA7E0"
-            },
-            {
-              "title": "Keeping Raccoons Away from your Campsite (video)",
-              "url": "https://youtu.be/SO1Ax9sBU6I"
-            }
-          ]
-        },
-        {
-          "req_id": "d",
-          "path": "5.d",
           "text": "Describe how to build or find survival shelters in a forest or in snow.",
           "resources": [
             {
@@ -414,12 +247,12 @@
           ]
         },
         {
-          "req_id": "e",
-          "path": "5.e",
+          "req_id": "d",
+          "path": "5.d",
           "text": "Improvise a natural shelter. For the purpose of this demonstration, use techniques that have little negative impact on the environment. Spend a night in your shelter.",
           "resources": [
             {
-              "title": "How to Build a Survival Shelter (video)",
+              "title": "How To Build a Survival Shelter (video)",
               "url": "https://youtu.be/wTQqrECMkPE"
             }
           ]
@@ -443,42 +276,115 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Signaling. Do the following:",
+      "text": "Emergency Signaling. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Explain and show how lost or stranded Scouts could send signals to attract the attention of ground, airborne, or water search teams.",
+          "text": "Explain the importance of contrast, such as noise, motion, light, color, and shape, in drawing attention for emergency signaling.",
           "resources": [
-            {
-              "title": "How To Signal for Ground Rescue (video)",
-              "url": "https://youtu.be/X8j5NC7Bqq4"
-            },
             {
               "title": "Master the Art of Wilderness Rescue Signals (video)",
               "url": "https://youtu.be/KTl1mdJ59sc"
-            },
-            {
-              "title": "Distress Signals for Water Emergencies (video)",
-              "url": "https://youtu.be/0Y4pG_mN7Ek"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Demonstrate how to use a signal mirror.",
-          "resources": [
+          "text": "Discuss and show how lost or stranded Scouts could send signals to, and respond to signals from,",
+          "subrequirements": [
             {
-              "title": "How to Use a Signal Mirror (video)",
-              "url": "https://www.youtube.com/shorts/kYN46GuZmpE"
+              "req_id": "1",
+              "path": "7.b.1",
+              "text": "A ground search team",
+              "resources": [
+                {
+                  "title": "How To Signal for Ground Rescue (video)",
+                  "url": "https://youtu.be/X8j5NC7Bqq4"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "7.b.2",
+              "text": "An aircraft or drone search team",
+              "resources": [
+                {
+                  "title": "Wilderness Survival: Signal Mirrors—Improvised (video)",
+                  "url": "https://youtu.be/c4YFlsxCkog?t=99s"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "7.b.3",
+              "text": "A water search team",
+              "resources": [
+                {
+                  "title": "Distress Signals for Water Emergencies (video)",
+                  "url": "https://youtu.be/0Y4pG_mN7Ek"
+                }
+              ]
             }
-          ]
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
         },
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Describe from memory five ground-to-air signals and tell what they mean."
+          "text": "Discuss and show how lost or stranded Scouts could send distress signals using:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "7.c.1",
+              "text": "A cellphone from a remote location",
+              "resources": [
+                {
+                  "title": "How To Signal for Ground Rescue (video)",
+                  "url": "https://youtu.be/X8j5NC7Bqq4"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "7.c.2",
+              "text": "A Personal Locator Beacon (PLB)",
+              "resources": [
+                {
+                  "title": "What Happens When I Activate My Beacon? (video)",
+                  "url": "https://youtu.be/y0FgfIUtMSw"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "d",
+          "path": "7.d",
+          "text": "Show how items from a Scout Essentials kit could be used for signaling.",
+          "resources": [
+            {
+              "title": "Scout Essentials (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Scout%20Essentials%20Oct26.pdf"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "7.e",
+          "text": "Explain what SOS means.",
+          "resources": [
+            {
+              "title": "Talk With the Hand (website)",
+              "url": "https://www.arrl.org/files/file/Morse/Talk_With_The_Hand_1.pdf"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -503,17 +409,23 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Food. Explain why it usually is not wise to eat wild plants or wildlife in a wilderness survival situation."
+      "text": "Food. Explain why eating wild plants or animals in a wilderness survival situation is dangerous.",
+      "resources": [
+        {
+          "title": "How To Test if a Plant is Poisonous (video)",
+          "url": "https://youtu.be/CMmPMg8hIyA"
+        }
+      ]
     },
     {
       "req_id": "10",
       "path": "10",
-      "text": "Careers. Do ONE of the following:",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "10.a",
-          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
               "title": "Wilderness Jobs (website)",
@@ -522,13 +434,17 @@
             {
               "title": "Unusual Careers in the Wilderness (video)",
               "url": "https://www.youtube.com/shorts/dgSaYZ8xhRw"
+            },
+            {
+              "title": "Forestry and Conservation Workers (website)",
+              "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/forest-and-conservation-workers.htm"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "10.b",
-          "text": "Explore how you could use knowledge and skills from the Wilderness Survival merit badge to pursue a hobby or to serve as volunteer. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursue this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Ultralight Backpacking (website)",

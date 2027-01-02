@@ -1,10 +1,10 @@
 import {
   box,
+  careers,
   grid,
   line,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -429,25 +429,6 @@ const plan: WorksheetPlan = {
       tick("Included at least one demonstration or hands-on activity"),
     ],
   },
-  "9.a": threeCareers(3, "9a"),
-  "9.b": {
-    prompt: "Who there would you like to swap places with for a day?",
-    fields: [
-      line("Business or organization you visited (9b)"),
-      {
-        kind: "grid",
-        label: "Work roles (9b)",
-        rows: 4,
-        cols: [
-          { name: "Role", w: 0.9 },
-          { name: "What they do", w: 1.3 },
-          { name: "How they learned it: degrees or certifications", w: 1.5 },
-        ],
-        lines: 2.4,
-      },
-      tick("Visited the business or organization"),
-      shared,
-    ],
-  },
+  "9": careers(),
 };
 export default plan;

@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Reading.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Using a Library. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -31,18 +31,18 @@
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Learn how to search for material using a library's card catalog or computerized catalog by author, title, and subject.",
+          "text": "Learn how to search for material using a library's online database by author, title, and keyword.",
           "resources": [
             {
-              "title": "How to Use a Card Catalog (video)",
-              "url": "https://youtu.be/bBoBFioGVJc?si=W5X75XCeu-dxS8if"
+              "title": "How To Search for Books and Media (video)",
+              "url": "https://youtu.be/H7v0RisaRBs"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "In a library, search the card catalog or computerized catalog for six books of four different types, such as poetry, fiction, nonfiction, and biographies.",
+          "text": "In a library, search the online database for six books of four different types, such as poetry, fiction, nonfiction, and biographies.",
           "resources": [
             {
               "title": "Locating a Book in a Library (video)",
@@ -74,7 +74,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do the following:",
+      "text": "Expanding Your Reading. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -104,19 +104,19 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Read four different types of books, such as poetry, fiction, nonfiction, or biographies. Do one of the following for each book you have read:",
+      "text": "Critical Reading. Read four different types of books, such as poetry, fiction, nonfiction, or biographies. Do one of the following for each book you have read:",
       "resources": [
         {
           "title": "Every Book Genre Explained (video)",
-          "url": "https://youtu.be/aPVgS3CI5SU?si=OkVFctCrfbNYCegr"
+          "url": "https://youtu.be/aPVgS3CI5SU"
         },
         {
           "title": "Literary Genres: Nonfiction (video)",
-          "url": "https://youtu.be/mQINQAxu-5k?si=dNoZJStT4sCeK5NA"
+          "url": "https://youtu.be/mQINQAxu-5k"
         },
         {
-          "title": "How to Get Into Poetry as a Beginner (video)",
-          "url": "https://youtu.be/G5GUUgHVruQ?si=Vb-wmUTGtTSsRvDN"
+          "title": "How To Get Into Poetry as a Beginner (video)",
+          "url": "https://youtu.be/G5GUUgHVruQ"
         }
       ],
       "subrequirements": [
@@ -126,12 +126,12 @@
           "text": "Write a review of the book. Include what you liked and/or didn't like about the book. Include whether you would recommend this book, and if so, who might enjoy reading it.",
           "resources": [
             {
-              "title": "How to Write a Book Review (video)",
+              "title": "How To Write a Book Review (video)",
               "url": "https://youtu.be/IhYF3v3zTeo"
             },
             {
-              "title": "How to Write a Book Review (12 Steps) (video)",
-              "url": "https://youtu.be/BJfKSm0VpuU?si=IsukhqXWGXupIMa1"
+              "title": "How To Write a Book Review (12 Steps) (video)",
+              "url": "https://youtu.be/BJfKSm0VpuU"
             }
           ]
         },
@@ -149,10 +149,10 @@
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "Give a book talk to your class, troop, or patrol.",
+          "text": "Give a book talk to your class, troop, patrol, or other group approved by your counselor.",
           "resources": [
             {
-              "title": "How to Do a Book Talk (video)",
+              "title": "How To Do a Book Talk (video)",
               "url": "https://youtu.be/XoHzONEs5Uw"
             }
           ]
@@ -166,18 +166,18 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Read a nonfiction book or magazine that teaches you how to do something like cooking, wood-building projects, video game design, science experiments, knot-tying, etc. With your counselor's and parent or guardian's permission, complete a project from the book. Share your experience with your counselor. Reading a merit badge pamphlet will not count toward completing this requirement.",
+      "text": "Obtaining New Skills. Read a nonfiction book or magazine that teaches you how to do something like cooking, wood-building projects, video game design, science experiments, knot-tying, etc. With your counselor's and parent or guardian's permission, complete a project from the book. Share your experience with your counselor. Reading a merit badge pamphlet will not count toward completing this requirement.",
       "resources": [
         {
-          "title": "How to Improve Reading Comprehension (video)",
-          "url": "https://youtu.be/3nLX0CjMO-Q?si=4SNTBq8jqKAhZioe"
+          "title": "How To Improve Reading Comprehension (video)",
+          "url": "https://youtu.be/3nLX0CjMO-Q"
         }
       ]
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Read about the world around you from any two sources: books, magazines, newspapers, the internet (with your parent or guardian's permission), field manuals, etc. Topics may include Scouting, sports, environmental problems, politics, social issues, current events, nature, religion, etc. Discuss what you have learned with your counselor.",
+      "text": "Exploring the World. Read about the world around you from any two sources: books, magazines, newspapers, the internet (with your parent or guardian's permission), field manuals, etc. Topics may include Scouting, sports, environmental problems, politics, social issues, current events, nature, religion, etc. Discuss what you have learned with your counselor.",
       "resources": [
         {
           "title": "Summarizing Main Ideas (video)",
@@ -192,7 +192,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "With your counselor's and parent or guardian's permission, choose ONE of the following activities and devote at least four hours of service to that activity. Discuss your participation with your counselor.",
+      "text": "Reading Service Project. With your counselor's and parent or guardian's permission, choose ONE of the following activities and devote at least four hours of service to that activity. Discuss your participation with your counselor.",
       "subrequirements": [
         {
           "req_id": "a",
@@ -230,11 +230,11 @@
         {
           "req_id": "d",
           "path": "6.d",
-          "text": "Organize a book swap in your troop, school, or place of worship.",
+          "text": "Organize a book swap in your troop, school, place of worship, or other location approved by your counselor.",
           "resources": [
             {
               "title": "Host a Book Swap Party (video)",
-              "url": "https://youtu.be/jRX9vZqx4AI?si=IViwsmilodCCMP7L"
+              "url": "https://youtu.be/jRX9vZqx4AI"
             }
           ]
         },
@@ -258,7 +258,17 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Identify three career opportunities that would use skills and knowledge in reading. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career."
+      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+      "resources": [
+        {
+          "title": "Careers for English Majors (video)",
+          "url": "https://youtu.be/CkF9OnmITRM"
+        },
+        {
+          "title": "How To Become a Librarian (video)",
+          "url": "https://youtu.be/Qyo-7Zz4RLU"
+        }
+      ]
     }
   ]
 }

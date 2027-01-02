@@ -18,5 +18,6 @@
   {{- else -}}
     {{- $out = printf "Part of the %s: [%s](%s)" $name $guide.Title (partial "llms/page-url.md" $guide) -}}
   {{- end -}}
+  {{- with partial "merit-badges/edition-notice.md" (dict "slug" .File.ContentBaseName "page" $) }}{{ $out = printf "%s\n\n%s" $out . }}{{ end -}}
 {{- end -}}
 {{- return $out -}}

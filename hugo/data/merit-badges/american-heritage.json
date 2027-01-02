@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/American%20Heritage.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -31,7 +31,7 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Select two individuals from American history, one a political leader (a president, senator, etc.) and the other a private citizen (a writer, religious leader, etc.). Find out about each person's accomplishments and compare the contributions each has made to America's heritage."
+          "text": "Select two individuals from American history, one a political leader (a president, senator, etc.) and the other a private citizen (a writer, religious leader, scientist, inventor, etc.). Find out about each person's accomplishments and compare the contributions each has made to America's heritage."
         },
         {
           "req_id": "b",
@@ -83,6 +83,17 @@
         {
           "req_id": "b",
           "path": "3.b",
+          "text": "Compare how two different news or historical sources describe the same event or issue. Discuss with your counselor how to verify facts, recognize bias, and explain how this connects to historical perspectives.",
+          "resources": [
+            {
+              "title": "Red Flags of Bias—How To Spot Bias When Evaluating Written Sources (video)",
+              "url": "https://youtu.be/DX4_JtlHyls"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "3.c",
           "text": "For the following, describe its adoption, tell about any changes since its adoption, and explain how each one continues to influence Americans today: the flag, the Pledge of Allegiance, the Great Seal of the United States, the motto, and the national anthem.",
           "resources": [
             {
@@ -104,8 +115,8 @@
           ]
         },
         {
-          "req_id": "c",
-          "path": "3.c",
+          "req_id": "d",
+          "path": "3.d",
           "text": "Research your family's history. Find out how various events and situations in American history affected your family. If your family immigrated to America, tell the reasons why. Share what you find with your counselor.",
           "resources": [
             {
@@ -172,6 +183,17 @@
               "url": "https://www.nps.gov/subjects/nationaltrailssystem/national-historic-trails.htm"
             }
           ]
+        },
+        {
+          "req_id": "f",
+          "path": "4.f",
+          "text": "Visit a site or digital archive that preserves American heritage and discuss how both physical and digital preservation protect history.",
+          "resources": [
+            {
+              "title": "The Importance of the National Archives in Preserving U.S. History (video)",
+              "url": "https://youtu.be/LActoR07kIE"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -187,7 +209,7 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Watch two motion pictures (with the approval and permission of your counselor and parent or guardian) that are set in some period of American history. Describe to your counselor how accurate each film is with regard to the historical events depicted and also with regard to the way the characters are portrayed.",
+          "text": "Watch two movies (with the approval and permission of your counselor and parent or guardian) that are set in some period of American history. Describe to your counselor how accurate each film is with regard to the historical events depicted and also with regard to the way the characters are portrayed.",
           "resources": [
             {
               "title": "Gettysburg (1993) Official Trailer (video)",
@@ -236,6 +258,11 @@
               "url": "https://youtu.be/60KNGajRk5Y"
             }
           ]
+        },
+        {
+          "req_id": "d",
+          "path": "5.d",
+          "text": "Create a project that expresses an aspect of American heritage—such as a poster, photo essay, short video, podcast, or artwork—that reflects a local, family, or national story. Share your project with your patrol or troop and your counselor and explain how it connects to American traditions or values."
         }
       ],
       "subrequirement_mode": {
@@ -246,17 +273,39 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Discuss with your counselor the career opportunities in American heritage. Pick one that interests you and explain how to prepare for this career. Discuss what education and training are required for this career.",
-      "resources": [
+      "text": "Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "Top 10 Highest Paying Jobs for History Major (video)",
-          "url": "https://youtu.be/rHjavLMAj38"
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Top 10 Highest Paying Jobs for History Major (video)",
+              "url": "https://youtu.be/rHjavLMAj38"
+            },
+            {
+              "title": "What Can You Do With That History Degree? (website)",
+              "url": "https://www.historians.org/resource/what-can-you-do-with-that-history-degree/"
+            }
+          ]
         },
         {
-          "title": "What Can You Do With That History Degree? (website)",
-          "url": "https://www.historians.org/resource/what-can-you-do-with-that-history-degree/"
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Become a Citizen Archivist (website)",
+              "url": "https://www.archives.gov/citizen-archivist"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

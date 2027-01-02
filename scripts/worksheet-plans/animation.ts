@@ -1,8 +1,9 @@
 import {
   box,
+  careers,
   draw,
+  hobby,
   line,
-  pickedCareer,
   split,
   talk,
   tick,
@@ -66,9 +67,7 @@ const plan: WorksheetPlan = {
       "What is the first thing your audience will see? What has changed by the end?",
     fields: [
       ...sketches("Technique 1"),
-      tick(
-        "Planned it using thumbnail sketches and/or layout drawings, on paper or in an animation program",
-      ),
+      tick("Planned it using thumbnail sketches and/or layout drawings"),
     ],
   },
   "3.a.2": { fields: [tick("Created it")] },
@@ -112,6 +111,7 @@ const plan: WorksheetPlan = {
       tick("Discussed both with counselor"),
     ],
   },
-  "5": pickedCareer(),
+  "5.a": careers(undefined, "5a"),
+  "5.b": hobby(),
 };
 export default plan;

@@ -1,10 +1,11 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -175,6 +176,7 @@ const plan: WorksheetPlan = {
     prompt: "Which way does the fitting turn as it goes on?",
     fields: [tick("Applied pipe thread tape properly to a pipe or connector")],
   },
-  "7": threeCareers(),
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -67,7 +69,6 @@ const plan: WorksheetPlan = {
     optionPages: true,
     fields: [tick("Worked under the supervision of an experienced adult")],
   },
-
   // Option A: Ice Skating
   "2.a.1": {
     prompt: "What would you want a faster skater near you to do?",
@@ -153,7 +154,6 @@ const plan: WorksheetPlan = {
     fields: [box("Safety in an ice-skating race", 4)],
   },
   "2.a.14": { fields: [tick("Performed a hockey stop")] },
-
   // Option B: Roller Skating
   "2.b.1": {
     prompt: "What would you want a faster skater near you to do?",
@@ -228,7 +228,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   // Option C: In-Line Skating
   "2.c.1": {
     prompt: "Who else uses the places where people skate?",
@@ -319,7 +318,6 @@ const plan: WorksheetPlan = {
       tick("Demonstrated at least one of them"),
     ],
   },
-
   // Option D: Skateboarding
   "2.d.1": {
     prompt: "What might people have built the first skateboards from?",
@@ -437,5 +435,7 @@ const plan: WorksheetPlan = {
       tick("Demonstrated three skateboarding tricks from these types"),
     ],
   },
+  "3.a": careers(undefined, "3a"),
+  "3.b": hobby(),
 };
 export default plan;

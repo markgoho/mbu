@@ -1,7 +1,8 @@
 import {
   box,
+  careers,
   grid,
-  line,
+  hobby,
   n,
   split,
   talk,
@@ -195,16 +196,7 @@ const plan: WorksheetPlan = {
       "What would you like your collection to look like five years from now?",
     fields: [talk("your future plans for the collection", 2)],
   },
-  "7": {
-    prompt:
-      "Who gets paid to find, study, protect, show or sell things that people collect?",
-    fields: [
-      box("Career opportunities in collecting", 2),
-      line("The one you picked"),
-      split(["Education", "Training", "Experience"], 4),
-      box("Why this profession might interest you", 2),
-      tick("Discussed with counselor"),
-    ],
-  },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

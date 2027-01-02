@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Public Service",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -143,7 +143,7 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Obtain a copy of the Scout Annual Health and Medical Record and discuss the importance of the form including information on immunizations, allergies, medications, health history, and medical examinations to providing first aid at Scouting events.",
+          "text": "Obtain a copy of the Scout Annual Health and Medical Record and discuss the importance of the form—including information on immunizations, allergies, medications, health history, and medical examinations to providing first aid at Scouting events.",
           "resources": [
             {
               "title": "Scout Health Forms (website)",
@@ -154,7 +154,7 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Using checklists provided in the First Aid merit badge pamphlet or ones approved by your counselor, do the following:",
+          "text": "Using checklists linked in the First Aid merit badge or ones approved by your counselor, do the following:",
           "resources": [
             {
               "title": "Personal, Family, and Troop First Aid Kit Checklist (PDF)",
@@ -185,7 +185,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Wounds with No External Bleeding. Describe the symptoms and signs of, show first aid for, and explain prevention of these wounds:",
+      "text": "Wounds with No External Bleeding. Describe the signs and symptoms of, show first aid for, and explain prevention of these wounds:",
       "resources": [
         {
           "title": "The Science of Skin (video)",
@@ -197,7 +197,7 @@
         },
         {
           "title": "How Wounds Heal (video)",
-          "url": "https://youtu.be/7qgyBZFaIds?si=cQfOGccpFn-nXeYR"
+          "url": "https://youtu.be/7qgyBZFaIds"
         }
       ],
       "subrequirements": [
@@ -484,7 +484,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Bleeding Wounds. Describe the symptoms and signs of, show first aid for, and explain prevention of these wounds:",
+      "text": "Bleeding Wounds. Describe the signs and symptoms of, show first aid for, and explain prevention of these wounds:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -542,7 +542,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Breathing Emergencies. Describe the symptoms and signs of, show first aid for, and explain prevention of these conditions affecting breathing:",
+      "text": "Breathing Emergencies. Describe the signs and symptoms of, show first aid for, and explain prevention of these conditions affecting breathing:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -627,7 +627,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Loss of Consciousness. Describe the symptoms and signs of, show first aid for, and explain prevention of these conditions causing loss of consciousness:",
+      "text": "Loss of Consciousness. Describe the signs and symptoms of, show first aid for, and explain prevention of these conditions causing loss of consciousness:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -731,10 +731,10 @@
           "resources": [
             {
               "title": "What Happens During a Heart Attack (video)",
-              "url": "https://youtu.be/3_PYnWVoUzM?si=FlnFcSGpYJuxGIo5"
+              "url": "https://youtu.be/3_PYnWVoUzM"
             },
             {
-              "title": "Heart Attack vs. Cardiac Arrest (video)",
+              "title": "Heart Attack vs Cardiac Arrest (video)",
               "url": "https://youtu.be/psx-QcxL1A8"
             }
           ]
@@ -742,11 +742,11 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Describe the symptoms and signs of a heart attack and first aid for this condition.",
+          "text": "Describe the signs and symptoms of a heart attack and first aid for this condition.",
           "resources": [
             {
-              "title": "Symptoms & Signs of a Heart Attack in Women & Men (video)",
-              "url": "https://youtu.be/jouwrfr7_S0?si=By1f--Oq9UPUcHkd"
+              "title": "Signs & Symptoms of a Heart Attack in Women & Men (video)",
+              "url": "https://youtu.be/jouwrfr7_S0"
             }
           ]
         },
@@ -837,22 +837,22 @@
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Describe the symptoms and signs of and first aid for a muscle strain, a muscle tear, and a tendon rupture.",
+          "text": "Describe the signs and symptoms of and first aid for a muscle strain, a muscle tear, and a tendon rupture.",
           "resources": [
             {
               "title": "Muscle Strains and Tears (video)",
-              "url": "https://www.youtube.com/watch?v=IM7BIO_kdk8"
+              "url": "https://youtu.be/IM7BIO_kdk8"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Describe the symptoms and signs of, and potential complications of, a sprain, a fracture, and a dislocation.",
+          "text": "Describe the signs and symptoms of, and potential complications of, a sprain, a fracture, and a dislocation.",
           "resources": [
             {
               "title": "Fractures and Dislocations (video)",
-              "url": "https://www.youtube.com/watch?v=sPzXAVNVJr0"
+              "url": "https://youtu.be/sPzXAVNVJr0"
             }
           ]
         },
@@ -966,11 +966,11 @@
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Describe the symptoms and signs of, relationships between, possible complications of, and prevention of head, neck, and back injuries.",
+          "text": "Describe the signs and symptoms of, relationships between, possible complications of, and prevention of head, neck, and back injuries.",
           "resources": [
             {
               "title": "Head, Neck, and Spine Injuries (video)",
-              "url": "https://youtu.be/x-YYjkokQ6U?si=m2OLxLuy7hoS7Yiq"
+              "url": "https://youtu.be/x-YYjkokQ6U"
             },
             {
               "title": "Assessing a Head Injury (video)",
@@ -981,7 +981,7 @@
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Describe the symptoms and signs of and first aid for a concussion.",
+          "text": "Describe the signs and symptoms of and first aid for a concussion.",
           "resources": [
             {
               "title": "What Is a Concussion? (video)",
@@ -1050,7 +1050,7 @@
         {
           "req_id": "c",
           "path": "10.c",
-          "text": "By yourself and with a partner, demonstrate how to transport a person from a smoke-filled room.",
+          "text": "By yourself and with a partner, demonstrate how to transport a person from a smoke-filled room. Note: If you find yourself in a fire emergency or smoke-filled room, get yourself out as quickly and safely as possible and wait for trained rescuers to arrive.",
           "resources": [
             {
               "title": "Fire and EMS Training | Moving a Victim | Moving a Patient (video)",
@@ -1088,7 +1088,7 @@
     {
       "req_id": "11",
       "path": "11",
-      "text": "Heat- and Cold-Related Conditions. Describe the symptoms and signs of, show first aid for, and explain prevention of these conditions associated with exertion and/or heat or cold exposure:",
+      "text": "Heat- and Cold-Related Conditions. Describe the signs and symptoms of, show first aid for, and explain prevention of these conditions associated with exertion and/or heat or cold exposure:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -1242,7 +1242,7 @@
     {
       "req_id": "13",
       "path": "13",
-      "text": "Miscellaneous Conditions. Describe the symptoms and signs of, show first aid for, and explain prevention of the following conditions:",
+      "text": "Miscellaneous Conditions. Describe the signs and symptoms of, show first aid for, and explain prevention of the following conditions:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -1335,7 +1335,7 @@
     {
       "req_id": "14",
       "path": "14",
-      "text": "With guidance from your counselor, develop a plan to teach a first-aid skill or topic using the EDGE method. Discuss your skill, topic, and plan with your counselor, and then teach your skill or topic to your family or to one or more Scouts.",
+      "text": "Teaching First Aid. With guidance from your counselor, develop a plan to teach a first-aid skill or topic using the EDGE method. Discuss your skill, topic, and plan with your counselor, and then teach your skill or topic to your family or to one or more Scouts.",
       "resources": [
         {
           "title": "The Teaching EDGE: The Best Way To Teach Someone a New Skill (website)",
@@ -1346,7 +1346,7 @@
     {
       "req_id": "15",
       "path": "15",
-      "text": "Do ONE of the following:",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",

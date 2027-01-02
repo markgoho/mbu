@@ -7,16 +7,16 @@
   "category": "Conservation",
   "eagle_group": "environment",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Environmental_Science.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Describe the meaning of environmental science in your own words. Explain how you think we can use science to understand, conserve, and improve our environment.",
+      "text": "Describe Environmental Science. Describe the meaning of environmental science in your own words. Explain how you think we can use science to understand, conserve, and improve our environment.",
       "resources": [
         {
           "title": "What Is Environmental Science? (video)",
-          "url": "https://www.youtube.com/watch?v=kB0JA7jsqMw"
+          "url": "https://youtu.be/kB0JA7jsqMw"
         }
       ]
     },
@@ -61,7 +61,7 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Make notes about the living, nonliving (e.g., rocks), and formerly living components. Include information about interactions among the components, including the food chain, predators, native species, and invasive species, and identify how human activities have affected the ecosystem."
+          "text": "Make notes about the living, nonliving (e.g., rocks), and formerly living components. Include information about interactions among these components—food chains, predators, native and invasive species. Identify how human activities have affected the ecosystem."
         }
       ],
       "subrequirement_mode": {
@@ -252,26 +252,26 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Do research on one endangered species found in your state. Learn about its natural habitat, why it is endangered, what is being done to preserve it, and how many individual species are left in the wild. Prepare a 100-word report about the species and include a drawing or photo. Present your report to your patrol or troop.",
+          "text": "Do research on one endangered species found in your state. Learn about its natural habitat, why it is endangered, what is being done to preserve it, and how many individual species are left in the wild. Prepare a 100-word report about the species and include a drawing or photo. Present your report during a Scouting activity or an event approved by your counselor.",
           "resources": [
             {
               "title": "Endangered Species by US State (video)",
-              "url": "https://www.youtube.com/watch?v=uhj1WmVdi3o"
+              "url": "https://youtu.be/uhj1WmVdi3o"
             },
             {
               "title": "Are Endangered Species Worth Saving? (video)",
-              "url": "https://www.youtube.com/watch?v=h5eTqjzQZDY"
+              "url": "https://youtu.be/h5eTqjzQZDY"
             },
             {
               "title": "Saving Threatened Plants (video)",
-              "url": "https://www.youtube.com/watch?v=ZCUw8M6Z33g"
+              "url": "https://youtu.be/ZCUw8M6Z33g"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Do research on one species that was endangered or threatened but that has now recovered. Learn about how the species recovered, and what its new status is. Prepare a 100-word report on the species and include a drawing or photo. Present your report to your patrol or troop.",
+          "text": "Do research on one species that was endangered or threatened but that has now recovered. Learn about how the species recovered and what its new status is. Prepare a 100-word report on the species and include a drawing or photo. Present your report during a Scouting activity or an event approved by your counselor.",
           "resources": [
             {
               "title": "10 Success Stories (video)",
@@ -294,19 +294,19 @@
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "With your parent or guardian and counselor's approval, work with a natural resource professional to identify a completed project that has been designed to improve the habitat for a threatened or endangered species in your area. Visit the site and report on what you saw to your patrol or troop.",
+          "text": "With your parent or guardian and counselor's approval, work with a natural resource professional to identify a completed project that has been designed to improve the habitat for a threatened or endangered species in your area. Visit the site and present your report during a Scouting activity or an event approved by your counselor.",
           "resources": [
             {
               "title": "Butterfly Habitat Restoration (video)",
-              "url": "https://www.youtube.com/watch?v=YDIdFnXXA84"
+              "url": "https://youtu.be/YDIdFnXXA84"
             },
             {
               "title": "Fisheries Habitat Restoration (video)",
-              "url": "https://www.youtube.com/watch?v=uMvM0yZbQSA"
+              "url": "https://youtu.be/uMvM0yZbQSA"
             },
             {
               "title": "Everglades Restoration (video)",
-              "url": "https://www.youtube.com/watch?v=98d8p49XJGM"
+              "url": "https://youtu.be/98d8p49XJGM"
             }
           ]
         }
@@ -447,53 +447,53 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Invasive Species. In your community or camp, investigate two invasive plant or animal species. Learn where the species originated, how they were transported to this ecosystem, their life history, how they are spread, how they impact the native ecosystem, and the recommended means to eradicate or control their spread. Discuss what you learned with your counselor.",
+      "text": "Invasive Species Investigation. In your community or camp, investigate two invasive plant or animal species. Learn where the species originated, how they were transported to this ecosystem, their life history, how they are spread, how they impact the native ecosystem, and the recommended means to eradicate or control their spread. Discuss what you learned with your counselor.",
       "resources": [
         {
           "title": "The Threat of Invasive Species (video)",
-          "url": "https://youtu.be/spTWwqVP_2s?si=BvTcJGLLBgrSN65U"
+          "url": "https://youtu.be/spTWwqVP_2s"
         },
         {
           "title": "Why We Don't Kill Off Invasive Species (video)",
-          "url": "https://youtu.be/TNfIGtZ3k1Q?si=eut02ofY2iwczIP-"
+          "url": "https://youtu.be/TNfIGtZ3k1Q"
         }
       ]
     },
     {
       "req_id": "10",
       "path": "10",
-      "text": "Identify the environmental impact topics that would need to be addressed for a construction project such as building a house, adding a new building to your Scout camp, or one you create on your own that is approved by your counselor. Evaluate the purpose and benefit of the proposed project, alternatives (including a no-action alternative), and any environmental consequences. Discuss with your counselor.",
+      "text": "Environmental Impact Study. Identify the environmental impact topics that would need to be addressed for a construction project such as building a house, adding a new building to your Scout camp, or one you create on your own that is approved by your counselor. Evaluate the purpose and benefit of the proposed project, alternatives (including a no-action alternative), and any environmental consequences. Discuss with your counselor.",
       "resources": [
         {
           "title": "What Is an EIA? (video)",
-          "url": "https://www.youtube.com/watch?v=V7W3l1Qgj-0"
+          "url": "https://youtu.be/V7W3l1Qgj-0"
         },
         {
           "title": "EIA issues (video)",
-          "url": "https://www.youtube.com/watch?v=RWtT0EfhNsE"
+          "url": "https://youtu.be/RWtT0EfhNsE"
         },
         {
-          "title": "EIAs-Key to Sustainable Development (video)",
-          "url": "https://www.youtube.com/watch?v=aznhAlo8rJo"
+          "title": "EIAs—Key to Sustainable Development (video)",
+          "url": "https://youtu.be/aznhAlo8rJo"
         }
       ]
     },
     {
       "req_id": "11",
       "path": "11",
-      "text": "Identify three career opportunities that would use skills and knowledge in the environmental science field. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
+      "text": "Environmental Career Opportunities Research. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
       "resources": [
         {
           "title": "EnvSci Future Careers (video)",
-          "url": "https://www.youtube.com/watch?v=PrOPITyZPaU"
+          "url": "https://youtu.be/PrOPITyZPaU"
         },
         {
           "title": "What Do Environmental Engineers Do? (video)",
-          "url": "https://youtu.be/k2epvAUEdCI?si=ZNkpdjKI880p7xdf"
+          "url": "https://youtu.be/k2epvAUEdCI"
         },
         {
           "title": "What Do Environmental Scientists Do? (video)",
-          "url": "https://www.youtube.com/watch?v=c5xGwhaNxi4"
+          "url": "https://youtu.be/c5xGwhaNxi4"
         }
       ]
     }

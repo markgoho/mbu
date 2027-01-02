@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Programming.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -110,7 +110,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Intellectual Property. Do the following:",
+      "text": "Intellectual Property. Explain the following to your counselor:",
       "resources": [
         {
           "title": "Intellectual Property Handout (PDF)",
@@ -121,36 +121,24 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Explain the four types of intellectual property used to protect computer programs.",
-          "resources": [
-            {
-              "title": "Four Different Types of Intellectual Property (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Programming/Req4-IP.docx"
-            }
-          ]
+          "text": "The four types of intellectual property used to protect computer programs"
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Describe the difference between licensing and owning software.",
-          "resources": [
-            {
-              "title": "The Difference Between Licensing and Owning Software (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Programming/Req4-IP.docx"
-            }
-          ]
+          "text": "The difference between licensing and owning software"
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Describe the differences between freeware, open source, and commercial software, and why it is important to respect the terms of use of each.",
+          "text": "The differences between freeware, open source, and commercial software, and why it is important to respect the terms of use of each",
           "resources": [
             {
-              "title": "Open Source VS Commercial Software (video)",
-              "url": "https://www.youtube.com/watch?v=SdW5pnha9kg"
+              "title": "Open Source vs Commercial Software (video)",
+              "url": "https://youtu.be/SdW5pnha9kg"
             },
             {
-              "title": "Free VS Open Source Software (website)",
+              "title": "Free vs Open Source Software (website)",
               "url": "https://www.geeksforgeeks.org/software-engineering/difference-between-free-software-and-open-source-software/"
             }
           ]
@@ -213,7 +201,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Careers. Do ONE of the following:",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "resources": [
         {
           "title": "Careers Handout (PDF)",
@@ -247,7 +235,17 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this."
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "How Software Engineers, Developers, and Designers Can Volunteer Their Skills (podcast)",
+              "url": "https://youtu.be/HfABu4aCI3U"
+            },
+            {
+              "title": "Programming As a Hobby (website)",
+              "url": "https://400hobbies.com/programming/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

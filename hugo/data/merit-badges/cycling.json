@@ -7,7 +7,7 @@
   "category": "Sports",
   "eagle_group": "fitness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "notes": [
     "Requirements in this merit badge are to be completed using a manually-powered cycle. Use of electric or hybrid-electric bikes is not permitted."
   ],
@@ -15,7 +15,7 @@
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do the following:",
+      "text": "Cycling Hazards. Do the following:",
       "resources": [
         {
           "title": "Hazards, Prevention, and First Aid | Produced by Scouting America (video)",
@@ -26,22 +26,63 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor the most likely hazards you may encounter while participating in cycling activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards. Explain to your counselor how to ride predictably, be conspicuous, think ahead, and ride ready.",
+          "text": "Identify four situations that could happen during a bike ride in which a rider may become injured, sick, or unable to continue safely. For each of these situations, explain to your counselor what may have caused it, how it could have been prevented, what you could do to help or provide treatment, and when emergency medical services may be needed.",
           "resources": [
             {
-              "title": "Avoiding Road Hazards (video)",
-              "url": "https://www.youtube.com/watch?v=dcRpBP9WvKg"
+              "title": "Hazards, Prevention, and First Aid | Produced by Scouting America (video)",
+              "url": "https://vimeo.com/1125028263"
+            },
+            {
+              "title": "First Aid for Mountain Bikers (video)",
+              "url": "https://youtu.be/oPCWzECMD_4"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Show that you know first aid for injuries or illnesses that could occur while cycling, including cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites, and snakebite. Explain to your counselor why you should be able to identify the poisonous plants and poisonous animals that are found in your area.",
+          "text": "Describe to your counselor the current or forecast weather conditions under which you should not start a ride, conditions that should be approached with awareness and caution, and conditions where a ride should be stopped immediately to seek shelter.",
           "resources": [
             {
-              "title": "First Aid Guide for Mountain Bikers (video)",
-              "url": "https://www.youtube.com/watch?v=oPCWzECMD_4"
+              "title": "Shelter From Lightning (video)",
+              "url": "https://youtu.be/p4V1eFa1vxw"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "1.c",
+          "text": "Explain the importance of wearing a properly sized and adjusted helmet while riding. Discuss with your counselor the other clothing and safety-related gear that is appropriate for the type of cycling you plan to do.",
+          "resources": [
+            {
+              "title": "Fitting a Bike Helmet (video)",
+              "url": "https://youtu.be/hLlXswx0VvQ"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "1.d",
+          "text": "Explain what should be carried on each ride or available in the riding area, including items for hydration, nutrition, protection from the elements, repair tools, and first aid supplies.",
+          "resources": [
+            {
+              "title": "What to Take on a Bike Ride (website)",
+              "url": "https://www.rei.com/learn/expert-advice/basic-cycling-checklist.html"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "1.e",
+          "text": "Explain to your counselor how you will ride predictably, be conspicuous, think ahead, and ride ready.",
+          "resources": [
+            {
+              "title": "Bicycle Safer Journey (video)",
+              "url": "https://youtu.be/XMj_95C5ihk"
+            },
+            {
+              "title": "Avoiding Road Hazards (video)",
+              "url": "https://youtu.be/dcRpBP9WvKg"
             }
           ]
         }
@@ -53,33 +94,50 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Describe your state and local laws concerning bicycles. Discuss what is the same and what is different from laws applying to motor vehicles. Explain where and how you should ride on roads and streets to include lane position, changing lanes, making left and right turns, and riding through intersections.",
-      "resources": [
+      "text": "State and Local Bike Laws. Do the following:",
+      "subrequirements": [
         {
-          "title": "Bicycle Laws and Safe Road Riding | Produced by Scouting America (video)",
-          "url": "https://vimeo.com/1125028107"
+          "req_id": "a",
+          "path": "2.a",
+          "text": "Discuss with your counselor the state and local laws in your area concerning bicycles. Describe what is the same and what is different from laws that apply to motor vehicles.",
+          "resources": [
+            {
+              "title": "Bicycle Laws and Safe Road Riding (video)",
+              "url": "https://vimeo.com/1125028107"
+            }
+          ]
         },
         {
-          "title": "Rules of the Road (video)",
-          "url": "https://youtu.be/-Jp0SSAeCiY"
+          "req_id": "b",
+          "path": "2.b",
+          "text": "Explain the lane or trail markings and signage in the areas where you will ride.",
+          "resources": [
+            {
+              "title": "Rules of the Road (video)",
+              "url": "https://youtu.be/-Jp0SSAeCiY"
+            }
+          ]
+        },
+        {
+          "req_id": "c",
+          "path": "2.c",
+          "text": "Explain proper etiquette toward hikers and other cyclists, including when to yield the right-of-way.",
+          "resources": [
+            {
+              "title": "Trail Etiquette (website)",
+              "url": "https://www.tfnu.org/trail-etiquette/"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Explain the importance of wearing the right clothing and gear while cycling, including a properly sized and fitted helmet. Know the Scouting America Bike Safety Guidelines.",
-      "resources": [
-        {
-          "title": "Fitting a Bike Helmet (video)",
-          "url": "https://www.youtube.com/watch?v=hLlXswx0VvQ"
-        }
-      ]
-    },
-    {
-      "req_id": "4",
-      "path": "4",
-      "text": "Using a bicycle safety checklist, clean and adjust a bicycle and present it to your counselor for inspection. Do the following:",
+      "text": "Equipment. Clean and adjust your bicycle and present it to your counselor for inspection. Include the following:",
       "resources": [
         {
           "title": "Bicycle Safety Checklist (PDF)",
@@ -90,78 +148,82 @@
           "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Cycling/Bicycle%20Safety%20Checklist%20%28fillable%29.pdf"
         },
         {
-          "title": "Checklist, Maintenance, and Inspection | Produced by Scouting America (video)",
+          "title": "Checklist, Maintenance, and Inspection (video)",
           "url": "https://vimeo.com/1125028194"
+        },
+        {
+          "title": "5 Things to Check Before Every Bike Ride (website)",
+          "url": "https://scoutlife.org/features/169458/5-things-to-check-before-every-bike-ride/"
         }
       ],
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "4.a",
-          "text": "Show points that should be checked regularly to make sure the bicycle is safe to ride.",
+          "path": "3.a",
+          "text": "Explain how to determine proper saddle height and show how to adjust the saddle for proper fit.",
           "resources": [
             {
-              "title": "5 Things to Check Before Every Bike Ride (website)",
-              "url": "https://scoutlife.org/features/169458/5-things-to-check-before-every-bike-ride/"
+              "title": "Finding and Fitting the Right Bike (video)",
+              "url": "https://youtu.be/dsM9brngVmc"
+            },
+            {
+              "title": "How to Set Your Bicycle Seat Height (video)",
+              "url": "https://youtu.be/jh5Zv6Dcn6k"
             }
           ]
         },
         {
           "req_id": "b",
-          "path": "4.b",
-          "text": "Show how to adjust the saddle and handlebars for a proper fit.",
+          "path": "3.b",
+          "text": "Show all points that require regular lubrication.",
           "resources": [
             {
-              "title": "Bike Tips: Finding and Fitting the Right Bike (video)",
-              "url": "https://www.youtube.com/watch?v=dsM9brngVmc&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=6"
-            },
-            {
-              "title": "How to Set Your Bicycle Seat Height (video)",
-              "url": "https://www.youtube.com/watch?v=jh5Zv6Dcn6k"
+              "title": "Bicycle Lubrication (website)",
+              "url": "https://www.trekchicago.com/how-to/bicycle-lubrication-pg130.htm"
             }
           ]
         },
         {
           "req_id": "c",
-          "path": "4.c",
-          "text": "Show how to adjust brakes and gear shifting (derailleurs).",
+          "path": "3.c",
+          "text": "Explain the type of brakes on your bicycle and how to adjust them.",
           "resources": [
             {
-              "title": "Bike Tips: Proper Shifting Technique (video)",
-              "url": "https://www.youtube.com/watch?v=7kc-CHtlQyM&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=7"
+              "title": "Types of Bike Brakes (website)",
+              "url": "https://www.bikeberry.com/blogs/learning-center/different-types-of-bicycle-brakes-a-comprehensive-guide"
             }
           ]
         },
         {
           "req_id": "d",
-          "path": "4.d",
-          "text": "Show all points that need regular lubrication."
+          "path": "3.d",
+          "text": "Show how to determine the correct tire pressure, and confirm that the tires are properly inflated.",
+          "resources": [
+            {
+              "title": "Tire Pressure (video)",
+              "url": "https://youtu.be/W1ikuRf9aOo"
+            }
+          ]
         },
         {
           "req_id": "e",
-          "path": "4.e",
-          "text": "Show how to repair a flat by removing the tire, replacing or patching the tube, and remounting the tire.",
+          "path": "3.e",
+          "text": "Demonstrate how to repair a flat by removing a tire, replacing or patching a tube, and remounting the tire.",
           "resources": [
             {
-              "title": "Changing a Tire with Disc Brakes | Produced by Scouting America (video)",
+              "title": "Changing a Tire with Disc Brakes (video)",
               "url": "https://vimeo.com/1125028160"
             },
             {
-              "title": "Changing a Tire with Caliper Brakes | Produced by Scouting America (video)",
+              "title": "Changing a Tire with Caliper Brakes (video)",
               "url": "https://vimeo.com/1125028134"
             }
           ]
         },
         {
           "req_id": "f",
-          "path": "4.f",
-          "text": "Show that the bicycle meets local laws.",
-          "resources": [
-            {
-              "title": "Rules of the Road (video)",
-              "url": "https://www.youtube.com/watch?v=-Jp0SSAeCiY"
-            }
-          ]
+          "path": "3.f",
+          "text": "Explain any requirements for lights and/or reflectors on your bike. If they are needed, show that they are in working order."
         }
       ],
       "subrequirement_mode": {
@@ -169,38 +231,35 @@
       }
     },
     {
-      "req_id": "5",
-      "path": "5",
-      "text": "Demonstrate basic bicycle handling skills to your counselor, to include how to properly mount your bicycle, starting and stopping (to include emergency stops), riding in a straight line, turning, shifting gears, scanning, and signaling.",
+      "req_id": "4",
+      "path": "4",
+      "text": "Basic Skills. Demonstrate basic bicycle handling skills to your counselor, including properly mounting your bicycle, starting and stopping, riding in a straight line, shifting gears (if your bike has gears), turning, scanning for traffic or hazards, and signaling.",
       "resources": [
         {
-          "title": "Mastering Handling Basic Bicycle Handling Skills | Produced by Scouting America (video)",
+          "title": "Mastering Basic Bike Handling Skills (video)",
           "url": "https://vimeo.com/1125028294"
         },
         {
-          "title": "Bicycle Safer Journey (video)",
-          "url": "https://youtu.be/XMj_95C5ihk"
-        },
-        {
-          "title": "Bike Riding Safety (video)",
-          "url": "https://youtu.be/nf5WQXFvrkk"
+          "title": "Proper Shifting Technique (video)",
+          "url": "https://youtu.be/7kc-CHtlQyM"
         }
       ]
     },
     {
-      "req_id": "6",
-      "path": "6",
-      "text": "Using the Scouting America buddy system, complete all of the requirements for ONE of the following options: Road Biking OR Trail or Mixed Surface Biking.",
+      "req_id": "5",
+      "path": "5",
+      "text": "Select a Cycling Option. Using the Scouting America buddy system, complete the requirements for ONE of the following options: Road Biking OR Mountain Biking OR Mixed-Use Trail, Multi-Surface Path, and/or Street Biking.",
+      "is_option": true,
       "resources": [
         {
-          "title": "The Buddy System in Scouting: Why No Scout Should Go It Alone (website)",
+          "title": "The Buddy System in Scouting (website)",
           "url": "https://www.scoutshop.org/blog/the-buddy-system-in-scouting-why-it-matters-more-than-ever.html"
         }
       ],
       "subrequirements": [
         {
           "req_id": "a",
-          "path": "6.a",
+          "path": "5.a",
           "text": "Option A—Road Biking. Do ALL of the following:",
           "is_option": true,
           "resources": [
@@ -212,60 +271,60 @@
           "subrequirements": [
             {
               "req_id": "1",
-              "path": "6.a.1",
-              "text": "Take a road safety test with your counselor and demonstrate the following:",
+              "path": "5.a.1",
+              "text": "Take a road safety test with your counselor and demonstrate the following road biking skills:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "6.a.1.a",
-                  "text": "On an urban street with light traffic, properly execute a left turn from the center of the street; also demonstrate an alternate left-turn technique used during periods of heavy traffic.",
+                  "path": "5.a.1.a",
+                  "text": "On an urban street with light traffic, properly signal and execute a left turn from the center of the street. Explain how and why you might dismount and cross the street using the pedestrian crosswalk during periods of heavy traffic.",
                   "resources": [
                     {
-                      "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M"
-                    },
-                    {
-                      "title": "Bike Hand Signals (PDF)",
-                      "url": "https://static.nhtsa.gov/nhtsa/downloads/NTI/Responsible_Walk-Bike_Activities/ComboLessons/L3Handouts/8009_HandSignals_122811_v1a.pdf"
+                      "title": "Advanced Techniques for Urban Riding (video)",
+                      "url": "https://vimeo.com/1125028086"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
-                  "path": "6.a.1.b",
-                  "text": "Properly execute a right turn.",
+                  "path": "5.a.1.b",
+                  "text": "Properly signal and execute a right turn.",
                   "resources": [
                     {
-                      "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M"
+                      "title": "Bike Hand Signals (video)",
+                      "url": "https://youtu.be/v_hRsNHlq8M"
+                    },
+                    {
+                      "title": "Biking Hand Signals (PDF)",
+                      "url": "https://static.nhtsa.gov/nhtsa/downloads/NTI/Responsible_Walk-Bike_Activities/ComboLessons/L3Handouts/8009_HandSignals_122811_v1a.pdf"
                     }
                   ]
                 },
                 {
                   "req_id": "c",
-                  "path": "6.a.1.c",
-                  "text": "Demonstrate appropriate actions at a right-turn-only lane when you are continuing straight.",
+                  "path": "5.a.1.c",
+                  "text": "Show appropriate actions when you are continuing straight ahead next to a right-turn-only motor vehicle lane.",
                   "resources": [
                     {
-                      "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M"
+                      "title": "Riding on the Street (video)",
+                      "url": "https://youtu.be/j8zkpZVmyww"
                     }
                   ]
                 },
                 {
                   "req_id": "d",
-                  "path": "6.a.1.d",
+                  "path": "5.a.1.d",
                   "text": "Show proper curbside and road-edge riding. Show how to ride safely along a row of parked cars.",
                   "resources": [
                     {
-                      "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M"
+                      "title": "Riding Along Parked Cars (video)",
+                      "url": "https://youtu.be/MWGeHacCNwI"
                     }
                   ]
                 },
                 {
                   "req_id": "e",
-                  "path": "6.a.1.e",
+                  "path": "5.a.1.e",
                   "text": "Cross railroad tracks properly.",
                   "resources": [
                     {
@@ -281,46 +340,64 @@
             },
             {
               "req_id": "2",
-              "path": "6.a.2",
-              "text": "Avoiding main highways, take two rides of 10 miles each, two rides of 15 miles each, and two rides of 25 miles each. You must make a report of the rides taken. List dates for the routes traveled, and interesting things seen on the ride.",
+              "path": "5.a.2",
+              "text": "On roads approved by your counselor, avoiding main highways, take ALL of the following rides. For each ride, prepare and share with your counselor a report of dates and routes traveled, challenges encountered, and interesting things seen:",
               "resources": [
                 {
-                  "title": "Bikeability Checklist (PDF)",
-                  "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/bikabilitychecklist1.pdf"
-                },
-                {
-                  "title": "MapMyRide (website)",
+                  "title": "Map My Ride (app)",
                   "url": "https://www.mapmyride.com/"
                 }
-              ]
-            },
-            {
-              "req_id": "3",
-              "path": "6.a.3",
-              "text": "After completing requirement (2) for the road biking option, do ONE of the following:",
-              "is_option": true,
+              ],
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "6.a.3.a",
-                  "text": "Lay out on a road map a 50-mile trip. Stay away from main highways. Using your map, make this ride in eight hours or less.",
+                  "path": "5.a.2.a",
+                  "text": "10-mile ride"
+                },
+                {
+                  "req_id": "b",
+                  "path": "5.a.2.b",
+                  "text": "10-mile ride"
+                },
+                {
+                  "req_id": "c",
+                  "path": "5.a.2.c",
+                  "text": "15-mile ride"
+                },
+                {
+                  "req_id": "d",
+                  "path": "5.a.2.d",
+                  "text": "25-mile ride"
+                }
+              ],
+              "subrequirement_mode": {
+                "type": "all"
+              }
+            },
+            {
+              "req_id": "3",
+              "path": "5.a.3",
+              "text": "After completing all of the rides in the previous requirement, do ONE of the following:",
+              "subrequirements": [
+                {
+                  "req_id": "a",
+                  "path": "5.a.3.a",
+                  "text": "Lay out a 50-mile trip on a road map, avoiding main highways. Using your map, complete this ride in eight hours or less.",
                   "resources": [
                     {
-                      "title": "MapMyRide (website)",
-                      "url": "https://www.mapmyride.com/"
+                      "title": "Cycling Route Plan (website)",
+                      "url": "https://cyclingguider.com/guides/cycling-route-plan-water-stops-surface-and-bailouts"
+                    },
+                    {
+                      "title": "Cue Sheets (website)",
+                      "url": "https://betterdays.cc/blog/cue-sheets"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
-                  "path": "6.a.3.b",
-                  "text": "Participate in an organized bike tour of at least 50 miles. Make this ride in eight hours or less. Afterward, use the tour's cue sheet to make a map of the ride.",
-                  "resources": [
-                    {
-                      "title": "Cue Sheets (website)",
-                      "url": "https://lifeisabeautifuldetail.com/blog/cue-sheets"
-                    }
-                  ]
+                  "path": "5.a.3.b",
+                  "text": "Participate in an organized bike tour of at least 50 miles. Make this ride in eight hours or less. Afterward, use the tour's cue sheet to make a map of the ride."
                 }
               ],
               "subrequirement_mode": {
@@ -335,61 +412,91 @@
         },
         {
           "req_id": "b",
-          "path": "6.b",
-          "text": "Option B—Trail or Mixed Surface Biking. Do ALL of the following: Note: These requirements may be completed using a mountain bike or other properly equipped, manually-powered cycle such as a gravel bike, tandem bike, hand-powered bike, recumbent bike, adult tricycle, or adaptive cycle. If a tandem bike is used, the Scout must actively power the cycle in concert with the other rider.",
+          "path": "5.b",
+          "text": "Option B—Mountain Biking. Do ALL of the following:",
           "is_option": true,
           "subrequirements": [
             {
               "req_id": "1",
-              "path": "6.b.1",
-              "text": "Demonstrate the following mountain bike handling skills to your counselor:",
+              "path": "5.b.1",
+              "text": "Take a trail safety test with your counselor and demonstrate the following mountain biking skills:",
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "6.b.1.a",
-                  "text": "Neutral position, ready position, bike body separation (side to side, and forward and back), and body positioning for cornering",
+                  "path": "5.b.1.a",
+                  "text": "Show shifting skills and proper bike and body position for riding uphill and downhill.",
                   "resources": [
                     {
-                      "title": "The Basics of Cornering: Berms and Flat Corners (video)",
-                      "url": "https://youtu.be/UCWu6zXDjXM?si=akxjbkFYRrChevnX"
+                      "title": "Shifting Skills for Mountain Biking (video)",
+                      "url": "https://youtu.be/IxxoU-s-Lws"
                     },
                     {
-                      "title": "Advanced MTB Cornering Techniques: Body Position & Technical Terrain (video)",
-                      "url": "https://www.youtube.com/watch?v=Ammz64zxnhg"
+                      "title": "Steep & Technical Climbs Made Easy With Proper Body Position (video)",
+                      "url": "https://youtu.be/Rd-wFxmXmsM&t=5s"
+                    },
+                    {
+                      "title": "How To Climb Any Hill on Your Mountain Bike (video)",
+                      "url": "https://youtu.be/4knf7exmrAQ"
+                    },
+                    {
+                      "title": "Don't Make These Common Climbing Mistakes (video)",
+                      "url": "https://youtu.be/k6ewOO9rXXY"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
-                  "path": "6.b.1.b",
-                  "text": "Show shifting skills as applicable to climbs and obstacles.",
+                  "path": "5.b.1.b",
+                  "text": "Show proper technique for sharp turns, banked turns, and switchbacks.",
                   "resources": [
                     {
-                      "title": "Shifting Skills for Mountain Biking (video)",
-                      "url": "https://youtu.be/IxxoU-s-Lws"
+                      "title": "Basics of Cornering: Berms and Flats (video)",
+                      "url": "https://youtu.be/UCWu6zXDjXM"
                     }
                   ]
                 },
                 {
                   "req_id": "c",
-                  "path": "6.b.1.c",
-                  "text": "Show proper technique for riding up and down hills, including when you would ride seated, crouched, or standing.",
+                  "path": "5.b.1.c",
+                  "text": "Show proper technique for pumping on rollers and in corners.",
                   "resources": [
                     {
-                      "title": "Make Climbing Easier With Proper Body Position (video)",
-                      "url": "https://youtu.be/aDwqM_ZVSUg?si=5RolaSMGLshbWZzS"
+                      "title": "Advanced MTB Cornering Techniques: Body Position & Technical Terrain (video)",
+                      "url": "https://youtu.be/Ammz64zxnhg"
+                    }
+                  ]
+                },
+                {
+                  "req_id": "d",
+                  "path": "5.b.1.d",
+                  "text": "Show how to safely cross obstacles including logs, rocks, gravel, and roots.",
+                  "resources": [
+                    {
+                      "title": "How To Jump a Log on a Mountain Bike (video)",
+                      "url": "https://youtu.be/Hp_jDNN6XfQ"
                     },
                     {
-                      "title": "Steep & Technical Climbs Made Easy With Proper Gearing & Choice of Line (video)",
-                      "url": "https://youtu.be/Rd-wFxmXmsM"
+                      "title": "How To Navigate Rock Gardens (video)",
+                      "url": "https://youtu.be/arh94o3Qm4Y"
                     },
                     {
-                      "title": "How to Climb Any Hill on Your Mountain Bike (video)",
-                      "url": "https://youtu.be/4knf7exmrAQ?si=SAiTb_g_6TGj9JbW"
+                      "title": "How To Ride Roots (video)",
+                      "url": "https://youtu.be/0CQesh_kN6k"
                     },
                     {
-                      "title": "Don't Make These Common Climbing Mistakes (video)",
-                      "url": "https://youtu.be/k6ewOO9rXXY"
+                      "title": "How To Ride Loose Gravel (video)",
+                      "url": "https://youtu.be/tpLCJLLPTEU"
+                    }
+                  ]
+                },
+                {
+                  "req_id": "e",
+                  "path": "5.b.1.e",
+                  "text": "Explain how to know when a trail is unsuitable for riding or inappropriate for your skill level.",
+                  "resources": [
+                    {
+                      "title": "Mountain Biking Trail Etiquette (video)",
+                      "url": "https://youtu.be/gwYBL2zPYXQ"
                     }
                   ]
                 }
@@ -400,47 +507,97 @@
             },
             {
               "req_id": "2",
-              "path": "6.b.2",
-              "text": "Take a trail safety test with your counselor and demonstrate the following:",
+              "path": "5.b.2",
+              "text": "On mountain biking trails approved by your counselor, take ALL of the following rides. For each ride, prepare and share with your counselor a report of dates and routes traveled, challenges encountered, and interesting things seen:",
+              "resources": [
+                {
+                  "title": "Map My Ride (app)",
+                  "url": "https://www.mapmyride.com/"
+                }
+              ],
               "subrequirements": [
                 {
                   "req_id": "a",
-                  "path": "6.b.2.a",
-                  "text": "Show proper trail etiquette to hikers and other cyclists, including when to yield the right-of-way.",
+                  "path": "5.b.2.a",
+                  "text": "2-mile ride"
+                },
+                {
+                  "req_id": "b",
+                  "path": "5.b.2.b",
+                  "text": "2-mile ride"
+                },
+                {
+                  "req_id": "c",
+                  "path": "5.b.2.c",
+                  "text": "4-mile ride"
+                },
+                {
+                  "req_id": "d",
+                  "path": "5.b.2.d",
+                  "text": "6-mile ride"
+                }
+              ],
+              "subrequirement_mode": {
+                "type": "all"
+              }
+            },
+            {
+              "req_id": "3",
+              "path": "5.b.3",
+              "text": "After completing all of the rides in the previous requirement, lay out a 12-mile ride on a single-track trail map. You may include multiple trail systems or brief sections of dual-track trail if needed. Using your map, complete this ride in eight hours or less.",
+              "resources": [
+                {
+                  "title": "Finding Mountain Biking Trails (app)",
+                  "url": "https://www.mtbproject.com/"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "5.c",
+          "text": "Option C—Mixed-Use Trail, Multi-Surface Path, and/or Street Biking. Do ALL of the following: Note: These requirements may be completed using a properly equipped, manually-powered cycle such as a gravel bike, hybrid bike, tandem bike, hand-powered bike, recumbent bike, adult tricycle, or adaptive cycle. If a tandem bike is used, the Scout must actively power the cycle in concert with the other rider. A mixed-use trail—also known as a shared-use path or multi-use trail—is designed for cyclists, walkers, runners, skateboarders, and people using assistive mobility devices. A multi-surface path is a route that combines two or more distinct types of terrain, such as paved asphalt, crushed gravel, dirt, and occasional rocky or unpaved sections.",
+          "is_option": true,
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "5.c.1",
+              "text": "Take a safety test with your counselor and demonstrate the following biking skills:",
+              "subrequirements": [
+                {
+                  "req_id": "a",
+                  "path": "5.c.1.a",
+                  "text": "Demonstrate correct positioning in a lane or space, correct passing, and how to communicate your intentions to other users ahead of you and behind you.",
                   "resources": [
                     {
-                      "title": "Bike Trail Etiquette (video)",
-                      "url": "https://youtu.be/gwYBL2zPYXQ"
+                      "title": "Sharing Our Trails (website)",
+                      "url": "https://treadlightly.org/tips/sharing-our-trails/"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
-                  "path": "6.b.2.b",
-                  "text": "Demonstrate how to correctly cross an obstacle by either going over the obstacle on your bike or dismounting your bike and crossing over or around the obstacle.",
+                  "path": "5.c.1.b",
+                  "text": "Explain which vehicles or people have the right-of-way when trails or paths cross local streets. Show the safe and correct way to maneuver these areas.",
                   "resources": [
                     {
-                      "title": "How to Jump a Log on a Mountain Bike (video)",
-                      "url": "https://www.youtube.com/watch?v=Hp_jDNN6XfQ"
+                      "title": "WhenTrails Cross Roads (website)",
+                      "url": "https://www.railstotrails.org/trail-building-toolbox/crossings/"
                     }
                   ]
                 },
                 {
                   "req_id": "c",
-                  "path": "6.b.2.c",
-                  "text": "Cross rocks, gravel, and roots properly",
+                  "path": "5.c.1.c",
+                  "text": "Show how to avoid or safely cross obstacles such as roots, rocks, gravel, and curbs.",
                   "resources": [
                     {
-                      "title": "How to Navigate Rock Gardens (video)",
-                      "url": "https://youtu.be/arh94o3Qm4Y"
-                    },
-                    {
-                      "title": "How to Ride Roots (video)",
-                      "url": "https://youtu.be/0CQesh_kN6k?si=74wVP05bl6ylKk8Y"
-                    },
-                    {
-                      "title": "How to Ride Loose Gravel (video)",
-                      "url": "https://youtu.be/tpLCJLLPTEU?si=JbHCyrG-Md-Q4VIU"
+                      "title": "Bikeability Checklist (PDF)",
+                      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/bikabilitychecklist1.pdf"
                     }
                   ]
                 }
@@ -450,39 +607,49 @@
               }
             },
             {
-              "req_id": "3",
-              "path": "6.b.3",
-              "text": "Describe the rules of trail riding, including how to know when a trail is unsuitable for riding.",
+              "req_id": "2",
+              "path": "5.c.2",
+              "text": "On mixed-use trails, multi-surface paths, and/or streets approved by your counselor, take ALL of the following rides. For each ride, prepare and share with your counselor a report of dates and routes traveled, challenges encountered, and interesting things seen:",
               "resources": [
                 {
-                  "title": "Sharing Our Trails (website)",
-                  "url": "https://treadlightly.org/tips/sharing-our-trails/"
+                  "title": "Map My Ride (app)",
+                  "url": "https://www.mapmyride.com/"
+                }
+              ],
+              "subrequirements": [
+                {
+                  "req_id": "a",
+                  "path": "5.c.2.a",
+                  "text": "2-mile ride"
                 },
                 {
-                  "title": "Trail Manners (website)",
-                  "url": "https://www.tfnu.org/trail-etiquette/"
+                  "req_id": "b",
+                  "path": "5.c.2.b",
+                  "text": "2-mile ride"
+                },
+                {
+                  "req_id": "c",
+                  "path": "5.c.2.c",
+                  "text": "5-mile ride"
+                },
+                {
+                  "req_id": "d",
+                  "path": "5.c.2.d",
+                  "text": "8-mile ride"
                 }
-              ]
+              ],
+              "subrequirement_mode": {
+                "type": "all"
+              }
             },
             {
-              "req_id": "4",
-              "path": "6.b.4",
-              "text": "On mountain biking or multi-use trails approved by your counselor, take two rides of 2 miles each, two rides of 5 miles each, and two rides of 8 miles each. You must make a report of the rides taken. List dates for the routes traveled, and interesting things seen.",
+              "req_id": "3",
+              "path": "5.c.3",
+              "text": "After completing all of the rides in the previous requirement, lay out a 22-mile ride on a map. You may use a variety of mixed-use trails, multi-surface paths, and/or streets. Using your map, complete this ride in eight hours or less. Adaptive riders may complete the ride within a 24-hour period.",
               "resources": [
                 {
-                  "title": "MapMyRide (app)",
-                  "url": "https://www.mapmyride.com/"
-                }
-              ]
-            },
-            {
-              "req_id": "5",
-              "path": "6.b.5",
-              "text": "After fulfilling the previous requirement, lay out on a trail map a 22-mile trip. You may include multiple trail systems, if needed. Stay away from main highways. Using your map, complete this ride in one day.",
-              "resources": [
-                {
-                  "title": "MapMyRide (app)",
-                  "url": "https://www.mapmyride.com/"
+                  "title": "Finding The Best Trails (app)",
+                  "url": "https://www.traillink.com/"
                 }
               ]
             }
@@ -490,6 +657,43 @@
           "subrequirement_mode": {
             "type": "all"
           }
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
+    },
+    {
+      "req_id": "6",
+      "path": "6",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "6.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Career as a Bike Shop Owner (video)",
+              "url": "https://youtu.be/7RsAfKeV0O4"
+            },
+            {
+              "title": "Career as a Professional Bike Fitter (video)",
+              "url": "https://www.pbs.org/video/bike-fitter-laura-harris-uwje3a"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "6.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Building Community Through Bikes (video)",
+              "url": "https://www.pbs.org/video/bicycle-collective-building-community-through-bikes-la5yan/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

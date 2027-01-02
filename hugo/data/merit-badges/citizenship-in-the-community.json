@@ -6,31 +6,33 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Citizenship%20in%20the%20Community.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Discuss with your counselor what citizenship in the community means and what it takes to be a good citizen in your community. Discuss the rights, duties, and obligations of citizenship, and explain how you can demonstrate good citizenship in your community, Scouting unit, place of worship, or school.",
+      "text": "Define Citizenship Responsibilities. Discuss with your counselor what citizenship in the community means and what it takes to be a good citizen in your community. Discuss the rights, duties, and obligations of citizenship, and explain how you can demonstrate good citizenship in your community, Scouting unit, place of worship, or school.",
       "resources": [
         {
-          "title": "What is Citizenship? (video)",
+          "title": "What Is Citizenship? (video)",
           "url": "https://vimeo.com/1154745110/47ffbada43"
         },
         {
           "title": "Rights and Responsibilities (video)",
           "url": "https://youtu.be/FWwEMFSY1r0"
-        },
-        {
-          "title": "Responsibilities of the Charter Commission (video)",
-          "url": "https://youtu.be/Bv2XHEcGSOU"
         }
       ]
     },
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do the following:",
+      "text": "Landmarks in your Community. Do the following:",
+      "resources": [
+        {
+          "title": "Responsibilities of the Charter Commission (video)",
+          "url": "https://youtu.be/Bv2XHEcGSOU"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -103,7 +105,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Do the following:",
+      "text": "Attend Local Council Meeting. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -155,7 +157,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Choose an issue that is important to the citizens of your community; then do the following:",
+      "text": "Choose a Community Issue. Choose an issue that is important to the citizens of your community; then do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -165,18 +167,13 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "With your counselor's and a parent or guardian's approval, interview one person from the branch of government you identified in requirement 4(a). Ask what is being done about this issue and how young people can help.",
+          "text": "With your counselor's and a parent or guardian's approval, interview one person from the branch of government you identified in requirement 4(a). Ask what is being done about this issue and how young people can help. Share what you have learned with your counselor.",
           "resources": [
             {
               "title": "Tips and Tricks on Preparing and Conducting an Interview (video)",
               "url": "https://youtu.be/6NG-XCwuWfk"
             }
           ]
-        },
-        {
-          "req_id": "c",
-          "path": "4.c",
-          "text": "Share what you have learned with your counselor."
         }
       ],
       "subrequirement_mode": {
@@ -186,7 +183,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "With the approval of your counselor and a parent or guardian, watch a movie that shows how the actions of one individual or group of individuals can have a positive effect on a community. Discuss with your counselor what you learned from the movie about what it means to be a valuable and concerned member of the community.",
+      "text": "Movies that Encourage Change. With the approval of your counselor and a parent or guardian, watch a movie that shows how the actions of one individual or group of individuals can have a positive effect on a community. Discuss with your counselor what you learned from the movie about what it means to be a valuable and concerned member of the community.",
       "resources": [
         {
           "title": "Remember the Titans Trailer (video)",
@@ -197,7 +194,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "List some of the services (such as the library, recreation center, public transportation, and public safety) your community provides that are funded by taxpayers. Tell your counselor why these services are important to your community.",
+      "text": "List Community Services. List some of the services (such as the library, recreation center, public transportation, and public safety) your community provides that are funded by taxpayers. Tell your counselor why these services are important to your community.",
       "resources": [
         {
           "title": "Taxes: What Do They Pay For (video)",
@@ -212,7 +209,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do the following:",
+      "text": "Explore Your Chosen Charity. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -295,7 +292,7 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Develop a public presentation (such as a video, slide show, speech, digital presentation, or photo exhibit) about important and unique aspects of your community. Include information about the history, cultures, and ethnic groups of your community; its best features and popular places where people gather; and the challenges it faces. Stage your presentation in front of your counselor or a group, such as your patrol or a class at school.",
+      "text": "Tell us about your Community. Develop a public presentation (such as a video, slide show, speech, digital presentation, or photo exhibit) about important and unique aspects of your community. Include information about the history, cultures, and ethnic groups of your community; its best features and popular places where people gather; and the challenges it faces. Stage your presentation in front of your counselor or a group, such as your patrol or a class at school.",
       "resources": [
         {
           "title": "How To Organize and Deliver a Great Presentation (video)",

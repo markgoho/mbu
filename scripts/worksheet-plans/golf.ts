@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -12,16 +14,6 @@ import type { PlanEntry, WorksheetPlan } from "../lib/worksheet-plan.ts";
 const showed = tick("Showed");
 
 /** The same requirement in both options; the labels say which one it is. */
-const golfCareer = (sport: string): PlanEntry => ({
-  prompt: "Who gets paid so that other people can play?",
-  fields: [
-    line(`${sport} career 1`, "Career 2", "Career 3"),
-    line("The one you picked"),
-    split(["Education", "Training", "Experience"], 5),
-    box(`Why this ${sport.toLowerCase()} career interests you`, 3),
-    tick("Discussed with counselor"),
-  ],
-});
 
 const lifestyle = (sport: string): PlanEntry => ({
   prompt: "How do you feel after a few hours outdoors with friends?",
@@ -61,7 +53,6 @@ const plan: WorksheetPlan = {
       tick("Showed that you know first aid for each"),
     ],
   },
-
   "2": { optionPages: true },
   // Option A: Traditional Golf
   "2.a.1": { fields: [tick("Studied the USGA Rules of Golf now in use")] },
@@ -138,37 +129,33 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "2.a.7": golfCareer("Traditional golf"),
-
-  // Option B: Disc Golf
-  "2.b.1": {
-    fields: [tick("Studied the PDGA Official Rules of Disc Golf now in use")],
-  },
   "2.b.1.a": {
     prompt: "Before a throw, who could get hurt, and who could be distracted?",
     fields: [
-      grid(
-        "Six areas of Courtesy",
-        n(6),
-        [["What the disc golf rule says", 1]],
-        1.8,
-      ),
+      {
+        kind: "grid",
+        label: "Courtesy rules (Rule 812)",
+        rows: 6,
+        cols: [{ name: "What the rule says", w: 1 }],
+        lines: 1.8,
+      },
     ],
   },
   "2.b.1.b": {
     prompt: "Besides counting throws, what might a scorekeeper have to do?",
     fields: [
-      grid(
-        "Seven areas of Scoring",
-        n(7),
-        [["What the disc golf rule says", 1]],
-        1.8,
-      ),
+      {
+        kind: "grid",
+        label: "Scoring rules (Rule 808)",
+        rows: 7,
+        cols: [{ name: "What the rule says", w: 1 }],
+        lines: 1.8,
+      },
     ],
   },
   "2.b.2": {
-    prompt: "What does someone need before they can play a first round?",
-    fields: [split(["History of disc golf", "Why it is an inclusive game"], 6)],
+    prompt: "What would you want the group ahead of you to do?",
+    fields: [box("Your understanding of the PDGA Disc Golfer's Code", 6)],
   },
   "2.b.3.a": {
     fields: [
@@ -194,8 +181,8 @@ const plan: WorksheetPlan = {
   "2.b.5": { each: [showed] },
   "2.b.5.j": {
     fields: [
-      tick("Showed a good putting motion"),
-      tick("Showed a good follow through"),
+      tick("Showed the putting motion"),
+      tick("Showed the follow through"),
     ],
   },
   "2.b.6": {
@@ -214,6 +201,7 @@ const plan: WorksheetPlan = {
       tick("Showed respect to any wildlife, trees and plants there"),
     ],
   },
-  "2.b.7": golfCareer("Disc golf"),
+  "3.a": careers(undefined, "3a"),
+  "3.b": hobby(),
 };
 export default plan;

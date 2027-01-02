@@ -1,41 +1,23 @@
 import {
   box,
+  careers,
   draw,
   grid,
   hobby,
-  line,
   log,
-  n,
   split,
   talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
-import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
+import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const discussed = tick("Discussed with counselor");
-const blank = (count: number): string[] => Array<string>(count).fill("");
 const aspects = [
   "Prevention",
   "Protection",
   "Mitigation",
   "Response",
   "Recovery",
-];
-
-/** One of the five family activities: its hazards, proposals and reasons. */
-const activityPlan = (i: string): PlanField[] => [
-  line(`Activity ${i}`),
-  box("Possible hazards", 3),
-  grid(
-    `Plan for activity ${i}`,
-    ["Prevent", "Protect from", "Mitigate", "Respond to", "Recover from"],
-    [
-      ["What you propose", 1.2],
-      ["Reasons", 1],
-    ],
-    2,
-  ),
 ];
 
 const plan: WorksheetPlan = {
@@ -53,241 +35,178 @@ const plan: WorksheetPlan = {
     ],
   },
   "1.b": {
-    list: true,
     prompt:
-      "Start with the one most likely to happen where you live. What could you do about it today?",
+      "In each group, start with the one most likely to happen where you live. What could you do about it today?",
+    list: true,
     fields: [
       log(
-        "Emergency situations chart",
-        n(10),
+        "Emergency management chart",
+        ["Home", "Vehicle", "Outdoor", "Community", "Landform", "Weather"],
         [
           { name: "Emergency situation", w: 1.1 },
           ...aspects.map(name => ({ name, w: 1.3 })),
         ],
-        4.8,
+        6,
       ),
-      discussed,
+      tick(
+        "Showed counselor how families and communities apply the five phases",
+      ),
     ],
   },
   "2.a": {
-    prompt: "Who is at home at 4 p.m. on a Tuesday? Would the plan work then?",
-    fields: [
-      { kind: "see", id: "Emergency situations chart" },
-      split(
-        ["Plan for sheltering-in-place", "Plan for evacuation of your home"],
-        13,
-      ),
-      tick("Discussed the situations on the chart at a family meeting"),
-      discussed,
-    ],
-  },
-  "2.b": {
-    prompt: "Sit on your bed. How would you get out if the door were blocked?",
-    fields: [
-      box("Your family's plan of escape", 5),
-      draw(["Map with a safe meeting place"], 170),
-      draw(["Floor plan with escape routes"], 480),
-      tick("Practiced the plan with your family"),
-      discussed,
-    ],
-  },
-  "2.c": {
-    prompt:
-      "What does your family use every day that would stop working without power or water?",
-    fields: [
-      grid(
-        "Family disaster kit (optional record)",
-        blank(14),
-        [
-          ["Item", 1.2],
-          ["Need and use", 1.7],
-          ["Sheltering, evacuation or both", 0.9],
-        ],
-        1.4,
-      ),
-      tick("Prepared or inspected the kit, using a checklist"),
-      tick("Reviewed the needs and uses with counselor"),
-    ],
-  },
-  "3.a": {
     prompt:
       "Look around from the height of a small child. What can you reach now?",
     fields: [
-      line("Building you inspected"),
-      grid(
-        "Safety hazards you found (optional record)",
-        blank(10),
-        [
-          ["Hazard", 1],
-          ["What could be done about it", 1.4],
-        ],
-        1.5,
-      ),
-      tick("Inspected it with the help of an adult"),
-      tick("Presented the completed checklist and discussed the findings"),
+      split(["Common causes of home injuries", "How to prevent them"], 6),
     ],
   },
-  "3.b": {
-    prompt:
-      "Picture something going wrong there. What would be harder than if it happened at home?",
+  "2.b": {
+    prompt: "How close do people stand? Who cleans up, and when?",
+    fields: [talk("the dangers of using fireworks")],
+  },
+  "2.c": {
+    prompt: "What in your home gets hot every day?",
+    fields: [split(["Common causes of home fires", "How to prevent them"], 6)],
+  },
+  "2.d": {
+    prompt: "Which hazard could your family fix today?",
     fields: [
-      tick("Counselor approved the five activities"),
-      ...n(5).flatMap(activityPlan),
+      {
+        kind: "grid",
+        label: "Safety hazards you found (optional record)",
+        rows: 8,
+        cols: [
+          { name: "Hazard", w: 1 },
+          { name: "What could be done about it", w: 1.4 },
+        ],
+        lines: 1.5,
+      },
+      tick("Inspected your home with your family, using a checklist"),
+      tick("Reviewed the checklist and findings with counselor"),
     ],
   },
-  "4": {
+  "2.e": {
+    prompt: "Sit on your bed. How would you get out if the door were blocked?",
+    fields: [
+      draw(
+        [
+          "Fire-escape plan: exit routes from each room, and a meeting place outside",
+        ],
+        480,
+      ),
+      tick("Conducted a fire-escape drill with your family"),
+      tick("Reviewed the plan and the drill with counselor"),
+    ],
+  },
+  "2.f": {
+    prompt:
+      "Which is safer: staying in, or going out? What would change your mind?",
+    fields: [
+      split(
+        ["When to shelter in place (optional)", "When to evacuate (optional)"],
+        6,
+      ),
+      discussed,
+    ],
+  },
+  "2.g": {
+    prompt:
+      "What does your family use every day that would stop working without power or water?",
+    fields: [
+      {
+        kind: "grid",
+        label: "Emergency supplies kit",
+        rows: 12,
+        cols: [
+          { name: "Supplies", w: 1 },
+          { name: "How a family would use them in an emergency", w: 1.7 },
+        ],
+        lines: 1.5,
+      },
+      tick("Assembled or inspected the kit, using a checklist"),
+    ],
+  },
+  "3": {
     prompt: "In each one, what could hurt you if you rushed straight in?",
     each: [box("Notes to practice from (optional)", 3), tick("Showed how")],
   },
-  "4.d": {
+  "3.d": {
     fields: [
       box("Notes to practice from (optional)", 3),
-      tick("Showed nonswimming rescues from the water"),
-      tick("Showed how to rescue someone in an accident on ice"),
+      tick("Showed nonswimming rescues"),
+      tick("Showed how to respond to an accident on ice"),
     ],
   },
-  "5.a": {
-    prompt:
-      "From high above, what would make you stand out from everything around you?",
+  "4.a": {
+    prompt: "What would make you stand out from everything around you?",
     fields: [
       grid(
-        "Ways to attract and communicate with aircraft or drones (optional)",
-        n(3),
-        [["What to do", 1]],
-        1.6,
+        "Why contrast in each one draws attention",
+        ["Noise", "Motion", "Light", "Color", "Shape"],
+        [["Why it is important", 1]],
+        1.8,
       ),
-      tick("Showed three ways"),
     ],
   },
-  "5.b": {
+  "4.b": {
+    prompt:
+      "How is it different to be seen or heard from the air, or on open water?",
+    each: [
+      split(
+        ["Signals to send (optional)", "How to respond to theirs (optional)"],
+        3,
+      ),
+      tick("Discussed and showed how"),
+    ],
+  },
+  "4.c": {
+    prompt: "What would you do if you had no service?",
+    each: [
+      box("Notes to practice from (optional)", 3),
+      tick("Discussed and showed how"),
+    ],
+  },
+  "4.d": {
     prompt:
       "What do you usually carry on a hike that could be seen or heard from far away?",
     fields: [
-      box("Notes to practice from (optional)", 4),
-      tick("Showed counselor"),
+      box("Items and how to signal with them (optional)", 4),
+      tick("Showed how"),
     ],
   },
-  "5.c": {
-    prompt: "How is it different to be seen or heard on open water?",
-    fields: [
-      box("Notes to practice from (optional)", 4),
-      tick("Showed counselor"),
-    ],
-  },
-  "6": {
-    prompt:
-      "How could you test a stretcher before an injured person has to trust it?",
-    fields: [
-      split(["First way (optional)", "Second way (optional)"], 5),
-      tick(
-        "Showed two ways to transport an injured person on improvised stretchers, with another person",
-      ),
-    ],
-  },
-  "7.a": {
+  "4.e": { fields: [box("SOS means", 2)] },
+  "5.a": {
     prompt:
       "At a big fire, who decides what happens next? How does everyone else find out?",
     fields: [
       split(
         [
-          "National Incident Management System (NIMS)",
-          "Local Incident Command System (ICS)",
+          "How a local ICS is organized",
+          "How it compares with the patrol method",
         ],
-        8,
+        7,
       ),
     ],
   },
-  "7.b": {
+  "5.b": {
+    prompt: "Who kept track of everything at your last big campout?",
+    fields: [split(["ICS at Scouting events", "ICS in Scouting projects"], 6)],
+  },
+  "5.c": {
     prompt:
       "Who in your community would you expect to be in charge in a disaster?",
     fields: [
       split(
         [
-          "How your community and its leaders manage disasters",
-          "How they train for disasters",
+          "How local agencies train together",
+          "How they manage emergencies together",
         ],
-        7,
+        6,
       ),
-      discussed,
     ],
   },
-  "7.c": {
-    prompt: "If your troop were asked to help, who should you report to first?",
-    fields: [talk("how a troop can help, using ICS", 5)],
-  },
-  "8.a": {
-    list: true,
-    prompt:
-      "Which of these jobs could your troop do well today? What would you need to learn for the others?",
-    fields: [
-      {
-        kind: "log",
-        id: "Emergency services",
-        label: "Emergency services: notes for your talk (optional)",
-        rows: "children",
-        cols: [
-          { name: "Duties", w: 1 },
-          { name: "Training needed", w: 1 },
-          { name: "Safety precautions", w: 1 },
-        ],
-        lines: 5,
-      },
-      discussed,
-    ],
-  },
-  "8.b": {
-    prompt:
-      "If the call came right now, how would every Scout in your troop find out?",
-    fields: [
-      box(
-        "Your written plan for mobilizing your troop, if it has none yet",
-        13,
-      ),
-      box(
-        "Your part in making the plan work, if your troop already has one",
-        4,
-      ),
-      tick("Presented the troop's plan to counselor, if it already has one"),
-    ],
-  },
-  "8.c": {
-    prompt:
-      "If you were away from home helping for a whole day, what would you miss first?",
-    fields: [
-      grid(
-        "Personal emergency service pack: contents, needs and uses",
-        blank(14),
-        [
-          ["Item", 1],
-          ["Need and use", 1.6],
-        ],
-        1.4,
-      ),
-      tick("Prepared or inspected the pack, using a checklist"),
-      tick("Explained the needs and uses to counselor"),
-    ],
-  },
-  "8.d": {
-    prompt: "Which part would you do differently next time?",
-    fields: [
-      line("Emergency service project"),
-      box("What you learned and practiced (optional)", 5),
-      tick("Took part in the project"),
-      tick("Reviewed it with counselor"),
-    ],
-  },
-  "9": { fields: [tick("Earned")] },
-  "10.a": {
-    prompt:
-      "What would you like to know about this job that you can't look up?",
-    fields: [
-      line("Person you interviewed", "Their job"),
-      split(["How they chose this career", "Their duties"], 5),
-      tick("Interviewed them"),
-      talk("what you learned, and whether you might be interested", 2),
-    ],
-  },
-  "10.b": threeCareers(2),
-  "10.c": hobby(),
+  "6": { fields: [tick("Earned")] },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

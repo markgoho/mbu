@@ -1,9 +1,10 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
-  pickedCareer,
   split,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
@@ -206,6 +207,7 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "7": pickedCareer(),
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

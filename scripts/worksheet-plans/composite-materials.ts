@@ -263,6 +263,6 @@ const plan: WorksheetPlan = {
     ],
   },
   "6.a": careers(undefined, "6a"),
-  "6.b": hobby("Hobby or interest (6b)"),
+  "6.b": hobby(),
 };
 export default plan;

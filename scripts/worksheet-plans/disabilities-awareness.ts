@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -249,15 +251,7 @@ const plan: WorksheetPlan = {
       talk("how your awareness has changed"),
     ],
   },
-  "7": {
-    prompt: "Whose work did you learn about while you did this badge?",
-    fields: [
-      grid("Five professions", n(5), [["Profession", 1]], 1.4),
-      line("The one you picked"),
-      split(["Education", "Training", "Experience"], 5),
-      box("Why this profession interests you", 3),
-      discussed,
-    ],
-  },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

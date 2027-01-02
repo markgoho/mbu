@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Transportation",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Aviation.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -372,7 +372,7 @@
         {
           "req_id": "d",
           "path": "5.d",
-          "text": "Identify an Aviation Exploring Post and/or Civil Air Patrol facility in your area. Learn about their activities and membership requirements.",
+          "text": "If there is an Aviation Exploring Post and/or Civil Air Patrol facility in your area, learn about their activities and membership requirements.",
           "resources": [
             {
               "title": "Aviation Exploring Post Visiting Denton TX Airport (video)",

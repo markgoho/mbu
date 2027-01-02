@@ -7,12 +7,12 @@
   "category": "Public Service",
   "eagle_group": "emergency",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Before doing requirements 3 through 15, review with your counselor the principles of Safe Swim Defense.",
+      "text": "Safe Swim Defense. Before doing requirements 3 through 15, review with your counselor the principles of Safe Swim Defense.",
       "resources": [
         {
           "title": "3. Safe Area (video)",
@@ -23,7 +23,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Before doing requirements 3 through 15:",
+      "text": "[Swimming Merit Badge](/merit-badges/swimming/) and Continuous 400-Yard Swim. Before doing requirements 3 through 15:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -49,7 +49,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Explain the following:",
+      "text": "Drowning Emergencies. Explain the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -96,7 +96,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Demonstrate \"reaching\" rescues using various items such as arm, leg, towels, shirts, paddles, poles.",
+      "text": "Reaching Rescues. Demonstrate \"reaching\" rescues using various items such as arm, leg, towels, shirts, paddles, poles.",
       "resources": [
         {
           "title": "Lifesaving Reaching Rescues—Arm (video)",
@@ -111,7 +111,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Demonstrate \"throwing\" rescues using various items such as a line, ring buoy, rescue bag, and free-floating support. Successfully place at least one such aid within reach of a practice victim 25 feet from shore.",
+      "text": "Throwing Rescues. Demonstrate \"throwing\" rescues using various items such as a line, ring buoy, rescue bag, and free-floating support. Successfully place at least one such aid within reach of a practice victim 25 feet from shore.",
       "resources": [
         {
           "title": "Throwing Rescues—Lifejacket (video)",
@@ -122,7 +122,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "With your counselor's approval, view in-person or on video a rowing rescue performed using a rowboat, canoe, kayak, or stand up paddleboard. Discuss with your counselor how effectively and efficiently the rescue was performed.",
+      "text": "Rowing Rescues. With your counselor's approval, view in-person or on video a rowing rescue performed using a rowboat, canoe, kayak, or stand up paddleboard. Discuss with your counselor how effectively and efficiently the rescue was performed.",
       "resources": [
         {
           "title": "Their Kayak Capsized! A True Story of Scouts in Action (video)",
@@ -133,12 +133,12 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "List various items that can be used as aids in a \"go\" rescue. Explain why buoyant aids are preferred."
+      "text": "Rescue Aids for \"Go\" Rescues. List various items that can be used as aids in a \"go\" rescue. Explain why buoyant aids are preferred."
     },
     {
       "req_id": "8",
       "path": "8",
-      "text": "Correctly demonstrate rescues of a conscious practice subject 30 feet from shore in deep water using two types of buoyant aids provided by your counselor. Use a proper entry and a strong approach stroke. Speak to the subject to determine his or her condition and to provide instructions and encouragement.",
+      "text": "Noncontact Rescue - Active Victims. Correctly demonstrate rescues of a conscious practice subject 30 feet from shore in deep water using two types of buoyant aids provided by your counselor. Use a proper entry and a strong approach stroke. Speak to the subject to determine his or her condition and to provide instructions and encouragement.",
       "resources": [
         {
           "title": "He Saved His Grandma From Drowning! A True Story of Scouts in Action (video)",
@@ -168,12 +168,12 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Discuss with your counselor when it is appropriate to remove heavy clothing before attempting a swimming rescue. Remove street clothes in 20 seconds or less, enter the water, and approach a conscious practice subject 30 feet from shore in deep water. Speak to the subject and use a nonbuoyant aid, such as a shirt or towel, to tow the subject to safety."
+      "text": "Nonbuoyant Aid Rescues. Discuss with your counselor when it is appropriate to remove heavy clothing before attempting a swimming rescue. Remove street clothes in 20 seconds or less, enter the water, and approach a conscious practice subject 30 feet from shore in deep water. Speak to the subject and use a nonbuoyant aid, such as a shirt or towel, to tow the subject to safety."
     },
     {
       "req_id": "10",
       "path": "10",
-      "text": "Discuss with your counselor the importance of avoiding contact with an active subject and demonstrate lead-and-wait techniques.",
+      "text": "Lead-and-Wait Techniques. Discuss with your counselor the importance of avoiding contact with an active subject and demonstrate lead-and-wait techniques.",
       "resources": [
         {
           "title": "Lead and Wait (video)",
@@ -188,7 +188,7 @@
     {
       "req_id": "11",
       "path": "11",
-      "text": "Perform the following nonequipment rescues for a conscious practice subject 30 feet from shore. Begin in the water from a position near the subject. Speak to the subject to determine his or her condition and to provide instructions and encouragement.",
+      "text": "Nonequipment Rescues. Perform the following nonequipment rescues for a conscious practice subject 30 feet from shore. Begin in the water from a position near the subject. Speak to the subject to determine his or her condition and to provide instructions and encouragement.",
       "resources": [
         {
           "title": "Active Swim Support (video)",
@@ -214,7 +214,7 @@
     {
       "req_id": "12",
       "path": "12",
-      "text": "In deep water, show how to escape from a victim's grasp on your wrist. Repeat for front and rear holds about the head and shoulders.",
+      "text": "Grasp Defense. In deep water, show how to escape from a victim's grasp on your wrist. Repeat for front and rear holds about the head and shoulders.",
       "resources": [
         {
           "title": "Escape: Rear, Head, and Shoulder (video)",
@@ -225,7 +225,7 @@
     {
       "req_id": "13",
       "path": "13",
-      "text": "Perform the following rescues for an unconscious practice subject at or near the surface 30 feet from shore. Use a proper entry and strong approach stroke. Speak to the subject and splash water on the subject to determine his or her condition before making contact. Quickly remove the victim from the water, with assistance if needed, and position for CPR.",
+      "text": "Unconscious Subject Rescues. Perform the following rescues for an unconscious practice subject at or near the surface 30 feet from shore. Use a proper entry and strong approach stroke. Speak to the subject and splash water on the subject to determine his or her condition before making contact. Quickly remove the victim from the water, with assistance if needed, and position for CPR.",
       "subrequirements": [
         {
           "req_id": "a",
@@ -250,7 +250,7 @@
     {
       "req_id": "14",
       "path": "14",
-      "text": "Discuss with your counselor how to respond if a victim submerges before being reached by a rescuer, and do the following:",
+      "text": "Submerged Rescues. Discuss with your counselor how to respond if a victim submerges before being reached by a rescuer, and do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -282,7 +282,7 @@
     {
       "req_id": "15",
       "path": "15",
-      "text": "Demonstrate management of a spinal injury to your counselor:",
+      "text": "Spinal Injury. Demonstrate management of a spinal injury to your counselor:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -317,7 +317,7 @@
     {
       "req_id": "16",
       "path": "16",
-      "text": "Demonstrate knowledge of resuscitation procedure:",
+      "text": "Resuscitation. Demonstrate knowledge of resuscitation procedure:",
       "resources": [
         {
           "title": "How To Perform CPR for a Drowning Victim (video)",
@@ -343,13 +343,58 @@
     {
       "req_id": "17",
       "path": "17",
-      "text": "With your counselor, discuss causes, prevention, and treatment of other injuries or illnesses that could occur while swimming or boating, including hypothermia, dehydration, heat-related illnesses, muscle cramps, sunburn, stings, and hyperventilation.",
+      "text": "Health Concerns. With your counselor, discuss causes, prevention, and treatment of other injuries or illnesses that could occur while swimming or boating, including hypothermia, dehydration, heat-related illnesses, muscle cramps, sunburn, stings, and hyperventilation.",
       "resources": [
         {
           "title": "10 Common Summer Safety Emergencies (website)",
           "url": "https://surefirecpr.com/emergency-tips/10-common-summer-safety-emergencies/"
         }
       ]
+    },
+    {
+      "req_id": "18",
+      "path": "18",
+      "text": "Careers and Hobbies. Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "18.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Lifeguard Preparation (website)",
+              "url": "https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation?srsltid=AU7gw4W2D1v_cdN7LgBc8_V5GmApwn4zsv5sZ1OzKF-SdRIV0OIFwwXP"
+            },
+            {
+              "title": "Lifeguard Careers (video)",
+              "url": "https://youtu.be/AzHc99sA3OA"
+            },
+            {
+              "title": "Recreation Workers (website)",
+              "url": "https://www.bls.gov/ooh/personal-care-and-service/recreation-workers.htm"
+            },
+            {
+              "title": "5 Signs You'd Make a Great Lifeguard (video)",
+              "url": "https://youtu.be/tAPBv19iwl4"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "18.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Is It Worth It To Be a Lifeguard? (website)",
+              "url": "https://americanlifeguardassociation.com/is-it-worth-it-to-be-a-lifeguard/"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

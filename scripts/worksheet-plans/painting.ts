@@ -42,10 +42,10 @@ const plan: WorksheetPlan = {
     prompt: "What does each label say about drying and cleaning up?",
     fields: [
       grid(
-        "Three kinds of paint",
-        ["Oil-based", "Acrylic-based", "Water-based"],
-        [["How it differs from the others", 1]],
-        2.4,
+        "Two kinds of paint",
+        ["Oil-based", "Acrylic-based"],
+        [["How it differs from the other", 1]],
+        2.8,
       ),
     ],
   },

@@ -35,7 +35,10 @@ const plan: WorksheetPlan = {
   "2.a": {
     prompt:
       "Close your eyes and play the opening of your film. What do you see first?",
-    fields: [box("Your treatment, in three or four paragraphs", 30)],
+    fields: [
+      box("Your treatment, in three or four paragraphs", 28),
+      tick("Shared and discussed it with counselor"),
+    ],
   },
   "2.b": {
     prompt:
@@ -60,7 +63,7 @@ const plan: WorksheetPlan = {
     ],
     after: [
       tick(
-        "Presented the program you picked to a pack or your troop, patrol or class",
+        "Presented the program you picked to a pack, troop, class or other approved group",
       ),
     ],
   },

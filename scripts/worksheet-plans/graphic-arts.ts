@@ -1,10 +1,11 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
-  pickedCareer,
   split,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
@@ -96,7 +97,7 @@ const plan: WorksheetPlan = {
     fields: [
       tick("Made a layout"),
       tick("Produced a plate using a process approved by counselor"),
-      tick("Ran the plate and printed at least 50 copies"),
+      tick("Ran the plate and printed at least two copies"),
     ],
   },
   "4.b": {
@@ -105,17 +106,20 @@ const plan: WorksheetPlan = {
       tick(
         "Made a hand-cut or photographic stencil and attached it to the screen",
       ),
-      tick("Masked the screen and printed at least 20 copies"),
+      tick("Masked the screen and printed at least two copies"),
     ],
   },
   "4.c": {
     fields: [
       ...electronicLayout,
-      tick("Ran 50 copies by electronic/digital printing"),
+      tick("Printed two copies by digital printing"),
     ],
   },
   "4.d": {
-    fields: [...electronicLayout, tick("Ran 50 copies by relief printing")],
+    fields: [
+      ...electronicLayout,
+      tick("Printed two copies by relief printing"),
+    ],
   },
   "5.a": {
     prompt:
@@ -181,6 +185,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "7": pickedCareer(),
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

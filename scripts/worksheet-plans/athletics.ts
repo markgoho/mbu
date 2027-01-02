@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   n,
@@ -261,14 +263,29 @@ const plan: WorksheetPlan = {
       ]),
     ],
   },
-  "5.g.1": {
-    fields: [results("Option G, basketball: free throws", ["Made, out of 10"])],
-  },
-  "5.g.2": {
+  "5.g": {
+    list: true,
     fields: [
-      results(
-        "Option G, basketball: shots made from each spot, out of the same number of tries each time",
+      grid(
+        "Option G: basketball shots",
+        [
+          "Free throws, out of 10",
+          "Left-side layup",
+          "Right-side layup",
+          "Left side, along the key line",
+          "Right side, along the key line",
+          "Key line meets free throw line, left",
+          "Key line meets free throw line, right",
+          "Top of the key",
+          "Another spot along the three-point line",
+        ],
+        [
+          ["First try (optional)", 1],
+          ["Later try (optional)", 1],
+        ],
+        1.3,
       ),
+      tick("Took all of the shots"),
     ],
   },
   "5.h": {
@@ -295,6 +312,7 @@ const plan: WorksheetPlan = {
     prompt: "What would keep people from standing around, waiting for a turn?",
     fields: [
       box("How the meet will run", 7),
+      tick("Shared and discussed the plan with counselor"),
       {
         kind: "grid",
         label: "The 10 activities",
@@ -328,39 +346,7 @@ const plan: WorksheetPlan = {
       talk("what you learned", 3),
     ],
   },
-  "7.a": {
-    prompt: "Who works behind the scenes for a team or at a race?",
-    fields: [
-      line("First career", "Second career", "Third career"),
-      line("The one you researched"),
-      {
-        kind: "pick",
-        items: ["Interviewed an expert", "Visited a site", "Other resources"],
-      },
-      grid(
-        "Career: what you learned",
-        [
-          "Training",
-          "Education",
-          "Expenses",
-          "Job outlook",
-          "Salary",
-          "Advancement",
-        ],
-        [["Findings", 1]],
-        2,
-      ),
-      talk("your findings and career interest", 3),
-    ],
-  },
-  "7.b": {
-    prompt: "Which athletic activity could you still enjoy as an adult?",
-    fields: [
-      line("Area of athletics"),
-      box("How it could contribute to a hobby or healthy lifestyle", 3),
-      split(["Education", "Costs", "Organizations"], 5),
-      talk("your findings and goals", 4),
-    ],
-  },
+  "7.a": careers(undefined, "7a"),
+  "7.b": hobby(),
 };
 export default plan;

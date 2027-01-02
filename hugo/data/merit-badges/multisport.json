@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Multisport.pdf",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -129,7 +129,7 @@
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "Identify the required equipment for each of the three common multisport events (swimming, biking, and running).",
+          "text": "Identify the required equipment for each of the three common multisport events (swimming, biking, and running) and discuss with your counselor.",
           "resources": [
             {
               "title": "USA Triathlon Youth Guide (PDF)",
@@ -753,65 +753,92 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Do TWO of the following and discuss with your counselor:",
+      "text": "Do ONE of the following and discuss with your counselor:",
       "resources": [
         {
           "title": "Example of a Multisport Event (video)",
-          "url": "https://www.youtube.com/watch?v=4M7PdZ7wXW0"
+          "url": "https://youtu.be/4M7PdZ7wXW0"
         }
       ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Research and identify two ways you can continue participating in multisport after completing this merit badge.",
+          "text": "Research an Olympic, Paralympic, or professional triathlete (past or current). Share information on their background in the sport and what inspires you most about this individual.",
           "resources": [
             {
               "title": "Participating in Multisport (video)",
-              "url": "https://www.youtube.com/watch?v=qt2a3m-yoy4"
+              "url": "https://youtu.be/qt2a3m-yoy4"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Research an Olympic, Paralympic, or professional triathlete (past or current). Share information on their background in the sport and what inspires you most about this individual.",
+          "text": "Sign up for and participate in a USA Triathlon-sanctioned multisport event in your area.",
           "resources": [
             {
               "title": "Paralympic Triathlon (video)",
-              "url": "https://www.youtube.com/watch?v=DtVyOewaX3Y"
+              "url": "https://youtu.be/DtVyOewaX3Y"
             },
             {
               "title": "Olympic Triathlon (video)",
-              "url": "https://www.youtube.com/watch?v=r_8jcSU6kNc"
+              "url": "https://youtu.be/r_8jcSU6kNc"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Demonstrate leadership by starting a training group and educating your peers on the importance of physical activity, nutrition, and the disciplines of multisport.",
+          "text": "Volunteer at a local multisport event, running race, biking event, swim meet, or adaptive sporting event.",
           "resources": [
             {
               "title": "Training With a Club (video)",
-              "url": "https://www.youtube.com/watch?v=ogogU_qZok8"
+              "url": "https://youtu.be/ogogU_qZok8"
             }
           ]
-        },
-        {
-          "req_id": "d",
-          "path": "8.d",
-          "text": "Sign up for and participate in a sanctioned multisport event in your area."
-        },
-        {
-          "req_id": "e",
-          "path": "8.e",
-          "text": "Volunteer at a local multisport event, running race, biking event, swim meet, or adaptive sporting event."
         }
       ],
       "subrequirement_mode": {
         "type": "select",
-        "count": 2
+        "count": 1
+      }
+    },
+    {
+      "req_id": "9",
+      "path": "9",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "9.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Affiliated Careers (website)",
+              "url": "https://www.usopc.org/affiliated-careers"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "9.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "Training With a Club (video)",
+              "url": "https://youtu.be/ogogU_qZok8"
+            },
+            {
+              "title": "Volunteering at a USA Triathlon Event (video)",
+              "url": "https://youtu.be/T6JYZhkg49s"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
       }
     }
   ]

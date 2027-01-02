@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   grid,
   line,
   log,
@@ -273,13 +274,6 @@ const plan: WorksheetPlan = {
       "After the water from a flood is gone, what could still harm people?",
     fields: [talk("help the agency can provide in a disaster", 5)],
   },
-  "8": {
-    prompt: "Which part of this badge would you like to work on every day?",
-    fields: [
-      line("Profession you picked"),
-      split(["Education", "Training", "Experience"], 5),
-      tick("Discussed what you learned with counselor"),
-    ],
-  },
+  "8": careers(),
 };
 export default plan;

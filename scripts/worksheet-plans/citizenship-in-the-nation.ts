@@ -36,6 +36,7 @@ const plan: WorksheetPlan = {
   "2": {
     prompt: "Which of the purposes did you see at work this week?",
     fields: [
+      box("The Preamble is", 2),
       grid("Six purposes in the Preamble", n(6), [["Purpose", 1]], 1.4),
       split(
         ["How they affect your family", "How they affect your community"],

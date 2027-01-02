@@ -80,6 +80,6 @@ const plan: WorksheetPlan = {
     ],
   },
   "3.a": careers(),
-  "3.b": hobby("Hobby"),
+  "3.b": hobby(),
 };
 export default plan;

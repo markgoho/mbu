@@ -1,10 +1,11 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
-  pickedCareer,
   split,
   talk,
   tick,
@@ -102,6 +103,7 @@ const plan: WorksheetPlan = {
         ],
         2.8,
       ),
+      tick("Discussed with counselor"),
     ],
   },
   "1.h": {
@@ -578,6 +580,7 @@ const plan: WorksheetPlan = {
       box("How to properly dispose of the used oil and filter", 4),
     ],
   },
-  "12": pickedCareer(),
+  "12.a": careers(undefined, "12a"),
+  "12.b": hobby(),
 };
 export default plan;

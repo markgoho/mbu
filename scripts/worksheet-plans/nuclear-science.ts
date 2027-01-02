@@ -25,8 +25,18 @@ const plan: WorksheetPlan = {
     prompt:
       "Which activities in this badge could use a radiation source? What would you ask before each one starts?",
     fields: [
-      box("The ALARA principle", 3),
-      box("The process you would go through to keep your dose ALARA", 5),
+      split(
+        [
+          "How limiting time reduces exposure",
+          "How increasing distance reduces it",
+          "How shielding reduces it",
+        ],
+        5,
+      ),
+      box(
+        "Steps you would take to minimize exposure while completing this badge",
+        5,
+      ),
     ],
   },
   "1.c": {
@@ -178,7 +188,7 @@ const plan: WorksheetPlan = {
     fields: [
       tick("Built an electroscope (4a)"),
       tick("Showed how it works"),
-      tick("An adult placed a radiation source near the electroscope ball"),
+      tick("Placed a radiation source near the electroscope ball"),
       box("The effect the source causes, explained (4a)", 4),
     ],
   },
@@ -186,9 +196,9 @@ const plan: WorksheetPlan = {
     prompt:
       "A jet too high to see can leave a white trail. What does the trail tell you?",
     fields: [
-      tick("Made a cloud chamber (4b)"),
+      tick("Built a cloud chamber (4b)"),
       tick("Showed how it can be used to see the tracks caused by radiation"),
-      tick("Adults handled any radioactive materials and dry ice"),
+      tick("Adults handled any dry ice"),
       box("What is happening in the chamber (4b)", 4),
     ],
   },
@@ -218,7 +228,6 @@ const plan: WorksheetPlan = {
     prompt:
       "Before each reading, guess: will the count go up, go down or stay about the same?",
     fields: [
-      tick("Adults handled the radioactive materials (5a)"),
       tick(
         "Used a radiation survey meter to show how the counts per minute change as the source gets closer or farther",
       ),
@@ -242,7 +251,10 @@ const plan: WorksheetPlan = {
         ],
         1.4,
       ),
-      box("The differences in the measurements, if any, explained (5a)", 4),
+      box(
+        "The differences in the counts per minute, if any, explained (5a)",
+        4,
+      ),
       split(
         [
           "How time can reduce a dose (5a)",

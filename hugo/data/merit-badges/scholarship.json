@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Scholarship.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Do ONE of the following:",
+      "text": "Grades. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -44,7 +44,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Do TWO of the following:",
+      "text": "Research to Support Scholarship. Do TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -107,12 +107,12 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Get a note from the principal of your school (or another school official named by the principal) that states that during the past year your behavior, leadership, and service have been satisfactory. Note: If you are home-schooled or your school environment does not include a principal, you may obtain a note from a counterpart such as your parent or guardian."
+      "text": "School Behavior. Get a note from the principal of your school (or another school official named by the principal) that states that during the past year your behavior, leadership, and service have been satisfactory. Note: If you are home-schooled or your school environment does not include a principal, you may obtain a note from a counterpart such as your parent or guardian."
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Do ONE of the following:",
+      "text": "Teamwork. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -149,27 +149,27 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Do ONE of the following:",
+      "text": "Education and Careers. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Write a report of 250 to 300 words about how the education you receive in school will be of value to you in the future and how you will continue to educate yourself in the future.",
+          "text": "Write a report of 250 to 300 words about how the education you receive in school will be of value to you in the future and how you will continue to educate yourself in the future. Share and discuss your report with your counselor.",
           "resources": [
             {
               "title": "Personal Narrative (video)",
-              "url": "https://www.youtube.com/watch?v=UK4hir5lVXg"
+              "url": "https://youtu.be/UK4hir5lVXg"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Write a report of 250 to 300 words about two careers that interest you and how specific classes and good scholarship in general will help you achieve your career goals.",
+          "text": "Write a report of 250 to 300 words about two careers that interest you and how specific classes and good scholarship in general will help you achieve your career goals. Share and discuss your report with your counselor.",
           "resources": [
             {
               "title": "Informative Writing (video)",
-              "url": "https://www.youtube.com/watch?v=o22BiMAMKPA"
+              "url": "https://youtu.be/o22BiMAMKPA"
             }
           ]
         }

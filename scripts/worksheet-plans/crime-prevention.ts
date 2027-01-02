@@ -1,11 +1,11 @@
 import {
   box,
+  careers,
   grid,
   line,
   log,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanEntry, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -91,11 +91,9 @@ const plan: WorksheetPlan = {
       "With your adult, start where a visitor would arrive. What do you notice first?",
     fields: [
       line("Kind of place you surveyed (no address)"),
+      tick("Conducted the survey with adult supervision"),
       tick(
-        "Conducted the survey with adult supervision, following youth protection guidelines",
-      ),
-      tick(
-        "Used a security checklist from the pamphlet, or one approved by counselor (keep it private)",
+        "Used the linked security checklist, or one approved by counselor (keep it private)",
       ),
     ],
   },
@@ -171,6 +169,6 @@ const plan: WorksheetPlan = {
       tick("Discussed what you learned with counselor"),
     ],
   },
-  "11": threeCareers(),
+  "11": careers(),
 };
 export default plan;

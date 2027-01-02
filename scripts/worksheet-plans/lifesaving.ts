@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   split,
   talk,
@@ -199,5 +201,7 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
+  "18.a": careers(undefined, "18a"),
+  "18.b": hobby(),
 };
 export default plan;

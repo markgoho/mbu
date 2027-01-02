@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Communications",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Signs%20Signals%20Codes.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -201,7 +201,7 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Demonstrate to your counselor six different silent Scout signals. Use these Scout signals to direct the movements and actions of your patrol or troop.",
+          "text": "Demonstrate to your counselor six different silent Scout signals. Use these Scout signals to direct the movements and actions of a group of Scouts.",
           "resources": [
             {
               "title": "Silent Scout Signals (website)",
@@ -221,7 +221,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "On a Scout outing, lay out a trail for your patrol or troop to follow. Cover at least one mile in distance and use at least six different trail signs and markers. After the Scouts have completed the trail, follow the Leave No Trace Seven Principles and the Outdoor Code by replacing or returning trail markers to their original locations.",
+      "text": "On a Scout outing, lay out a trail for a group of Scouts to follow. Cover at least one mile in distance and use at least six different trail signs and markers. After the Scouts have completed the trail, follow the Leave No Trace Seven Principles and the Outdoor Code by replacing or returning trail markers to their original locations.",
       "resources": [
         {
           "title": "Tracking Signs (PDF)",
@@ -370,6 +370,47 @@
           "url": "https://youtu.be/vjGhiac85h4"
         }
       ]
+    },
+    {
+      "req_id": "11",
+      "path": "11",
+      "text": "Do ONE of the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "11.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "How To Become a Sign Language Interpreter (ASL) (video)",
+              "url": "https://youtu.be/qp93Pb7N5LA"
+            },
+            {
+              "title": "Braille Transcriptionist (website)",
+              "url": "https://www.okcollegestart.org/Career_Planning/Career_Profile/Career_Profile.aspx?id=CgR9Kpn34j1FXAP2BPAXmPQ8WkVlQXAP3DPAXXAP3DPAX"
+            },
+            {
+              "title": "Sports Official (website w/ video)",
+              "url": "https://www.okcollegestart.org/Career_Planning/Career_Profile/Career_Profile.aspx?id=VO5S0Nj1GXQD4CxAVZImAQXAP3DPAXXAP3DPAX"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "11.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "How To Become a Sign Language Interpreter (ASL) (video)",
+              "url": "https://youtu.be/qp93Pb7N5LA"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

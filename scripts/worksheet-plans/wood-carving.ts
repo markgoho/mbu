@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   tick,
@@ -130,5 +132,7 @@ const plan: WorksheetPlan = {
       tick("Completed a simple low-relief or chip carving project"),
     ],
   },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

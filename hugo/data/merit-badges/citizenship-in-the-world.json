@@ -6,12 +6,12 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Citizenship%20in%20the%20World.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Explain what citizenship in the world means to you and what you think it takes to be a good world citizen.",
+      "text": "Exploring World Citizenship. Explain what citizenship in the world means to you and what you think it takes to be a good world citizen.",
       "resources": [
         {
           "title": "What Does It Mean To Be a Global Citizen? (video)",
@@ -26,7 +26,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Explain how one becomes a citizen in the United States, and explain the rights, duties, and obligations of U.S. citizenship. Discuss the similarities and differences between the rights, duties, and obligations of U.S. citizens and the citizens of two other countries.",
+      "text": "Rights, Duties, Obligations. Explain how one becomes a citizen in the United States, and explain the rights, duties, and obligations of U.S. citizenship. Discuss the similarities and differences between the rights, duties, and obligations of U.S. citizens and the citizens of two other countries.",
       "resources": [
         {
           "title": "What Is Citizenship? (video)",
@@ -49,7 +49,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Do the following:",
+      "text": "National Interest and Relationships. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -68,16 +68,20 @@
           "text": "Select a foreign country and discuss with your counselor how its geography, natural resources, and climate influence its economy and its global partnerships with other countries.",
           "resources": [
             {
+              "title": "Economic Geography (video)",
+              "url": "https://youtu.be/flvYNFLp0iQ"
+            },
+            {
+              "title": "Comparing Regions (video)",
+              "url": "https://youtu.be/HeagS6agdHY"
+            },
+            {
               "title": "Resource Transitions (website)",
               "url": "https://resourcetrade.earth"
             },
             {
               "title": "The Observatory of Economic Complexity (OEC) (website)",
               "url": "https://oec.world/en"
-            },
-            {
-              "title": "USGS Geospatial Data Sources (website)",
-              "url": "https://www.usgs.gov/educational-resources/usgs-geospatial-data-sources"
             }
           ]
         }
@@ -89,12 +93,12 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Do TWO of the following:",
+      "text": "International and National Law. Do TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Explain international law and how it differs from national law. Explain the role of international law and how international law can be used as a tool for conflict resolution.",
+          "text": "Explain international law and how it differs from national law. Explain the role of international law and how it can be used as a tool for conflict resolution.",
           "resources": [
             {
               "title": "National Law vs International Law (video)",
@@ -140,148 +144,56 @@
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Select TWO of the following organizations and describe their role in the world.",
-          "subrequirements": [
+          "text": "Select ONE international law/international treaty organization and describe its role in the world.",
+          "resources": [
             {
-              "req_id": "1",
-              "path": "4.c.1",
-              "text": "United Nations and United Nations Children's Fund (UNICEF)",
-              "resources": [
-                {
-                  "title": "What Is the United Nations? (video)",
-                  "url": "https://youtu.be/Ttoad811t88"
-                },
-                {
-                  "title": "What Is UNICEF? (video)",
-                  "url": "https://youtu.be/cx0QyKoyU6A"
-                }
-              ]
+              "title": "What Is the European Union? (video)",
+              "url": "https://youtu.be/8G1cds52Ko0"
             },
             {
-              "req_id": "2",
-              "path": "4.c.2",
-              "text": "International Court of Justice (The World Court)",
-              "resources": [
-                {
-                  "title": "What Is the International Court of Justice? (video)",
-                  "url": "https://youtu.be/kJKgYZfeMkE"
-                },
-                {
-                  "title": "International Court of Justice (website)",
-                  "url": "https://www.icj-cij.org/home"
-                }
-              ]
+              "title": "What Is the UN? (video)",
+              "url": "https://youtu.be/Ttoad811t88"
             },
             {
-              "req_id": "3",
-              "path": "4.c.3",
-              "text": "International Criminal Police Organization (Interpol)",
-              "resources": [
-                {
-                  "title": "What Is The INTERPOL? (video)",
-                  "url": "https://youtu.be/nQ1iFMlw0KI"
-                },
-                {
-                  "title": "INTERPOL (website)",
-                  "url": "https://www.interpol.int/"
-                }
-              ]
+              "title": "What Is UNICEF? (video)",
+              "url": "https://youtu.be/cx0QyKoyU6A"
             },
             {
-              "req_id": "4",
-              "path": "4.c.4",
-              "text": "World Organization of the Scout Movement",
-              "resources": [
-                {
-                  "title": "World Organization Scout Movement (WOSM) (video)",
-                  "url": "https://youtu.be/EEyM_ChN1yM"
-                },
-                {
-                  "title": "World Scouting (website)",
-                  "url": "https://www.scout.org/"
-                }
-              ]
+              "title": "What Is the Internatinal Court of Justice? 5 Facts (video)",
+              "url": "https://youtu.be/kJKgYZfeMkE"
             },
             {
-              "req_id": "5",
-              "path": "4.c.5",
-              "text": "World Health Organization (WHO)",
-              "resources": [
-                {
-                  "title": "The WHO Explained (video)",
-                  "url": "https://youtu.be/qhvx5oxbYn0"
-                },
-                {
-                  "title": "World Health Organization (WHO) (website)",
-                  "url": "https://www.who.int/"
-                }
-              ]
+              "title": "International Court of Justice (website)",
+              "url": "https://www.icj-cij.org/home"
             },
             {
-              "req_id": "6",
-              "path": "4.c.6",
-              "text": "Amnesty International",
-              "resources": [
-                {
-                  "title": "What Does Amnesty International Do? (video)",
-                  "url": "https://youtu.be/xLIndY8JuNk"
-                },
-                {
-                  "title": "Amnesty International (website)",
-                  "url": "https://www.amnesty.org/en/"
-                }
-              ]
-            },
-            {
-              "req_id": "7",
-              "path": "4.c.7",
-              "text": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
-              "resources": [
-                {
-                  "title": "Together We Are the International Federation of Red Cross and Red Crescent Societies (video)",
-                  "url": "https://youtu.be/ReE835-d8vk"
-                },
-                {
-                  "title": "IFRC (website)",
-                  "url": "https://www.ifrc.org/"
-                }
-              ]
-            },
-            {
-              "req_id": "8",
-              "path": "4.c.8",
-              "text": "Cooperative for American Relief Everywhere (CARE)",
-              "resources": [
-                {
-                  "title": "CARE International (video)",
-                  "url": "https://youtu.be/MfRlqpKo_t0"
-                },
-                {
-                  "title": "CARE International (website)",
-                  "url": "https://www.care.org/"
-                }
-              ]
-            },
-            {
-              "req_id": "9",
-              "path": "4.c.9",
-              "text": "European Union",
-              "resources": [
-                {
-                  "title": "What Is the European Union? (video)",
-                  "url": "https://youtu.be/8G1cds52Ko0"
-                },
-                {
-                  "title": "European Union (website)",
-                  "url": "https://european-union.europa.eu/index_en"
-                }
-              ]
+              "title": "World Health Organization (WHO) (website)",
+              "url": "https://www.who.int/"
             }
-          ],
-          "subrequirement_mode": {
-            "type": "select",
-            "count": 2
-          }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "4.d",
+          "text": "Select ONE international cooperative organization and describe its role in the world.",
+          "resources": [
+            {
+              "title": "Amnesty International (website)",
+              "url": "https://www.amnesty.org/en/"
+            },
+            {
+              "title": "Together We Are the International Federation of Red Cross and Red Crescent Societies (IFRC) (video)",
+              "url": "https://youtu.be/ReE835-d8vk"
+            },
+            {
+              "title": "IFRC (website)",
+              "url": "https://www.ifrc.org/"
+            },
+            {
+              "title": "We are 75! Cooperative for American Relief Everywhere (CARE) (website)",
+              "url": "https://youtu.be/MfRlqpKo_t0"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -292,7 +204,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Do the following:",
+      "text": "Constitutional vs. Nonconstitutional. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -339,7 +251,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do the following:",
+      "text": "Understanding International Accreditation. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -406,7 +318,7 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Do TWO of the following (with your parent or guardian's permission) and share with your counselor what you have learned:",
+      "text": "Explore Global Perspectives. Do TWO of the following (with your parent or guardian's permission) and share with your counselor what you have learned:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -454,6 +366,10 @@
             {
               "title": "Important Australian Celebrations and Commemorations (video)",
               "url": "https://youtu.be/BJkrNuv1OWw"
+            },
+            {
+              "title": "Mexican Traditions (video)",
+              "url": "https://youtu.be/r-puE565k8Q"
             }
           ]
         },

@@ -1,12 +1,12 @@
 import {
   box,
+  careers,
   draw,
   grid,
   line,
   log,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanEntry, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -262,7 +262,9 @@ const plan: WorksheetPlan = {
       tick("Got approval from parent or guardian and counselor"),
       tick("Worked with a natural resource professional"),
       tick("Visited the site"),
-      tick("Reported to your patrol or troop"),
+      tick(
+        "Presented your report during a Scouting activity or an approved event",
+      ),
     ],
   },
   "7": discussAfter,
@@ -429,6 +431,6 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "11": threeCareers(),
+  "11": careers(),
 };
 export default plan;

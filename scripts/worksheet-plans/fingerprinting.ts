@@ -4,6 +4,7 @@ import {
   line,
   n,
   split,
+  talk,
   threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
@@ -27,25 +28,16 @@ const plan: WorksheetPlan = {
     fields: [
       split(
         [
-          "AFIS used by law enforcement",
-          "Biometric systems that control access",
+          "NGI System used by law enforcement",
+          "Biometric fingerprint systems that control access",
         ],
         6,
       ),
     ],
   },
   "2.b": {
-    prompt:
-      "Which one is something you have, which is something you know and which is something you are?",
-    fields: [
-      grid(
-        "Notes for your talk (optional; never write a real password)",
-        ["Tokens", "Passwords", "Biometrics"],
-        [["How our society uses them", 1]],
-        2,
-      ),
-      tick("Discussed all three with counselor"),
-    ],
+    prompt: "Where has a machine recognized you, or someone you know?",
+    fields: [talk("how our society uses biometric identification systems", 5)],
   },
   "3.a": {
     prompt: "Where does your skin need to grip?",

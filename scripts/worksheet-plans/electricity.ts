@@ -1,11 +1,11 @@
 import {
   box,
+  careers,
   draw,
   grid,
   line,
   n,
   split,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -348,6 +348,6 @@ const plan: WorksheetPlan = {
       discussed,
     ],
   },
-  "11": threeCareers(),
+  "11": careers(),
 };
 export default plan;

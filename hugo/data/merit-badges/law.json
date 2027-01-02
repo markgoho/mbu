@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Law.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Define law. Tell some of its sources. Describe the functions it serves.",
+      "text": "Define Law. Define the concept of law in your own words. Tell some of its sources. Describe the functions it serves.",
       "resources": [
         {
           "title": "Sources of Law (website)",
@@ -22,7 +22,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Discuss TWO of the following:",
+      "text": "The History of Law. Discuss TWO of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -82,7 +82,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Tell what civil law is; tell what criminal law is. Tell the main differences between them. Give examples of each.",
+      "text": "Civil Law and Criminal Law. Tell what civil law is; tell what criminal law is. Tell the main differences between them. Give examples of each.",
       "resources": [
         {
           "title": "Differences Between Criminal Court and Civil Court (website)",
@@ -97,12 +97,12 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Ask five people (not more than one from your immediate family) about the role of law enforcement officers in our society. Discuss their answers with them. Report your findings to your counselor."
+      "text": "The Role of Law Enforcement. Ask five people (not more than one from your immediate family) about the role of law enforcement officers in our society. Discuss their answers with them. Report your findings to your counselor."
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Discuss with your counselor several laws that were passed to protect the consumer and the seller. Describe several organizations that provide help to consumers and sellers.",
+      "text": "Laws Protect Consumers and Sellers. Discuss with your counselor several laws that were passed to protect the consumer and the seller. Describe several organizations that provide help to consumers and sellers.",
       "resources": [
         {
           "title": "Consumer Protection Law Explained (video)",
@@ -113,7 +113,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Do ONE of the following:",
+      "text": "Court Hearing or Mock Trial. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -144,12 +144,12 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Arrange a visit with a lawyer who works for a business, bank, title company, or government agency. Find out his or her duties and responsibilities. Report what you have learned."
+      "text": "Visit With A Lawyer. Arrange a visit with a lawyer who works for a business, bank, title company, or government agency. Find out his or her duties and responsibilities. Report what you have learned."
     },
     {
       "req_id": "8",
       "path": "8",
-      "text": "Explain the requirements for becoming a lawyer in your state. Describe how judges are selected in your state.",
+      "text": "How To Become a Lawyer. Explain the requirements for becoming a lawyer in your state. Describe how judges are selected in your state.",
       "resources": [
         {
           "title": "How To Become a Lawyer (video)",
@@ -160,7 +160,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Make a list of 15 jobs that deal with some aspects of law or legal processes. Tell which you prefer. Why?",
+      "text": "Careers in the Legal System. Make a list of 15 jobs that deal with some aspects of law or legal processes. Tell which you prefer. Why?",
       "resources": [
         {
           "title": "List of Legal Careers (website)",
@@ -171,7 +171,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Tell where people can go to obtain the help of a lawyer if they are unable to pay for one. Tell what you can do if you can afford a lawyer but do not know of any in your area.",
+      "text": "Affording A Lawyer. Tell where people can go to obtain the help of a lawyer if they are unable to pay for one. Tell what you can do if you can afford a lawyer but do not know of any in your area.",
       "resources": [
         {
           "title": "Legal Help Program If You Cannot Afford an Attorney (website)",
@@ -190,7 +190,7 @@
     {
       "req_id": "11",
       "path": "11",
-      "text": "Discuss with your counselor the importance in our society of TWO of the following areas of the law or process:",
+      "text": "Different Areas of Law. Discuss with your counselor the importance in our society of TWO of the following areas of the law or process:",
       "subrequirements": [
         {
           "req_id": "a",

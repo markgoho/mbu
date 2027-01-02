@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   draw,
   grid,
   line,
@@ -508,18 +509,6 @@ const plan: WorksheetPlan = {
       tick("Shared and discussed each with counselor"),
     ],
   },
-  "9": {
-    prompt: "What would a normal Tuesday look like in this job?",
-    fields: [
-      box("Career opportunities you learned about", 3),
-      line("Career you picked"),
-      split(
-        ["Education required", "Training required", "Experience required"],
-        5,
-      ),
-      box("Why this career might interest you", 3),
-      discussed,
-    ],
-  },
+  "9": careers(),
 };
 export default plan;

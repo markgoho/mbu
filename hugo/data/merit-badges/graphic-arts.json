@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Trades",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Graphic%20Arts.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -71,7 +71,7 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Offset lithography. Make a layout, and produce a plate using a process approved by your counselor. Run the plate and print at least 50 copies.",
+          "text": "Offset lithography. Make a layout and produce a plate using a process approved by your counselor. Run the plate and print at least two copies.",
           "resources": [
             {
               "title": "Offset Lithography Demonstration (video)",
@@ -82,7 +82,7 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Screen printing. Make a hand-cut or photographic stencil and attach it to a screen that you have prepared. Mask the screen and print at least 20 copies.",
+          "text": "Screen printing. Make a hand-cut or photographic stencil and attach it to a screen that you have prepared. Mask the screen and print at least two copies.",
           "resources": [
             {
               "title": "Screen Printing Tutorial (video)",
@@ -93,7 +93,7 @@
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Electronic/digital printing. Create a layout in electronic form, download it to the press or printer, and run 50 copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
+          "text": "Digital printing. Create a layout in electronic form, download it to the press or printer, and print two copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
           "resources": [
             {
               "title": "What Is Digital Printing? (video)",
@@ -104,7 +104,7 @@
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Relief printing. Create a layout in electronic form, download it to the press or printer, and run 50 copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
+          "text": "Relief printing. Create a layout in electronic form, download it to the press or printer, and print two copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
           "resources": [
             {
               "title": "Relief Printmaking (video)",
@@ -228,21 +228,43 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Find out about three career opportunities in graphic arts. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
-      "resources": [
+      "text": "Do ONE of the following:",
+      "subrequirements": [
         {
-          "title": "Desktop Publishing as a Career (video)",
-          "url": "https://www.youtube.com/watch?v=tuP-G9wJxmY"
+          "req_id": "a",
+          "path": "7.a",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+          "resources": [
+            {
+              "title": "Desktop Publishing as a Career (video)",
+              "url": "https://youtu.be/tuP-G9wJxmY"
+            },
+            {
+              "title": "Printing Press Operators (video)",
+              "url": "https://youtu.be/hOArtAsYeP8"
+            },
+            {
+              "title": "Graphic Design and Printing Career Guide (website)",
+              "url": "https://www.khake.com/page27.html"
+            }
+          ]
         },
         {
-          "title": "Printing Press Operators (video)",
-          "url": "https://www.youtube.com/watch?v=hOArtAsYeP8"
-        },
-        {
-          "title": "Graphic Design and Printing Career Guide (website)",
-          "url": "https://www.khake.com/page27.html"
+          "req_id": "b",
+          "path": "7.b",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "This Hobby Brought Me Back to Life (video)",
+              "url": "https://youtu.be/uZAg7HU_8r4"
+            }
+          ]
         }
-      ]
+      ],
+      "subrequirement_mode": {
+        "type": "select",
+        "count": 1
+      }
     }
   ]
 }

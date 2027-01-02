@@ -1,7 +1,9 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -266,7 +268,6 @@ const plan: WorksheetPlan = {
       "Freight trains once had a caboose with crew at the end. What did they do there?",
     fields: [box("Use and function of the EOTD or FRED", 5)],
   },
-
   // Option A: Model Railroading
   "7.a": { fields: [approved] },
   "7.a.1": {
@@ -363,7 +364,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   // Option B: Railfanning
   "7.b": { fields: [approved] },
   "7.b.1": {
@@ -425,5 +425,7 @@ const plan: WorksheetPlan = {
       tick("Explained to counselor what you saw"),
     ],
   },
+  "8.a": careers(undefined, "8a"),
+  "8.b": hobby(),
 };
 export default plan;

@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   draw,
   grid,
   line,
@@ -245,22 +246,6 @@ const plan: WorksheetPlan = {
       tick("Discussed the different goals of all these groups with counselor"),
     ],
   },
-  "9": {
-    prompt:
-      "Who helps workers and employers reach an agreement? Who might each side ask for advice?",
-    fields: [
-      box("Opportunities in the field of labor relations", 4),
-      line("The career you chose"),
-      grid(
-        "Notes for your talk (optional)",
-        ["Major responsibilities", "Qualifications", "Education", "Training"],
-        [["What you found", 1]],
-        2.4,
-      ),
-      tick(
-        "Discussed the career's major responsibilities, qualifications, education and training with counselor",
-      ),
-    ],
-  },
+  "9": careers(),
 };
 export default plan;

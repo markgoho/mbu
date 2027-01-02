@@ -1,0 +1,35 @@
+{{/* merit-badges/edition-notice.html -- says which edition of the
+  requirements a page covers, while a badge's guides wait for an update.
+  Renders nothing for other badges, and nothing on a guide page whose
+  requirement did not change.
+
+  Params (dict): slug, badge (the badge Page), page (the guide Page), or no
+  page on the requirements page. */}}
+{{ $e := partial "merit-badges/edition.html" (dict "slug" .slug) }}
+{{ if $e.held }}
+  {{ with resources.Get "css/components/edition-notice.css" | minify }}
+    <style>{{ .Content | safeCSS }}</style>
+  {{ end }}
+  {{ $requirements := .badge.GetPage "requirements" }}
+  {{ with .page }}
+    {{ $number := index (findRE `^[0-9]+` (string (.Params.req_number | default (strings.TrimPrefix "req" .File.ContentBaseName)))) 0 | default "" }}
+    {{ if or .IsSection (in $e.changed $number) }}
+      <aside class="edition-notice" role="note">
+        {{ if .IsSection }}
+          <strong>This guide covers the {{ $e.edition }} requirements</strong>
+          {{ with $e.changed }}{{ cond (eq (len .) 1) "Requirement" "Requirements" }} {{ delimit . ", " " and " }} changed for {{ $e.next }}.{{ end }}
+          {{ with $e.added }}{{ cond (eq (len .) 1) "Requirement" "Requirements" }} {{ delimit . ", " " and " }} {{ cond (eq (len .) 1) "is" "are" }} new for {{ $e.next }} and not covered here.{{ end }}
+        {{ else }}
+          <strong>This page covers requirement {{ $number }} as it was in {{ $e.edition }}</strong>
+          It changed for {{ $e.next }}.
+        {{ end }}
+        Scouts who start this badge in {{ $e.next }} use the <a href="{{ $requirements.RelPermalink }}">current requirements</a>. Scouts who started earlier may finish with the {{ $e.edition }} ones.
+      </aside>
+    {{ end }}
+  {{ else }}
+    <aside class="edition-notice" role="note">
+      <strong>These are the {{ $e.next }} requirements</strong>
+      Scouts who started this badge before January 1, {{ $e.next }} may finish with the {{ $e.edition }} requirements or switch to these.
+    </aside>
+  {{ end }}
+{{ end }}

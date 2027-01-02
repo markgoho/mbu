@@ -7,7 +7,7 @@
   "category": "Public Service",
   "eagle_group": "emergency",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Emergency%20Preparedness.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -17,7 +17,7 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Discuss with your counselor the aspects of emergency preparedness and include in your discussion the kinds of questions that are important to ask yourself as you consider each of these: prevention, protection, mitigation, response, and recovery.",
+          "text": "Discuss with your counselor the five aspects of emergency preparedness and include in your discussion the kinds of questions that are important to ask yourself as you consider each of these: prevention, protection, mitigation, response, and recovery.",
           "resources": [
             {
               "title": "5 Steps of Disaster Risk Management (video)",
@@ -28,24 +28,29 @@
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Using a chart, spreadsheet, or another method approved by your counselor, demonstrate your understanding of each aspect of emergency preparedness listed in requirement 1(a) (prevention, protection, mitigation, response, and recovery) for 10 emergency situations from the list below. Discuss your findings with your counselor.",
+          "text": "Using a chart, spreadsheet, or another method approved by your counselor, show how families and communities work to apply the five phases of emergency management listed in requirement 1(a) to one emergency situation from each of the following six categories:",
           "subrequirements": [
             {
               "req_id": "1",
               "path": "1.b.1",
-              "text": "Home stovetop or oven fire",
+              "text": "Home emergencies, such as food poisoning, gas leak in or near a home or with outside cooking, home flammable liquid fire, home stovetop or oven fire",
               "resources": [
                 {
-                  "title": "How to Put Out a Stovetop Fire (video)",
+                  "title": "How To Know if You Have Food Poisoning (video)",
+                  "url": "https://youtu.be/U7yq-GwbcgE"
+                },
+                {
+                  "title": "What To Do if You Smell Gas (video)",
+                  "url": "https://youtu.be/RPJGdDOeGx0"
+                },
+                {
+                  "title": "How To Turn Off Main Gas Valve (video)",
+                  "url": "https://youtu.be/W8OKKu0dVUA"
+                },
+                {
+                  "title": "How To Put Out a Stovetop Fire (video)",
                   "url": "https://youtu.be/AFwkGTEles8"
-                }
-              ]
-            },
-            {
-              "req_id": "2",
-              "path": "1.b.2",
-              "text": "Home flammable liquid fire",
-              "resources": [
+                },
                 {
                   "title": "Flammable Liquids (video)",
                   "url": "https://youtu.be/ofH8KxvtfZw"
@@ -53,62 +58,18 @@
               ]
             },
             {
-              "req_id": "3",
-              "path": "1.b.3",
-              "text": "Gas leak in or near a home or with outside cooking",
-              "resources": [
-                {
-                  "title": "What to Do If You Smell Gas (video)",
-                  "url": "https://youtu.be/RPJGdDOeGx0?si=1sYjSYZy3Hn1xwUW"
-                },
-                {
-                  "title": "How to Turn Off Main Gas Valve (video)",
-                  "url": "https://youtu.be/W8OKKu0dVUA"
-                }
-              ]
-            },
-            {
-              "req_id": "4",
-              "path": "1.b.4",
-              "text": "Food poisoning",
-              "resources": [
-                {
-                  "title": "Food Safety in Seconds (video)",
-                  "url": "https://youtu.be/iguM_pqetzo"
-                },
-                {
-                  "title": "How To Know if You Have Food Poisoning (video)",
-                  "url": "https://youtu.be/U7yq-GwbcgE"
-                }
-              ]
-            },
-            {
-              "req_id": "5",
-              "path": "1.b.5",
-              "text": "Automobile crash",
+              "req_id": "2",
+              "path": "1.b.2",
+              "text": "Vehicle emergencies, such as a vehicle crash, a vehicle stalled in the desert, a vehicle trapped in a blizzard",
               "resources": [
                 {
                   "title": "Responding to a Car Crash (video)",
-                  "url": "https://youtu.be/uMAgxMFjz6A?si=HSF5Su0SyabxF-Rl"
-                }
-              ]
-            },
-            {
-              "req_id": "6",
-              "path": "1.b.6",
-              "text": "Vehicle stalled in the desert",
-              "resources": [
+                  "url": "https://youtu.be/uMAgxMFjz6A"
+                },
                 {
                   "title": "A Desert Survival Experience (video)",
                   "url": "https://youtu.be/Do2DSJwMpVw"
-                }
-              ]
-            },
-            {
-              "req_id": "7",
-              "path": "1.b.7",
-              "text": "Vehicle trapped in a blizzard",
-              "resources": [
+                },
                 {
                   "title": "6 Critical Tips You Need To Know in Order To Survive Being Stranded in Your Car in Freezing Temperatures (website w/ video)",
                   "url": "https://readynutrition.com/resources/6-critical-tips-you-need-to-know-in-order-to-survive-being-stranded-in-your-car-in-freezing-temperatures_06012018/"
@@ -116,25 +77,22 @@
               ]
             },
             {
-              "req_id": "8",
-              "path": "1.b.8",
-              "text": "Backcountry injury",
+              "req_id": "3",
+              "path": "1.b.3",
+              "text": "Outdoor emergencies, such as a backcountry injury, a boating accident",
               "resources": [
                 {
+                  "title": "Outdoor Emergency Plan (website)",
+                  "url": "https://www.nps.gov/articles/gtgemergencyplan.htm"
+                },
+                {
                   "title": "Patient Assessment (video)",
-                  "url": "https://youtu.be/hXQAmx2AYIk?si=BAUtTIDcUUVTWFu2"
+                  "url": "https://youtu.be/hXQAmx2AYIk"
                 },
                 {
                   "title": "Review of Traumatic Injuries with Wilderness First Aid (video)",
-                  "url": "https://youtu.be/QK8rf9Q9zKQ?si=bDXzfaKi9A-gom9v"
-                }
-              ]
-            },
-            {
-              "req_id": "9",
-              "path": "1.b.9",
-              "text": "Boating or water accident",
-              "resources": [
+                  "url": "https://youtu.be/QK8rf9Q9zKQ"
+                },
                 {
                   "title": "Preventing and Managing Boating Accidents (website)",
                   "url": "https://www.boat-ed.com/indiana/studyGuide/If-You-Capsize-Swamp-or-Fall-Overboard/10101602_35419/"
@@ -142,58 +100,34 @@
               ]
             },
             {
-              "req_id": "10",
-              "path": "1.b.10",
-              "text": "Toxic chemical spills and releases",
+              "req_id": "4",
+              "path": "1.b.4",
+              "text": "Community emergencies, such as a fire or explosion in a public place, a nuclear power plant emergency, a toxic chemical spill or release, violence in a public place, a wildland fire",
               "resources": [
                 {
+                  "title": "How To Survive a Fire, According to Science (video)",
+                  "url": "https://youtu.be/GAiw8PexsOU"
+                },
+                {
+                  "title": "How To Survive a Burning High-Rise (video)",
+                  "url": "https://youtu.be/P8Naa4pzDdo"
+                },
+                {
+                  "title": "How To Stay Safe in a Nuclear Emergency (video)",
+                  "url": "https://youtu.be/tqDna6z4F9c"
+                },
+                {
                   "title": "Chemical Spill Preparedness (video)",
-                  "url": "https://www.youtube.com/watch?v=K30BBRgt7BM"
+                  "url": "https://youtu.be/K30BBRgt7BM"
                 },
                 {
                   "title": "Household Chemical Emergencies (website)",
                   "url": "https://www.ready.gov/household-chemical-emergencies"
-                }
-              ]
-            },
-            {
-              "req_id": "11",
-              "path": "1.b.11",
-              "text": "Nuclear power plant emergency",
-              "resources": [
-                {
-                  "title": "How to Stay Safe in a Nuclear Emergency (video)",
-                  "url": "https://youtu.be/tqDna6z4F9c"
-                }
-              ]
-            },
-            {
-              "req_id": "12",
-              "path": "1.b.12",
-              "text": "Fire or explosion in a public place",
-              "resources": [
-                {
-                  "title": "How To Survive a Burning High-Rise (video)",
-                  "url": "https://youtu.be/P8Naa4pzDdo"
-                }
-              ]
-            },
-            {
-              "req_id": "13",
-              "path": "1.b.13",
-              "text": "Violence in a public place",
-              "resources": [
+                },
                 {
                   "title": "How To Respond to an Active Shooter (video)",
-                  "url": "https://www.youtube.com/watch?v=sshDd_AgRAA&t=6s"
-                }
-              ]
-            },
-            {
-              "req_id": "14",
-              "path": "1.b.14",
-              "text": "Wildland fire",
-              "resources": [
+                  "url": "https://youtu.be/sshDd_AgRAA?&t=6s"
+                },
                 {
                   "title": "If You Are Trapped by a Wildfire (video)",
                   "url": "https://youtu.be/fhiaP01lfhk"
@@ -205,25 +139,14 @@
               ]
             },
             {
-              "req_id": "15",
-              "path": "1.b.15",
-              "text": "Avalanche (snowslide or rockslide)",
+              "req_id": "5",
+              "path": "1.b.5",
+              "text": "Landform emergencies, such as an avalanche (snowslide), earthquake, landslide (mudslide or rockslide), major flooding or a flash flood with water outage, a tsunami",
               "resources": [
                 {
                   "title": "Survive an Avalanche (video)",
                   "url": "https://youtu.be/levLNlIEViI"
                 },
-                {
-                  "title": "How to Survive a Landslide (video)",
-                  "url": "https://youtu.be/9j_StYqR_Pg"
-                }
-              ]
-            },
-            {
-              "req_id": "16",
-              "path": "1.b.16",
-              "text": "Earthquake",
-              "resources": [
                 {
                   "title": "10 Ways To Survive an Earthquake (video)",
                   "url": "https://youtu.be/hWSu4l1RxLg"
@@ -231,25 +154,11 @@
                 {
                   "title": "How To Prepare for an Earthquake (website)",
                   "url": "https://www.homedepot.com/c/ah/how-to-prepare-for-an-earthquake-/9ba683603be9fa5395fab90137077c1a"
-                }
-              ]
-            },
-            {
-              "req_id": "17",
-              "path": "1.b.17",
-              "text": "Tsunami",
-              "resources": [
+                },
                 {
-                  "title": "How to Survive a Tsunami (video)",
-                  "url": "https://youtu.be/PSMXZPjJwAw"
-                }
-              ]
-            },
-            {
-              "req_id": "18",
-              "path": "1.b.18",
-              "text": "Major flooding or a flash flood with water outage",
-              "resources": [
+                  "title": "How To Survive a Landslide (video)",
+                  "url": "https://youtu.be/9j_StYqR_Pg"
+                },
                 {
                   "title": "How To Survive a Flood (video)",
                   "url": "https://youtu.be/rV1iqRD9EKY"
@@ -257,29 +166,34 @@
                 {
                   "title": "How To Prepare for a Flood (website w/ video)",
                   "url": "https://www.homedepot.com/c/ah/how-to-prepare-for-a-flood/9ba683603be9fa5395fab90e40527b3"
+                },
+                {
+                  "title": "How To Survive a Tsunami (video)",
+                  "url": "https://youtu.be/PSMXZPjJwAw"
                 }
               ]
             },
             {
-              "req_id": "19",
-              "path": "1.b.19",
-              "text": "Hurricane with power outage",
+              "req_id": "6",
+              "path": "1.b.6",
+              "text": "Weather emergencies, such as a hurricane with power outage, lightning storm, tornado",
               "resources": [
                 {
                   "title": "How To Survive a Hurricane (video)",
                   "url": "https://youtu.be/TqZ3M7xh8jM"
                 },
                 {
-                  "title": "How To Prepare for a Hurricane (website w/ video)",
+                  "title": "How To Prepare for a Hurrricane (website w/ video)",
                   "url": "https://www.homedepot.com/c/ab/how-to-prepare-for-a-hurricane/9ba683603be9fa5395fab90b70dffd2"
-                }
-              ]
-            },
-            {
-              "req_id": "20",
-              "path": "1.b.20",
-              "text": "Tornado",
-              "resources": [
+                },
+                {
+                  "title": "What Happens When You Are Struck by Lightning (video)",
+                  "url": "https://youtu.be/T3BT-cnHjik"
+                },
+                {
+                  "title": "Backcountry Lightning Safety (website)",
+                  "url": "https://www.backpacker.com/survival/natural-hazards/lightning/lightning-safety-facts-for-hikers/"
+                },
                 {
                   "title": "How To Prepare for a Tornado (website)",
                   "url": "https://www.homedepot.com/c/ab/how-to-prepare-for-a-tornado/9ba683603be9fa5395fab901359a067b"
@@ -289,26 +203,10 @@
                   "url": "https://youtu.be/CAjkJ2kSMmE"
                 }
               ]
-            },
-            {
-              "req_id": "21",
-              "path": "1.b.21",
-              "text": "Lightning storm",
-              "resources": [
-                {
-                  "title": "What Happens When You Are Struck by Lightning (video)",
-                  "url": "https://youtu.be/T3BT-cnHjik"
-                },
-                {
-                  "title": "Backcountry Lightning Safety (website)",
-                  "url": "https://www.backpacker.com/survival/natural-hazards/lightning/lightning-safety-facts-for-hikers/"
-                }
-              ]
             }
           ],
           "subrequirement_mode": {
-            "type": "select",
-            "count": 10
+            "type": "all"
           }
         }
       ],
@@ -319,62 +217,92 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Planning for Family Emergencies. Do the following:",
+      "text": "Family and Home Emergencies. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "At a family meeting, discuss the situations on the chart you created for requirement 1(b) and make emergency plans for sheltering-in-place and for evacuation of your home. Discuss your family meeting and plans with your counselor.",
+          "text": "Explain common causes and prevention of home injuries.",
           "resources": [
             {
-              "title": "How to Shelter in Place (video)",
-              "url": "https://youtu.be/xjpoh7lGqLg"
+              "title": "Top 5 Household Accidents and Injuries (video)",
+              "url": "https://youtu.be/Y-RzEZn_VOg"
             },
             {
-              "title": "How to Evacuate From Wildfires (video)",
-              "url": "https://youtu.be/kb95NzvM92g"
+              "title": "What Are the Most Common Accidental Injuries in the Home? (website)",
+              "url": "https://hhcwm.org/hazards/accidental-injury"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Develop and practice a plan of escape for your family in case of fire in your home. Draw a floor plan with escape routes and a map with a safe meeting place. Discuss your family's home escape plan with your counselor.",
+          "text": "Discuss the dangers involved with the use of fireworks.",
           "resources": [
             {
-              "title": "Home Fire Safety Checklist (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Home%20Fire%20Safety%20Checklist.pdf"
+              "title": "The Health Risks of Fireworks (video)",
+              "url": "https://youtu.be/_d5EsAw881M"
             },
             {
-              "title": "Home Fire Escape Plan (PDF)",
-              "url": "https://www.redcross.org/content/dam/redcross/get-help/fire-safety/Home-Fire-Escape-Plan-English-Spanish.pdf"
-            },
-            {
-              "title": "Plan Your Escape: High-Rise Apartment Fire (video)",
-              "url": "https://www.youtube.com/watch?v=iOCx5ZQeLLU&t=2s"
+              "title": "Fireworks Safety (video)",
+              "url": "https://youtu.be/8HxuUMoJyGA"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Using a checklist in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, prepare or inspect a family disaster kit for sheltering-in-place and for evacuation of your home. Review the needs and uses of the items in a kit with your counselor.",
+          "text": "Explain common causes and prevention of home fires.",
           "resources": [
             {
-              "title": "Checklist for Sheltering in Place (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Family%20Emergency%20Sheltering%20in%20Place%20Checklist%2001%202026.pdf"
+              "title": "Causes of House Fires Ranked: 16 Hidden Dangers in Your Home and How To Stop Each One (video)",
+              "url": "https://youtu.be/IKM1wZ_xyEQ"
             },
             {
-              "title": "Checklist for Evacuation (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklist%20for%20Evacuation.pdf"
+              "title": "Home Accident Statistics (website)",
+              "url": "https://www.rubyhome.com/blog/home-accident-stats/"
+            }
+          ]
+        },
+        {
+          "req_id": "d",
+          "path": "2.d",
+          "text": "Using the Home Safety Checklist linked in the Emergency Preparedness merit badge or one approved by your counselor, inspect your home for hazards with your family. Review your checklist and findings with your counselor.",
+          "resources": [
+            {
+              "title": "Home Safety Checklist (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Home%20Safety%20Checklists%20%231%20%23%202_OCT2026.pdf"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "2.e",
+          "text": "Develop a fire-escape plan for your home. Include in your drawings exit routes from each room and a meeting place outside. Conduct a fire-escape drill with your family. Review your plan and your drill with your counselor.",
+          "resources": [
+            {
+              "title": "Home Fire Escape Plan (PDF)",
+              "url": "https://www.redcross.org/content/dam/redcross/get-help/fire-safety/Home-Fire-Escape-Plan-English-Spanish.pdf"
             },
             {
-              "title": "Build a Kit (website)",
-              "url": "https://www.ready.gov/kit"
-            },
+              "title": "Plan Your Escape: High-Rise Apartment Fire (video)",
+              "url": "https://youtu.be/iOCx5ZQeLLU"
+            }
+          ]
+        },
+        {
+          "req_id": "f",
+          "path": "2.f",
+          "text": "Discuss emergency situations when a family should shelter in place and when a family should evacuate their home."
+        },
+        {
+          "req_id": "g",
+          "path": "2.g",
+          "text": "Using the Family Disaster Kit Checklist linked in the Emergency Preparedness merit badge or one approved by your counselor, assemble or inspect an emergency supplies kit. Explain to your counselor how a family would use the kit supplies in an emergency.",
+          "resources": [
             {
-              "title": "Shelter in Place Drill Checklist (website)",
-              "url": "https://www.homedepot.com/c/ab/shelter-in-place-drill-checklist/9ba683603be9fa5395fab901b57e20ec"
+              "title": "Family Emergency Kit Checklist (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Family%20Disaster%20Kit%20Checklist_Oct2026.pdf"
             }
           ]
         }
@@ -386,50 +314,23 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Preventing Accidents and Emergencies. Do ONE of the following:",
+      "text": "Dangerous Situations. Show how you should respond to the following dangerous situations without putting yourself in danger:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Using a home safety checklist included in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, inspect a home (or a similar building near where you live or at a camp) for safety hazards with the help of an adult. Present your completed checklist to and discuss your findings with your counselor.",
+          "text": "Someone has gripped a live household electric wire and cannot let go.",
           "resources": [
             {
-              "title": "Checklists Home Safety (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Home%20Safety%20Checklists%20%231%20%23%202%2001%202026.pdf"
+              "title": "Emergency Response to Electrical Shock and Lightning Strikes (video)",
+              "url": "https://youtu.be/oFLAKfjEjcg"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Develop emergency prevention plans for five family activities outside the home, as approved by your counselor. (Examples are taking a picnic to a park, seeing a movie, attending a worship service, an outing at a beach, traveling to visit a relative, or attending a ball game or concert.) Each plan should include an analysis of possible hazards, proposals to prevent, protect from, mitigate, respond to, and recover from emergencies, and the reasons for the actions that you propose.",
-          "resources": [
-            {
-              "title": "Building an Emergency Kit (video)",
-              "url": "https://www.youtube.com/watch?v=x2GkeNvgzG8"
-            }
-          ]
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "select",
-        "count": 1
-      }
-    },
-    {
-      "req_id": "4",
-      "path": "4",
-      "text": "Dangerous Situations. Show how you could save a person from the following dangerous situations without putting yourself in danger:",
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "4.a",
-          "text": "Live household electric wire"
-        },
-        {
-          "req_id": "b",
-          "path": "4.b",
-          "text": "A structure filled with carbon monoxide",
+          "text": "A carbon monoxide or smoke alarm in your home or in a hotel sounds at 3 a.m.",
           "resources": [
             {
               "title": "Rescue from CO Poisoning (video)",
@@ -439,8 +340,8 @@
         },
         {
           "req_id": "c",
-          "path": "4.c",
-          "text": "Clothes on fire",
+          "path": "3.c",
+          "text": "Your or someone else's clothes are on fire.",
           "resources": [
             {
               "title": "Stop. Drop. Roll. Get Low and Go (video)",
@@ -450,8 +351,8 @@
         },
         {
           "req_id": "d",
-          "path": "4.d",
-          "text": "Drowning, using nonswimming rescues (including accidents on ice)",
+          "path": "3.d",
+          "text": "Someone may be drowning, using nonswimming rescues (including accidents on ice).",
           "resources": [
             {
               "title": "Reach, Throw, Row, but Don't Go! (video)",
@@ -460,6 +361,168 @@
             {
               "title": "A Patrol Performs An Ice Rescue (video)",
               "url": "https://youtu.be/plTSz7in_Xk"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "3.e",
+          "text": "You or someone else is caught in a rip current.",
+          "resources": [
+            {
+              "title": "Rip Current Survival Guide (website w/ video)",
+              "url": "https://www.noaa.gov/multimedia/video/video-heading-to-beach-see-our-rip-current-survival-guide-first"
+            }
+          ]
+        },
+        {
+          "req_id": "f",
+          "path": "3.f",
+          "text": "You learn that someone is planning an underwater swimming contest.",
+          "resources": [
+            {
+              "title": "Shallow Water Blackout vs Hypoxic Blackout (website w/ video)",
+              "url": "https://www.redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout"
+            }
+          ]
+        }
+      ],
+      "subrequirement_mode": {
+        "type": "all"
+      }
+    },
+    {
+      "req_id": "4",
+      "path": "4",
+      "text": "Emergency Signaling. Do the following:",
+      "subrequirements": [
+        {
+          "req_id": "a",
+          "path": "4.a",
+          "text": "Explain the importance of contrast, such as noise, motion, light, color, and shape, in drawing attention for emergency signaling.",
+          "resources": [
+            {
+              "title": "Signaling in Emergencies (video)",
+              "url": "https://youtu.be/Gtp-wVJR348"
+            }
+          ]
+        },
+        {
+          "req_id": "b",
+          "path": "4.b",
+          "text": "Discuss and show how lost or stranded Scouts could send signals to, and respond to signals from the following:",
+          "resources": [
+            {
+              "title": "Help Us Find You (video)",
+              "url": "https://youtu.be/NUgeL0R_qZU"
+            }
+          ],
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "4.b.1",
+              "text": "A ground search team",
+              "resources": [
+                {
+                  "title": "Ways To Signal for Help in the Wilderness (video)",
+                  "url": "https://youtu.be/4BHi5lBYwro"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "4.b.2",
+              "text": "An aircraft or drone search team",
+              "resources": [
+                {
+                  "title": "Ground to Air Signals (video)",
+                  "url": "https://youtu.be/JgNVuxOMOF8"
+                }
+              ]
+            },
+            {
+              "req_id": "3",
+              "path": "4.b.3",
+              "text": "A water search team",
+              "resources": [
+                {
+                  "title": "Signaling Devices for a Water Rescue (video)",
+                  "url": "https://www.youtube.com/shorts/-0euvnZe_OM"
+                },
+                {
+                  "title": "Water Rescue Signaling (video)",
+                  "url": "https://youtu.be/mQUXLU4bQkE"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "c",
+          "path": "4.c",
+          "text": "Discuss and show how lost or stranded Scouts could send distress signals using the following:",
+          "subrequirements": [
+            {
+              "req_id": "1",
+              "path": "4.c.1",
+              "text": "A cellphone from a remote location",
+              "resources": [
+                {
+                  "title": "How To Use Emergency SOS on iPhone? (video)",
+                  "url": "https://youtu.be/5ef53RQM1Lg"
+                }
+              ]
+            },
+            {
+              "req_id": "2",
+              "path": "4.c.2",
+              "text": "A Personal Locator Beacon (PLB)",
+              "resources": [
+                {
+                  "title": "How Does an EPIRB work? (video)",
+                  "url": "https://youtu.be/xwbgU9envik"
+                },
+                {
+                  "title": "PLB and EPIRB Emergency Beacons (video)",
+                  "url": "https://youtu.be/CGLDG7n7g5U"
+                },
+                {
+                  "title": "Emergency Beacons (website)",
+                  "url": "https://www.sarsat.noaa.gov/emergency-406-beacons/"
+                }
+              ]
+            }
+          ],
+          "subrequirement_mode": {
+            "type": "all"
+          }
+        },
+        {
+          "req_id": "d",
+          "path": "4.d",
+          "text": "Show how items from a Scout Essentials kit could be used for signaling.",
+          "resources": [
+            {
+              "title": "Scout Essentials (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multiple/Scout%20Essentials%20Oct26.pdf"
+            }
+          ]
+        },
+        {
+          "req_id": "e",
+          "path": "4.e",
+          "text": "Explain what SOS means.",
+          "resources": [
+            {
+              "title": "SOS Doesn't Mean What You Think It Means (video)",
+              "url": "https://youtu.be/EaJECQE2zGM"
+            },
+            {
+              "title": "Talk With the Hand (website)",
+              "url": "https://www.arrl.org/files/file/Morse/Talk_With_The_Hand_1.pdf"
             }
           ]
         }
@@ -471,46 +534,38 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Signaling for Help. Do the following:",
+      "text": "Incident Command System (ICS). Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Show three ways of attracting and communicating with rescue aircraft or drones.",
+          "text": "Explain how a local ICS is organized and how it compares with Scouting's patrol method.",
           "resources": [
             {
-              "title": "Ground to Air Signals (video)",
-              "url": "https://youtu.be/JgNVuxOMOF8"
+              "title": "Incident Command System (video)",
+              "url": "https://youtu.be/_efZXWV3nNM"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Show ways to attract the attention of searchers on the ground if you are lost in the wilderness.",
+          "text": "Explain how Scouts can use the ICS model to manage Scouting events and projects.",
           "resources": [
             {
-              "title": "Ways to Signal for Help in the Wilderness (video)",
-              "url": "https://youtu.be/4BHi5lBYwro"
+              "title": "Scouts Help at a Disaster (video)",
+              "url": "https://youtu.be/TJvKmS-tZ5I"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Show ways to attract the attention of searchers on the water if you are stranded with a capsized or disabled motorboat or sailboat.",
+          "text": "Explain how local community agencies work together to train for and manage emergencies.",
           "resources": [
             {
-              "title": "Signaling Devices for a Water Rescue (video)",
-              "url": "https://www.youtube.com/shorts/-0euvnZe_OM"
-            },
-            {
-              "title": "Water Rescue Signaling (video)",
-              "url": "https://youtu.be/mQUXLU4bQkE"
-            },
-            {
-              "title": "How does an EPIRB work? (video)",
-              "url": "https://youtu.be/xwbgU9envik"
+              "title": "Agency Cooperation in an ICS (video)",
+              "url": "https://youtu.be/P-dPBso2xPM"
             }
           ]
         }
@@ -522,186 +577,42 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Moving an Injured Person. With another person, show two good ways to transport an injured person out of a remote area using improvised stretchers to conserve the energy of rescuers while ensuring the well-being and protection of the injured person.",
+      "text": "[First Aid Merit Badge](/merit-badges/first-aid/). Earn the [First Aid merit badge](/merit-badges/first-aid/).",
       "resources": [
         {
-          "title": "Improvised Stretchers (video)",
-          "url": "https://youtu.be/EYfgxODBlwY"
+          "title": "First Aid Merit Badge Requirements and Resources (website)",
+          "url": "https://www.scouting.org/merit-badges/first-aid/"
         }
       ]
     },
     {
       "req_id": "7",
       "path": "7",
-      "text": "National Incident Management System (NIMS) and Incident Command System (ICS). Do the following:",
+      "text": "Careers and Hobbies. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Describe the National Incident Management System (NIMS) and the local Incident Command System (ICS).",
+          "text": "Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
           "resources": [
             {
-              "title": "NIMS (video)",
-              "url": "https://youtu.be/d39esZe-NXg"
+              "title": "Explore a Career in Disaster and Emergency Management (video)",
+              "url": "https://youtu.be/bmZVwRg-4ps"
             },
             {
-              "title": "ICS (video)",
-              "url": "https://youtu.be/phcKeMWaN3o?si=UJEgaKfVdkod4Yd2"
+              "title": "U.S. Air Force Emergency Managers (video)",
+              "url": "https://youtu.be/5c2lmZ4tsGw"
+            },
+            {
+              "title": "Emergency Management Directors (website)",
+              "url": "https://www.bls.gov/ooh/management/emergency-management-directors.htm"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Find out how your community and its leaders work to manage and to train for disasters. Discuss this information with your counselor."
-        },
-        {
-          "req_id": "c",
-          "path": "7.c",
-          "text": "Discuss how a Scout troop can help in an emergency situation using ICS."
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "all"
-      }
-    },
-    {
-      "req_id": "8",
-      "path": "8",
-      "text": "Emergency Service. Do the following:",
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "8.a",
-          "text": "Discuss with your counselor the duties that a Scout troop should be prepared to do, the training they need, and the safety precautions they should take for the following emergency services:",
-          "resources": [
-            {
-              "title": "Agency Cooperation in an ICS (video)",
-              "url": "https://youtu.be/P-dPBso2xPM"
-            }
-          ],
-          "subrequirements": [
-            {
-              "req_id": "1",
-              "path": "8.a.1",
-              "text": "Crowd and traffic control",
-              "resources": [
-                {
-                  "title": "Guidelines for Managing Crowds (website)",
-                  "url": "https://ehs.cornell.edu/campus-health-safety/event-management/event-crowd-management"
-                }
-              ]
-            },
-            {
-              "req_id": "2",
-              "path": "8.a.2",
-              "text": "Messenger service during an incident",
-              "resources": [
-                {
-                  "title": "Social Media Messaging for Natural Disasters (website)",
-                  "url": "https://www.epa.gov/natural-disasters/social-media-messages-you-can-use-during-or-after-natural-disaster#hurricane"
-                }
-              ]
-            },
-            {
-              "req_id": "3",
-              "path": "8.a.3",
-              "text": "Collection and distribution services",
-              "resources": [
-                {
-                  "title": "Food Bank (video)",
-                  "url": "https://youtu.be/zz6sEdM6y_4"
-                }
-              ]
-            },
-            {
-              "req_id": "4",
-              "path": "8.a.4",
-              "text": "Group feeding, shelter, and sanitation",
-              "resources": [
-                {
-                  "title": "Feeding LA Wildfire Evacuees (video)",
-                  "url": "https://www.youtube.com/shorts/9zWTauGVX6w"
-                }
-              ]
-            }
-          ],
-          "subrequirement_mode": {
-            "type": "all"
-          }
-        },
-        {
-          "req_id": "b",
-          "path": "8.b",
-          "text": "Prepare a written plan for mobilizing your troop when needed to do emergency service. If your troop already has a mobilization plan, present the plan to your counselor and tell your part in making the plan work."
-        },
-        {
-          "req_id": "c",
-          "path": "8.c",
-          "text": "Using a checklist in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, prepare or inspect a personal emergency service pack for a mobilization call. Explain the needs and uses of the contents to your counselor.",
-          "resources": [
-            {
-              "title": "Checklist for Go Bag (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklist%20for%20Go%20Bag.pdf"
-            },
-            {
-              "title": "Family and Personal Emergency Kits (website)",
-              "url": "https://scoutlife.org/outdoors/outdoorarticles/16727/create-an-emergency-pack-or-kit/"
-            }
-          ]
-        },
-        {
-          "req_id": "d",
-          "path": "8.d",
-          "text": "Take part in an emergency service project, either a real one or a practice exercise, with a Scouting troop or a community agency or at Scout camp or at a school. Review what you learned and practiced with your counselor.",
-          "resources": [
-            {
-              "title": "Emergency Procedures at Camp (video)",
-              "url": "https://youtu.be/NeaZKfqji1w"
-            }
-          ]
-        }
-      ],
-      "subrequirement_mode": {
-        "type": "all"
-      }
-    },
-    {
-      "req_id": "9",
-      "path": "9",
-      "text": "[First Aid Merit Badge](/merit-badges/first-aid/). Earn the [First Aid merit badge](/merit-badges/first-aid/)."
-    },
-    {
-      "req_id": "10",
-      "path": "10",
-      "text": "Careers. Do ONE of the following:",
-      "subrequirements": [
-        {
-          "req_id": "a",
-          "path": "10.a",
-          "text": "Interview an emergency services coordinator or a civil servant about their work in disaster management. Learn about how they chose this career and about their duties. Discuss what you learned with your counselor and whether you might be interested in this career.",
-          "resources": [
-            {
-              "title": "NYC Emergency Management Interns (video)",
-              "url": "https://youtu.be/vqXWZ1tvLZE"
-            }
-          ]
-        },
-        {
-          "req_id": "b",
-          "path": "10.b",
-          "text": "Identify three career opportunities that would use skills and knowledge in emergency services. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
-          "resources": [
-            {
-              "title": "Explore a Career in Disaster and Emergency Management (video)",
-              "url": "https://youtu.be/bmZVwRg-4ps"
-            }
-          ]
-        },
-        {
-          "req_id": "c",
-          "path": "10.c",
-          "text": "Identify how you might use the skills and knowledge in the field of emergency preparedness to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Teen CERT Team Training (video)",

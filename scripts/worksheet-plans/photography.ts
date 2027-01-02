@@ -1,4 +1,11 @@
-import { box, grid, line, split, tick } from "../lib/worksheet-plan-fields.ts";
+import {
+  box,
+  careers,
+  grid,
+  line,
+  split,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const shared = tick("Shared your work with counselor");
@@ -190,25 +197,6 @@ const plan: WorksheetPlan = {
       tick("Shared your visual story with counselor"),
     ],
   },
-  "8": {
-    prompt:
-      "Look at the photos around you: in ads, news and books. Who gets paid to take them?",
-    fields: [
-      line("Career 1", "Career 2", "Career 3"),
-      line("The one you picked"),
-      box("How to prepare for it", 4),
-      split(
-        [
-          "Education required (optional)",
-          "Training required (optional)",
-          "Why it might interest you (optional)",
-        ],
-        6,
-      ),
-      tick(
-        "Discussed the education and training required, and why it might interest you",
-      ),
-    ],
-  },
+  "8": careers(),
 };
 export default plan;

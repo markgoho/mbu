@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   log,
   split,
@@ -320,53 +322,34 @@ const plan: WorksheetPlan = {
       tick("Demonstrated a smooth and safe transition between each"),
     ],
   },
-  "8": { after: [tick("Discussed the two you did with counselor (8)")] },
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
   "8.a": {
-    prompt: "Which part of this badge would you do again next month?",
-    fields: [split(["First way to continue (8a)", "Second way (8a)"], 3)],
-  },
-  "8.b": {
     prompt:
       "How did this athlete start? What was hard, and what kept them going?",
     fields: [
       line("Olympic, Paralympic, or professional triathlete"),
       split(
         [
-          "Background in the sport (8b)",
-          "What inspires you most about this person (8b)",
+          "Background in the sport (8a)",
+          "What inspires you most about this person (8a)",
         ],
         5,
       ),
       tick("Shared this information"),
     ],
   },
-  "8.c": {
-    prompt:
-      "Who in your patrol, class or team might like to train? Which adults will help you keep it safe?",
-    fields: [
-      grid(
-        "What to tell your peers (8c, optional)",
-        ["Physical activity", "Nutrition", "Disciplines of multisport"],
-        [["Why it is important", 1]],
-        1.6,
-      ),
-      tick("Started a training group"),
-      tick(
-        "Educated your peers on the importance of physical activity, nutrition, and the disciplines of multisport",
-      ),
-    ],
-  },
-  "8.d": {
+  "8.b": {
     prompt:
       "Talk with your parent or guardian before you sign up. Which distances fit your training?",
     fields: [
       line("Event (optional)"),
       tick(
-        "Signed up for and participated in a sanctioned multisport event in your area",
+        "Signed up for and participated in a USA Triathlon sanctioned event in your area",
       ),
     ],
   },
-  "8.e": {
+  "8.c": {
     prompt: "What jobs do you see people doing at an event besides racing?",
     fields: [
       line("Event, and what you did (optional)"),

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Pets.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2027-01-02",
   "requirements": [
     {
       "req_id": "1",
@@ -22,11 +22,11 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Write in 200 words or more about the care, feeding, and housing of your pet. Tell some interesting facts about it. Tell why you have this kind of pet. Give local laws, if any, relating to the pet you keep.",
+      "text": "Write 200 words or more about the care, feeding, and housing of your pet. Discuss what you have written with your counselor. Tell some interesting facts about your experience with your pet. Tell why you have this kind of pet. Share information about local laws, if any, relating to the pet you keep.",
       "resources": [
         {
           "title": "Understanding Hamsters: Care, Feeding, Housing, and More (video)",
-          "url": "https://www.youtube.com/watch?v=Pi_slxuGJUg"
+          "url": "https://youtu.be/Pi_slxuGJUg"
         }
       ]
     },
@@ -63,6 +63,14 @@
             {
               "title": "How I Trained My Cat To Fetch (video)",
               "url": "https://youtu.be/zrDskEObBs8"
+            },
+            {
+              "title": "Man Trains Goldfish To Play Soccer (video)",
+              "url": "https://youtu.be/WEVFRI6A0lI"
+            },
+            {
+              "title": "Fish Can Learn To Do Tricks (video)",
+              "url": "https://youtu.be/_5avbzUGow4"
             }
           ]
         }
@@ -91,7 +99,7 @@
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
+          "text": "Explore how you could use knowledge and skills from this merit badge to pursue a hobby, volunteer activity, or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.",
           "resources": [
             {
               "title": "Animal Hobbies (video)",

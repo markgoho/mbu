@@ -5,6 +5,7 @@ import {
   hobby,
   n,
   split,
+  talk,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type {
@@ -168,34 +169,13 @@ const plan: WorksheetPlan = {
       box("How their spread may be avoided or controlled without damage", 4),
     ],
   },
-  "7.a": careers(),
-  "7.b": hobby(),
-  "8": { optionPages: true },
-  "9": {
-    prompt:
-      "Think of your last visit to a natural area. What did you do to leave its plants unharmed?",
-    fields: [
-      {
-        kind: "talk",
-        label: "Notes for your talk: why they matter to plant science",
-        lines: 4,
-      },
-      split(
-        [
-          "How you followed the Leave No Trace Seven Principles",
-          "How you followed the Outdoor Code",
-        ],
-        7,
-      ),
-    ],
-  },
-
+  "7": { optionPages: true },
   // Option A: Agronomy
-  "8.a.1": {
+  "7.a.1": {
     prompt: "What does a small seed need from the soil right around it?",
     fields: [box("How to prepare a seedbed", 4)],
   },
-  "8.a.2": {
+  "7.a.2": {
     prompt: "Before you count, guess which kind will sprout best.",
     fields: [
       grid(
@@ -211,7 +191,7 @@ const plan: WorksheetPlan = {
       tick("Made and used a germination tester"),
     ],
   },
-  "8.a.3": {
+  "7.a.3": {
     prompt:
       "If you walked through a damaged field, what would you see that tells an insect from a disease?",
     fields: [
@@ -236,7 +216,7 @@ const plan: WorksheetPlan = {
       tick("Collected the five weeds"),
     ],
   },
-  "8.a.4": {
+  "7.a.4": {
     prompt:
       "Compare your crop map with a rainfall map and a temperature map. What lines up?",
     fields: [
@@ -252,7 +232,7 @@ const plan: WorksheetPlan = {
       tick("Identified the regions on a map"),
     ],
   },
-  "8.a.5.a.1": {
+  "7.a.5.a.1": {
     fields: [
       {
         kind: "line",
@@ -261,24 +241,24 @@ const plan: WorksheetPlan = {
       tick("Plot inspected by counselor"),
     ],
   },
-  "8.a.5.a.2": {
+  "7.a.5.a.2": {
     prompt: "How many things with corn in them have you used today?",
     fields: [
       box("Modern methods of commercial corn farming", 4),
       split(["What corn adds to food", "What corn adds to fuel"], 4),
     ],
   },
-  "8.a.5.a.3": insect("corn"),
-  "8.a.5.b.1": { fields: [tick("Plot inspected by counselor")] },
-  "8.a.5.b.2": {
+  "7.a.5.a.3": insect("corn"),
+  "7.a.5.b.1": { fields: [tick("Plot inspected by counselor")] },
+  "7.a.5.b.2": {
     prompt: "Check the labels on what you are wearing.",
     fields: [
       box("Modern methods of commercial cotton farming", 4),
       split(["Uses of the fiber", "Uses of the seed", "Economic value"], 4),
     ],
   },
-  "8.a.5.b.3": insect("cotton"),
-  "8.a.5.c.1": {
+  "7.a.5.b.3": insect("cotton"),
+  "7.a.5.c.1": {
     fields: [
       {
         kind: "log",
@@ -298,7 +278,7 @@ const plan: WorksheetPlan = {
       tick("Shared the log with counselor"),
     ],
   },
-  "8.a.5.c.2": {
+  "7.a.5.c.2": {
     prompt: "What goes back into the soil, and what is carried away?",
     fields: [
       split(["How legumes can enrich the soil", "How they may deplete it"], 4),
@@ -308,7 +288,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.a.5.c.3": {
+  "7.a.5.c.3": {
     fields: [
       grid(
         "Plants that are dangerous to livestock",
@@ -319,7 +299,7 @@ const plan: WorksheetPlan = {
       box("Ways of using forage crops as feed", 3),
     ],
   },
-  "8.a.5.d.1": {
+  "7.a.5.d.1": {
     fields: [
       { kind: "line", labels: ["Year of the figures"] },
       {
@@ -334,7 +314,7 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "8.a.5.d.2": {
+  "7.a.5.d.2": {
     prompt: "Where along the way could grain be left behind or spoiled?",
     fields: [
       { kind: "line", labels: ["Small grain crop"] },
@@ -345,17 +325,17 @@ const plan: WorksheetPlan = {
       tick("Helped harvest a crop of grain"),
     ],
   },
-  "8.a.5.d.3": {
+  "7.a.5.d.3": {
     prompt:
       "Follow one truckload from the time it arrives. What happens to it first?",
     fields: [
       { kind: "line", labels: ["Place you visited"] },
       box("Your notes, and the processes used", 8),
-      tick("Told patrol, troop or class"),
+      tick("Told your troop or another group"),
     ],
   },
-  "8.a.5.e.1": { fields: [tick("Plot inspected by counselor")] },
-  "8.a.5.e.2": {
+  "7.a.5.e.1": { fields: [tick("Plot inspected by counselor")] },
+  "7.a.5.e.2": {
     prompt: "Read a few food labels. Where does soy turn up?",
     fields: [
       box("Modern methods of growing soybeans on a commercial scale", 4),
@@ -366,21 +346,20 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "8.a.5.e.3": {
+  "7.a.5.e.3": {
     prompt:
       "Find a picture of a soybean just after it comes up. What do you notice?",
     fields: [box("Why a hard frost can be dangerous then", 3)],
   },
-
   // Option B: Horticulture
-  "8.b.1": {
+  "7.b.1": {
     prompt: "What did the people there spend most of their time doing?",
     fields: [
       { kind: "line", labels: ["Place you visited"] },
       box("What you learned about horticulture", 6),
     ],
   },
-  "8.b.2": {
+  "7.b.2": {
     prompt:
       "Read a plant tag at a garden store. How many of these terms are on it?",
     fields: [
@@ -414,14 +393,14 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.b.3.a": {
+  "7.b.3.a": {
     fields: [
       box("The difference between vegetative and sexual propagation", 3),
       split(["Advantages of vegetative", "Advantages of sexual"], 4),
       tick("Grew a plant from a cutting or graft"),
     ],
   },
-  "8.b.3.b": {
+  "7.b.3.b": {
     fields: [
       {
         kind: "line",
@@ -430,31 +409,31 @@ const plan: WorksheetPlan = {
       tick("Grew all 12 for at least one month"),
     ],
   },
-  "8.b.3.c": {
+  "7.b.3.c": {
     fields: [
       box("Why pruning is important", 3),
       tick("Demonstrated good pruning techniques"),
     ],
   },
-  "8.b.3.d": {
+  "7.b.3.d": {
     fields: [
       { kind: "line", labels: ["Tree or shrub, and where (optional)"] },
       tick("Got permission"),
       tick("Planted it properly"),
     ],
   },
-  "8.b.4": {
+  "7.b.4": {
     prompt:
       "Find a plant near you that is in the wrong place. What went wrong?",
     each: [{ kind: "box", lines: 3 }],
   },
-  "8.b.5.a.1": {
+  "7.b.5.a.1": {
     fields: [
       split(["Why you chose the mix", "What is in it"], 3),
       tick("Grew bedding plants in pots or flats"),
     ],
   },
-  "8.b.5.a.2": {
+  "7.b.5.a.2": {
     fields: [
       {
         kind: "log",
@@ -474,7 +453,7 @@ const plan: WorksheetPlan = {
       tick("Maintained the bed to the end of the season"),
     ],
   },
-  "8.b.5.a.3": {
+  "7.b.5.a.3": {
     prompt: "What would you see in a month if you skipped each one?",
     fields: [
       grid(
@@ -486,23 +465,23 @@ const plan: WorksheetPlan = {
       tick("Demonstrated all five"),
     ],
   },
-  "8.b.5.a.4": {
+  "7.b.5.a.4": {
     fields: [split(["Gardening with annuals", "Gardening with perennials"], 4)],
   },
-  "8.b.5.b.1": {
+  "7.b.5.b.1": {
     fields: [
       grid("What you planted (optional record)", n(5), [["Plant", 1]], 1.4),
       tick("Planted five"),
       tick("Took full care of them for one season"),
     ],
   },
-  "8.b.5.b.2": {
+  "7.b.5.b.2": {
     fields: [
       box("Why pruning is necessary", 3),
       tick("Pruned a tree, vine or shrub properly"),
     ],
   },
-  "8.b.5.b.3": {
+  "7.b.5.b.3": {
     prompt: "Why not grow the tree from its own seed?",
     fields: [
       { kind: "line", labels: ["Type of graft (optional)"] },
@@ -510,13 +489,13 @@ const plan: WorksheetPlan = {
       tick("Demonstrated the graft"),
     ],
   },
-  "8.b.5.b.4": {
+  "7.b.5.b.4": {
     fields: [
       { kind: "line", labels: ["Crop"] },
       box("How it is processed for use", 4),
     ],
   },
-  "8.b.5.c.1": {
+  "7.b.5.c.1": {
     fields: [
       grid(
         "What you planted (optional record)",
@@ -528,13 +507,13 @@ const plan: WorksheetPlan = {
       tick("Took full care of them for one season"),
     ],
   },
-  "8.b.5.c.2": {
+  "7.b.5.c.2": {
     fields: [
       box("Why pruning is necessary", 3),
       tick("Pruned a tree or shrub properly"),
     ],
   },
-  "8.b.5.c.3": {
+  "7.b.5.c.3": {
     prompt: "If this tree were gone, what would people there miss?",
     fields: [
       grid(
@@ -545,7 +524,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.b.5.c.4": {
+  "7.b.5.c.4": {
     fields: [
       {
         kind: "log",
@@ -568,7 +547,7 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "8.b.5.c.5": {
+  "7.b.5.c.5": {
     prompt: "Stand under a big tree, then out in the open. What changes?",
     fields: [
       grid(
@@ -579,7 +558,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.b.5.d.1": {
+  "7.b.5.d.1": {
     prompt: "Where is the sun at midday? How will you reach the middle?",
     fields: [
       {
@@ -590,7 +569,7 @@ const plan: WorksheetPlan = {
       tick("Planted it"),
     ],
   },
-  "8.b.5.d.2": {
+  "7.b.5.d.2": {
     fields: [
       grid(
         "Plants in your garden",
@@ -605,7 +584,7 @@ const plan: WorksheetPlan = {
       tick("Took care of the plants for one season"),
     ],
   },
-  "8.b.5.d.3": {
+  "7.b.5.d.3": {
     fields: [
       grid(
         "Why each technique is used",
@@ -626,7 +605,7 @@ const plan: WorksheetPlan = {
       tick("Demonstrated all nine"),
     ],
   },
-  "8.b.5.d.4": {
+  "7.b.5.d.4": {
     prompt: "What does a bird need to stay all year, and not only to visit?",
     fields: [
       grid(
@@ -643,19 +622,18 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-
   // Option C: Field Botany
-  "8.c.1": {
+  "7.c.1": {
     fields: [{ kind: "line", labels: ["Natural area you visited"] }],
   },
-  "8.c.1.a": {
+  "7.c.1.a": {
     prompt: "What is growing in the shade, and what only in the sun?",
     fields: [
       split(["Largest species", "Most abundant species"], 3),
       box("Whether they cast shade on other plants", 2),
     ],
   },
-  "8.c.1.b": {
+  "7.c.1.b": {
     prompt: "Which of these would change if you walked a mile?",
     fields: [
       grid(
@@ -677,7 +655,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.1.c": {
+  "7.c.1.c": {
     fields: [
       grid(
         "Differences in the types of plants (for the places you see)",
@@ -692,7 +670,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.2": {
+  "7.c.2": {
     fields: [
       { kind: "line", labels: ["Study site, at least 100 by 100 feet"] },
       grid(
@@ -708,7 +686,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.3": {
+  "7.c.3": {
     prompt:
       "Try the key on a plant you already know. Which question decided it?",
     fields: [
@@ -728,7 +706,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.4": {
+  "7.c.4": {
     prompt:
       "What would someone a hundred years from now need to know about your specimen?",
     fields: [
@@ -746,21 +724,22 @@ const plan: WorksheetPlan = {
       tick("Collected, identified, pressed, mounted and labeled all 10"),
     ],
   },
-  "8.c.5": {
+  "7.c.5": {
     prompt: "What made the plant rare: where it lives, or what happened there?",
     fields: [
       tick("Obtained the list for your state"),
       box("What is being done to protect rare plants and natural areas", 4),
       box("Your paragraph about one rare plant", 7),
+      tick("Discussed it with counselor"),
     ],
   },
-  "8.c.6.a.1": {
+  "7.c.6.a.1": {
     fields: [{ kind: "line", labels: ["Area of your inventory"] }],
   },
-  "8.c.6.a.2": {
+  "7.c.6.a.2": {
     fields: [tick("Collected, pressed and labeled")],
   },
-  "8.c.6.a.3": {
+  "7.c.6.a.3": {
     prompt:
       "Pick one species. Before you measure, guess which of its trees is the largest.",
     fields: [
@@ -780,7 +759,7 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "8.c.6.a.4": {
+  "7.c.6.a.4": {
     fields: [
       grid(
         "Species they identified (optional record)",
@@ -791,15 +770,15 @@ const plan: WorksheetPlan = {
       tick("Showed two or more people"),
     ],
   },
-  "8.c.6.b.1": twoSites,
-  "8.c.6.b.2": {
+  "7.c.6.b.1": twoSites,
+  "7.c.6.b.2": {
     fields: [tick("Studied both sites with transects at least 500 feet long")],
   },
-  "8.c.6.b.3": {
+  "7.c.6.b.3": {
     fields: [siteFactors],
     after: [resultsGraph("Transect Study")],
   },
-  "8.c.6.b.3.a": {
+  "7.c.6.b.3.a": {
     fields: [
       treeLog("Transect trees", {
         name: "Distance along the line (optional)",
@@ -807,23 +786,23 @@ const plan: WorksheetPlan = {
       }),
     ],
   },
-  "8.c.6.b.3.b": {
+  "7.c.6.b.3.b": {
     fields: [
       { kind: "see", id: "Transect trees" },
       { kind: "draw", labels: ["Map of site 1"], height: 110 },
       { kind: "draw", labels: ["Map of site 2"], height: 110 },
     ],
   },
-  "8.c.6.c.1": twoSites,
-  "8.c.6.c.2": { fields: [tick("Marked off nested plots at both sites")] },
-  "8.c.6.c.3": { fields: [siteFactors], after: [resultsGraph("Nested Plot")] },
-  "8.c.6.c.3.a": {
+  "7.c.6.c.1": twoSites,
+  "7.c.6.c.2": { fields: [tick("Marked off nested plots at both sites")] },
+  "7.c.6.c.3": { fields: [siteFactors], after: [resultsGraph("Nested Plot")] },
+  "7.c.6.c.3.a": {
     fields: [
       treeLog("Nested plot trees", { name: "Notes (optional)", w: 1.2 }),
       siteMaps,
     ],
   },
-  "8.c.6.c.3.b": {
+  "7.c.6.c.3.b": {
     fields: [
       grid(
         "Trees and shrubs in the 10-by-10-foot plots",
@@ -838,7 +817,7 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.6.c.3.c": {
+  "7.c.6.c.3.c": {
     fields: [
       grid(
         "Plants in the 4-by-4-foot plots",
@@ -853,10 +832,10 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.6.d.1": {
+  "7.c.6.d.1": {
     fields: [{ kind: "line", labels: ["Herbarium, or its website"] }],
   },
-  "8.c.6.d.2": {
+  "7.c.6.d.2": {
     prompt:
       "If you wanted one specimen out of thousands, how would you find it?",
     fields: [
@@ -864,7 +843,7 @@ const plan: WorksheetPlan = {
       { kind: "line", labels: ["Rare plant specimen you saw (if possible)"] },
     ],
   },
-  "8.c.6.d.3": {
+  "7.c.6.d.3": {
     prompt: "What could ruin a dried plant in fifty years?",
     fields: [
       split(
@@ -873,19 +852,55 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "8.c.6.d.4": { fields: [split(["Tools", "References"], 4)] },
-  "8.c.6.e.1": {
+  "7.c.6.d.4": { fields: [split(["Tools", "References"], 4)] },
+  "7.c.6.e.1": {
     fields: [{ kind: "line", labels: ["Organization or agency"] }],
   },
-  "8.c.6.e.2": {
+  "7.c.6.e.2": {
     prompt: "What do they have to find out before they can protect a plant?",
     fields: [split(["How it studies them", "How it protects them"], 5)],
   },
-  "8.c.6.e.3": {
+  "7.c.6.e.3": {
     fields: [
       { kind: "line", labels: ["Nature preserve you visited (if possible)"] },
       box("Land management practices, and the threats they deal with", 5),
     ],
   },
+  "8": {
+    prompt:
+      "Before you picked or collected a plant, what did you stop to think about?",
+    fields: [
+      talk(
+        "why the Leave No Trace Seven Principles and the Outdoor Code are important in plant science",
+        5,
+      ),
+      grid(
+        "How you have followed them in natural areas",
+        ["Field observation", "Specimen collection", "Identification"],
+        [["What you did", 1]],
+        2.6,
+      ),
+    ],
+  },
+  "9": {
+    prompt:
+      "Think of your last visit to a natural area. What did you do to leave its plants unharmed?",
+    fields: [
+      {
+        kind: "talk",
+        label: "Notes for your talk: why they matter to plant science",
+        lines: 4,
+      },
+      split(
+        [
+          "How you followed the Leave No Trace Seven Principles",
+          "How you followed the Outdoor Code",
+        ],
+        7,
+      ),
+    ],
+  },
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

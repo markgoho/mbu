@@ -1,6 +1,8 @@
 import {
   box,
+  careers,
   grid,
+  hobby,
   line,
   n,
   split,
@@ -259,37 +261,6 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "5.recurve-bow-or-longbow.a": bowParts("Option A", "recurve bow or longbow"),
-  "5.recurve-bow-or-longbow.b": bowCare("Option A", 5),
-  "5.recurve-bow-or-longbow.c": elevenSteps("Option A"),
-  "5.recurve-bow-or-longbow.d": { fields: [tick("Option A: demonstrated")] },
-  "5.recurve-bow-or-longbow.e": {
-    fields: [
-      tick("Option A: located the nocking point with a bow square"),
-      tick("Option A: marked the nocking point on the bowstring"),
-    ],
-  },
-  "5.recurve-bow-or-longbow.f.1": singleRound("Option A", {
-    kind: "log",
-    id: SCORECARD,
-    label: `${SCORECARD} (optional)`,
-    rows: 14,
-    cols: [...scoreColumns, ...scoreColumns],
-    lines: 1.6,
-  }),
-  "5.recurve-bow-or-longbow.f.2": {
-    fields: [
-      sixEnds(
-        "Option A",
-        n(6).map(i => `End ${i}`),
-      ),
-      tick(
-        "Option A: shot 30 arrows in five-arrow ends at 10 yards at an 80 cm five-color target",
-      ),
-      tick("Option A: made at least 150 points, using the 10 scoring regions"),
-    ],
-  },
-
   // Option B: compound bow
   "5.compound-bow.a": bowParts("Option B", "compound bow"),
   "5.compound-bow.b": bowCare("Option B", 4),
@@ -326,5 +297,37 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
+  "5.recurve-bow-or-longbow.a": bowParts("Option A", "recurve bow or longbow"),
+  "5.recurve-bow-or-longbow.b": bowCare("Option A", 5),
+  "5.recurve-bow-or-longbow.c": elevenSteps("Option A"),
+  "5.recurve-bow-or-longbow.d": { fields: [tick("Option A: demonstrated")] },
+  "5.recurve-bow-or-longbow.e": {
+    fields: [
+      tick("Option A: located the nocking point with a bow square"),
+      tick("Option A: marked the nocking point on the bowstring"),
+    ],
+  },
+  "5.recurve-bow-or-longbow.f.1": singleRound("Option A", {
+    kind: "log",
+    id: SCORECARD,
+    label: `${SCORECARD} (optional)`,
+    rows: 14,
+    cols: [...scoreColumns, ...scoreColumns],
+    lines: 1.6,
+  }),
+  "5.recurve-bow-or-longbow.f.2": {
+    fields: [
+      sixEnds(
+        "Option A",
+        n(6).map(i => `End ${i}`),
+      ),
+      tick(
+        "Option A: shot 30 arrows in five-arrow ends at 10 yards at an 80 cm five-color target",
+      ),
+      tick("Option A: made at least 150 points, using the 10 scoring regions"),
+    ],
+  },
+  "6.a": careers(undefined, "6a"),
+  "6.b": hobby(),
 };
 export default plan;

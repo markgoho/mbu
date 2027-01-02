@@ -13,6 +13,7 @@
  */
 
 import { Glob } from "bun";
+import { guideDataPath } from "./lib/guide-data-path.ts";
 import { verifyYoutubeVideo } from "./lib/verify-youtube-video.ts";
 
 interface Resource {
@@ -453,7 +454,7 @@ async function main(): Promise<void> {
   let totalResources = 0;
 
   for (const slug of slugsToCheck) {
-    const dataPath = `hugo/data/merit-badges/${slug}.json`;
+    const dataPath = guideDataPath(slug);
     const dataFile = Bun.file(dataPath);
 
     if (!(await dataFile.exists())) {

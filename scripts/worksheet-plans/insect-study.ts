@@ -1,13 +1,14 @@
 import {
   box,
+  careers,
   draw,
   grid,
+  hobby,
   line,
   log,
   n,
   split,
   talk,
-  threeCareers,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
 import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
@@ -50,7 +51,7 @@ const plan: WorksheetPlan = {
     fields: [
       grid(
         "Notes for your talk (optional)",
-        ["Insect bites", "Anaphylactic shock", "Another concern"],
+        ["Insect bites and stings", "Anaphylactic shock", "Another concern"],
         [
           ["Prevention", 1],
           ["Treatment", 1.2],
@@ -254,6 +255,18 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
+  "7.c": {
+    prompt: "How does a sickness get from one person or animal to the next?",
+    fields: [
+      grid(
+        "Notes for your talk (optional)",
+        ["Malaria", "West Nile", "Eastern equine encephalitis"],
+        [["What you learned", 1]],
+        2,
+      ),
+      tick("Discussed with counselor"),
+    ],
+  },
   "8.a": {
     prompt:
       "Does the insect that finishes the trip have to be the one that started it?",
@@ -267,12 +280,7 @@ const plan: WorksheetPlan = {
       ...helpThem,
     ],
   },
-  "9.a": threeCareers(3, "9a or 9b"),
-  // The official text of 9b repeats 9a word for word.
-  "9.b": {
-    fields: [
-      tick("Used the spaces under 9a: the official words are the same for 9b"),
-    ],
-  },
+  "9.a": careers(undefined, "9a"),
+  "9.b": hobby(),
 };
 export default plan;

@@ -8,60 +8,58 @@ import {
   split,
   tick,
 } from "../lib/worksheet-plan-fields.ts";
-import type { PlanField, WorksheetPlan } from "../lib/worksheet-plan.ts";
-
-const kit = (label: string): PlanField => ({
-  kind: "grid",
-  label,
-  rows: 8,
-  cols: [
-    { name: "Item", w: 1 },
-    { name: "How it is used", w: 1.8 },
-  ],
-  lines: 1.4,
-});
+import type { WorksheetPlan } from "../lib/worksheet-plan.ts";
 
 const plan: WorksheetPlan = {
   "1.a": {
-    prompt:
-      "Help could be hours away. Which of these would worry you most, and why?",
-    fields: [
-      {
-        kind: "grid",
-        label: "First aid and prevention",
-        rows: "children",
-        cols: [
-          { name: "First aid", w: 1.3 },
-          { name: "Prevention", w: 1 },
-        ],
-        lines: 2.4,
-      },
-      tick("Showed or explained first aid for, and prevention of, all 13"),
-    ],
+    prompt: "Picture a cold, wet night outdoors. What could go wrong?",
+    fields: [box("Hazards and risks you are most likely to encounter", 5)],
   },
   "1.b": {
-    prompt:
-      "Imagine a night outside that you didn't plan. What would you reach for first?",
     fields: [
-      {
-        kind: "grid",
-        label: "Scout Basic Essentials",
-        rows: 10,
-        cols: [
-          { name: "Item", w: 1 },
-          { name: "Survival hazard it addresses, and how", w: 1.8 },
+      split(
+        [
+          "How to eliminate risks",
+          "How to reduce risks",
+          "How to manage risks",
         ],
-        lines: 2,
-      },
-      box("Why they are basic to a survival kit", 3),
+        5,
+      ),
     ],
   },
   "1.c": {
-    prompt:
-      "If you didn't come back on time, who would notice first? What would they know?",
-    fields: [box("How a trip plan could help", 4)],
+    prompt: "Which of these would be hardest to treat far from help?",
+    fields: [
+      grid(
+        "Four likely injuries",
+        n(4),
+        [
+          ["Injury", 0.8],
+          ["First aid (optional)", 2],
+        ],
+        2.6,
+      ),
+      tick("Demonstrated first aid for all four"),
+    ],
   },
   "2": {
+    prompt: "What do you already own that could do more than one job?",
+    each: [
+      {
+        kind: "grid",
+        label: "What is in the kit",
+        rows: 8,
+        cols: [
+          { name: "Item", w: 1 },
+          { name: "How you could use it (optional)", w: 1.8 },
+        ],
+        lines: 1.4,
+      },
+      tick("Assembled or inspected the kit, using a checklist"),
+      tick("Showed how you could use the items"),
+    ],
+  },
+  "3": {
     prompt:
       "You have just realized that you are lost. What could hurt you soonest?",
     fields: [
@@ -76,22 +74,16 @@ const plan: WorksheetPlan = {
       ),
     ],
   },
-  "3": {
+  "4.a": {
     prompt: "Remember a time you felt scared or stuck. What helped?",
     fields: [
       split(["Ways to avoid panic", "Ways to keep morale high"], 4),
       box("Why this is important", 3),
     ],
   },
-  "4": {
-    prompt: "What do you already own that could do more than one job?",
-    fields: [
-      kit("Personal first aid kit (optional record)"),
-      kit("Personal survival kit (optional record)"),
-      tick("Put together a personal first aid kit"),
-      tick("Put together a personal survival kit"),
-      tick("Showed how items in both kits are used"),
-    ],
+  "4.b": {
+    prompt: "What does your breathing do when you are scared?",
+    fields: [box("How to manage hyperventilation", 4)],
   },
   "5.a": {
     prompt: "In each place, what would make you colder, hotter or wetter?",
@@ -121,16 +113,12 @@ const plan: WorksheetPlan = {
     ],
   },
   "5.c": {
-    prompt: "What might bring an animal into a camp in the first place?",
-    fields: [split(["Protection from bears", "Protection from raccoons"], 5)],
-  },
-  "5.d": {
     prompt: "Would a big shelter or a small one keep you warmer? Why?",
     fields: [
       box("How to build or find survival shelters (in a forest or in snow)", 7),
     ],
   },
-  "5.e": {
+  "5.d": {
     prompt:
       "Look around the site first. What is already lying on the ground that you could use?",
     fields: [
@@ -160,35 +148,42 @@ const plan: WorksheetPlan = {
     ],
   },
   "7.a": {
-    prompt: "What would make a searcher far away look twice?",
+    prompt: "What would make you stand out from everything around you?",
     fields: [
       grid(
-        "Signals to attract search teams",
-        Array<string>(4).fill(""),
-        [
-          ["Signal and how to send it", 2],
-          ["Team it could attract (ground, airborne or water)", 1],
-        ],
-        2.4,
-      ),
-      tick("Showed how to send the signals"),
-    ],
-  },
-  "7.b": { fields: [tick("Demonstrated")] },
-  "7.c": {
-    fields: [
-      grid(
-        "Notes to practice from (optional)",
-        n(5),
-        [
-          ["Ground-to-air signal", 1],
-          ["What it means", 1.6],
-        ],
+        "Why contrast in each one draws attention",
+        ["Noise", "Motion", "Light", "Color", "Shape"],
+        [["Why it is important", 1]],
         1.8,
       ),
-      tick("Described five signals from memory, and told what they mean"),
     ],
   },
+  "7.b": {
+    prompt:
+      "How is it different to be seen or heard from the air, or on open water?",
+    each: [
+      split(
+        ["Signals to send (optional)", "How to respond to theirs (optional)"],
+        3,
+      ),
+      tick("Discussed and showed how"),
+    ],
+  },
+  "7.c": {
+    prompt: "What would you do if you had no service?",
+    each: [
+      box("Notes to practice from (optional)", 3),
+      tick("Discussed and showed how"),
+    ],
+  },
+  "7.d": {
+    prompt: "Which items could be seen or heard from far away?",
+    fields: [
+      box("Items and how to signal with them (optional)", 4),
+      tick("Showed how"),
+    ],
+  },
+  "7.e": { fields: [box("SOS means", 2)] },
   "8": {
     prompt: "A stream looks clear. What could still be in it?",
     fields: [
@@ -208,9 +203,17 @@ const plan: WorksheetPlan = {
   },
   "9": {
     prompt: "How sure would you have to be before you ate a plant you found?",
-    fields: [split(["Why not wild plants", "Why not wildlife"], 5)],
+    fields: [
+      split(
+        [
+          "Why eating wild plants is dangerous",
+          "Why eating wild animals is dangerous",
+        ],
+        5,
+      ),
+    ],
   },
-  "10.a": careers(),
-  "10.b": hobby("Hobby or volunteer service"),
+  "10.a": careers(undefined, "10a"),
+  "10.b": hobby(),
 };
 export default plan;

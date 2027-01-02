@@ -1,5 +1,6 @@
 import {
   box,
+  careers,
   grid,
   line,
   n,
@@ -25,10 +26,6 @@ const roles = (prompt: string, rows: string[], lines: number): PlanEntry => ({
     ),
     tick("Discussed all of these with counselor"),
   ],
-});
-const notes = (prompt: string): PlanEntry => ({
-  prompt,
-  fields: [box("Notes for your talk (optional)", 3)],
 });
 
 const plan: WorksheetPlan = {
@@ -114,14 +111,6 @@ const plan: WorksheetPlan = {
       ...presented,
     ],
   },
-  "7": {
-    fields: [line("Career you selected from requirement 1 or 2")],
-    after: [tick("Discussed all five questions with counselor")],
-  },
-  "7.a": notes("What kind of problem would someone in this job want to solve?"),
-  "7.b": notes("Which part of the day would you look forward to?"),
-  "7.c": notes("What might be hard at the end of a long day in this job?"),
-  "7.d": notes("What did you think this job was like before you looked?"),
-  "7.e": notes("Medicine keeps changing. Who checks that a vet keeps up?"),
+  "7": careers(),
 };
 export default plan;

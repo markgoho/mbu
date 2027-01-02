@@ -137,9 +137,9 @@ const plan: WorksheetPlan = {
         ["What is being done about the issue", "How young people can help"],
         7,
       ),
+      tick("Shared with counselor"),
     ],
   },
-  "4.c": { fields: [tick("Shared with counselor")] },
   "5": {
     prompt: "What would have happened if those people had done nothing?",
     fields: [
