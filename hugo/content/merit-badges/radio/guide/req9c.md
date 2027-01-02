@@ -16,11 +16,11 @@ Option C is about the magic of hearing voices from the other side of the world u
 
 ## What You'll Complete
 
-- **[Req 9c1 — Shortwave Listening Sessions](../req8c1/):** Four one-hour shortwave listening sessions (day and night), properly logged and mapped.
-- **[Req 9c2 — Medium-Wave Listening](../req8c2/):** Two one-hour medium-wave (AM) listening sessions, logged and mapped.
-- **[Req 9c3 — Compare Day & Night Logs](../req8c3/):** Analyze frequency and signal strength differences between day and night.
-- **[Req 9c4 — Why Distant Stations Appear at Night](../req8c4/):** Explain the propagation science behind nighttime medium-wave DX.
-- **[Req 9c5 — Smartphone Listening](../req8c5/):** Demonstrate listening to domestic and international broadcasts on a phone.
+- **[Req 9c1 — Shortwave Listening Sessions](../req9c1/):** Four one-hour shortwave listening sessions (day and night), properly logged and mapped.
+- **[Req 9c2 — Medium-Wave Listening](../req9c2/):** Two one-hour medium-wave (AM) listening sessions, logged and mapped.
+- **[Req 9c3 — Compare Day & Night Logs](../req9c3/):** Analyze frequency and signal strength differences between day and night.
+- **[Req 9c4 — Why Distant Stations Appear at Night](../req9c4/):** Explain the propagation science behind nighttime medium-wave DX.
+- **[Req 9c5 — Smartphone Listening](../req9c5/):** Demonstrate listening to domestic and international broadcasts on a phone.
 
 ### Equipment Options
 

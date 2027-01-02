@@ -1,127 +1,80 @@
 ---
-title: "Plan and Run a Practice Search"
+title: "Who Does What on SAR Teams"
 layout: "guide"
-group_title: "7. Practice Mission"
+group_title: "7. SAR Teams"
 req_number: "7"
 req_path: "7"
-prev: "/merit-badges/search-and-rescue/guide/req6e/"
-prev_title: "Core SAR Terms"
+prev: "/merit-badges/search-and-rescue/guide/req6/"
+prev_title: "How the Command System Works"
 next: "/merit-badges/search-and-rescue/guide/req8/"
-next_title: "Choose Your Career Path"
+next_title: "Search Procedures and Terms"
 ---
 
 {{< drg/requirement number="7" />}}
 
-This requirement is where the badge becomes real. You are no longer just talking about clues, maps, and command systems. You are building a small practice mission that uses them. The goal is not to act like a dramatic TV rescue. The goal is to run a safe, organized exercise and learn what good planning feels like in motion.
+The words "search and rescue team" sound like one thing, but real SAR uses many team types. Some find clues, some search fast, some care for patients, and some work only in special environments such as swiftwater, snow, or collapsed structures.
 
-- **Req 7a:** Pick a realistic scenario.
-- **Req 7b:** Build a simple Incident Action Plan for the hasty search.
-- **Req 7c:** Give a clear pre-search safety briefing.
-- **Req 7d:** Run the search.
-- **Req 7e:** Debrief honestly and improve.
+This page covers two questions:
+
+- What are SAR teams officially trying to accomplish?
+- Which kinds of teams are chosen for different situations?
 
 ## Requirement 7a
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
+{{< drg/requirement number="7a" />}}
 
-Pick a scenario that is realistic for your group, terrain, and supervision. Good practice scenarios are simple enough to manage but rich enough to test map reading, communication, clue awareness, and team coordination.
+A SAR team's duty is not just "go look around." A real team is expected to search assigned areas safely, observe and report clues accurately, communicate with command, help locate the subject, and support rescue or evacuation once the subject is found.
 
-Examples:
-
-- A Scout left a campsite for the latrine and did not return.
-- A day hiker is overdue on a loop trail.
-- A subject was last seen near a picnic area and may have wandered toward a creek.
-
-{{< drg/tip >}}
-The best practice scenario is specific. Give the subject an age, experience level, last-seen location, time, weather, and one or two useful facts such as gear carried or likely destination.
-{{< /drg/tip >}}
+That means searchers must do more than move fast. They must stay disciplined, avoid contaminating clues, follow assignments, and know when to stop and report instead of guessing.
 
 ## Requirement 7b
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
-
-The pamphlet explains that an IAP collects the objectives and supporting information needed for the next operational period. For a Scout practice exercise, your IAP can stay simple, but it should still answer the core questions.
-
-A useful beginner IAP includes:
-
-- **Objective:** What exactly are you trying to do first?
-- **Search area:** Where will the hasty team go?
-- **Assignments:** Who is searching, observing, navigating, and recording?
-- **Communications:** How will teams report back?
-- **Safety concerns:** Heat, cold, terrain, roads, water, wildlife, or other hazards.
-
-{{< drg/download
-    title="Practice Search Mission Log Worksheet"
-    url="/merit-badges/search-and-rescue/guide/practice-search-mission-log/"
-    type="printable" >}}
-
-## Requirement 7c
-
-{{< drg/requirement number="7c" />}}
-
-PAUSE is Scouting America's last safety check before an activity starts:
-
-- **P**ause before you start.
-- **A**ssess possible hazards.
-- **U**nderstand how to proceed safely.
-- **S**hare your plan with others.
-- **E**xecute the activity safely.
-
-A strong Scout-level PAUSE briefing should cover:
-
-- **Hazards:** Weather, steep ground, water, traffic, poison ivy, ticks, or darkness.
-- **People:** Who is on the team and what each person is doing.
-- **Gear:** Personal essentials, shared gear, first aid kit, map, compass, radios or phones, and light.
-- **Understanding:** Everyone can repeat the objective and the return plan.
-- **Emergency actions:** What to do if someone is hurt or if the team finds the subject.
+{{< drg/requirement number="7b" />}}
 
 {{< drg/safety-first >}}
-Plan this exercise with adult leaders, use buddy pairs, and tell the people nearby that it's only practice. A practice mission should stay within the skills and supervision level of your group. Avoid technical terrain, moving water, night operations beyond your group's ability, and any scenario that creates a real rescue hazard.
+Water rescue and technical rescue are highly specialized for a reason. Strong swimmers or confident hikers can still become victims if they enter moving water, unstable debris, or other technical environments without the right training.
 {{< /drg/safety-first >}}
 
-## Requirement 7d
+Here are more than four common examples. You only need four for the requirement, but knowing a wider range helps you understand how missions are built.
 
-{{< drg/inherited-requirement number="7d" req_path="7.d" />}}
+### Ground search teams
+These are often the backbone of a land search. They look for clues, travel assigned routes, interview people they encounter, and help with hasty or more methodical searches.
 
-During the search, stay disciplined. Follow the assignment, move at the planned pace, notice clues, and communicate clearly. A good exercise is not about speed alone. It is about staying organized while the situation changes.
+### K-9 teams
+Dog teams are used when scent work, quick area coverage, or article searches may help. Their value depends on time, weather, terrain, and the kind of clue or scent item available.
 
-Useful habits during execution:
+### Mounted teams
+Mounted searchers on horses can cover long distances in some terrain and also provide good height for seeing into brush or across open country.
 
-- Keep the team together and accountable.
-- Record route, times, clue locations, and terrain notes.
-- Report likely clues without contaminating them.
-- Recheck boundaries, landmarks, and turn-around times.
+### Air teams and drone teams
+Aircraft or drones help cover larger areas, scan difficult terrain, or move people and supplies. They are especially helpful where ground access is slow.
 
-## Requirement 7e
+### Dive or water teams
+These teams work when a subject may be in water or when evidence and recovery operations require specialized skills.
 
-{{< drg/requirement number="7e" />}}
+### Urban search teams
+In a city or town, teams knock on doors, check cameras, and hand out flyers. Another kind of urban team looks for people trapped in collapsed buildings after an earthquake or storm.
 
-Debriefing is where the learning becomes permanent. A team that skips the debrief misses half the value of the exercise.
+### Technical rescue teams
+Rope rescue, avalanche, cave, collapsed-structure, and swiftwater teams respond where the environment itself is the main danger.
 
-Good debrief questions include:
-
-- What information helped most?
-- What slowed the team down?
-- Which hazards did we notice too late?
-- Did our communication stay clear?
-- Would we change the search area, roles, or briefing next time?
-
-{{< drg/checklist title="What success looks like in a practice SAR exercise" subtitle="The point is learning, not pretending to be professionals" >}}
-
-- **The scenario was clear enough to plan around.**
-- **The team used a real objective and a real route.**
-- **The briefing covered hazards and gear honestly.**
-- **The debrief produced at least one concrete improvement for next time.**
-  {{< /drg/checklist >}}
+{{< drg/tip >}}
+A strong answer for this requirement does not just name the team. It explains the situation that makes that team the right tool.
+{{< /drg/tip >}}
 
 {{< drg/external-link
-    title="FEMA — ICS Forms"
-    url="https://training.fema.gov/icsresource/icsforms.aspx"
-    description="The official form set referenced in the merit badge pamphlet if you want to see what a full-scale incident plan looks like." >}}
+    title="National Association for Search and Rescue"
+    url="https://www.nasar.org/"
+    description="National SAR organization with education resources and examples of many search disciplines and team roles." >}}
 
-This practice mission shows how SAR can become a future path, too. Next, look at the career and volunteer directions that grow out of the skills you have been learning.
+{{< drg/external-link
+    title="Mountain Rescue Association"
+    url="https://mra.org/"
+    description="A good example of specialty teams that train for difficult terrain, technical rescue, and mountain response." >}}
+
+Now that you know the major team types, move into the vocabulary and planning ideas that searchers use when they talk through a mission.
 
 {{< drg/next-page
-    text="Move from practice mission work to future opportunities."
-    teaser="Choose between researching a career path or exploring volunteer response roles."
+    text="Move from team types to search procedures."
+    teaser="Work through the SAR procedures and learn how searchers describe and plan the mission."
     url="/merit-badges/search-and-rescue/guide/req8/" >}}

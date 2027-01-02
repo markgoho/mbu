@@ -18,7 +18,7 @@ This requirement asks you to create a visual map of the radio spectrum — the r
 
 ## Requirement 3a: Draw the Spectrum Chart
 
-{{< drg/inherited-requirement number="3a" req_path="4.1" />}}
+{{< drg/requirement number="3a" />}}
 
 Your chart should show frequencies from **300 kHz** (the low end of the medium-frequency band) to **3,000 MHz** (the upper edge of the UHF band). That's a factor of 10,000 in frequency — so you'll want to use a **logarithmic scale** rather than a linear one.
 
@@ -37,7 +37,7 @@ A logarithmic scale means each equal-length section represents multiplication by
 
 ## Requirement 3b: Label the Frequency Bands
 
-{{< drg/inherited-requirement number="3b" req_path="4.2" />}}
+{{< drg/requirement number="3b" />}}
 
 The International Telecommunication Union (ITU) divides the radio spectrum into named bands. Here are the five you need to label on your chart:
 
@@ -55,7 +55,7 @@ Color-code or shade each band on your chart so the boundaries are visually clear
 
 ## Requirement 3c: Locate Eight Radio Services
 
-{{< drg/inherited-requirement number="3c" req_path="4.3" />}}
+{{< drg/requirement number="3c" />}}
 
 Place at least **eight** of these services on your chart at their correct frequency ranges. You must include at least **four amateur radio bands**. Here's a reference table:
 

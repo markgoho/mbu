@@ -16,12 +16,12 @@ Amateur radio ("ham radio") is the oldest and most versatile radio hobby. Hams c
 
 ## What You'll Complete
 
-- **[Req 9a1 — Why Amateur Radio Exists](../req8a1/):** Learn why the FCC created the amateur service and what licensed hams can do on the air.
-- **[Req 9a2 — License Classes](../req8a2/):** Understand the three amateur license levels — Technician, General, and Extra — and who administers the exams.
-- **[Req 9a3 — Q Signals & Terms](../req8a3/):** Learn at least five Q signals or amateur radio terms used in everyday ham communication.
-- **[Req 9a4 — Emergency Calls](../req8a4/):** Know how to make an emergency call on voice or Morse code.
-- **[Req 9a5 — Transceivers & Repeaters](../req8a5/):** Compare handheld, mobile, and base station radios and understand how repeaters extend range.
-- **[Req 9a6 — Make a Contact](../req8a6/):** Conduct a 10-minute real or simulated contact using proper procedures and log it.
+- **[Req 9a1 — Why Amateur Radio Exists](../req9a1/):** Learn why the FCC created the amateur service and what licensed hams can do on the air.
+- **[Req 9a2 — License Classes](../req9a2/):** Understand the three amateur license levels — Technician, General, and Extra — and who administers the exams.
+- **[Req 9a3 — Q Signals & Terms](../req9a3/):** Learn at least five Q signals or amateur radio terms used in everyday ham communication.
+- **[Req 9a4 — Emergency Calls](../req9a4/):** Know how to make an emergency call on voice or Morse code.
+- **[Req 9a5 — Transceivers & Repeaters](../req9a5/):** Compare handheld, mobile, and base station radios and understand how repeaters extend range.
+- **[Req 9a6 — Make a Contact](../req9a6/):** Conduct a 10-minute real or simulated contact using proper procedures and log it.
 
 ### Getting Started
 

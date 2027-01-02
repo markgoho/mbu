@@ -1,74 +1,53 @@
 ---
-title: "Volunteer Response Paths"
+title: "PLS and LKP"
 layout: "guide"
-group_title: "8. Future Paths"
+group_title: "8. Search Procedures"
 req_number: "8b"
 req_path: "8.b"
 prev: "/merit-badges/search-and-rescue/guide/req8a/"
-prev_title: "Research an SAR Career"
-next: "/merit-badges/search-and-rescue/guide/extended-learning/"
-next_title: "Extended Learning"
+prev_title: "Search vs. Rescue"
+next: "/merit-badges/search-and-rescue/guide/req8c/"
+next_title: "Clear Communication"
 ---
 
 {{< drg/requirement number="8b" />}}
 
-Not every SAR path begins with a full-time job. Many communities rely on volunteers who build skill gradually through training, exercises, and service. This option is about seeing how the badge could become the beginning of that path.
+The terms look similar, but they are not identical. In the merit badge pamphlet, the **PLS** is where someone who can positively identify the subject actually saw that person. The **LKP** may be the same spot, but it can also be the place the subject was known to have been based on evidence instead of direct sight.
 
-## Three volunteer directions to compare
+Examples of an LKP might include an abandoned vehicle, a trail register, security camera footage, or another piece of solid evidence. That makes LKP broader than PLS.
 
-### Disaster relief team
-This path often involves shelter operations, logistics, communications, damage assessment support, and community response after storms, floods, fires, or other disasters.
+## Why SAR teams care so much
 
-### Wilderness rescue team
-This path usually demands strong outdoor skills, navigation, physical fitness, clue awareness, and steady teamwork in rough terrain.
+The search area grows from these points. If the starting point is wrong, the search may begin in the wrong place and waste precious time.
 
-### Ski patrol
-This combines mountain travel, first aid, risk awareness, and public service in winter conditions. Many patrol roles require significant medical and on-snow training.
+- **PLS:** Best when a witness truly saw the subject.
+- **LKP:** Useful when evidence shows where the subject was, even if nobody saw them there.
+- **Both matter:** Teams compare them to build the most accurate timeline possible.
 
-{{< drg/video
-    title="Volunteers Need to Know This Before Joining A Search and Rescue Team — Emhance International Responder Development®"
-    url="https://www.youtube.com/watch?v=dMD9OudzeXs" >}}
+{{< drg/did-you-know >}}
+A subject may be last seen in one place but later proven to have traveled farther before trouble began. That one new fact can shift the entire search map.
+{{< /drg/did-you-know >}}
 
-## What to research
+## Simple example
 
-For each path, look at:
+If a ranger saw a hiker at a trail junction at 2:00 p.m., that junction is the PLS. If the hiker's car is later found at a different trailhead and a timestamped photo shows the hiker there at 2:30 p.m., that later location may become the LKP that matters more for planning.
 
-- Training or certifications required
-- Age limits or parent-permission rules
-- Gear costs and travel costs
-- Time commitment for training and callouts
-- The organization that supports the work
+{{< drg/checklist title="Questions that help establish PLS or LKP" subtitle="Good search starts with accurate last-location information" >}}
 
-{{< drg/checklist title="Turning interest into goals" subtitle="Use one short-term goal and one long-term goal" >}}
-
-- **Short-term goal:** Build fitness, take first-aid training, improve navigation, or attend a public safety open house.
-- **Short-term goal:** Interview a volunteer or visit a training event with permission.
-- **Long-term goal:** Join a volunteer organization when age requirements allow.
-- **Long-term goal:** Earn certifications that make you useful to a team, not just interested in one.
+- **Who saw the subject?** A direct witness may support a PLS.
+- **What evidence exists?** Vehicle, register, camera, or tracks may support an LKP.
+- **When did it happen?** The timeline matters as much as the place.
+- **How certain is the information?** Searchers weigh facts differently than guesses or rumors.
   {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-A realistic volunteer goal sounds like a ladder, not a leap. "Improve first aid, map skills, and fitness this year" is stronger than "join a rescue team tomorrow."
-{{< /drg/tip >}}
-
 {{< drg/external-link
-    title="American Red Cross Volunteer Opportunities"
-    url="https://www.redcross.org/volunteer/become-a-volunteer.html"
-    description="Examples of disaster-relief volunteer roles and the training paths that support them." >}}
+    title="Air Force Rescue Coordination Center"
+    url="https://www.1af.acc.af.mil/Units/AFRCC/"
+    description="One of the major SAR organizations listed in the pamphlet resources and part of the larger rescue coordination system." >}}
 
-{{< drg/external-link
-    title="National Ski Patrol"
-    url="https://www.nsp.org/"
-    description="Information about ski patrol service, training, and the outdoor rescue side of winter response." >}}
-
-{{< drg/external-link
-    title="National Association for Search and Rescue"
-    url="https://www.nasar.org/"
-    description="A useful starting point for learning how search volunteers train and what professional standards look like." >}}
-
-You have reached the end of the main badge flow. The next page goes beyond the requirements and shows you where SAR connects to deeper training, real experiences, and organizations doing this work every day.
+Clear starting points only help if people report them well. Next, focus on the communication habits that keep SAR information accurate under pressure.
 
 {{< drg/next-page
-    text="Go beyond the badge."
-    teaser="Explore advanced training ideas, real-world experiences, and organizations connected to search and rescue."
-    url="/merit-badges/search-and-rescue/guide/extended-learning/" >}}
+    text="Move from the map starting point to the radio and notebook."
+    teaser="Learn why effective communication can make or break the whole mission."
+    url="/merit-badges/search-and-rescue/guide/req8c/" >}}

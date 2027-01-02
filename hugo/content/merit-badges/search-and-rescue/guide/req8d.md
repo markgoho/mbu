@@ -1,16 +1,16 @@
 ---
 title: "Lost Person Behavior"
 layout: "guide"
-group_title: "6. Search Procedure Skills"
-req_number: "6d"
-req_path: "6.d"
-prev: "/merit-badges/search-and-rescue/guide/req6c/"
+group_title: "8. Search Procedures"
+req_number: "8d"
+req_path: "8.d"
+prev: "/merit-badges/search-and-rescue/guide/req8c/"
 prev_title: "Clear Communication"
-next: "/merit-badges/search-and-rescue/guide/req6e/"
-next_title: "Core SAR Terms"
+next: "/merit-badges/search-and-rescue/guide/req8e/"
+next_title: "Urgency, Clues & Search Types"
 ---
 
-{{< drg/requirement number="6d" />}}
+{{< drg/requirement number="8d" />}}
 
 Search teams do not search every acre the same way. They use lost person behavior to ask, "What is this person likely to do next?" That prediction does not guarantee the answer, but it helps teams decide where to send the first resources.
 
@@ -40,9 +40,9 @@ Adults usually have stronger judgment, more stamina, and more outdoor tactics th
 A strong explanation for this requirement compares behavior patterns, not just ages. Tell your counselor how those differences change where teams search first.
 {{< /drg/tip >}}
 
-If you want more vocabulary for the planning side of SAR, the next option gives you a dozen important terms used in real mission discussion.
+If you want more vocabulary for the planning side of SAR, the next page covers urgency, clues, and the ways that teams search.
 
 {{< drg/next-page
     text="Move from subject behavior to key SAR terminology."
     teaser="Learn twelve core terms that search teams use when planning, briefing, and searching."
-    url="/merit-badges/search-and-rescue/guide/req6e/" >}}
+    url="/merit-badges/search-and-rescue/guide/req8e/" >}}

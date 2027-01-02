@@ -14,19 +14,8 @@
       "v": "ec59326f"
     },
     {
-      "id": "bear-camp-triangle",
-      "file": "req5c.md",
-      "style": "diagram",
-      "drawn": true,
-      "description": "A camp seen from above. The cooking area and the food are each at least 200 feet from the tents, and the tents are at least 200 feet from the stream. The wind blows from the tents toward the cooking area",
-      "value": "Shows how the 200-foot distances and the wind direction fit together in one camp",
-      "width": 1300,
-      "height": 1240,
-      "v": "bee133b4"
-    },
-    {
       "id": "bear-bag-two-trees",
-      "file": "req5c.md",
+      "file": "req1b.md",
       "style": "diagram",
       "drawn": true,
       "description": "A bear bag hangs from the middle of a rope between two trees, at least 12 feet above the ground and at least 6 feet from each trunk. The rope goes over a branch on each tree and is tied to the trunks. A person stands below for scale",

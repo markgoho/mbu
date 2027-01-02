@@ -3,7 +3,7 @@ title: "Hazards & Risks"
 layout: guide
 group_title: "1. Hazards & First Aid"
 req_number: "1a"
-prev: "/merit-badges/wilderness-survival/guide/_index/"
+prev: "/merit-badges/wilderness-survival/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/wilderness-survival/guide/req1b/"
 next_title: "Managing the Risks"

@@ -10,15 +10,15 @@ next: "/merit-badges/radio/guide/req9e1/"
 next_title: "FRS vs. GMRS vs. Others"
 ---
 
-{{< drg/requirement number="9" option="Family Radio Service (FRS) and General Mobile Radio Service (GMRS) Walkie Talkies" req_path="9.e" />}}
+{{< drg/requirement number="9" option="Family Radio Service (FRS) and General Mobile Radio Service (GMRS) Walkie-Talkies" req_path="9.e" />}}
 
 Option E is the most accessible of the six options — you probably already own or have access to a pair of FRS/GMRS walkie-talkies. These are the radios you see at campouts, on ski slopes, at theme parks, and in warehouses. This option asks you to understand what they are, how they compare to other radio services, and then actually use them in a real-world activity.
 
 ## What You'll Complete
 
-- **[Req 9e1 — FRS vs. GMRS vs. Others](../req8e1/):** Compare FRS, GMRS, CB, and amateur radio.
-- **[Req 9e2 — FRS/GMRS Details](../req8e2/):** Understand licensing, frequencies, power, antennas, range, uses, and emergency applications.
-- **[Req 9e3 — Use Radios in the Field](../req8e3/):** Use FRS or GMRS radios during a hike, event, or team activity and discuss what you learned.
+- **[Req 9e1 — FRS vs. GMRS vs. Others](../req9e1/):** Compare FRS, GMRS, CB, and amateur radio.
+- **[Req 9e2 — FRS/GMRS Details](../req9e2/):** Understand licensing, frequencies, power, antennas, range, uses, and emergency applications.
+- **[Req 9e3 — Use Radios in the Field](../req9e3/):** Use FRS or GMRS radios during a hike, event, or team activity and discuss what you learned.
 
 ### Equipment Needed
 

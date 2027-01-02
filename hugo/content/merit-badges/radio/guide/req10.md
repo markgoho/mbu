@@ -16,9 +16,9 @@ Choose **one** of two paths: research a career in radio, or plan how radio could
 
 ## Your Options
 
-**[Req 10a — Research a Radio Career](../req9a/):** Pick one radio-related career and research the training, education, costs, job prospects, salary, duties, and advancement opportunities. Present your findings to your counselor.
+**[Req 10a — Research a Radio Career](../req10a/):** Pick one radio-related career and research the training, education, costs, job prospects, salary, duties, and advancement opportunities. Present your findings to your counselor.
 
-**[Req 10b — Radio as Hobby or Service](../req9b/):** Plan a hobby, a volunteer activity, or a healthy lifestyle that uses radio. Research training, expenses, and organizations. Discuss short- and long-term goals with your counselor.
+**[Req 10b — Radio as Hobby or Service](../req10b/):** Plan a hobby, a volunteer activity, or a healthy lifestyle that uses radio. Research training, expenses, and organizations. Discuss short- and long-term goals with your counselor.
 
 ## How to Choose
 

@@ -16,11 +16,11 @@ Option D is the most physically active radio option. Amateur Radio Direction Fin
 
 ## What You'll Complete
 
-- **[Req 9d1 — What Is ARDF?](../req8d1/):** Understand what direction finding is and why it matters.
-- **[Req 9d2 — Frequencies & Equipment](../req8d2/):** Learn the frequencies and gear used in fox hunting.
-- **[Req 9d3 — Build a Directional Antenna](../req8d3/):** Construct a simple antenna for direction finding.
-- **[Req 9d4 — Participate in a Fox Hunt](../req8d4/):** Use your antenna and a receiver to find a hidden transmitter.
-- **[Req 9d5 — Map Your Hunt](../req8d5/):** Show on a map how you located the fox.
+- **[Req 9d1 — What Is ARDF?](../req9d1/):** Understand what direction finding is and why it matters.
+- **[Req 9d2 — Frequencies & Equipment](../req9d2/):** Learn the frequencies and gear used in fox hunting.
+- **[Req 9d3 — Build a Directional Antenna](../req9d3/):** Construct a simple antenna for direction finding.
+- **[Req 9d4 — Participate in a Fox Hunt](../req9d4/):** Use your antenna and a receiver to find a hidden transmitter.
+- **[Req 9d5 — Map Your Hunt](../req9d5/):** Show on a map how you located the fox.
 
 ### Getting Started
 

@@ -1,16 +1,16 @@
 ---
 title: "Clear Communication"
 layout: "guide"
-group_title: "6. Search Procedure Skills"
-req_number: "6c"
-req_path: "6.c"
-prev: "/merit-badges/search-and-rescue/guide/req6b/"
+group_title: "8. Search Procedures"
+req_number: "8c"
+req_path: "8.c"
+prev: "/merit-badges/search-and-rescue/guide/req8b/"
 prev_title: "PLS and LKP"
-next: "/merit-badges/search-and-rescue/guide/req6d/"
+next: "/merit-badges/search-and-rescue/guide/req8d/"
 next_title: "Lost Person Behavior"
 ---
 
-{{< drg/requirement number="6c" />}}
+{{< drg/requirement number="8c" />}}
 
 Search teams work with scattered clues, moving people, and changing hazards. If information is late, vague, or wrong, teams may search the wrong place, duplicate effort, miss the subject, or create new safety problems.
 
@@ -60,4 +60,4 @@ Communication becomes even more powerful when combined with behavior prediction.
 {{< drg/next-page
     text="Move from reporting to prediction."
     teaser="Learn how age and behavior patterns help teams choose search tactics for children, teens, and adults."
-    url="/merit-badges/search-and-rescue/guide/req6d/" >}}
+    url="/merit-badges/search-and-rescue/guide/req8d/" >}}

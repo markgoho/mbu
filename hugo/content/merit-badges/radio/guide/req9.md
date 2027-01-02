@@ -16,15 +16,15 @@ Requirement 9 is the hands-on core of the Radio merit badge. You choose **one** 
 
 ## Your Options
 
-**[Req 9a — Amateur Radio](../req8a/):** Learn about ham radio licensing, Q signals, emergency procedures, and transceiver types. Culminates in conducting (or simulating) a 10-minute amateur radio contact with proper call signs and logging.
+**[Req 9a — Amateur Radio](../req9a/):** Learn about ham radio licensing, Q signals, emergency procedures, and transceiver types. Culminates in conducting (or simulating) a 10-minute amateur radio contact with proper call signs and logging.
 
-**[Req 9b — Radio Broadcasting](../req8b/):** Study FCC broadcast regulations, produce a half-hour radio program, log 15 broadcast stations, learn broadcasting terminology, and explore modern platforms like streaming and podcasts.
+**[Req 9b — Radio Broadcasting](../req9b/):** Study FCC broadcast regulations, produce a half-hour radio program, log 15 broadcast stations, learn broadcasting terminology, and explore modern platforms like streaming and podcasts.
 
-**[Req 9c — Shortwave & Medium-Wave Listening](../req8c/):** Spend hours listening to shortwave and medium-wave stations during day and night, log them, map their locations, compare signal strengths, and demonstrate smartphone radio listening.
+**[Req 9c — Shortwave & Medium-Wave Listening](../req9c/):** Spend hours listening to shortwave and medium-wave stations during day and night, log them, map their locations, compare signal strengths, and demonstrate smartphone radio listening.
 
-**[Req 9d — Amateur Radio Direction Finding](../req8d/):** Learn about ARDF (fox hunting), build a simple directional antenna, participate in a fox hunt, and map how you located the hidden transmitter.
+**[Req 9d — Amateur Radio Direction Finding](../req9d/):** Learn about ARDF (fox hunting), build a simple directional antenna, participate in a fox hunt, and map how you located the hidden transmitter.
 
-**[Req 9e — FRS & GMRS Walkie-Talkies](../req8e/):** Compare FRS, GMRS, CB, and amateur radio, learn the rules and capabilities of FRS/GMRS radios, and use them on a hike, event, or team activity.
+**[Req 9e — FRS & GMRS Walkie-Talkies](../req9e/):** Compare FRS, GMRS, CB, and amateur radio, learn the rules and capabilities of FRS/GMRS radios, and use them on a hike, event, or team activity.
 
 **[Req 9f — Public Safety Radio Systems](../req9f/):** Learn how police, fire, and ambulance crews use radio, draw how their systems connect people, and visit a dispatch station or 911 call center.
 

@@ -16,11 +16,11 @@ Option B puts you in the producer's chair. You'll study how broadcast radio is r
 
 ## What You'll Complete
 
-- **[Req 9b1 — Broadcast Regulations](../req8b1/):** Discuss FCC broadcast rules including power levels, frequencies, and low-power station regulations.
-- **[Req 9b2 — Produce a Program](../req8b2/):** Create and record a half-hour program schedule for fictional station "KBSA."
-- **[Req 9b3 — Log Broadcast Stations](../req8b3/):** Listen to and log 15 broadcast stations, analyzing format and audience for five.
-- **[Req 9b4 — Broadcasting Terms](../req8b4/):** Explain at least eight commercial broadcasting terms.
-- **[Req 9b5 — Alternative Platforms](../req8b5/):** Discuss internet streaming, satellite radio, and podcasts with your counselor.
+- **[Req 9b1 — Broadcast Regulations](../req9b1/):** Discuss FCC broadcast rules including power levels, frequencies, and low-power station regulations.
+- **[Req 9b2 — Produce a Program](../req9b2/):** Create and record a half-hour program schedule for fictional station "KBSA."
+- **[Req 9b3 — Log Broadcast Stations](../req9b3/):** Listen to and log 15 broadcast stations, analyzing format and audience for five.
+- **[Req 9b4 — Broadcasting Terms](../req9b4/):** Explain at least eight commercial broadcasting terms.
+- **[Req 9b5 — Alternative Platforms](../req9b5/):** Discuss internet streaming, satellite radio, and podcasts with your counselor.
 
 ### Before You Start
 

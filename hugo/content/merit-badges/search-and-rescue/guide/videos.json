@@ -4,8 +4,8 @@
   "videos": [
     {
       "id": "in-and-out-navigation-the-easiest-way-to-use-a-com",
-      "file": "req3.md",
-      "requirement_path": "3",
+      "file": "req5.md",
+      "requirement_path": "5",
       "video_id": "mZF-RKJcODQ",
       "title": "In and Out Navigation: The Easiest Way to Use a Compass",
       "channel": "Coalcracker Bushcraft",
@@ -13,14 +13,14 @@
       "views": 435497,
       "url": "https://youtu.be/mZF-RKJcODQ",
       "status": "working",
-      "relevance": "A focused compass demonstration that reinforces orienting a map and taking a useful bearing, which fits the practical navigation work in Requirement 3 better than a broad SAR overview would.",
+      "relevance": "A focused compass demonstration that reinforces orienting a map and taking a useful bearing, which fits the practical navigation work in Requirement 5 better than a broad SAR overview would.",
       "query": "Search and Rescue maps using map compass gps device tutorial",
       "trust_score": 5
     },
     {
       "id": "introduction-to-the-incident-command-system-ics",
-      "file": "req4.md",
-      "requirement_path": "4",
+      "file": "req6.md",
+      "requirement_path": "6",
       "video_id": "P-dPBso2xPM",
       "title": "Introduction to the Incident Command System (ICS)",
       "channel": "Justice Institute of British Columbia (JIBC)",
@@ -34,8 +34,8 @@
     },
     {
       "id": "urban-search-and-rescue-communications-specialist-",
-      "file": "req6c.md",
-      "requirement_path": "6.c",
+      "file": "req8c.md",
+      "requirement_path": "8.c",
       "video_id": "YE-WG9_IWTc",
       "title": "Urban Search and Rescue Communications Specialist Training 2015",
       "channel": "FEMA",
@@ -49,8 +49,8 @@
     },
     {
       "id": "volunteers-need-to-know-this-before-joining-a-sear",
-      "file": "req8b.md",
-      "requirement_path": "8.b",
+      "file": "req10b.md",
+      "requirement_path": "10.b",
       "video_id": "dMD9OudzeXs",
       "title": "Volunteers Need to Know This Before Joining A Search and Rescue Team",
       "channel": "Emhance International Responder Development®",
@@ -59,7 +59,7 @@
       "url": "https://youtu.be/dMD9OudzeXs",
       "status": "working",
       "relevance": "This video is directly about the expectations and realities of joining a volunteer SAR team, which matches the page's focus on training, commitment, and realistic next steps.",
-      "query": "Search and Rescue Requirement 7a",
+      "query": "Search and Rescue Requirement 9a",
       "trust_score": 0
     }
   ]
