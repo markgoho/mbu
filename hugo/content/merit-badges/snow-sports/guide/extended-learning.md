@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/snow-sports/guide/req7d-10/"
-prev_title: "Map & Compass"
+prev: "/merit-badges/snow-sports/guide/req8/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/snow-sports/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

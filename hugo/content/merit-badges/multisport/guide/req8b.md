@@ -1,47 +1,41 @@
 ---
-title: "Study a Triathlete"
+title: "Enter a Sanctioned Event"
 layout: "guide"
 group_title: "8. Staying Involved"
 req_number: "8b"
 req_path: "8.b"
 prev: "/merit-badges/multisport/guide/req8a/"
-prev_title: "Keep Participating"
+prev_title: "Study a Triathlete"
 next: "/merit-badges/multisport/guide/req8c/"
-next_title: "Lead a Training Group"
+next_title: "Volunteer at an Event"
 ---
 
 {{< drg/requirement number="8b" />}}
 
-A good athlete profile is more than a list of medals. Look at how the person entered the sport, what obstacles they faced, what strengths defined them, and what lessons a Scout could learn from their story.
+**USA Triathlon** is the national governing body for the sport. The event has to be one that it sanctions. A sanctioned event follows the rules and safety systems of an official governing body. That usually means clearer course support, better supervision, and stronger event standards than an informal race.
 
-You might compare athletes by asking:
+### What to look for before you sign up
 
-- How did they get started?
-- What setbacks did they overcome?
-- What skills or habits made them successful?
-- What part of their character stands out most?
-
-{{< drg/video
-    title="Paralympic Triathlon (video)"
-    url="https://www.youtube.com/watch?v=DtVyOewaX3Y%20" >}}
+- age-appropriate distances
+- beginner-friendly event descriptions
+- clear safety rules
+- registration deadlines and required waivers
+- equipment expectations
 
 {{< drg/external-link
-    title="Olympic Triathlon (video)"
-    url="https://www.youtube.com/watch?v=r_8jcSU6kNc"
-    description="Highlights of the men's triathlon at the Paris 2024 Olympics. Opens on YouTube." >}}
+    title="USA Triathlon"
+    url="https://www.usatriathlon.org/"
+    description="Use the official USA Triathlon site to look for sanctioned events, youth opportunities, and event standards in the United States." >}}
 
-{{< drg/tip >}}
-When your counselor asks what inspires you, pick something specific. “They kept competing after injury” is stronger than “they worked hard.”
-{{< /drg/tip >}}
+{{< drg/safety-first >}}
+Do not sign up just because an event sounds exciting. Make sure the distance, conditions, and logistics fit your current ability and the adults supporting you.
 
-{{< drg/external-link
-    title="World Triathlon"
-    url="https://www.triathlon.org/"
-    description="Use the official world governing body site to find athlete profiles, event results, and background information on elite and para-triathlon competition." >}}
+Check the swim, too. The Guide to Safe Scouting doesn't approve long-distance swimming races for Scouts BSA, and some triathlons include one. Ask your counselor which events can count before you sign up. A duathlon has no swim.
+{{< /drg/safety-first >}}
 
-Next, you can turn your own experience into leadership by helping others get started.
+The last option shows how volunteering can teach you a lot about the sport even before you race it yourself.
 
 {{< drg/next-page
-    text="You know how to research an athlete in a meaningful way."
-    teaser="Next, look at how to lead a training group and teach others what you have learned."
+    text="You understand what to look for in a sanctioned event."
+    teaser="Next, see how volunteering at an event can build your knowledge, service, and confidence."
     url="/merit-badges/multisport/guide/req8c/" >}}

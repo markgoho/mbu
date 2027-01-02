@@ -12,6 +12,8 @@ next_title: "Best Areas & Backcountry"
 
 {{< drg/requirement number="7d5" />}}
 
+Bring your list and be ready to discuss **why** each item is on it.
+
 Snowshoeing takes you into winter terrain where the right gear can keep you comfortable and safe — and the wrong gear (or missing gear) can ruin your day or worse.
 
 ## Essential Gear for a One-Day Snowshoe Hike

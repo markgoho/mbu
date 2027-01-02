@@ -16,39 +16,7 @@ This is the most seamanship-heavy requirement in the badge. It pulls together po
 
 ## Requirement 4a
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
-
-Requirement 1c introduced Safety Afloat. Here, you are applying it like an operator. That means connecting the policy to actions you actually take before leaving the dock.
-
-### Applying Safety Afloat before launching
-
-Start with the people. Is supervision in place? Are health concerns known? Does everyone have the right swimming ability and life jacket? Then shift to the plan. What is the route, the return time, the weather window, and the backup plan?
-
-### Applying Safety Afloat during the trip
-
-Once underway, the policy is still active. Weather can change. Equipment can fail. Passengers can become tired or careless. The operator keeps reassessing instead of assuming that a safe start guarantees a safe finish.
-
-### Applying weather checks, equipment checks, and float plans
-
-- **Weather:** Check before launch and keep watching during the outing.
-- **Equipment:** Verify that required items are aboard and working.
-- **Float plan:** Leave your route, timeline, and contact plan with someone on shore.
-
-{{< drg/checklist title="Pre-Departure Safety Afloat Review" subtitle="A practical application of the policy" >}}
-- **People ready:** Supervisor, swimmers, buddies, and passengers are prepared.
-- **Boat ready:** Fuel, engine, lines, anchor, and required gear checked.
-- **Weather reviewed:** Forecast, wind, storms, and local conditions considered.
-- **Plan shared:** Someone not on the boat knows where you are going and when you should return.
-{{< /drg/checklist >}}
-
-{{< drg/external-link
-    title="Scouting America Safety Afloat"
-    url="https://www.scouting.org/health-and-safety/safety-afloat/"
-    description="The full Safety Afloat policy, including supervision, planning, equipment, and discipline for every Scout boating activity." >}}
-
-## Requirement 4b
-
-{{< drg/requirement number="4b" />}}
+{{< drg/requirement number="4a" />}}
 
 Boating law is local in some details and national in others. Your state may set age limits, boater-education requirements, or permit rules. Federal rules affect navigation, required equipment, lighting, sound signals, and many safety standards.
 
@@ -77,9 +45,9 @@ A good answer to your counselor sounds like this: “I would start with my own s
     url="https://www.nasbla.org/about-nasbla/boating-contacts"
     description="Find the agency that sets the boating laws and education rules in each state." >}}
 
-## Requirement 4c
+## Requirement 4b
 
-{{< drg/requirement number="4c" />}}
+{{< drg/requirement number="4b" />}}
 
 Weather changes how your boat behaves, how your passengers feel, and how much time you have to fix problems. Wind builds waves. Waves reduce visibility and increase fatigue. Rain hides hazards and makes surfaces slippery. Lightning changes the whole situation from inconvenient to dangerous.
 
@@ -113,31 +81,9 @@ If you see lightning, hear thunder, or notice heavy weather building, head in ri
     url="https://www.weather.gov/"
     description="Official forecasts, warnings, radar, and local forecast offices to help you plan and reassess weather before and during boating trips." >}}
 
-## Requirement 4d
+## Requirement 4c
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
-
-This requirement asks for more than repeating the words. “Promise” matters because boating safety depends on habits you follow even when no one is checking.
-
-### Meaning of qualified supervision and health review
-
-Scouting activities do not run on guesswork. An adult age 21 or older, trained in Safety Afloat within the last two years, leads. There is at least one trained adult, staff member, or guide for every 10 people, and at least one leader is trained in first aid and CPR. Everyone turns in a health history and tells the leader about recent illness or injury.
-
-### Meaning of swimming ability, life jackets, and buddy system
-
-These three points assume that people end up in the water when they did not plan to. The swimmer test is taken every year. Someone who has not passed it may ride in a motorboat only with a group and a skilled adult driver. Everyone wears a life jacket while boating. Buddies stay aware of each other the whole time and are counted at regular times.
-
-### Meaning of skill proficiency, planning, equipment, and discipline
-
-Skill proficiency means you practice before conditions get harder. Planning means you think ahead. Equipment means you bring what the trip actually needs. Discipline means everyone obeys the safety plan when it counts.
-
-{{< drg/did-you-know >}}
-Many serious incidents happen after people decide that a rule can be ignored “just for a minute.” Discipline is what prevents the small shortcut that starts the bigger emergency.
-{{< /drg/did-you-know >}}
-
-## Requirement 4e
-
-{{< drg/requirement number="4e" />}}
+{{< drg/requirement number="4c" />}}
 
 Required equipment varies by boat size, location, and state rules, but some categories are common. You should be ready to identify the equipment, explain what it is for, and show where it belongs on the boat.
 
@@ -172,9 +118,9 @@ If your counselor asks about a fire extinguisher, do not just point. Explain whe
     url="https://boatus.org/study-guide/boating-equipment/required-equipment/"
     description="Overview of the safety equipment boats are required to carry." >}}
 
-## Requirement 4f
+## Requirement 4d
 
-{{< drg/requirement number="4f" />}}
+{{< drg/requirement number="4d" />}}
 
 Ventilation is about preventing explosive fuel-vapor buildup and reducing dangerous fumes. Federal law covers boats built after July 31, 1980, that have a gasoline engine:
 
@@ -188,9 +134,9 @@ The reason is simple: gasoline vapors can collect in low spaces and ignite viole
 
 When you explain this to your counselor, connect the rule to the hazard. Ventilation is not about comfort. It is about reducing fire and explosion risk.
 
-## Requirement 4g
+## Requirement 4e
 
-{{< drg/requirement number="4g" />}}
+{{< drg/requirement number="4e" />}}
 
 Lights help other boaters know where you are, what direction you are facing, and whether you are visible in low light. Sound signals help communicate presence or intention when distance, traffic, or visibility makes voice communication impossible.
 
@@ -226,9 +172,9 @@ Use lights from sunset to sunrise and whenever it is hard to see, such as in fog
 When discussing signals with your counselor, tie them to collision prevention. Signals are not decoration. They are a language boaters use so they do not surprise one another.
 {{< /drg/tip >}}
 
-## Requirement 4h
+## Requirement 4f
 
-{{< drg/requirement number="4h" />}}
+{{< drg/requirement number="4f" />}}
 
 Anchoring sounds simple until wind, bottom type, and swinging room start working against you. A good anchor setup depends on matching the anchor style to the conditions and using patient technique.
 

@@ -22,7 +22,7 @@ You have chosen Alpine (downhill) skiing. Work through all ten requirements belo
 - **[Req 7a4 — Riding a Lift](/merit-badges/snow-sports/guide/req7a4/)**: Demonstrate one lift type and explain two others.
 - **[Req 7a5 — Beginning Maneuvers](/merit-badges/snow-sports/guide/req7a5/)**: On a gentle slope, demonstrate straight run, gliding wedge, wedge stop, sidestep, and herringbone.
 - **[Req 7a6 — Linked Wedge Turns](/merit-badges/snow-sports/guide/req7a6/)**: On slightly steeper terrain, show linked wedge turns.
-- **[Req 7a7 — Christies](/merit-badges/snow-sports/guide/req7a7/)**: On a moderate slope, demonstrate five to ten christies.
+- **[Req 7a7 — Wedge Christies](/merit-badges/snow-sports/guide/req7a7/)**: On a moderate slope, demonstrate five to ten christies.
 - **[Req 7a8 — Controlled Run](/merit-badges/snow-sports/guide/req7a8/)**: Make a controlled run down an intermediate slope.
 - **[Req 7a9 — Varied Conditions](/merit-badges/snow-sports/guide/req7a9/)**: Ski in varied conditions — different pitch and snow types — while maintaining balance and turning ability.
 - **[Req 7a10 — Major Ski Organizations](/merit-badges/snow-sports/guide/req7a-10/)**: Name the major U.S. ski organizations and explain their functions.

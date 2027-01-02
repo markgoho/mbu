@@ -5,8 +5,8 @@ group_title: "2. Disc Golf Path"
 req_number: "2b6"
 prev: "/merit-badges/golf/guide/req2b5/"
 prev_title: "Disc Golf Skills"
-next: "/merit-badges/golf/guide/req2b7/"
-next_title: "Careers in Disc Golf"
+next: "/merit-badges/golf/guide/req3/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="2b6" />}}
@@ -72,9 +72,9 @@ A calm player usually makes better choices. If a round starts going badly, slow 
 Never throw when people, animals, or other players could realistically be hit. Public park courses create surprises, and a safe delay is always better than a dangerous throw.
 {{< /drg/safety-first >}}
 
-This round should pull together what you learned in [Req 2b1](/merit-badges/golf/guide/req2b1/) about rules and courtesy and in [Req 2b5](/merit-badges/golf/guide/req2b5/) about technique. The final disc golf page looks beyond playing and asks where the sport can lead as a career.
+This round should pull together what you learned in [Req 2b1](/merit-badges/golf/guide/req2b1/) about rules and courtesy and in [Req 2b5](/merit-badges/golf/guide/req2b5/) about technique. That finishes the disc golf path. One requirement is left.
 
 {{< drg/next-page
-    text="You have seen how disc golf works in actual play."
-    teaser="Finish the disc golf path by exploring careers connected to the game."
-    url="/merit-badges/golf/guide/req2b7/" >}}
+    text="You have finished your golf path."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/golf/guide/req3/" >}}

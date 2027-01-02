@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/multisport/guide/req8e/"
-prev_title: "Req 8e — Volunteer at an Event"
+prev: "/merit-badges/multisport/guide/req9/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/multisport/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

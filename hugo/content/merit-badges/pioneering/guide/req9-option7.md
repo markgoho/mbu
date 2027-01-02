@@ -3,14 +3,13 @@ title: "Double Tripod Chippewa Kitchen"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option7"
 prev: "/merit-badges/pioneering/guide/req9-option6/"
 prev_title: "Four Flag Gateway Tower"
 next: "/merit-badges/pioneering/guide/req9-option8/"
 next_title: "Counselor-Approved Custom Structure"
 ---
 
-{{< drg/requirement number="9" option="Double Tripod Chippewa Kitchen" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 The Chippewa kitchen may be the most practical option in the whole list. Instead of building something mainly to prove you can, you build something that helps your patrol cook, organize gear, and work more efficiently in camp.
 

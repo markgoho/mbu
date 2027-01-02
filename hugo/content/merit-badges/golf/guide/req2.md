@@ -11,7 +11,7 @@ next_title: "Traditional Golf Roadmap"
 
 {{< drg/requirement number="2" />}}
 
-You must choose exactly one option from this requirement. Both paths teach rules, history, fitness, skills, and careers, but the equipment, places you play, and style of the game are different.
+You must choose exactly one option from this requirement. Both paths teach rules, history, fitness, and skills, but the equipment, places you play, and style of the game are different.
 
 ## Your Options
 

@@ -3,14 +3,13 @@ title: "Single Lock Bridge"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option4"
 prev: "/merit-badges/pioneering/guide/req9-option3/"
 prev_title: "Single Trestle Bridge"
 next: "/merit-badges/pioneering/guide/req9-option5/"
 next_title: "4x4 Square Climbing Tower"
 ---
 
-{{< drg/requirement number="9" option="Single Lock Bridge" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 The Single Lock Bridge rewards precision. It is a good choice for a team that likes neat alignment and careful construction because small errors in spacing or tension can make a narrow bridge feel much less solid.
 

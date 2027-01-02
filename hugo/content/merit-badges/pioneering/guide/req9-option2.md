@@ -3,14 +3,13 @@ title: "Single A-Frame Bridge"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option2"
 prev: "/merit-badges/pioneering/guide/req9-option1/"
 prev_title: "Double A-Frame Monkey Bridge"
 next: "/merit-badges/pioneering/guide/req9-option3/"
 next_title: "Single Trestle Bridge"
 ---
 
-{{< drg/requirement number="9" option="Single A-Frame Bridge" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 The Single A-Frame Bridge keeps the bridge idea but simplifies the support system compared with the double A-frame monkey bridge. That makes it a solid choice for a team that wants a major structure without the extra complexity of a larger bridge setup.
 

@@ -1,45 +1,46 @@
 ---
-title: "Lead a Training Group"
+title: "Volunteer at an Event"
 layout: "guide"
 group_title: "8. Staying Involved"
 req_number: "8c"
 req_path: "8.c"
 prev: "/merit-badges/multisport/guide/req8b/"
-prev_title: "Study a Triathlete"
-next: "/merit-badges/multisport/guide/req8d/"
-next_title: "Enter a Sanctioned Event"
+prev_title: "Enter a Sanctioned Event"
+next: "/merit-badges/multisport/guide/req9/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="8c" />}}
 
-Leadership here does not mean acting like an expert coach. It means organizing people, keeping the activity safe, and helping others learn something useful.
+Volunteering teaches you how events work from the inside. You see how courses are managed, how athletes are supported, and how much planning goes into safety.
 
-### A simple way to lead a training group
+### Volunteer roles you might see
 
-- choose a clear purpose for the session
-- pick one or two topics to teach
-- keep the activity beginner-friendly
-- explain safety rules before movement starts
-- encourage everyone, not just the strongest athletes
+- course marshal
+- water station helper
+- registration table worker
+- finish-line support
+- transition-area helper
+- setup or cleanup crew
 
-{{< drg/video
-    title="Training With a Club (video)"
-    url="https://www.youtube.com/watch?v=ogogU_qZok8%20" >}}
+Each role matters because events depend on lots of people doing simple jobs well.
 
-{{< drg/be-prepared title="What to teach in a first training-group session" >}}
-- **Physical activity:** why regular movement helps health and confidence
-- **Nutrition:** simple fueling and hydration basics
-- **Disciplines of multisport:** what swimming, biking, and running each demand
-- **Safety:** the rules that come before speed
-{{< /drg/be-prepared >}}
+{{< drg/external-link
+    title="Challenged Athletes Foundation"
+    url="https://www.challengedathletes.org/"
+    description="Explore adaptive sports programs and volunteer-minded opportunities that support athletes with physical disabilities." >}}
+
+{{< drg/external-link
+    title="Special Olympics"
+    url="https://www.specialolympics.org/"
+    description="Find programs and events where athletes, coaches, and volunteers work together to make sports participation possible for more people." >}}
 
 {{< drg/tip >}}
-The best youth leaders make a session feel welcoming. If beginners leave wanting to come back, you led well.
+Volunteering is one of the fastest ways to learn race-day flow. Watch how athletes move through registration, transition, course support, and the finish. You will notice details that are easy to miss as a participant.
 {{< /drg/tip >}}
 
-Next, you can look at joining a real sanctioned event and seeing how official race structure works.
 
 {{< drg/next-page
-    text="You know how to turn your badge experience into leadership."
-    teaser="Next, explore what it takes to register for and participate in a sanctioned multisport event."
-    url="/merit-badges/multisport/guide/req8d/" >}}
+    text="You have taken a real step into the multisport world."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/multisport/guide/req9/" >}}

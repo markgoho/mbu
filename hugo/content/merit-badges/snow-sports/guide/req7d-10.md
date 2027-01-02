@@ -6,8 +6,8 @@ req_number: "7d10"
 req_path: "7.d.10"
 prev: "/merit-badges/snow-sports/guide/req7d9/"
 prev_title: "2-Mile Snowshoe Hike"
-next: "/merit-badges/snow-sports/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/snow-sports/guide/req8/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7d10" />}}
@@ -95,6 +95,6 @@ A map and compass are only useful if you practice with them before you need them
 ---
 
 {{< drg/next-page
-    text="You can demonstrate proper use of a topographic map and compass for winter navigation."
-    teaser="You've completed all Option D requirements — see what's next and where snowshoeing can take you."
-    url="/merit-badges/snow-sports/guide/extended-learning/" >}}
+    text="You have finished your snow sport."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/snow-sports/guide/req8/" >}}

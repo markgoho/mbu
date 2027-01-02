@@ -83,6 +83,8 @@ The official Safe Pioneering video is worth watching before your first large bui
 
 {{< drg/requirement number="1b" />}}
 
+Use the checklist linked in the requirement above, or another one your counselor has approved. Go down it one injury at a time.
+
 Most pioneering injuries start small. A dry rope can leave splinters. A quick grab on a moving line can burn your palm. A hot workday can turn into dehydration before anyone notices. Your counselor wants you to know both halves of first aid: how to prevent the problem, and what to do right away if it happens.
 
 ### Rope splinters and rope burns

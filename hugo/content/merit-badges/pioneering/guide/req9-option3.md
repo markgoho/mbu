@@ -3,14 +3,13 @@ title: "Single Trestle Bridge"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option3"
 prev: "/merit-badges/pioneering/guide/req9-option2/"
 prev_title: "Single A-Frame Bridge"
 next: "/merit-badges/pioneering/guide/req9-option4/"
 next_title: "Single Lock Bridge"
 ---
 
-{{< drg/requirement number="9" option="Single Trestle Bridge" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 This option is a natural extension of [Req 8](/merit-badges/pioneering/guide/req8/) because the trestle is the star of the project. If you liked tracing load paths and talking about braces, this is one of the best capstone builds in the badge.
 

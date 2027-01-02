@@ -162,7 +162,9 @@ Safety Afloat is the operating system behind safe Scout boating. It is not just 
 
 The policy includes qualified supervision, personal health review, swimming ability, life jackets, buddy system, skill proficiency, planning, equipment, and discipline. In motorboating, those points affect everything from who is allowed to run the boat to whether the trip should happen at all.
 
-### How Safety Afloat looks in motorboating
+### What Each Point Means, and How It Looks in Motorboating
+
+Be ready to explain the meaning of **each** of the nine points.
 
 - **Qualified supervision:** An adult age 21 or older, with Safety Afloat training from the last two years, oversees the activity. You may drive only with an experienced leader or camp staff member in the boat who meets state rules for running a motorboat.
 - **Personal health review:** Leaders know about medical conditions, medications, or limits that matter on the water.
@@ -173,6 +175,21 @@ The policy includes qualified supervision, personal health review, swimming abil
 - **Planning:** The route, weather, float plan, and emergency contacts are thought through in advance.
 - **Equipment:** Required gear is aboard, working, and reachable.
 - **Discipline:** Everyone follows instructions immediately, especially when conditions change.
+
+{{< drg/checklist title="Pre-Departure Safety Afloat Review" subtitle="A practical application of the policy" >}}
+- **People ready:** Supervisor, swimmers, buddies, and passengers are prepared.
+- **Boat ready:** Fuel, engine, lines, anchor, and required gear checked.
+- **Weather reviewed:** Forecast, wind, storms, and local conditions considered.
+- **Plan shared:** Someone not on the boat knows where you are going and when you should return.
+{{< /drg/checklist >}}
+
+### Your Promise
+
+You also **promise to follow** Safety Afloat. Boating safety depends on habits you keep even when no one is checking. Say it in your own words, and mean it.
+
+{{< drg/did-you-know >}}
+Many serious incidents happen after people decide that a rule can be ignored “just for a minute.” Discipline is what prevents the small shortcut that starts the bigger emergency.
+{{< /drg/did-you-know >}}
 
 {{< drg/checklist title="What Your Counselor Wants to Hear" subtitle="How to explain Safety Afloat well" >}}
 - **Name the point clearly.** Do not just say “safety.” Say which part of the policy you mean.

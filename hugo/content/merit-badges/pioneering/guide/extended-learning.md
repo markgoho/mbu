@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/pioneering/guide/req9-option8/"
-prev_title: "Counselor-Approved Custom Structure"
+prev: "/merit-badges/pioneering/guide/req10/"
+prev_title: "Careers & Hobbies"
 next: "/merit-badges/pioneering/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

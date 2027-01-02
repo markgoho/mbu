@@ -5,8 +5,8 @@ group_title: "3. Weaving Projects"
 req_number: "3c"
 prev: "/merit-badges/basketry/guide/req3b/"
 prev_title: "Round Basket"
-next: "/merit-badges/basketry/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/basketry/guide/req4/"
+next_title: "Baskets Around the World"
 ---
 
 {{< drg/requirement number="3c" />}}
@@ -117,5 +117,5 @@ If the center of the seat droops noticeably when you sit down:
 
 {{< drg/next-page
     text="You have planned and woven all three projects — congratulations!"
-    teaser="Discover what comes after the badge: advanced techniques, organizations, and real-world basketry experiences."
-    url="/merit-badges/basketry/guide/extended-learning/" >}}
+    teaser="Next, find out how two different cultures made baskets, and why."
+    url="/merit-badges/basketry/guide/req4/" >}}

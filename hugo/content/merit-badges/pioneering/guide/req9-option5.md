@@ -3,14 +3,13 @@ title: "4x4 Square Climbing Tower"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option5"
 prev: "/merit-badges/pioneering/guide/req9-option4/"
 prev_title: "Single Lock Bridge"
 next: "/merit-badges/pioneering/guide/req9-option6/"
 next_title: "Four Flag Gateway Tower"
 ---
 
-{{< drg/requirement number="9" option="4x4 Square Climbing Tower" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 This option teaches the most about vertical structure behavior. A climbing tower looks impressive, but it also demands the most discipline about bracing, anchoring, supervision, and height restrictions.
 
