@@ -1,16 +1,16 @@
 ---
 title: "Making & Pouring Your Molds"
 layout: "guide"
-group_title: "5. Founder"
-req_number: "5c3"
-req_path: "5.c.3"
-prev: "/merit-badges/metalwork/guide/req5c2/"
+group_title: "4. Founder"
+req_number: "4c3"
+req_path: "4.c.3"
+prev: "/merit-badges/metalwork/guide/req4c2/"
 prev_title: "Sketching Your Cast Objects"
-next: "/merit-badges/metalwork/guide/req5d/"
+next: "/merit-badges/metalwork/guide/req4d/"
 next_title: "Blacksmith"
 ---
 
-{{< drg/requirement number="5c3" />}}
+{{< drg/requirement number="4c3" />}}
 
 This requirement asks you to prove two things: that you can make a working mold, and that you understand why gate and vent placement matter. The casting process starts with the mold, not the metal.
 
@@ -18,15 +18,15 @@ You make **two molds** yourself: one from a pattern your counselor provides, and
 
 Then you make **two castings** in lead-free pewter: one in a mold your counselor provides, and one in a mold you made.
 
-## Requirement 5c3a
+## Requirement 4c3a
 
-{{< drg/requirement number="5c3a" />}}
+{{< drg/requirement number="4c3a" />}}
 
 A counselor-provided mold gives you a controlled first test. It lets you focus on the pouring process, observing metal flow, and learning what a successful fill looks like.
 
-## Requirement 5c3b
+## Requirement 4c3b
 
-{{< drg/requirement number="5c3b" />}}
+{{< drg/requirement number="4c3b" />}}
 
 Your self-made mold is the real proof of understanding. If the cavity, gate, and vent work together, the metal should fill cleanly and release a recognizable casting. If the result is imperfect, that also teaches you something valuable about the design.
 
@@ -47,4 +47,4 @@ Founding teaches a different kind of craftsmanship from forging or tinsmithing. 
 {{< drg/next-page
     text="You have completed the founder path."
     teaser="The blacksmith path returns to direct force and heat, where a hammer and anvil shape hot steel in real time."
-    url="/merit-badges/metalwork/guide/req5d/" >}}
+    url="/merit-badges/metalwork/guide/req4d/" >}}

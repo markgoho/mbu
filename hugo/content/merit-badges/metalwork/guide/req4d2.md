@@ -1,16 +1,16 @@
 ---
 title: "Sketching Your Forged Objects"
 layout: "guide"
-group_title: "5. Blacksmith"
-req_number: "5d2"
-req_path: "5.d.2"
-prev: "/merit-badges/metalwork/guide/req5d1/"
+group_title: "4. Blacksmith"
+req_number: "4d2"
+req_path: "4.d.2"
+prev: "/merit-badges/metalwork/guide/req4d1/"
 prev_title: "Blacksmith Tools"
-next: "/merit-badges/metalwork/guide/req5d3/"
+next: "/merit-badges/metalwork/guide/req4d3/"
 next_title: "Hot-Forging Exercises"
 ---
 
-{{< drg/requirement number="5d2" />}}
+{{< drg/requirement number="4d2" />}}
 
 A blacksmith sketch should help you think through proportion, stock size, and the order of operations. Unlike a sheet-metal pattern, a forged object sketch often represents what the project will become after the metal has been stretched, bent, or twisted.
 
@@ -44,4 +44,4 @@ Your counselor's approval matters because a good forge project needs to fit both
 {{< drg/next-page
     text="Your forge projects are planned."
     teaser="Before making the finished work, practice the core forging moves that shape hot steel reliably."
-    url="/merit-badges/metalwork/guide/req5d3/" >}}
+    url="/merit-badges/metalwork/guide/req4d3/" >}}

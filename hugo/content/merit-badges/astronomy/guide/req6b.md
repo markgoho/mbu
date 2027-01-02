@@ -13,6 +13,10 @@ next_title: "Moon's Orbit"
 
 This requirement asks you to be a careful observer over several nights. By recording the Moon's phase and position at the same time from the same location, you will see two changes happening at once — the Moon's shape is changing and its position in the sky is shifting. These changes reveal important clues about the Moon's orbit around Earth.
 
+### What If It's Cloudy?
+
+At least **one** of your four sketches must come from looking at the real sky. Try to see the real Moon every time. If weather blocks your view on some days, you may use an astronomy app. Set it to the **same time** and the **same place** as your other sketches, and write "app" on that sketch.
+
 ### Planning Your Observations
 
 Before you start, pick the right week and prepare your approach:
@@ -63,7 +67,7 @@ When you discuss your sketches with your counselor, explain:
 - **The connection:** Both changes — phase and position — are caused by the same thing: the Moon orbiting Earth. As it moves in its orbit, both its position in the sky and the angle of sunlight hitting it change together.
 
 {{< drg/tip >}}
-If clouds block your view on one night, that is okay — just observe on the next clear night and note the gap in your records. Four observations within a one-week span gives you flexibility to skip a cloudy night.
+A week has seven days and you need four, so you can skip a cloudy day and try again. Pick a week with a good forecast and start early in it.
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}

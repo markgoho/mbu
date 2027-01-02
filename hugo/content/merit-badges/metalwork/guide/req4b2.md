@@ -1,16 +1,16 @@
 ---
 title: "Sketching Your Silver Objects"
 layout: "guide"
-group_title: "5. Silversmith"
-req_number: "5b2"
-req_path: "5.b.2"
-prev: "/merit-badges/metalwork/guide/req5b1/"
+group_title: "4. Silversmith"
+req_number: "4b2"
+req_path: "4.b.2"
+prev: "/merit-badges/metalwork/guide/req4b1/"
 prev_title: "Silversmith Tools"
-next: "/merit-badges/metalwork/guide/req5b3/"
+next: "/merit-badges/metalwork/guide/req4b3/"
 next_title: "Sawing, Sinking & Soldering"
 ---
 
-{{< drg/requirement number="5b2" />}}
+{{< drg/requirement number="4b2" />}}
 
 Silversmithing projects usually look simple when finished, which means planning matters even more. A good sketch helps you think through shape, scale, and where each joint or formed area will go before you commit to cutting metal.
 
@@ -41,4 +41,4 @@ The best sketch is the one that leads to a successful build. Once your counselor
 {{< drg/next-page
     text="Your project plan is ready."
     teaser="Now use sawing, sinking, soldering, and finishing skills to turn those designs into two completed objects."
-    url="/merit-badges/metalwork/guide/req5b3/" >}}
+    url="/merit-badges/metalwork/guide/req4b3/" >}}

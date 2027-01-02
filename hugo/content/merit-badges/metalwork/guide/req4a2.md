@@ -1,16 +1,16 @@
 ---
 title: "Sketching Your Sheet Metal Objects"
 layout: "guide"
-group_title: "5. Sheet Metal / Tinsmith"
-req_number: "5a2"
-req_path: "5.a.2"
-prev: "/merit-badges/metalwork/guide/req5a1/"
+group_title: "4. Sheet Metal / Tinsmith"
+req_number: "4a2"
+req_path: "4.a.2"
+prev: "/merit-badges/metalwork/guide/req4a1/"
 prev_title: "Tinsmith Tools"
-next: "/merit-badges/metalwork/guide/req5a3/"
+next: "/merit-badges/metalwork/guide/req4a3/"
 next_title: "Cutting, Bending & Joining"
 ---
 
-{{< drg/requirement number="5a2" />}}
+{{< drg/requirement number="4a2" />}}
 
 Good sheet metal projects begin on paper. A sketch does not need to look like professional drafting, but it does need to communicate shape, size, and parts clearly enough that you and your counselor can understand how the object will be made.
 
@@ -60,4 +60,4 @@ A clear sketch saves time, material, and frustration. Once your counselor approv
 {{< drg/next-page
     text="Your plan is on paper."
     teaser="Now turn those sketches into real sheet-metal projects using cutting, bending, edging, riveting, and joining techniques."
-    url="/merit-badges/metalwork/guide/req5a3/" >}}
+    url="/merit-badges/metalwork/guide/req4a3/" >}}

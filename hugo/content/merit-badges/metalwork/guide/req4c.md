@@ -1,24 +1,24 @@
 ---
 title: "Founder"
 layout: "guide"
-group_title: "5. Founder"
-req_number: "5c"
-req_path: "5.c"
-prev: "/merit-badges/metalwork/guide/req5b3/"
+group_title: "4. Founder"
+req_number: "4c"
+req_path: "4.c"
+prev: "/merit-badges/metalwork/guide/req4b3/"
 prev_title: "Sawing, Sinking & Soldering"
-next: "/merit-badges/metalwork/guide/req5c1/"
+next: "/merit-badges/metalwork/guide/req4c1/"
 next_title: "Molds & Their Parts"
 ---
 
-{{< drg/requirement number="5" option="Option C—Founder" />}}
+{{< drg/requirement number="4" option="Option C—Founder" />}}
 
 Founding is one of the oldest ways humans learned to shape metal. Instead of hammering a bar or bending a sheet, you create a mold cavity, then let molten metal flow into that space and harden. This option teaches you to think ahead: every gate, vent, and parting line affects the finished result.
 
 ## What You'll Complete
 
-- **[Req 5c1 — Molds & Their Parts](/merit-badges/metalwork/guide/req5c1/)**: Learn the language of mold parts and common mold types.
-- **[Req 5c2 — Sketching Your Cast Objects](/merit-badges/metalwork/guide/req5c2/)**: Plan two objects that make sense for casting.
-- **[Req 5c3 — Making & Pouring Your Molds](/merit-badges/metalwork/guide/req5c3/)**: Build molds, position gates and vents, and cast lead-free pewter objects.
+- **[Req 4c1 — Molds & Their Parts](/merit-badges/metalwork/guide/req4c1/)**: Learn the language of mold parts and common mold types.
+- **[Req 4c2 — Sketching Your Cast Objects](/merit-badges/metalwork/guide/req4c2/)**: Plan two objects that make sense for casting.
+- **[Req 4c3 — Making & Pouring Your Molds](/merit-badges/metalwork/guide/req4c3/)**: Build molds, position gates and vents, and cast lead-free pewter objects.
 
 ## How This Path Builds
 
@@ -31,4 +31,4 @@ Casting often looks like the dramatic part is the pour. In reality, the quieter 
 {{< drg/next-page
     text="Start with the parts of a mold and how they work together."
     teaser="Learn the structure of two-piece molds and the different mold types founders use for different jobs."
-    url="/merit-badges/metalwork/guide/req5c1/" >}}
+    url="/merit-badges/metalwork/guide/req4c1/" >}}

@@ -1,16 +1,16 @@
 ---
 title: "Silversmith Tools"
 layout: "guide"
-group_title: "5. Silversmith"
-req_number: "5b1"
-req_path: "5.b.1"
-prev: "/merit-badges/metalwork/guide/req5b/"
+group_title: "4. Silversmith"
+req_number: "4b1"
+req_path: "4.b.1"
+prev: "/merit-badges/metalwork/guide/req4b/"
 prev_title: "Silversmith"
-next: "/merit-badges/metalwork/guide/req5b2/"
+next: "/merit-badges/metalwork/guide/req4b2/"
 next_title: "Sketching Your Silver Objects"
 ---
 
-{{< drg/requirement number="5b1" />}}
+{{< drg/requirement number="4b1" />}}
 
 Silversmithing tools are smaller than many blacksmithing or sheet-metal tools, but they are just as specialized. Each one supports a controlled action: marking, sawing, filing, shaping, soldering, or finishing.
 
@@ -44,4 +44,4 @@ When you describe a silversmithing tool to your counselor, explain the purpose i
 {{< drg/next-page
     text="With the tools in mind, you can start planning your projects."
     teaser="Sketch two objects and think through their dimensions, joints, and shaped areas before you cut any metal."
-    url="/merit-badges/metalwork/guide/req5b2/" >}}
+    url="/merit-badges/metalwork/guide/req4b2/" >}}

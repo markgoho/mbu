@@ -26,7 +26,7 @@
     },
     {
       "id": "sheet-metal-tools",
-      "file": "req5a1.md",
+      "file": "req4a1.md",
       "style": "diagram",
       "drawn": true,
       "description": "Nine sheet metal tools with their names: scribe, combination square, tin snips, hand seamer, mallet, ball-peen hammer, stake, file and rivet set",
@@ -37,7 +37,7 @@
     },
     {
       "id": "tray-flat-pattern",
-      "file": "req5a2.md",
+      "file": "req4a2.md",
       "style": "diagram",
       "drawn": true,
       "description": "The flat pattern for a tray. A base 9 by 6 inches has a 1-inch side on each edge, and the two long sides have a half-inch tab at each end",
@@ -48,7 +48,7 @@
     },
     {
       "id": "silversmith-tools",
-      "file": "req5b1.md",
+      "file": "req4b1.md",
       "style": "diagram",
       "drawn": true,
       "description": "Six silversmith tools with their names: jeweler’s saw, bench pin, chasing hammer, dapping block, tweezers and flux brush",
@@ -59,7 +59,7 @@
     },
     {
       "id": "pendant-and-dish-sketch",
-      "file": "req5b2.md",
+      "file": "req4b2.md",
       "style": "diagram",
       "drawn": true,
       "description": "Two project sketches. A pendant 1 inch wide and 1½ inches high has a sawed crescent cutout ¾ inch high and a quarter-inch ring soldered to its top. A dish 3 inches across has a sunken area 2 inches across and half an inch deep, with a 1-inch foot ring soldered underneath",
@@ -70,7 +70,7 @@
     },
     {
       "id": "sinking-over-a-hollow",
-      "file": "req5b3.md",
+      "file": "req4b3.md",
       "style": "diagram",
       "drawn": true,
       "description": "Two cutaway views of sinking. A flat sheet lies over a hollow in a wood block, and a mallet with a rounded face drives the middle down. After later blows the sheet is close to the shape of the hollow",
@@ -81,7 +81,7 @@
     },
     {
       "id": "two-piece-mold-parts-labeled",
-      "file": "req5c1.md",
+      "file": "req4c1.md",
       "style": "diagram",
       "verb_family": "identify",
       "description": "A clean cutaway educational diagram of a two-piece mold showing the cope, drag, parting line, cavity, pouring gate or sprue, runner, and vent. Use short horizontal labels and simple arrows only. Light background, modern textbook style, highly legible.",
@@ -92,7 +92,7 @@
     },
     {
       "id": "medallion-casting-sketch",
-      "file": "req5c2.md",
+      "file": "req4c2.md",
       "style": "diagram",
       "drawn": true,
       "description": "A sketch of a medallion in its mold. The medallion is 2 inches across and a quarter inch thick. Metal enters through a funnel-shaped gate at the top, and air leaves through two thin vents beside it",
@@ -103,7 +103,7 @@
     },
     {
       "id": "anvil-parts-and-tools",
-      "file": "req5d1.md",
+      "file": "req4d1.md",
       "style": "diagram",
       "drawn": true,
       "description": "An anvil with its horn, face, edge and hardy hole labeled. Below it are a cross-peen hammer with a wedge-shaped peen, tongs holding a hot bar, and a wire brush",
@@ -114,7 +114,7 @@
     },
     {
       "id": "wall-hook-sketch",
-      "file": "req5d2.md",
+      "file": "req4d2.md",
       "style": "diagram",
       "drawn": true,
       "description": "A wall hook drawn from the side and from the front. It is 5 inches high and reaches out 2 inches. The top is flattened to half an inch wide with two screw holes, below it is a 1-inch twist, and the rest is quarter-inch square bar with a tapered tip",
@@ -125,7 +125,7 @@
     },
     {
       "id": "four-forging-moves",
-      "file": "req5d3.md",
+      "file": "req4d3.md",
       "style": "diagram",
       "drawn": true,
       "description": "Four forging moves on hot steel. Taper: the hot end lies on the anvil’s face, and a slightly tilted hammer strikes it from above. U-bend: the bar wraps around the horn, seen from its end. Twist: the bar stands in a vise and a wrench turns the top. L-bend: the end hangs past the anvil’s edge and is hammered down",
@@ -136,7 +136,7 @@
     },
     {
       "id": "hammer-riveted-joint",
-      "file": "req5d4.md",
+      "file": "req4d4.md",
       "style": "diagram",
       "drawn": true,
       "description": "Three cutaway steps of a riveted joint. The holes in two bars line up. A rivet goes through them, with its round head in a hollow in the block below. A ball-peen hammer rounds the other end into a new head",

@@ -1,16 +1,16 @@
 ---
 title: "Sketching Your Cast Objects"
 layout: "guide"
-group_title: "5. Founder"
-req_number: "5c2"
-req_path: "5.c.2"
-prev: "/merit-badges/metalwork/guide/req5c1/"
+group_title: "4. Founder"
+req_number: "4c2"
+req_path: "4.c.2"
+prev: "/merit-badges/metalwork/guide/req4c1/"
 prev_title: "Molds & Their Parts"
-next: "/merit-badges/metalwork/guide/req5c3/"
+next: "/merit-badges/metalwork/guide/req4c3/"
 next_title: "Making & Pouring Your Molds"
 ---
 
-{{< drg/requirement number="5c2" />}}
+{{< drg/requirement number="4c2" />}}
 
 Casting starts long before the metal melts. A good sketch helps you choose an object that can actually be molded, vented, and poured successfully.
 
@@ -40,4 +40,4 @@ A strong sketch proves you are thinking like a founder instead of just drawing a
 {{< drg/next-page
     text="Your castings are planned."
     teaser="Now build the molds, place the gates and vents, and pour lead-free pewter into both a provided mold and one you make yourself."
-    url="/merit-badges/metalwork/guide/req5c3/" >}}
+    url="/merit-badges/metalwork/guide/req4c3/" >}}

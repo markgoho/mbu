@@ -1,7 +1,7 @@
 ---
-title: "Career Exploration"
+title: "Careers & Hobbies"
 layout: guide
-group_title: "8. Chemistry Careers"
+group_title: "8. Careers & Hobbies"
 req_number: "8"
 prev: "/merit-badges/chemistry/guide/req7/"
 prev_title: "Government Agencies"
@@ -11,70 +11,15 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
-This is your chance to see chemistry in action beyond the classroom. You will choose **one** of three options: visiting a research laboratory, touring a chemical plant, or researching a chemistry career. Each option gives you a real-world connection to the science you have been studying.
-
-- **Option a:** Visit a research laboratory
-- **Option b:** Visit a company or plant that uses chemistry
-- **Option c:** Research chemistry careers
-
-Read through all three options and choose the one that works best for you. Bring a parent or guardian on any visit, and don't meet or message an adult one-on-one.
+You choose **one** of these two options. Each one ends with a talk with your counselor.
 
 ---
 
-### Option A: Visit a Research Laboratory
+## Option A: Explore Careers
 
 {{< drg/requirement number="8a" />}}
 
-A research laboratory is where new chemistry happens — where scientists ask questions nobody has answered yet and design experiments to find out. Research labs exist at universities, government agencies, hospitals, and private companies.
-
-**Where to find a lab to visit:**
-- **Universities** — Most college chemistry departments welcome visitors, especially Scouts working on merit badges. Contact the department office and ask if a professor or graduate student would be willing to give you a tour.
-- **Government labs** — Agencies like the EPA, USDA, and Department of Energy operate research facilities. Some offer public tours or educational programs.
-- **Hospital labs** — Clinical laboratories analyze blood, tissue, and other samples. Ask your family doctor or a local hospital about shadowing opportunities.
-
-**Questions to ask the chemist:**
-- What research are you currently working on?
-- What does a typical day look like for you?
-- What degree(s) do you have, and where did you study?
-- What got you interested in chemistry?
-- What is the most surprising discovery you have made?
-- What skills beyond chemistry are important in your work?
-
-{{< drg/tip >}}
-Prepare your questions in advance and bring a notebook to write down answers. Scientists love talking about their work with curious young people — your enthusiasm will make a great impression.
-{{< /drg/tip >}}
-
----
-
-### Option B: Visit a Chemical Company or Plant
-
-{{< drg/requirement number="8b" />}}
-
-Chemistry is the backbone of many industries. Companies that manufacture paints, medicines, plastics, food products, cosmetics, fertilizers, and cleaning supplies all rely on chemical processes every day.
-
-**Types of facilities to visit:**
-- **Water treatment plants** — Your local municipality treats drinking water and wastewater using chemical processes. Most plants offer free public tours.
-- **Food manufacturing** — Companies that produce beverages, baked goods, or dairy products use chemistry for preservation, flavoring, and quality control.
-- **Pharmaceutical companies** — Drug manufacturers use chemistry at every stage, from drug discovery to quality testing.
-- **Paint or coatings manufacturers** — These companies formulate products using pigments, solvents, resins, and additives.
-- **Bakeries** — Yeast fermentation is biochemistry in action, and browning is the Maillard reaction.
-
-**Questions to ask employees:**
-- What chemical processes does this facility use?
-- What safety protocols do you follow? (Connect this to Requirements 1a–1d)
-- What products do you make, and who uses them?
-- What education or training did you need for your job?
-- What is the most interesting part of working here?
-
----
-
-### Option C: Research Chemistry Careers
-
-{{< drg/requirement number="8c" />}}
-
-Chemistry opens doors to a wide range of careers. Here are several to consider — but remember, you need to identify at least three and research one in depth.
-
-#### Career Options in Chemistry
+### Career Options in Chemistry
 
 | Career | What They Do | Typical Education |
 |---|---|---|
@@ -88,17 +33,20 @@ Chemistry opens doors to a wide range of careers. Here are several to consider �
 | **Patent Attorney (Chemistry)** | Protects chemical inventions with legal expertise | Chemistry degree + Law degree |
 | **Science Teacher** | Teaches chemistry at middle school, high school, or college | Bachelor's + teaching certification |
 
-#### How to Research a Career
+### Research One Career
 
-For the career you choose, investigate:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-1. **Education requirements** — What degrees or certifications are needed? How long does it take?
-2. **Training** — Are there internships, residencies, or apprenticeships?
-3. **Costs** — What is the cost of the required education? Are scholarships available?
-4. **Employment outlook** — Is the field growing? The Bureau of Labor Statistics (BLS) publishes this data.
-5. **Starting salary** — What can you expect to earn in your first job?
-6. **Advancement** — What does the career ladder look like? Can you move into management, research, or academia?
-7. **Day-to-day work** — What does a typical workday look like?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/did-you-know >}}
 The pamphlet says most chemists take about a quarter to a third of their college courses in chemistry. The rest include physics, math, and computer science. For current pay and job outlook, look up the career in the Bureau of Labor Statistics *Occupational Outlook Handbook*.
@@ -123,6 +71,37 @@ If you are undecided about which career to research, try this approach:
     title="Bureau of Labor Statistics — Chemists and Materials Scientists"
     url="https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm"
     description="Official employment data including salary ranges, job outlook, and education requirements for chemistry careers." >}}
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="8b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** make soap or candles, grow crystals, or study the chemistry of baking.
+- **Volunteer activity:** test the water in a local stream for a watershed group, or help run a science night for younger children.
+- **Healthy lifestyle:** learn to read food and sunscreen labels, and choose what you eat and put on your skin.
+
+You only need one.
+
+{{< drg/safety-first >}}
+Don't buy or mix chemicals on your own. Soap making uses lye, which burns skin and eyes, so an adult does that part.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Grow one big crystal this month."
+- **Long-term:** "Help a watershed group test a stream every season."
 
 {{< drg/next-page
     text="Congratulations — you have worked through all the Chemistry merit badge requirements!"

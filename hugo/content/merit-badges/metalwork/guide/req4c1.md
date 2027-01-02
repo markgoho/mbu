@@ -1,16 +1,16 @@
 ---
 title: "Molds & Their Parts"
 layout: "guide"
-group_title: "5. Founder"
-req_number: "5c1"
-req_path: "5.c.1"
-prev: "/merit-badges/metalwork/guide/req5c/"
+group_title: "4. Founder"
+req_number: "4c1"
+req_path: "4.c.1"
+prev: "/merit-badges/metalwork/guide/req4c/"
 prev_title: "Founder"
-next: "/merit-badges/metalwork/guide/req5c2/"
+next: "/merit-badges/metalwork/guide/req4c2/"
 next_title: "Sketching Your Cast Objects"
 ---
 
-{{< drg/requirement number="5c1" />}}
+{{< drg/requirement number="4c1" />}}
 
 A two-piece mold works like a carefully fitted sandwich. Each half holds part of the cavity, and together they create the shape the molten metal will fill. If the halves do not align well, the casting will not come out correctly.
 
@@ -45,4 +45,4 @@ Understanding mold structure now will help you design smarter objects in the nex
 {{< drg/next-page
     text="With the mold structure in mind, you can plan objects for casting."
     teaser="Sketch two cast objects and think through size, shape, and how molten metal will reach every part of the design."
-    url="/merit-badges/metalwork/guide/req5c2/" >}}
+    url="/merit-badges/metalwork/guide/req4c2/" >}}

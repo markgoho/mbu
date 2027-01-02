@@ -46,7 +46,7 @@ Bring a notebook or phone note and write down three things that surprised you on
 
 {{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
-This is where libraries become powerful. A catalog is an index of what the library owns and where to find it. Old-school card catalogs used drawers of cards. Modern catalogs do the same job on a screen. The search types matter because each one answers a different question.
+This is where libraries become powerful. A library's **online database,** or catalog, is an index of what the library owns and where to find it. You can search it by **author,** by **title,** or by **keyword,** which is any word that describes what you want. The search types matter because each one answers a different question.
 
 ### Search by author
 

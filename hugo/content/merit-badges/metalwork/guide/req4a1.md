@@ -1,16 +1,16 @@
 ---
 title: "Tinsmith Tools"
 layout: "guide"
-group_title: "5. Sheet Metal / Tinsmith"
-req_number: "5a1"
-req_path: "5.a.1"
-prev: "/merit-badges/metalwork/guide/req5a/"
+group_title: "4. Sheet Metal / Tinsmith"
+req_number: "4a1"
+req_path: "4.a.1"
+prev: "/merit-badges/metalwork/guide/req4a/"
 prev_title: "Sheet Metal Mechanic/Tinsmith"
-next: "/merit-badges/metalwork/guide/req5a2/"
+next: "/merit-badges/metalwork/guide/req4a2/"
 next_title: "Sketching Your Sheet Metal Objects"
 ---
 
-{{< drg/requirement number="5a1" />}}
+{{< drg/requirement number="4a1" />}}
 
 Sheet metalworking tools fall into a few main jobs: measuring and marking, cutting, bending, shaping, supporting, and joining. A Scout does not need to memorize every specialty tool in a professional shop, but you should understand the basic ones your counselor uses and what each one is meant to do.
 
@@ -47,4 +47,4 @@ Knowing the tool language now will help you sketch smarter in the next requireme
 {{< drg/next-page
     text="Now that you know the tools, plan the projects that will use them."
     teaser="Sketch two sheet-metal objects and think through dimensions, parts, and how the pieces will fit together."
-    url="/merit-badges/metalwork/guide/req5a2/" >}}
+    url="/merit-badges/metalwork/guide/req4a2/" >}}

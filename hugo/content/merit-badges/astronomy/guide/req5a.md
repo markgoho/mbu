@@ -4,7 +4,7 @@ layout: guide
 group_title: "5. Exploring the Planets"
 req_number: "5a"
 prev: "/merit-badges/astronomy/guide/req4d/"
-prev_title: "The Milky Way"
+prev_title: "Caring for Telescopes & Binoculars"
 next: "/merit-badges/astronomy/guide/req5b/"
 next_title: "Planet Visibility Chart"
 ---

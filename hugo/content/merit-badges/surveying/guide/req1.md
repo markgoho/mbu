@@ -133,7 +133,7 @@ Surveyors need local hazard knowledge because the job takes them off sidewalks a
 
 When you talk with your counselor, be ready to explain:
 
-- which poisonous plants are common where you live
+- which potentially hazardous plants are common where you live
 - how to recognize them in different seasons
 - which venomous or dangerous animals are realistic local concerns
 - how knowing that information changes where you walk, kneel, place equipment, and take breaks

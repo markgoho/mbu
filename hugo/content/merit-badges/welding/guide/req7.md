@@ -1,5 +1,5 @@
 ---
-title: "Careers and the American Welding Society"
+title: "Careers & Hobbies"
 layout: "guide"
 group_title: "7. Where Welding Can Take You"
 req_number: "7"
@@ -12,13 +12,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-This final requirement looks beyond the practice plate. Welding is not just a shop exercise for a merit badge. It is a huge field with career paths in construction, manufacturing, energy, transportation, maintenance, fabrication, and inspection. It also has professional organizations that help set standards and support training.
+You choose **one** of these two options. Each one ends with a talk with your counselor.
 
-## Requirement 7a
+---
+
+## Option A: Explore Careers
 
 {{< drg/requirement number="7a" />}}
 
-Here are three welding-related careers you could use for your discussion:
+### Look Beyond the Practice Plate
+
+Welding is not just a shop exercise for a merit badge. It is a huge field with career paths in construction, manufacturing, energy, transportation, maintenance, fabrication, and inspection. It also has professional organizations that help set standards and support training.
+
+Here are some careers to look at:
 
 ### Structural welder
 
@@ -32,59 +38,61 @@ Pipe welders join pipes used in industries such as power generation, manufacturi
 
 Welding inspectors may not do all the welding themselves, but they are experts in weld quality, codes, and standards. They examine joints, procedures, and test results to help make sure finished work is safe and compliant.
 
-### One career to research more deeply
+### Research One Career
 
-If you pick **welding inspector**, for example, your discussion might include:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- **Education and training**: High school, trade school, community college, apprenticeship, military training, or on-the-job welding experience can all be part of the path.
-- **Experience required**: Inspectors usually need real welding knowledge before they are trusted to evaluate other people's work.
-- **Why it might interest you**: It combines hands-on shop understanding with careful observation, standards, and problem-solving.
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-You could just as easily choose structural welding, pipe welding, robotic welding technician work, sheet-metal fabrication, underwater welding support paths, welding educator roles, or manufacturing maintenance.
-
-{{< drg/checklist title="Questions to answer for your chosen career" subtitle="Use these when preparing for your counselor discussion" >}}
-
-- **What does this person actually do each day?**
-- **What training path gets someone started?**
-- **What experience or certifications matter most?**
-- **Why does this role fit my interests — travel, precision, field work, fabrication, inspection, or teaching?**
-  {{< /drg/checklist >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/video
     title="Should You Become a Welder?—Everything You Need to Know About The Welding Profession (video)"
     url="https://youtu.be/tVOvC_e9spA?si=twqMhlBcM9FL64iJ" >}}
 
-## Requirement 7b
+### A Good Place to Look
+
+The **American Welding Society** (AWS) writes the codes that say what a good weld is. It also tests and certifies welders and inspectors, and offers courses and scholarships. Its career pages are a good start for this option, and its local sections are a good start for Option B.
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
 {{< drg/requirement number="7b" />}}
 
-The American Welding Society, usually called **AWS**, is one of the most important professional organizations in the welding world. Its role is much bigger than publishing a magazine or running meetings.
+Think about how your skills could be part of your life after this badge.
 
-### What AWS does
+- **Hobby:** make metal art, build a fire pit or a trailer, or restore an old bike or car.
+- **Volunteer activity:** help an experienced welder repair gear at camp, or build sets for a school play.
+- **Healthy lifestyle:** join a makerspace and spend time building with friends, off screens.
 
-- Develops and supports welding codes, standards, and technical information
-- Promotes welding education and career development
-- Supports certifications and professional credentials
-- Shares safety information and best practices
-- Connects schools, industry, inspectors, engineers, and welders through conferences, sections, and publications
+You only need one.
 
-That matters because welding is used in situations where bad work can become dangerous fast. Bridges, pressure vessels, pipelines, buildings, and machinery all need reliable standards. AWS helps the profession speak a common language about quality and safety.
+{{< drg/safety-first >}}
+Never weld alone. A hobby needs the same gear, clear space, fire watch and experienced adult that you used for this badge.
+{{< /drg/safety-first >}}
 
-{{< drg/did-you-know >}}
-Professional welding standards do more than help welders make nicer-looking beads. They help decide whether a weld is acceptable on structures and systems where failure could injure people or cause major damage.
-{{< /drg/did-you-know >}}
+### What to Find Out
 
-{{< drg/video
-    title="What Does the American Welding Society Do For Welders? (video)"
-    url="https://youtu.be/tZaEMO4bPHg?si=deNNIvCoSNCICh4S" >}}
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
 
-{{< drg/tip >}}
-If your counselor asks why AWS matters, try answering in one sentence first: "AWS helps the welding profession stay safer, more consistent, and more trustworthy by supporting standards, training, and certification." Then add examples.
-{{< /drg/tip >}}
+### Set Your Goals
 
-### Why this requirement belongs at the end of the badge
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
 
-The first six requirements teach you how to think and work like a beginner welder. This last requirement reminds you that welding is part of a larger professional world. There are real careers here, real standards, and real opportunities to keep learning.
+- **Short-term:** "Take a beginner class at a makerspace or a community college."
+- **Long-term:** "Design and weld a bench for my unit's meeting place."
+
+{{< drg/external-link title="American Welding Society: Careers" url="https://www.aws.org/career-resources/career-paths-in-welding/" description="Welding careers, with the education, training and pay for many of them." >}}
 
 {{< drg/next-page
     text="You have explored where welding skills can lead and why AWS matters to the profession."

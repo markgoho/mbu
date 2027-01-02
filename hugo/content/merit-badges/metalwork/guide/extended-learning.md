@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
-prev: "/merit-badges/metalwork/guide/req5d4/"
-prev_title: "Forging Your Two Objects"
+prev: "/merit-badges/metalwork/guide/req5b/"
+prev_title: "Metalworking as a Hobby"
 next: "/merit-badges/metalwork/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

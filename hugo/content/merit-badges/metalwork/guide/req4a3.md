@@ -1,16 +1,16 @@
 ---
 title: "Cutting, Bending & Joining"
 layout: "guide"
-group_title: "5. Sheet Metal / Tinsmith"
-req_number: "5a3"
-req_path: "5.a.3"
-prev: "/merit-badges/metalwork/guide/req5a2/"
+group_title: "4. Sheet Metal / Tinsmith"
+req_number: "4a3"
+req_path: "4.a.3"
+prev: "/merit-badges/metalwork/guide/req4a2/"
 prev_title: "Sketching Your Sheet Metal Objects"
-next: "/merit-badges/metalwork/guide/req5b/"
+next: "/merit-badges/metalwork/guide/req4b/"
 next_title: "Silversmith"
 ---
 
-{{< drg/requirement number="5a3" />}}
+{{< drg/requirement number="4a3" />}}
 
 This is where tinsmithing becomes real fabrication. You are taking your approved plan and turning it into finished objects with accurate cuts, square bends, and secure joints. The exact objects may differ, but the core lesson is the same: every step affects the next one.
 
@@ -32,9 +32,9 @@ Clean the metal and brush on flux before you solder. Wear gloves and goggles wit
 
 If you jump ahead, you can trap yourself. For example, a seam made too early may block a later bend. A bend made first may make a cut line harder to reach.
 
-## Requirement 5a3a: Add a Riveted Component
+## Requirement 4a3a: Add a Riveted Component
 
-{{< drg/inherited-requirement number="5a3a" req_path="5.a.3.a" />}}
+{{< drg/inherited-requirement number="4a3a" req_path="4.a.3.a" />}}
 
 A rivet is more than a fastener. It teaches alignment, hole placement, and tight mechanical joining. For a riveted part to work well, the pieces must fit before you set the rivet. Sloppy holes or shifting parts usually lead to weak or ugly results.
 
@@ -42,9 +42,9 @@ A rivet is more than a fastener. It teaches alignment, hole placement, and tight
 Drill or punch rivet holes only after checking that the pieces line up exactly as they will be assembled. A small offset can twist the whole project.
 {{< /drg/tip >}}
 
-## Requirement 5a3b: Protect Against Oxidation
+## Requirement 4a3b: Protect Against Oxidation
 
-{{< drg/inherited-requirement number="5a3b" req_path="5.a.3.b" />}}
+{{< drg/inherited-requirement number="4a3b" req_path="4.a.3.b" />}}
 
 Some sheet metals need extra protection after fabrication. If your metal is not already protected by plating, your counselor may have you clean it, coat it, wax it, paint it, or otherwise finish it so moisture and air do not attack the surface quickly.
 
@@ -59,4 +59,4 @@ The best sheet-metal objects look simple when they are done. That usually means 
 {{< drg/next-page
     text="You have completed the sheet-metal path."
     teaser="See how the silversmith path uses smaller tools, finer cuts, and careful finishing to shape metal in a different way."
-    url="/merit-badges/metalwork/guide/req5b/" >}}
+    url="/merit-badges/metalwork/guide/req4b/" >}}

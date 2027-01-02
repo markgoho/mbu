@@ -54,7 +54,7 @@ For your experiment, cut identical swatches of fabric (old cotton T-shirt materi
 
 Fire needs three things to burn — heat, fuel, and oxygen. This is called the **fire triangle**. Fire extinguishers work by removing one or more of these elements.
 
-#### The Four Classes of Fire
+#### The Five Classes of Fire
 
 | Class | Fuel Type | Examples | Icon |
 |---|---|---|---|
@@ -62,9 +62,10 @@ Fire needs three things to burn — heat, fuel, and oxygen. This is called the *
 | **B** | Flammable liquids | Gasoline, oil, grease, paint | Red square |
 | **C** | Electrical equipment | Wiring, outlets, appliances | Blue circle |
 | **D** | Combustible metals | Magnesium, titanium, sodium | Yellow star |
+| **K** | Cooking oils and fats | Deep fryers in restaurant kitchens | Black hexagon |
 
 {{< drg/safety-first >}}
-Never use water on a Class B (grease/oil) fire — water can cause the burning oil to splatter and spread the fire explosively. Never use water on a Class C (electrical) fire — water conducts electricity and you could be electrocuted. Turn off the power first if you can do it safely. Never use water on burning metal. If you ever see a fire you cannot safely extinguish, evacuate immediately and call 911.
+Never use water on a Class B (grease/oil) fire — water can cause the burning oil to splatter and spread the fire explosively. Never use water on a Class C (electrical) fire — water conducts electricity and you could be electrocuted. Turn off the power first if you can do it safely. Never use water on burning metal or hot cooking oil. If you ever see a fire you cannot safely extinguish, evacuate immediately and call 911.
 {{< /drg/safety-first >}}
 
 #### How Extinguishers Work
@@ -75,6 +76,7 @@ Never use water on a Class B (grease/oil) fire — water can cause the burning o
 | **CO₂ (carbon dioxide)** | Class B, C | Displaces oxygen around the fire (removes oxygen) |
 | **Dry chemical (ABC)** | Class A, B, C | Coats the fuel with a powder that interrupts the chemical reaction |
 | **Class D powder** | Class D | Smothers the metal fire with a special powder that does not react with the burning metal |
+| **Wet chemical** | Class K | Cools the hot oil and turns its surface into a soapy foam that seals out oxygen |
 
 **Sand** works by smothering — it covers the fuel and cuts off the oxygen supply. The pamphlet lists dry sand for Class A and Class D fires. **Baking soda** (sodium bicarbonate) works in two ways: it smothers the fire like sand, and when heated, it releases CO₂ gas, which further displaces oxygen.
 
