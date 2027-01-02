@@ -1,170 +1,170 @@
 ---
-title: "Scout Essentials & Survival Kits"
+title: "Managing the Risks"
 layout: guide
 group_title: "1. Hazards & First Aid"
 req_number: "1b"
 prev: "/merit-badges/wilderness-survival/guide/req1a/"
-prev_title: "Backcountry Injuries & Conditions"
+prev_title: "Hazards & Risks"
 next: "/merit-badges/wilderness-survival/guide/req1c/"
-next_title: "Trip Planning & Prevention"
+next_title: "First Aid for Four Injuries"
 ---
 
 {{< drg/requirement number="1b" />}}
 
-The Scout Basic Essentials are ten items to carry on every outing, from a short hike to a long camp. They are not fancy or expensive. Each one helps you deal with a problem that can come up in the backcountry, and together they give you a good start if you ever have to survive.
+For each hazard, ask three questions, in this order:
 
-## The Ten Scout Basic Essentials
+1. **Can I eliminate it?** Get rid of the hazard, or stay away from it. Camp away from dead trees. Turn back when you hear thunder.
+2. **Can I reduce it?** Make it less likely to hurt you, or make the harm smaller. Wear layers. Cut away from yourself.
+3. **Can I manage it?** Some risk is left over. Be ready for it, with a first-aid kit, a buddy, and a plan to get help.
 
-### 1. Pocketknife
+## Examples You Can Use
 
-A knife or multi-tool helps you make shavings to start a fire, cut cord, fix gear, and cut bandages.
+| Hazard | Eliminate | Reduce | Manage |
+|---|---|---|---|
+| Cold and wet | Put off the trip if a storm is coming | Wear layers, pack rain gear, stay dry | Know the early signs of hypothermia, and have dry clothes and a real tent close by |
+| Heat | Hike in the cool of the morning | Rest in the shade, drink often | Know the signs of heatstroke and how to cool someone |
+| Getting lost | Stay with your group and on the trail | Carry a map and compass and use them | Leave a trip plan, and carry a whistle |
+| Burns | Skip the fire when there is a ban or strong wind | Clear the ground, tie back hair, keep the fire small | Keep water and a shovel next to you |
+| Falling branches | Never camp or build under dead trees | Look up before you stop | Have a way to call for help |
+| Bites and stings | Leave animals and nests alone | Wear long sleeves and use repellent | Check for ticks, and carry any allergy medicine you need |
 
-**How it helps you survive:** You can make or repair things you don't have. Keep it closed when you aren't using it, and cut away from yourself.
+## Keep Animals Away from Camp
 
-### 2. First Aid Kit
+Animals come for food. Bears and raccoons learn fast that campers carry it.
 
-Carry supplies for blisters, cuts, scrapes, bites, and sprains, plus any medicine that is yours. A small, waterproof bag is fine. [Requirement 4](/merit-badges/wilderness-survival/guide/req4/) covers what to put in it.
+- Cook, eat, and store food at least 200 feet from where you sleep, or farther if the local rule says so.
+- Hang food and anything else that smells, such as toothpaste, in a bear bag, or use a bear canister or a metal food box.
+- Never feed, corner, or touch a wild animal.
+- If you meet a bear, don't run. Speak calmly, stay in a group, and back away slowly.
 
-**How it helps you survive:** First aid is the second of the seven priorities. Treating a small problem early can keep it from becoming a big one.
+{{< drg/image src="images/bear-bag-two-trees.avif" alt="A bear bag hangs from the middle of a rope between two trees, at least 12 feet above the ground and at least 6 feet from each trunk. The rope goes over a branch on each tree and is tied to the trunks. A person stands below for scale" caption="Measure to the bottom of the bag. The rope goes over a branch on each tree, and the bag is tied in the middle." >}}
 
-### 3. Extra Clothing
+{{< drg/external-link
+    title="National Park Service: Staying Safe Around Bears"
+    url="https://www.nps.gov/subjects/bears/safety.htm"
+    description="What to do if you see a bear, and how to avoid surprising one." >}}
 
-Pack more layers than you think you need, such as a fleece or wool sweater, a warm hat, and dry socks. Choose wool or synthetics. Cotton is slow to dry and does not keep you warm when it's wet.
+## Your Best Tool: A Trip Plan
 
-**How it helps you survive:** Clothing is your first shelter. Dry layers help prevent hypothermia, even on a cool summer night.
+A trip plan is your insurance policy against getting lost or stranded. It tells someone where you're going, when you'll be back, and what to do if you don't return on time. It also forces you to think through your route, check weather, and ensure you have the right gear. Most wilderness emergencies are preventable with good planning.
 
-### 4. Rain Gear
+### What a Trip Plan Includes
 
-Bring a rain jacket or poncho, even when the forecast is good. Rain pants help, too.
+#### Route and Destination
 
-**How it helps you survive:** It keeps you dry and blocks the wind. Wet clothes and wind can chill you fast. A poncho can also serve as a small shelter.
+Write down exactly where you're going. Not "the mountains"—specific trailheads, peaks, campsites, or landmarks. Include the total distance and estimated hiking time. Mark your planned route on a map and keep a copy with your trip plan.
 
-### 5. Water Bottle
+**Why it matters:** Rescuers need to know where to look. A specific route helps them search efficiently instead of combing hundreds of square miles.
 
-Start with it full, and drink often. Add water treatment tablets or a filter so you can safely refill it.
+#### Participants
 
-**How it helps you survive:** You need water to think clearly, stay cool, and keep moving.
+List everyone going: full names, ages, experience level, and emergency contact information for each person. Note any medical conditions or allergies.
 
-### 6. Flashlight
+**Why it matters:** Rescuers know how many people to look for and can contact families immediately. Medical information helps them provide appropriate care.
 
-A headlamp works well because it leaves your hands free. Bring extra batteries.
+#### Timeline
 
-**How it helps you survive:** You can see to give first aid or finish a shelter after dark. You can also signal with it.
+Plan your departure and return times. Include estimated arrival at major checkpoints (if hiking a long distance, note where you'll be at midday). Be realistic about pace—it's better to plan for slow hiking and arrive early than the reverse.
 
-### 7. Trail Food
+**Why it matters:** If you're not back by a specific time, someone will know to alert rescuers. Checkpoints help rescuers narrow down your location if you're overdue.
 
-Bring food that needs no cooking, such as nuts, dried fruit, or bars, and pack more than you plan to eat.
+#### Vehicle and Communications
 
-**How it helps you survive:** Food gives you energy and lifts your spirits. With your own food along, you have no reason to try wild plants.
+Note what vehicle you're taking, its license plate, and where it will be parked. Include a phone number to call (yours or a family member's). Note whether you'll have cell service and any communication devices you're bringing (satellite messenger, PLB).
 
-### 8. Matches and Fire Starters
+**Why it matters:** Rescuers can locate your vehicle and know how to contact you or your emergency contact.
 
-Carry matches, a lighter, or a ferro rod, plus some dry tinder, in a waterproof container.
+#### Equipment and Supplies
 
-**How it helps you survive:** A fire warms you, dries clothes, boils water, and signals rescuers.
+List major gear items and supplies you're bringing—especially shelter, water treatment, food, first aid, and navigation tools. Note the condition of gear (new, tested, any known issues).
 
-### 9. Sun Protection
+**Why it matters:** Rescuers know what resources you have. If you're found, they know what gear to expect you to have.
 
-Bring sunscreen, sunglasses, a hat with a brim, and lip balm. You need them in snow, too, because snow reflects sunlight.
+#### Weather Plan
 
-**How it helps you survive:** It prevents sunburn and helps you stay cool in hot, dry places.
+Check the forecast and note expected conditions. Include a plan for what you'll do if weather deteriorates (turn back, hunker down, etc.).
 
-### 10. Map and Compass
+**Why it matters:** Rescuers know what conditions you're facing and can anticipate what problems might arise.
 
-Carry a map of the area and a compass, and practice using them. A phone or GPS is handy, but batteries die and signals drop out.
+### How a Trip Plan Prevents Emergencies
 
-**How it helps you survive:** You are less likely to get lost, and if you do, you can work out where you are.
+#### Accountability
 
-{{< drg/did-you-know >}}
-Several of the ten do more than one job. A poncho can be rain gear, a shelter, and a bright signal. A metal water bottle or cup can boil water. When you pack, look for items like these.
-{{< /drg/did-you-know >}}
+Someone knows where you are. If you don't return by a certain time, rescuers are alerted quickly instead of you being missing for days before anyone notices.
 
-## Building Your Personal Survival Kit
+#### Route Awareness
 
-A survival kit adds to the ten essentials. It is small, and you keep it with you all the time. A good kit has ways to do four things:
+Planning your route forces you to study maps, check distances, and identify hazards. You might discover you've chosen a route that's too difficult or crosses avalanche terrain. Better to find out before you go.
 
-1. **Start a fire**
-2. **Signal for help**
-3. **Gather and treat water**
-4. **Gather food**, such as a hook and fishing line
+#### Supplies Check
 
-Food matters least, so give it the least space. Then fit the kit to the place and the length of your trip. A summer day hike needs a different kit than a winter overnight camp.
+Writing down what you're bringing reminds you to pack everything. It's easy to forget items until you see a detailed checklist.
 
-### Core Items (Every Trip)
+#### Mental Preparation
 
-- The Scout Basic Essentials (all ten)
-- Extra water or water treatment supplies
-- Extra food
-- Whistle and signal mirror
-- Emergency shelter (space blanket, emergency bivvy, or plastic sheeting)
-- Paracord or cord (30-50 feet)
+Thinking through the trip helps you mentally prepare. You anticipate challenges and plan how to handle them. This calm, deliberate thinking prevents panic if problems arise.
 
-### Cold Weather Addition
+#### Bailout Options
 
-- Extra insulation (wool hat, gloves, extra socks)
-- Hand/foot warmers if available
-- Emergency sleeping bag or thick blanket
+A good trip plan identifies bailout points—places where you can turn back if things aren't going well. Knowing you can safely abandon the trip if needed takes pressure off and helps you make good decisions.
 
-### Hot/Dry Environment Addition
+### Creating Your Trip Plan
 
-- Extra water (at least 1-2 liters more than normal)
-- Sun-protective clothing (long sleeves, wide-brimmed hat)
-- Extra electrolyte drink mix (to replace salts lost through sweating)
+Your trip plan doesn't need to be fancy. A simple form works fine — use the printable worksheet below to get started. The key is covering all the bases: who's going, where, when, what you're bringing, and what to do if things go wrong.
 
-### Wet Environment Addition
+{{< drg/download
+    title="Trip Plan Worksheet"
+    url="/merit-badges/wilderness-survival/guide/trip-plan/"
+    type="printable" >}}
 
-- Waterproof bag or stuff sack
-- Extra dry clothes
-- Quick-dry towel or cloth
+Leave the completed form with a responsible adult who will contact rescuers if you don't return by your planned time. Give them a specific time after which they should alert authorities (e.g., "If we're not back by 6 PM, call the ranger station").
 
-{{< drg/checklist title="Personal Survival Kit Checklist" subtitle="Customize for your environment and trip length" >}}
-- [ ] All ten Scout Basic Essentials
-- [ ] Extra water and/or water treatment
-- [ ] Extra food
-- [ ] Whistle or signaling device
-- [ ] Fire starters in a waterproof container
-- [ ] Emergency shelter (space blanket or emergency bivvy)
-- [ ] 30-50 feet of paracord
-- [ ] Signal mirror
-- [ ] Small hook and fishing line
-- [ ] Extra batteries for your light
-- [ ] Weatherproof container to keep items dry
-- [ ] Your own medicines, and a note of any allergies
-- [ ] Emergency contact information
-- [ ] Any environment-specific items (for cold, hot, or wet conditions)
-{{< /drg/checklist >}}
+{{< drg/video
+    title="How to Plan an Adventure | Plan a Camping Trip"
+    url="https://www.youtube.com/watch?v=79WYqkiExZU" >}}
 
-## Organizing Your Kit
+{{< drg/external-link
+    title="Importance of a Float Plan"
+    url="https://www.boatsmartexam.com/knowledge-base/article/using-a-trip-plan/"
+    description="Guide to creating a float plan (trip plan for water-based activities)." >}}
 
-Keep your survival kit in a small, waterproof container (a ziplock bag works fine). Distribute it so some items stay in your pack at all times, and other items stay in your camp. If you get separated from your pack, you want survival items on your person—a whistle, a knife, matches, and a space blanket in your pockets can be lifesaving.
+### Special Considerations
 
-{{< drg/be-prepared title="You Get Separated from Your Pack" safety="true" >}}
-You set your pack down to take a photo, wander off the trail, and can't find your way back to it. It will be dark in two hours.
+#### Winter Trips
 
-- **Stop.** Sit down and breathe. Think, observe, and plan. Check yourself for injuries.
-- **Use what you have:** If you have items on your person (knife, matches, emergency shelter), use them to improve your situation.
-- **Stay put:** Don't wander deeper into the wilderness. Rescuers will start with the route in your trip plan.
-- **Build shelter:** If night is coming, use branches, leaves, or your emergency space blanket to create shelter from wind and cold.
-- **Stay warm and dry:** This is more important than finding food or water in the short term.
-- **Signal:** Blow your whistle three times (universal distress signal). Wait and listen. Repeat every 10 minutes.
-- **Stay calm:** Most people who survive emergencies do so because they didn't panic and made good decisions.
+Check the avalanche forecast and the snow forecast. Plan a route that stays off and out from under steep, snowy slopes. If the avalanche danger is high, pick another trip. Note where you'll shelter if the weather forces you to stop.
+
+#### Solo Trips
+
+Don't go into the wilderness alone. Use the buddy system, and go with adult leaders on Scout trips. If you are hurt and by yourself, nobody can give you first aid or go for help.
+
+#### Technical Trips
+
+If you're rock climbing, mountaineering, or backcountry skiing, include specific hazards (crevasse fields, steep terrain, water crossings). Note climbing routes, estimated time on each pitch, and where you'll bivy if you're stuck overnight.
+
+#### Extended Trips
+
+The longer your trip, the more detailed your plan should be. Multi-day trips should include daily itineraries, camping locations, and daily check-in times if possible.
+
+{{< drg/be-prepared title="You Miss Your Return Time" >}}
+It's 7 PM, you're supposed to be back, and you're still 3 hours away from the trailhead. Bad weather delayed you.
+
+- **Don't panic:** You planned for this. Your contact knows when to expect you and will alert rescuers if you're overdue.
+- **Don't push recklessly:** Your trip plan included a bailout option. Find the nearest safe place to camp.
+- **Stay put:** Once you're sheltered, don't wander. Rescuers will find you by following your planned route.
+- **Use signals:** If rescuers arrive, use your whistle or mirror to signal them.
+- **Let your contact know:** If you have cell service or a satellite device, send a message saying you're safe but delayed. This prevents an expensive rescue operation.
 {{< /drg/be-prepared >}}
 
-{{< drg/external-link
-    title="Scout Basic Essentials"
-    url="https://scoutlife.org/outdoors/outdoorarticles/6976/scout-outdoor-essentials-checklist/"
-    description="Scout Life's checklist of the ten essentials." >}}
-
-{{< drg/external-link
-    title="Checklist for a Wilderness Survival Kit"
-    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Wilderness%20Survival/Checklist%20for%20a%20Wilderness%20Survival%20Kit.pdf"
-    description="Official Scouting wilderness survival kit checklist (PDF)." >}}
+{{< drg/did-you-know >}}
+A detailed trip plan has saved countless lives. Rescue teams can focus on a specific area instead of searching blindly. Even a few hours' head start can make the difference between a quick rescue and a tragedy.
+{{< /drg/did-you-know >}}
 
 {{< drg/tip >}}
-Don't wait until you're in the wilderness to figure out your survival kit. Build it at home, test it, and make sure you know how to use every item. Familiarity breeds confidence and competence.
+Make trip planning a habit for every outing, no matter how short or how familiar the area. A day hike that goes wrong is just as much an emergency as a multi-day backpacking trip. The best time to prevent an emergency is before you leave.
 {{< /drg/tip >}}
 
 {{< drg/next-page
-    text="With your kit assembled, the next step is planning your trip so you never need it"
-    teaser="Learn how a trip plan prevents wilderness survival situations."
+    text="You know how to lower the risks"
+    teaser="Some injuries still happen. Learn first aid for the most likely ones."
     url="/merit-badges/wilderness-survival/guide/req1c/" >}}

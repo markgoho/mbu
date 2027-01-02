@@ -1,10 +1,10 @@
 ---
 title: "Water Treatment"
 layout: guide
-group_title: "6. Signaling & Water"
+group_title: "8. Water"
 req_number: "8"
-prev: "/merit-badges/wilderness-survival/guide/req7c/"
-prev_title: "Ground-to-Air Signals"
+prev: "/merit-badges/wilderness-survival/guide/req7d/"
+prev_title: "Signaling with Your Kit & SOS"
 next: "/merit-badges/wilderness-survival/guide/req9/"
 next_title: "Wild Food Safety"
 ---

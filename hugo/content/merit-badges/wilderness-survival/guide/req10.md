@@ -11,7 +11,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="10" children="true" />}}
 
-You only need to do **one** of these. Choose 10a if you want to find out about a job. Choose 10b if you would rather look at a hobby or a way to volunteer. Read both before you decide.
+You only need to do **one** of these. Choose 10a if you want to find out about a job. Choose 10b if you would rather look at a hobby, a way to volunteer, or a healthy habit. Read both before you decide.
 
 ## Option A: Research a Career
 
@@ -77,7 +77,7 @@ With your parent's or guardian's permission, you can also interview a person in 
 
 You will discuss two things: what you found, and what might make this an interesting career. You do not have to want the job. Try to connect it to something real about yourself. Do you like being outdoors in all weather? Teaching? Staying calm when others are upset? It is fine to say what you would *not* like, too.
 
-## Option B: Explore a Hobby or Volunteer Work
+## Option B: Explore a Hobby, Volunteer Activity, or Healthy Lifestyle
 
 ### Choose Something to Explore
 
@@ -92,6 +92,11 @@ You will discuss two things: what you found, and what might make this an interes
 - Teaching survival skills to younger Scouts, or serving on a camp staff
 - Teaching Leave No Trace
 - Joining a search and rescue team (many teams require you to be 18, but some have youth programs, so ask the team near you)
+
+**Healthy lifestyle ideas:**
+- Hiking every week, and working up to longer trips with a loaded pack
+- Using slow breathing to handle stress at school or before a game
+- Staying trained in first aid, with a refresher each year
 
 {{< drg/external-link
     title="Ultralight Backpacking"

@@ -4,7 +4,7 @@ layout: guide
 group_title: "5. Shelter & Exposure"
 req_number: "5a"
 prev: "/merit-badges/wilderness-survival/guide/req4/"
-prev_title: "First Aid & Survival Kits"
+prev_title: "Panic, Morale & Breathing"
 next: "/merit-badges/wilderness-survival/guide/req5b/"
 next_title: "Outdoor Clothing"
 ---
