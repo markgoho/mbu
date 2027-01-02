@@ -1,16 +1,16 @@
 ---
 title: "Commodity Prices and Trends"
 layout: "guide"
-group_title: "7. Commodity Prices and Trends"
-req_number: "7d"
-req_path: "7.d"
-prev: "/merit-badges/mining-in-society/guide/req7c/"
+group_title: "8. Commodity Prices and Trends"
+req_number: "8d"
+req_path: "8.d"
+prev: "/merit-badges/mining-in-society/guide/req8c/"
 prev_title: "Recycling and Resource Recovery"
-next: "/merit-badges/mining-in-society/guide/req8/"
-next_title: "Careers in Mining and Minerals"
+next: "/merit-badges/mining-in-society/guide/req9/"
+next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="7d" />}}
+{{< drg/requirement number="8d" />}}
 
 This option shows that mining is not only a geology and engineering field. It is also shaped by markets. Commodity prices rise and fall because of supply, demand, transportation costs, energy prices, world events, industrial growth, and investor expectations. Those price changes can influence whether a mine expands, slows down, or becomes too expensive to operate.
 
@@ -20,15 +20,29 @@ The easiest way to keep your work clean is to use one dependable source for curr
 
 You do not need to become an economist. You do need to notice trends. Did the price rise overall, fall overall, or swing sharply up and down? A graph or simple table makes this much easier to discuss.
 
-## What to include in your report
+## Make Your Graphic
 
-{{< drg/checklist title="A strong commodity-price report" subtitle="Keep it simple and readable" >}}
-- Name the commodity and the date you checked the current price.
-- Record the current price clearly.
-- Show the five-year trend for two commodities.
-- Describe the trend in words: rising, falling, volatile, or mixed.
-- Offer one or two possible reasons for the change.
+Choose **two** mineral commodities. They can be metals, construction materials such as crushed stone or cement, or energy minerals such as coal. Find today's price for each, and then draw a **graph** of the last five years.
+
+{{< drg/checklist title="What to show" subtitle="Keep it simple and readable" >}}
+- The name of each commodity
+- The current price, with its **unit** and the **date** you checked
+- A line or bar graph of the price over **five years**
+- The source of your numbers
 {{< /drg/checklist >}}
+
+If the two prices are very different, such as gold and gravel, draw two graphs.
+
+## Discuss Two Questions
+
+**1. What changes the price?** Look for reasons such as:
+
+- **Demand:** People want more of it, such as copper for new power lines.
+- **Supply:** A big mine opens, closes, or has an accident.
+- **Costs:** Fuel, workers, and shipping cost more or less.
+- **World events:** Wars, storms, new laws, and taxes on trade.
+
+**2. How could it affect you and your family?** Copper prices change what wiring and plumbing cost. Cement and gravel affect the cost of a house or a road. Coal can affect an electric bill. A gold or silver price can change what jewelry costs. In some families, a job depends on the price, too.
 
 ### Why prices matter in mining
 
@@ -52,4 +66,4 @@ The choose-one future topics end here. One last major part of the badge remains:
 {{< drg/next-page
     text="You have seen how mining is shaped by commodity prices and long-term trends"
     teaser="Explore mining-related careers next and find one profession that fits your interests, training goals, and strengths."
-    url="/merit-badges/mining-in-society/guide/req8/" >}}
+    url="/merit-badges/mining-in-society/guide/req9/" >}}

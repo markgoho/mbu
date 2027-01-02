@@ -1,16 +1,16 @@
 ---
 title: "Mining Beyond Earth"
 layout: "guide"
-group_title: "7. Mining Beyond Earth"
-req_number: "7a"
-req_path: "7.a"
-prev: "/merit-badges/mining-in-society/guide/req7/"
+group_title: "8. Mining Beyond Earth"
+req_number: "8a"
+req_path: "8.a"
+prev: "/merit-badges/mining-in-society/guide/req8/"
 prev_title: "Choose a Future-Focused Topic"
-next: "/merit-badges/mining-in-society/guide/req7b/"
+next: "/merit-badges/mining-in-society/guide/req8b/"
 next_title: "Mining the Oceans"
 ---
 
-{{< drg/requirement number="7a" />}}
+{{< drg/requirement number="8a" />}}
 
 Space mining sounds like science fiction, but the ideas behind it are very practical. Launching every ounce of fuel, water, oxygen, shielding, and construction material from Earth is expensive. If future explorers can use resources already on the Moon, Mars, or asteroids, missions could travel farther and stay longer.
 
@@ -55,4 +55,4 @@ If you want a future topic with big engineering questions, this one is hard to b
 {{< drg/next-page
     text="You have explored why future missions may need to mine or process local resources in space"
     teaser="Turn from the Moon and asteroids to Earth’s oceans, where valuable minerals raise both economic interest and serious environmental questions."
-    url="/merit-badges/mining-in-society/guide/req7b/" >}}
+    url="/merit-badges/mining-in-society/guide/req8b/" >}}

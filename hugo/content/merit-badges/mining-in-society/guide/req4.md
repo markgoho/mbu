@@ -12,6 +12,14 @@ next_title: "Choose Your Mining Experience"
 
 {{< drg/requirement number="4" />}}
 
+You have three jobs in this requirement: **research** the hazards, **design** a warning, and **discuss** both with your counselor. Do all of it from home or a library. **Do not visit an abandoned mine or quarry.**
+
+## What "Stay Out—Stay Alive" Means
+
+**Stay Out—Stay Alive** is a national safety campaign by the Mine Safety and Health Administration (MSHA) and its partners. The message is the whole rule: the only way to be safe at an old mine or quarry is not to go in, and not to go near.
+
+## Research the Hazards
+
 A quiet mine site can fool people. A hole in a hillside, an old quarry wall, a rusty building, or a shallow-looking pool may seem like an interesting place to explore. In reality, abandoned mines and quarries are some of the most dangerous human-made landscapes outdoors because the hazards are often hidden until someone gets too close.
 
 The biggest danger is that old mine workings were not built for visitors. Timber supports rot. Rock loosens. Ground above old tunnels may collapse without warning. A person can step onto what looks like solid ground and fall through into a shaft or unstable opening.
@@ -36,6 +44,22 @@ Old equipment and structures add another layer of risk. Rusted ladders, unstable
 {{< drg/safety-first >}}
 The right decision at an abandoned mine or quarry is simple: stay out and stay away. Do not enter openings, climb on structures, or go near water edges, spoil piles, or steep walls. Never swim or dive in a quarry pond. If you find a dangerous-looking site, leave the area and tell a responsible adult or land manager. If someone falls in or does not come out, call 911 and wait outside. The same bad air or loose rock can kill a rescuer.
 {{< /drg/safety-first >}}
+
+## Design Your Warning
+
+Make a **poster, a graphic, or something else** that warns people. It could be a short video, a comic, a social media post, or a sign. A good warning:
+
+- Is for **someone in particular**, such as kids who explore the woods or teens who want to swim
+- Has **one clear message** in a few words
+- Shows **one or two real dangers**, so people know why
+- Tells people **what to do instead**: stay out, stay away, and tell an adult
+- Can be understood in about five seconds
+
+Draw or use pictures from official websites. Do not go to a site to take photos.
+
+## Discuss It
+
+Find out what kinds of old mines or quarries are in **your area**. Your state's geological survey or abandoned mine program can tell you. Then discuss two things with your counselor: the dangers someone might find **near where you live**, and **why your warning could work**.
 
 A good discussion with your counselor should explain not only **what** the dangers are, but **why** they are hard to judge from the surface. That is the key lesson. People get hurt because these sites often look less dangerous than they really are.
 
@@ -66,5 +90,5 @@ Now that you understand the serious risks around abandoned sites, you are ready 
 
 {{< drg/next-page
     text="You know why abandoned mines and quarries are never safe places to explore"
-    teaser="Choose one mining-related path such as a tour, museum visit, equipment visit, processing study, or local history project."
+    teaser="Choose one mining-related path such as a virtual tour, museum visit, mine visit, equipment visit, or local history project."
     url="/merit-badges/mining-in-society/guide/req5/" >}}

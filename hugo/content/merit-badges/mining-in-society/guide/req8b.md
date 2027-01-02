@@ -1,16 +1,16 @@
 ---
 title: "Mining the Oceans"
 layout: "guide"
-group_title: "7. Mining the Oceans"
-req_number: "7b"
-req_path: "7.b"
-prev: "/merit-badges/mining-in-society/guide/req7a/"
+group_title: "8. Mining the Oceans"
+req_number: "8b"
+req_path: "8.b"
+prev: "/merit-badges/mining-in-society/guide/req8a/"
 prev_title: "Mining Beyond Earth"
-next: "/merit-badges/mining-in-society/guide/req7c/"
+next: "/merit-badges/mining-in-society/guide/req8c/"
 next_title: "Recycling and Resource Recovery"
 ---
 
-{{< drg/requirement number="7b" />}}
+{{< drg/requirement number="8b" />}}
 
 Ocean mining includes more than one thing. Some minerals are recovered from seawater or from salty brines connected to the sea. Others are found on or beneath the ocean floor. This requirement asks you to identify examples, but it also asks you to wrestle with why people want these materials and why the environmental questions are so difficult.
 
@@ -64,4 +64,4 @@ If you want the strongest sustainability connection in this choose-one set, the 
 {{< drg/next-page
     text="You have examined what makes ocean minerals attractive and why they raise difficult environmental questions"
     teaser="Follow the resource story into recycling and see how materials can be recovered after their first use instead of mined again immediately."
-    url="/merit-badges/mining-in-society/guide/req7c/" >}}
+    url="/merit-badges/mining-in-society/guide/req8c/" >}}

@@ -68,7 +68,7 @@
     },
     {
       "id": "ore-processing-flow",
-      "file": "req5e.md",
+      "file": "req6.md",
       "style": "diagram",
       "verb_family": "describe",
       "description": "Clean process-flow diagram of ore handling from blasted rock to primary crusher to grinding mill to chemical extraction tank to metal product, with arrows and short horizontal stage labels only. Make the stages visually distinct and sequential, simple industrial equipment icons, no dense text.",
@@ -79,7 +79,7 @@
     },
     {
       "id": "reclaimed-mine-to-scout-reserve",
-      "file": "req6.md",
+      "file": "req7.md",
       "style": "comparison",
       "verb_family": "describe",
       "description": "Before-and-after comparison image. Left panel: disturbed former mine landscape with bare ground, cut slopes, and industrial remnants. Right panel: reclaimed green landscape used for outdoor recreation with trails, trees, open space, and a few Scouts in clean uniform at a distance. No visible organizational text, no logos, minimal or no labels.",
@@ -90,7 +90,7 @@
     },
     {
       "id": "lunar-resource-mining-concept",
-      "file": "req7a.md",
+      "file": "req8a.md",
       "style": "diagram",
       "verb_family": "show",
       "description": "Educational concept diagram of robotic lunar resource collection near a shadowed crater, with rover gathering icy regolith and a nearby processing unit producing usable resources. Use short horizontal labels such as rover, regolith, ice deposit, and processing unit. Keep the layout simple, scientific, and visually clear, with no branding or long text.",

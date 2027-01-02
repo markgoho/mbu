@@ -1,66 +1,64 @@
 ---
-title: "Ore Processing Basics"
+title: "Your Community's Mining Story"
 layout: "guide"
-group_title: "5. Breaking Rock and Extracting Minerals"
+group_title: "5. Your Community's Mining Story"
 req_number: "5e"
 req_path: "5.e"
 prev: "/merit-badges/mining-in-society/guide/req5d/"
 prev_title: "Mining Equipment in Action"
-next: "/merit-badges/mining-in-society/guide/req5f/"
-next_title: "Your Community's Mining Story"
+next: "/merit-badges/mining-in-society/guide/req6/"
+next_title: "Processing Ore and Rock"
 ---
 
 {{< drg/requirement number="5e" />}}
 
-This requirement is about what happens after ore comes out of the ground. Most mined rock is not pure mineral. Valuable material is mixed with waste rock, so the operation has to break the material down and separate what it wants from what it does not. That can happen with physical size reduction, chemical extraction, or both.
+This option is about more than geology. It asks you to study a mine as part of a community story. A mine can create jobs, attract railroads, change land use, shape neighborhoods, affect water and air, inspire local pride, and leave long-term environmental or economic challenges after production slows or stops.
 
-## Method one: Mechanical size reduction
+## Build a clear local timeline
 
-The simplest way to reduce rock in size is mechanical crushing and grinding. Crushers squeeze or break large rock into smaller pieces. Mills grind that material further so the useful minerals can be separated more easily. The point is not just to make the rock smaller. It is to expose more mineral surfaces so later steps work better.
+Start by finding out the basics. What resource was mined? When did the mine begin? Was it surface or underground? Who discovered the deposit, and why was it worth developing? Then follow the story forward. Did the mine expand, close, reopen, or change ownership? Did a town grow around it or rely on it?
 
-A quarry making aggregate may rely mostly on physical crushing and screening because the final product is the rock itself, sorted by size. A metal mine may crush and grind ore so the valuable minerals can later be concentrated or chemically treated.
+## Look for mining's consequences in three areas
 
-## Method two: Chemical extraction
+### Social and cultural effects
 
-Chemical extraction uses a solution or reaction to separate the valuable mineral from the ore. One common example is leaching, where a chemical solution moves through crushed ore and dissolves the target mineral. The dissolved mineral can then be recovered from the solution.
+Did mining attract workers from different regions or countries? Did it create a strong company-town identity, labor history, or local traditions? Are there museums, place names, festivals, or old buildings connected to the mine?
 
-The key idea is that chemical extraction does not just break rock into smaller pieces. It changes where the valuable mineral is located by moving it into a solution or another form that can be collected.
+### Economic effects
 
-{{< drg/checklist title="How the two methods differ" subtitle="This comparison is useful in your counselor discussion" >}}
-- **Mechanical size reduction** breaks rock physically.
-- **Chemical extraction** separates the desired mineral using a chemical process.
-- **Crushing and grinding** prepare material for later steps.
-- **Leaching or similar methods** help recover minerals that are not easy to separate by size alone.
+How did mining affect jobs, local businesses, transportation, taxes, or demand for housing and services? Did the community thrive because of the mine? What happened if the operation slowed down or ended?
+
+### Environmental effects
+
+How did mining change the land, water, vegetation, or later land use? Was there cleanup, reclamation, or redevelopment? This connects naturally to [Req 7](/merit-badges/mining-in-society/guide/req7/), where you will focus more directly on sustainability and reclamation.
+
+{{< drg/checklist title="Good interview questions" subtitle="Use these with a historian, community leader, or local business person" >}}
+- What role did this mine play in the community's growth?
+- What jobs or businesses depended on it?
+- How did it change the local landscape or transportation network?
+- What positive effects do people remember?
+- What problems or losses came with it?
+- What traces of that mining story can still be seen today?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/ore-processing-flow.avif" alt="Process flow showing blasted rock moving to crusher, mill, chemical extraction, and metal product" >}}
+{{< drg/be-prepared title="If your area has no famous mine" >}}
+That is okay. Look for quarries, clay pits, sand and gravel operations, salt-related industry, cement materials, or older small-scale mineral workings. The requirement says local mine, and “local” can include the broader area that shaped your community's building materials, roads, or industry.
+{{< /drg/be-prepared >}}
 
-## Smelting versus refining
+A strong discussion with your counselor usually ends with a balanced view. Mining may have brought jobs and growth while also creating environmental impacts or long-term economic dependence. Showing both sides makes your research stronger.
 
-These two words are related, but they are not the same.
-
-### Smelting
-
-Smelting uses heat, and often chemical reactions, to separate a metal from its ore or concentrate. In smelting, the goal is usually to free the metal from oxygen, sulfur, or other compounds and produce a more metal-rich material.
-
-### Refining
-
-Refining is the step that improves purity after the metal has already been recovered in rougher form. A refinery removes remaining impurities so the final product meets the quality needed for manufacturing, wiring, structural uses, or other applications.
-
-A simple way to remember it is this: **smelting gets the metal out; refining cleans it up**.
-
-{{< drg/tip >}}
-If your counselor asks for an example, you might explain that ore may be crushed first, then chemically or physically concentrated, then smelted to recover metal, and finally refined to produce a purer final material.
-{{< /drg/tip >}}
+{{< drg/video
+    title="The history and future of Butte, Montana — CBS Sunday Morning"
+    url="https://www.youtube.com/watch?v=_-UA0Bc2_PI" >}}
 
 {{< drg/external-link
-    title="Minerals Education Coalition — Mining and Mineral Processing"
-    url="https://mineralseducationcoalition.org/mining-minerals-information/"
-    description="A readable introduction to mining, processing, and the steps between ore and finished mineral products." >}}
+    title="National Park Service — Mining"
+    url="https://www.nps.gov/subjects/mining/index.htm"
+    description="Offers examples of how mining history is preserved and interpreted, which can help you frame your own local-history research." >}}
 
-You have looked at processing from a technical angle. The next option turns back toward people and place by asking how a mine shaped a local community.
+You have now completed the choose-one section. Next, you will look at how rock becomes something useful.
 
 {{< drg/next-page
-    text="You understand how ore can be physically reduced and chemically extracted"
-    teaser="Explore a local mine story and see how mining changes communities, jobs, culture, and local history."
-    url="/merit-badges/mining-in-society/guide/req5f/" >}}
+    text="You have explored how a mine can shape a whole community story"
+    teaser="Find out how ore becomes metal, and why smelting and refining are not the same."
+    url="/merit-badges/mining-in-society/guide/req6/" >}}

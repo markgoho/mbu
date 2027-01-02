@@ -5,9 +5,9 @@ group_title: "5. Mining Equipment in Action"
 req_number: "5d"
 req_path: "5.d"
 prev: "/merit-badges/mining-in-society/guide/req5c/"
-prev_title: "Visit an Active Mine"
+prev_title: "Visit an Active Mine or Quarry"
 next: "/merit-badges/mining-in-society/guide/req5e/"
-next_title: "Ore Processing Basics"
+next_title: "Your Community's Mining Story"
 ---
 
 {{< drg/requirement number="5d" />}}
@@ -59,6 +59,6 @@ If you can take photos or collect brochures, use them later to explain not only 
 You have looked at equipment as a system. Next, you will zoom in on ore processing and the difference between breaking rock apart and chemically separating valuable minerals.
 
 {{< drg/next-page
-    text="You have connected mining machines to the work stages they support"
-    teaser="Learn two ways rock is reduced and how extraction, smelting, and refining fit into the path from ore to finished metal."
+    text="You have connected machines to the jobs they do in a mine"
+    teaser="The last option looks at a local mine and the people who lived around it."
     url="/merit-badges/mining-in-society/guide/req5e/" >}}

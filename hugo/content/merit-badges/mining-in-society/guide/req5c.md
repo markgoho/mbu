@@ -1,7 +1,7 @@
 ---
-title: "Visit an Active Mine"
+title: "Visit an Active Mine or Quarry"
 layout: "guide"
-group_title: "5. Visit an Active Mine"
+group_title: "5. Visit an Active Mine or Quarry"
 req_number: "5c"
 req_path: "5.c"
 prev: "/merit-badges/mining-in-society/guide/req5b/"
@@ -11,6 +11,8 @@ next_title: "Mining Equipment in Action"
 ---
 
 {{< drg/requirement number="5c" />}}
+
+A quarry or a gravel pit counts, too, and there may be one close to you. Get your parent or guardian's permission and your counselor's approval **before** you go.
 
 This is one of the best ways to understand mining because you can see how many stages connect together. A mine is not only a pit, shaft, or portal. It is a whole system that begins before any material is removed and continues after the rock leaves the site.
 

@@ -1,16 +1,16 @@
 ---
 title: "Recycling and Resource Recovery"
 layout: "guide"
-group_title: "7. Recycling and Resource Recovery"
-req_number: "7c"
-req_path: "7.c"
-prev: "/merit-badges/mining-in-society/guide/req7b/"
+group_title: "8. Recycling and Resource Recovery"
+req_number: "8c"
+req_path: "8.c"
+prev: "/merit-badges/mining-in-society/guide/req8b/"
 prev_title: "Mining the Oceans"
-next: "/merit-badges/mining-in-society/guide/req7d/"
+next: "/merit-badges/mining-in-society/guide/req8d/"
 next_title: "Commodity Prices and Trends"
 ---
 
-{{< drg/requirement number="7c" />}}
+{{< drg/requirement number="8c" />}}
 
 Recycling does not replace mining, but it changes the resource picture in an important way. When materials are recovered after use, society can meet part of its demand without starting from untouched ore every time. That can reduce waste, lower energy use for some materials, and stretch natural resources further.
 
@@ -73,4 +73,4 @@ You have followed minerals into a second life through recycling. The final optio
 {{< drg/next-page
     text="You have connected recycling to resource conservation and the continuing need for mining"
     teaser="Study real commodity prices next and see how five-year trends shape decisions in the mining world."
-    url="/merit-badges/mining-in-society/guide/req7d/" >}}
+    url="/merit-badges/mining-in-society/guide/req8d/" >}}

@@ -1,69 +1,49 @@
 ---
-title: "Careers in Mining and Minerals"
+title: "Choose a Future-Focused Topic"
 layout: "guide"
-group_title: "8. Careers in Mining and Minerals"
+group_title: "8. Choose a Future-Focused Topic"
 req_number: "8"
 req_path: "8"
-prev: "/merit-badges/mining-in-society/guide/req7d/"
-prev_title: "Commodity Prices and Trends"
-next: "/merit-badges/mining-in-society/guide/extended-learning/"
-next_title: "Extended Learning"
+prev: "/merit-badges/mining-in-society/guide/req7/"
+prev_title: "Mining, Reclamation, and Sustainability"
+next: "/merit-badges/mining-in-society/guide/req8a/"
+next_title: "Mining Beyond Earth"
 ---
 
 {{< drg/requirement number="8" />}}
 
-Mining in Society opens the door to far more careers than “miner.” The field includes geology, surveying, engineering, safety, environmental science, metallurgy, equipment maintenance, reclamation, mapping, laboratory work, and public policy. Some jobs happen at mine sites. Others happen in offices, labs, schools, consulting firms, museums, or government agencies.
+You must choose exactly one option here. These four paths all look toward the future or the broader resource picture, but they do it in very different ways. One looks outward to space, one downward to the oceans, one back into the recycling stream, and one into prices and market trends.
 
-## Start by scanning the field
+## Your Options
 
-Here are a few career directions that fit this badge:
+- **[Req 8a — Mining Beyond Earth](/merit-badges/mining-in-society/guide/req8a/)**: Explore how the Moon, asteroids, and other worlds could one day provide materials.
+- **[Req 8b — Mining the Oceans](/merit-badges/mining-in-society/guide/req8b/)**: Study minerals from seawater and the seafloor, plus the environmental concerns of ocean mining.
+- **[Req 8c — Recycling and Resource Recovery](/merit-badges/mining-in-society/guide/req8c/)**: Connect mining to recycling by tracking how metals and nonmetals are recovered after use.
+- **[Req 8d — Commodity Prices and Trends](/merit-badges/mining-in-society/guide/req8d/)**: Use real data to study prices and five-year trends for mined materials.
 
-- **Mining engineer** — designs mine systems, production methods, and safety plans.
-- **Geologist or geoscientist** — studies rock, minerals, and deposits.
-- **Environmental engineer or scientist** — focuses on water, land, permits, and reclamation.
-- **Surveyor or GIS specialist** — maps sites and tracks land or underground positions.
-- **Mine safety professional** — helps prevent injuries and improve safety systems.
-- **Metallurgist or mineral-processing specialist** — works on recovering and refining useful materials.
-- **Heavy-equipment technician** — keeps critical machines operating.
+## How to choose
 
-## What to research about one career
+| Option | Best for Scouts who... | Main tools needed | What you will gain |
+|---|---|---|---|
+| 8a | Love science, space, and engineering | Research sources and note-taking | A big-picture view of future resource use beyond Earth |
+| 8b | Care about oceans and environmental questions | Research sources and maps | A balanced view of marine mineral opportunities and concerns |
+| 8c | Like sustainability and practical systems | Research sources and examples from daily life | A clearer understanding of how recycling supports resource conservation |
+| 8d | Enjoy numbers, graphs, and economics | Reliable price data and simple trend charts | A feel for how markets influence mining decisions |
 
-The requirement gives you a clear list. Make sure your notes cover each part.
-
-{{< drg/checklist title="Career research checklist" subtitle="Bring these details to your counselor discussion" >}}
-- **Training and education**: High school courses, certificates, apprenticeships, two-year programs, or four-year degrees.
-- **Costs**: Tuition, tools, certifications, travel, or other preparation expenses.
-- **Job prospects**: Is the field growing, stable, or competitive?
-- **Salary**: What do people in this field typically earn?
-- **Job duties**: What does a normal day or week look like?
-- **Advancement**: What higher-responsibility roles can come later?
+{{< drg/checklist title="Choose the option that fits your strengths" subtitle="All four are good, but they reward different kinds of thinking" >}}
+- **Pick 8a** if you like NASA, robotics, and future missions.
+- **Pick 8b** if you want to weigh resource demand against environmental uncertainty.
+- **Pick 8c** if you want the most direct connection to sustainability in everyday life.
+- **Pick 8d** if you want to work with real-world data and see how prices change over time.
 {{< /drg/checklist >}}
 
-## What makes a career a good fit?
+{{< drg/tip >}}
+If you enjoyed [Req 7](/merit-badges/mining-in-society/guide/req7/) and want the strongest sustainability connection, Req 8c is often the smoothest next step. If you want the most unusual topic, Req 8a usually wins.
+{{< /drg/tip >}}
 
-This is the most personal part of the requirement. Ask yourself what kind of work you enjoy. Do you like being outdoors? Do you enjoy math and design? Are you interested in environmental problem-solving? Do you want hands-on mechanical work or more analysis and planning? The “interesting career” part is about matching the profession to your strengths and interests, not just the salary.
-
-If you can interview a real professional, do it. Firsthand answers often reveal details that websites miss, such as what the work schedule feels like, how much travel is involved, or which skills matter most on the job.
-
-{{< drg/be-prepared title="Three smart interview questions" >}}
-- What part of your job is most satisfying?
-- What skills matter most for someone entering this field?
-- What do people misunderstand about this profession?
-{{< /drg/be-prepared >}}
-
-{{< drg/external-link
-    title="Minerals Education Coalition — Careers in Mining"
-    url="https://mineralseducationcoalition.org/mining-minerals-information/careers/"
-    description="An overview of mining-related professions with education and career-path ideas for students." >}}
-
-{{< drg/external-link
-    title="BLS Occupational Outlook Handbook"
-    url="https://www.bls.gov/ooh/"
-    description="Use this federal career resource to look up job duties, pay, education, and outlook for many professions related to mining, geology, engineering, and environmental work." >}}
-
-You have completed the core badge journey. The next page goes beyond the official requirements and points you toward deeper exploration, real-world experiences, and organizations connected to mining and minerals.
+Choose the topic that will lead to your strongest discussion, then follow the page for that option. The first one looks beyond Earth.
 
 {{< drg/next-page
-    text="You have explored how mining and mineral careers match different skills and interests"
-    teaser="Go beyond the badge with deeper topics, field experiences, and organizations worth following."
-    url="/merit-badges/mining-in-society/guide/extended-learning/" >}}
+    text="You have compared four future-focused ways to complete this requirement"
+    teaser="Start with the space-mining option and explore how mining ideas change when there is no atmosphere, no easy resupply, and extreme distance from Earth."
+    url="/merit-badges/mining-in-society/guide/req8a/" >}}
