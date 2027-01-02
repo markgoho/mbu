@@ -15,8 +15,8 @@ edition first and keeps the earlier ones:
 - `requirement-changes/` is built by `bun run build:changes`, which `bun run
 build` and `bun run hugo:dev` do first. It is not committed.
 - `content/merit-badges/_content.gotmpl` makes the pages.
-  `partials/merit-badges/version-switch.html` is the switch on them; its markup,
-  and that of the comparison, is uni-theme's.
+  `partials/merit-badges/version-switch.html` is the small line at the top of them and
+  the switch at their end; that markup, and the comparison's, is uni-theme's.
 - An earlier edition's canonical URL is the current requirements page. It is not
   in the sitemap or the site search.
 

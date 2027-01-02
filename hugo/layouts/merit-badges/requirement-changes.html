@@ -11,33 +11,12 @@
   {{ $year := .Params.edition }}
   {{ $json := index hugo.Data "merit-badges" $slug }}
   {{ $changes := index hugo.Data "requirement-changes" $year $slug }}
-  {{ $url := ($badge.GetPage "requirements").RelPermalink }}
-  {{ $rows := partial "req-change-rows.html" (dict "rows" $changes.rows "url" $url) }}
-
-  {{/* Requirements that read the same go in one line at the end, unless only
-    their number changed. */}}
-  {{ $changed := slice }}
-  {{ $same := slice }}
-  {{ $jump := slice }}
-  {{ range $i, $row := $rows }}
-    {{ if or (index $changes.rows $i).has_change (ne $row.label $row.from) }}
-      {{ $changed = $changed | append $row }}
-      {{ $what := "Changed" }}
-      {{ if eq $row.status "added" }}{{ $what = "New" }}
-      {{ else if eq $row.status "removed" }}{{ $what = "Removed" }}
-      {{ else if not (index $changes.rows $i).has_change }}{{ $what = printf "Was %s" $row.from }}{{ end }}
-      {{ $jump = $jump | append (dict "marker" ($row.label | default $row.from) "label" $what "href" (printf "#%s" $row.id)) }}
-    {{ else }}
-      {{ $same = $same | append $row.label }}
-    {{ end }}
-  {{ end }}
-
-  {{ $isNoteGone := false }}
-  {{ with $changes.notes }}
-    {{ $isNoteGone = and (eq (len .) 1) (eq (index . 0).op "-") }}
-    {{ $note := dict "status" (cond $isNoteGone "removed" "changed") "label" "" "from" "" "parts" . "children" slice "heading" "Official note" }}
-    {{ $changed = slice $note | append $changed }}
-  {{ end }}
+  {{ $guide := $badge.GetPage "guide" }}
+  {{ $summary := partial "req-change-summary.html" (dict
+    "rows" $changes.rows
+    "nodes" (partial "merit-badges/requirement-nodes.html" (dict "json" $json "guide" $guide))
+    "year" $year
+    "label_breaks" "Safety Note|Alternative Requirement") }}
 
   {{ partial "page-head.html" (dict
     "page" .
@@ -49,19 +28,25 @@
   }}
 
   <div class="req-page">
-    {{ partial "req-jump.html" (dict "items" $jump "label" "Jump to a change") }}
+    {{ partial "req-jump.html" (dict "items" $summary.jump "label" "Jump to a change") }}
 
     <div class="req-main">
+      {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $year "compare" true "line" true) }}
+
+      <h2 class="req-main__heading">What changed</h2>
+
+      {{ with $changes.notes }}
+        {{ if not $json.notes }}
+          <p class="req-changes__same">Scouting America's page for this badge no longer shows this official note. The Guide to Safe Scouting still applies to every activity.</p>
+          {{ partial "merit-badges/badge-notes.html" (dict "notes" (slice (index . 0).text)) }}
+        {{ else }}
+          <p class="req-changes__same">The official note for this badge is new or reworded.</p>
+          {{ partial "merit-badges/badge-notes.html" (dict "notes" $json.notes) }}
+        {{ end }}
+      {{ end }}
+
+      {{ partial "req-changes.html" (dict "changes" $summary "year" $year) }}
       {{ partial "merit-badges/version-switch.html" (dict "slug" $slug "badge" $badge "edition" $year "compare" true) }}
-
-      {{ if $isNoteGone }}
-        <p class="req-versions__text">Scouting America's page for this badge no longer shows the official note below. The Guide to Safe Scouting still applies to every activity.</p>
-      {{ end }}
-      {{ partial "req-changes.html" (dict "rows" $changed) }}
-
-      {{ with $same }}
-        <p class="req-versions__text">{{ cond (eq (len .) 1) "Requirement" "Requirements" }} {{ delimit . ", " " and " }} ask for the same as in {{ $year }}.</p>
-      {{ end }}
     </div>
   </div>
 {{ end }}
