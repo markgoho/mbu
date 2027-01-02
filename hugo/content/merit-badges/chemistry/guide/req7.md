@@ -6,7 +6,7 @@ req_number: "7"
 prev: "/merit-badges/chemistry/guide/req6/"
 prev_title: "Five Fields of Chemistry"
 next: "/merit-badges/chemistry/guide/req8/"
-next_title: "Career Exploration"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7" />}}
@@ -96,6 +96,6 @@ For your counselor discussion, choose three agencies and be ready to explain whe
     description="Occupational Safety and Health Administration's overview of its role in workplace chemical safety." >}}
 
 {{< drg/next-page
-    text="You now understand who regulates chemicals and why. For the final requirement, let's explore where chemistry can take you as a career."
-    teaser="Visit a lab, tour a chemical plant, or research a career — the choice is yours."
+    text="You now understand who regulates chemicals and why. For the final requirement, let's explore where chemistry can take you."
+    teaser="Research a career, or plan a hobby, a volunteer activity, or a healthy lifestyle."
     url="/merit-badges/chemistry/guide/req8/" >}}

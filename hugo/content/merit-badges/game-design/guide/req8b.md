@@ -1,86 +1,49 @@
 ---
-title: "Meet a Game Design Educator"
+title: "Keep Making and Playing Games"
 layout: guide
-group_title: "8. Exploring the Industry"
+group_title: "8. Careers & Hobbies"
 req_number: "8b"
 prev: "/merit-badges/game-design/guide/req8a/"
-prev_title: "Interview a Game Developer"
+prev_title: "Explore a Game Career"
 next: "/merit-badges/game-design/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
 {{< drg/requirement number="8b" />}}
 
-A teacher or mentor in game development education can give you a different kind of insight than an industry interview. Instead of focusing mostly on one job, they can explain what skills students need to practice before they are ready for bigger projects.
+You have designed a game, tested it, and made it better. Here are ways to keep going.
 
-This option is a great fit if you want to understand how designers grow. Good game design classes usually teach much more than software. They emphasize communication, iteration, teamwork, systems thinking, and the ability to accept feedback.
+- **Hobby:** design board or card games, learn a game engine, or join a game jam, where teams make a game in a weekend.
+- **Volunteer activity:** run a game night for younger Scouts, at a library, or at a senior center, or teach a beginner class in Scratch.
+- **Healthy lifestyle:** invent active outdoor games for your troop, or plan a weekly game night with family and friends away from screens.
 
-### Who Counts as a Game Development Educator?
+You only need one.
 
-This could include:
+{{< drg/safety-first >}}
+If a club or a game jam meets online, your parent or guardian should know about it first. Keep your name, school, and address private.
+{{< /drg/safety-first >}}
 
-- a teacher who runs a game design class
-- a college or technical school instructor
-- a camp leader or workshop mentor
-- an educator who teaches coding, design, or interactive storytelling with game projects
+### What to Find Out
 
-The key is that the person helps learners build game development skills in an organized teaching setting.
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
 
-Tell your parent or guardian before you set up the meeting, and have them or another adult they approve there with you, in person or online.
+### Set Your Goals
 
-### Skills Educators Often Emphasize
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
 
-Most educators highlight a blend of creative, technical, and teamwork skills. Common examples include:
+- **Short-term:** "Finish my prototype and teach it to two new groups."
+- **Long-term:** "Publish a game of my own, or enter it in a contest."
 
-- idea development and brainstorming
-- writing clear rules and documentation
-- prototyping quickly
-- testing and revising
-- visual communication
-- coding or logic building
-- collaboration and communication
-- giving and receiving feedback
-- finishing projects instead of only starting them
-
-{{< drg/checklist title="Helpful questions for an educator" subtitle="These can lead to a strong discussion" >}}
-- **What skills do beginners need first?**
-- **What mistakes do students make most often?**
-- **How do you teach playtesting and revision?**
-- **Which classroom habits matter most for long-term success?**
-- **How do students learn to work on teams?**
-- **What matters more: technical skill or design thinking? Why?**
-{{< /drg/checklist >}}
-
-### Notice the Difference Between Tools and Habits
-
-A lot of people think game development education is mostly about learning software. Tools matter, but educators often care even more about habits. Can students explain an idea clearly? Can they accept criticism without giving up? Can they revise based on evidence? Those habits matter in almost every design environment.
-
-This should sound familiar. Through [Req 6bc](/merit-badges/game-design/guide/req6bc/) and [Req 7bc](/merit-badges/game-design/guide/req7bc/), you already practiced some of the most important classroom and industry habits: iteration, observation, and reflection.
-
-{{< drg/tip >}}
-When the educator talks about “skills,” listen for both hard skills and soft skills. Hard skills include things like coding, art, or level building. Soft skills include teamwork, communication, time management, and resilience.
-{{< /drg/tip >}}
-
-### Bring It Back to Your Own Experience
-
-{{< drg/image src="images/educator-skills-ladder.avif" alt="Skills-ladder diagram showing growth in brainstorming, rules writing, prototyping, testing, visual communication, coding or logic, collaboration, feedback, and finishing projects." >}}
-
-A great counselor discussion will connect the educator's advice to your own badge work. Maybe the educator emphasizes fast prototyping, and you saw why that matters in your own tests. Maybe they stress teamwork, and you saw how player communication changed your blind test.
-
-That connection shows you are not just collecting quotes. You are learning from them.
+### Explore More Resources
 
 {{< drg/external-link
-    title="Games for Change Student Challenge"
-    url="https://www.gamesforchange.org/studentchallenge/"
-    description="An example of educational game design programs that emphasize creativity, teamwork, iteration, and social impact." >}}
-
-{{< drg/video
-    title="The Realities of Life in Game Development — Full Sail University"
-    url="https://www.youtube.com/watch?v=7U_deCkLt0A" >}}
-
-You have finished the required pages. The last page of this guide will show you where to go next if you want to keep learning game design beyond the badge.
+    title="International Game Developers Association"
+    url="https://igda.org/"
+    description="A professional organization for game developers. Its local chapters are a place to find out what is happening near you." >}}
 
 {{< drg/next-page
-    text="You understand the kinds of skills game development educators emphasize and how those connect to your own work."
-    teaser="Finish with ideas for deeper learning, real-world experiences, and organizations worth exploring."
+    text="You have now covered all 8 requirements for the Game Design merit badge."
+    teaser="Ready to go further? Explore ideas and organizations that can take you beyond the badge."
     url="/merit-badges/game-design/guide/extended-learning/" >}}

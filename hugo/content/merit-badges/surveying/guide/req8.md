@@ -14,9 +14,9 @@ next_title: "Extended Learning"
 
 This requirement helps you zoom out and ask a practical question: who uses surveying skills in real life, and what does it take to join them? Even if you do not become a surveyor, researching these careers shows how field measurement, mapping, and spatial thinking connect to construction, engineering, land management, and technology.
 
-## Start with three possible careers
+### Careers to look at
 
-Here are three strong examples you could compare:
+Here are some examples:
 
 ### Land surveyor
 
@@ -34,19 +34,20 @@ These roles use surveying knowledge to help roads, buildings, drainage systems, 
     title="Careers in Surveying and Mapping (Video)"
     url="https://youtu.be/4V14pXYyIuo?si=-R9CyC9I8ZVvi9-D" >}}
 
-## What to research about one career
+### Research One Career
 
-After choosing one path, gather information in a structured way so your discussion is more than a list of random facts.
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research Checklist" subtitle="Bring these points into your notes for your counselor" >}}
-- **Training and education:** Does the job require a certificate, two-year degree, four-year degree, apprenticeship, or a mix?
-- **Certification or licensing:** Is there a state license, exam, or professional credential involved?
-- **Experience:** What entry-level work helps someone get started?
-- **Expenses:** What could cost money, such as school, equipment, exams, or travel?
-- **Employment outlook:** Are jobs growing in your region or nationally?
-- **Starting salary and advancement:** What might a beginner earn, and how can they move up? For comparison, the Bureau of Labor Statistics says median pay in May 2025 was $75,440 a year for surveyors and $54,240 for surveying and mapping technicians.
-- **Your interest:** Which parts of the job sound exciting, and which parts do not?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## How to talk about advancement
 
@@ -74,7 +75,7 @@ Many people discover surveying careers by accident. They start in construction, 
 That is normal. Pay can change a lot by state, employer, experience level, and whether the job is public-sector or private-sector. Instead of chasing one perfect number, look for a reasonable range and note what affects it.
 {{< /drg/be-prepared >}}
 
-You have completed the requirement-by-requirement path of the badge. The next page goes beyond the official requirements and shows how surveying connects to bigger projects, places, and ideas.
+You have now covered every requirement. The next page shows how surveying connects to bigger projects, places, and ideas.
 
 {{< drg/next-page
     text="Finish the badge requirements and keep exploring where surveying can take you."

@@ -6,7 +6,7 @@ req_number: "4c"
 prev: "/merit-badges/astronomy/guide/req4b/"
 prev_title: "Bright Stars"
 next: "/merit-badges/astronomy/guide/req4d/"
-next_title: "The Milky Way"
+next_title: "Caring for Telescopes & Binoculars"
 ---
 
 {{< drg/requirement number="4c" />}}
@@ -80,4 +80,12 @@ In the Southern Hemisphere, there is no bright star marking the south celestial 
 
 Now let's look at the most spectacular feature visible on any clear dark night — the Milky Way.
 
-{{< drg/next-page text="You have sketched the sky and observed Earth's rotation in action." teaser="Learn what we are actually seeing when we look at the Milky Way." url="/merit-badges/astronomy/guide/req4d/" >}}
+### While You're Out: The Milky Way
+
+If you sketch from a dark place in summer or fall, look for a pale band of light across the sky. That is the **Milky Way**, our own galaxy. It is a huge, flat disk of stars, and we are inside it. When you look along the disk, there are so many stars, so far away, that they blur together. This part isn't required, but it's worth a look.
+
+{{< drg/image src="images/milky-way-dark-sky.avif" alt="A vivid view of the Milky Way arching over a dark landscape with the galactic center bright near the horizon and dark dust lanes visible" >}}
+
+{{< drg/external-link title="The Milky Way — NASA" url="https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html" description="NASA's overview of the Milky Way galaxy, including its structure, size, and our place within it." >}}
+
+{{< drg/next-page text="You have sketched the sky and observed Earth's rotation in action." teaser="Learn how to care for telescopes and binoculars at home and in the field." url="/merit-badges/astronomy/guide/req4d/" >}}

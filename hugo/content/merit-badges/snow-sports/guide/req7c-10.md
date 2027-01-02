@@ -1,60 +1,58 @@
 ---
-title: "Varied Conditions"
+title: "Major Snowboarding Organizations"
 layout: "guide"
 group_title: "7. Option C — Snowboarding"
 req_number: "7c10"
 req_path: "7.c.10"
 prev: "/merit-badges/snow-sports/guide/req7c9/"
-prev_title: "Controlled Run"
-next: "/merit-badges/snow-sports/guide/req7c-11/"
-next_title: "Major Snowboarding Organizations"
+prev_title: "Varied Conditions"
+next: "/merit-badges/snow-sports/guide/req7d/"
+next_title: "Snowshoeing"
 ---
 
 {{< drg/requirement number="7c10" />}}
 
-Real mountain terrain is rarely uniform. This requirement asks you to show that your riding technique holds up when conditions change — steeper pitches, different snow types, and bumpy mogul terrain.
+Several organizations shape snowboarding in the United States — from instruction and certification to competition and professional sports.
 
-## Adapting to Different Conditions
+## Major U.S. Snowboarding Organizations
 
-### Changes in Pitch
+### American Association of Snowboard Instructors (AASI)
 
-As the slope steepens, speed builds faster. You need to:
-- Shorten your turns to scrub speed more frequently
-- Shift weight slightly forward to maintain pressure on the front edge (avoid leaning back)
-- Make confident, committed turns rather than hesitating — hesitation on a steep section leads to speed building up between turns
+**Function:** AASI is the national certification body for snowboard instructors in the United States. It is the snowboard division of the Professional Ski Instructors of America (PSIA). AASI develops teaching curricula, certifies instructors at multiple levels, and provides ongoing education for snow school professionals.
 
-As the slope flattens, keep the board moving — on very flat sections, keep your weight slightly forward so you do not slow to a stop unexpectedly.
+If you take a snowboard lesson at an accredited U.S. resort, your instructor may be trained and certified under AASI standards.
 
-### Changes in Snow Conditions
+### U.S. Ski & Snowboard
 
-**Hard pack / ice:** Edges must work. Press your edge firmly and carve cleanly — sliding an edge on hard snow provides much less control. If your edges are dull, the board will wash out.
+**Function:** The national governing body for competitive skiing and snowboarding. U.S. Ski & Snowboard selects and trains the U.S. Olympic and national teams for all disciplines including halfpipe, slopestyle, big air, and snowboard cross. It is the organization responsible for American athletes competing internationally, including at the Winter Olympics.
 
-**Powder:** Stay balanced evenly on both feet (not favoring the heel edge). Ride slightly faster than normal — speed helps you float. Turns are longer and more sweeping in powder. Stay away from the deep, loose snow around tree trunks, called a **tree well**. A rider who falls in headfirst can be trapped and suffocate. Always ride deep snow with a partner you can see.
+### United States of America Snowboard and Freeski Association (USASA)
 
-**Variable / crud:** Loose legs are critical. Let your ankles and knees absorb the irregular texture. Do not fight it with stiff legs — the board needs to bounce and flex independently.
+**Function:** USASA supports amateur snowboarding. It runs hundreds of competitions a year through regional programs across the country. It was founded in 1988.
 
-**Wet, heavy snow:** Slower, stickier. Be aware that stops can happen suddenly. Maintain slightly more speed than you think you need for turns to complete.
+### National Ski Areas Association (NSAA)
 
-### Moguls
+**Function:** The trade association representing ski and snowboard resort operators across the country. NSAA develops and promotes safety standards (including the Your Responsibility Code and SMART Style), publishes industry statistics, and advocates for ski area interests. Most major snowboard safety programs at resorts trace back to NSAA guidelines.
 
-Moguls are large snow bumps formed by repeated turns in the same spots. On a snowboard they require:
-- **Short, quick turns** between the moguls rather than long sweeping arcs
-- **Active absorption** — bend your knees deeply as you ride up and over each bump, then extend slightly in the trough
-- **Looking ahead** — pick your line through the mogul field two to three bumps ahead, not just at the bump immediately in front of you
+### National Ski Patrol (NSP)
+
+**Function:** While primarily known for skiing, the NSP trains and certifies patrollers at virtually all ski and snowboard areas in the country. NSP members respond to snowboard injuries and accidents, perform mountain safety functions, and provide emergency medical care. Many NSP members hold OEC (Outdoor Emergency Care) or EMT certifications.
 
 {{< drg/tip >}}
-Relaxed legs and a stable upper body are the key to riding in varied conditions. Tense, locked-out legs transfer every bump and edge change directly to your balance. Soft knees act as shock absorbers and keep your upper body calm.
+The pamphlet lists three snowboarding organizations: AASI (instruction), USASA (amateur competition), and U.S. Ski & Snowboard (Olympic teams). Be ready to explain what each one does.
 {{< /drg/tip >}}
 
 ## Official Resources
 
 {{< drg/video
-    title="Types of Snow Conditions (video)"
-    url="https://youtu.be/96SaQtglKHE" >}}
+    title="American Association of Snowboarding Instructors (video)"
+    url="https://youtu.be/UrtwvLd2sbU" >}}
 
 ---
 
+You have completed all the requirements for Option C — Snowboarding. If you chose another option, continue to that section. Otherwise, head to Extended Learning.
+
 {{< drg/next-page
-    text="You can ride in varied conditions — different pitch, snow types, and moguls — while maintaining balance and turning ability."
-    teaser="Wrap up Option C by learning about the major snowboarding organizations in the United States."
-    url="/merit-badges/snow-sports/guide/req7c-11/" >}}
+    text="You can name the major snowboarding organizations in the United States and explain the function of each."
+    teaser="Option D — Snowshoeing starts here."
+    url="/merit-badges/snow-sports/guide/req7d/" >}}

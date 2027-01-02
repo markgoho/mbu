@@ -7,7 +7,7 @@ req_path: "7.d"
 prev: "/merit-badges/multisport/guide/req7c/"
 prev_title: "Aquathlon Simulation"
 next: "/merit-badges/multisport/guide/req8/"
-next_title: "Pick Your Next Two Steps"
+next_title: "Pick Your Next Step"
 ---
 
 {{< drg/requirement number="7d" />}}

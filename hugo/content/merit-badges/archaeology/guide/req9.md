@@ -1,98 +1,119 @@
 ---
-title: "Careers in Archaeology"
+title: "Fieldwork Experience"
 layout: guide
 group_title: "9. The Working Archaeologist"
 req_number: "9"
 prev: "/merit-badges/archaeology/guide/req8/"
 prev_title: "Local History Research"
 next: "/merit-badges/archaeology/guide/req10/"
-next_title: "Fieldwork Experience"
+next_title: "Sharing Archaeology"
 ---
 
 {{< drg/requirement number="9" />}}
 
-Archaeology is not just a fascinating hobby — it is a real career that people build their lives around. And it is not just one job. The field of archaeology includes a wide range of career paths, each with different settings, responsibilities, and opportunities.
+{{< drg/requirement number="9a" />}}
 
-### Career Paths in Archaeology
+{{< drg/requirement number="9b" />}}
 
-**Academic Archaeologist** — Works at a university, teaching students and conducting research. Academic archaeologists typically lead field projects during summers and publish their findings in scientific journals. This path requires a Ph.D. (Doctor of Philosophy), which means many years of graduate school.
+This is the hands-on heart of the Archaeology merit badge. You have learned the theory — now you put it into practice by participating in real or simulated archaeological work.
 
-**Cultural Resource Management (CRM) Archaeologist** — This is where most archaeology jobs are. CRM archaeologists work for private consulting firms, government agencies, or construction companies. Before a new road, building, or pipeline can be built, federal law often requires an archaeological survey. CRM archaeologists do that survey work. A master's degree is usually the minimum requirement.
+### Option A: Assist a Qualified Archaeologist
 
-**Museum Curator or Collections Manager** — Manages and interprets archaeological collections for the public. Curators design exhibits, write educational materials, and ensure artifacts are properly stored and preserved. Most curator positions require a master's degree.
+This option gets you into the field alongside a working professional. You need at least **eight hours** of participation, which might be spread across several days or completed in one or two long sessions.
 
-**Government Archaeologist** — Works for agencies like the National Park Service, the Bureau of Land Management, the Forest Service, or state historic preservation offices. Government archaeologists manage and protect archaeological sites on public lands, review construction permits, and conduct research.
+#### Finding an Opportunity
 
-**Underwater Archaeologist** — Specializes in studying shipwrecks, submerged settlements, and underwater cultural heritage. This career combines archaeological training with advanced dive certification. Opportunities exist with government agencies, universities, and private firms.
+Start looking early — archaeological projects have limited volunteer spots and often fill up months in advance. Here are places to look:
 
-**Forensic Archaeologist** — Uses archaeological methods to help law enforcement investigate crimes. They may recover buried evidence, identify human remains, or reconstruct crime scenes. This career combines archaeology with forensic science.
-
-**Archaeological Technician / Field Technician** — An entry-level position that involves hands-on fieldwork: digging, recording, screening soil, and assisting with surveys. A bachelor's degree in archaeology or anthropology is typically required. This is how many archaeologists start their careers.
-
-### Education and Training
-
-| Career Level | Typical Education | Time After High School |
-|---|---|---|
-| Field Technician | Bachelor's degree (B.A. or B.S.) | 4 years |
-| CRM Archaeologist / Project Manager | Master's degree (M.A.) | 6–7 years |
-| Museum Curator | Master's degree (M.A.) or Ph.D. | 6–10 years |
-| University Professor | Ph.D. | 8–12 years |
-
-Most archaeologists study **anthropology**, **archaeology**, or **classical studies** in college. Fieldwork experience is essential at every level — many college programs include field schools where students learn excavation techniques hands-on.
+- **Your merit badge counselor** — They may already have connections to local archaeologists.
+- **State archaeological societies** — Most states have societies that organize volunteer dig days and public archaeology events.
+- **Universities** — College archaeology departments sometimes run summer field schools or community projects that welcome volunteers.
+- **National and state parks** — Many parks have ongoing archaeological programs that accept volunteers.
+- **Museums** — Natural history and anthropology museums often need help with laboratory work, collections management, or public programs.
 
 {{< drg/tip >}}
-If you are interested in archaeology as a career, start building experience now. Volunteer at local digs, museums, or historical societies. Many archaeological field schools accept high school students. Your merit badge counselor may know about opportunities in your area.
+Laboratory analysis and public outreach count toward your eight hours just as much as digging in the dirt. If a live excavation is not available near you, ask about sorting artifacts in a lab, cataloging collections, or helping with an educational program. All of these are real archaeological work.
 {{< /drg/tip >}}
 
-### Job Prospects and Salary
+#### What to Expect on Site
 
-According to the Bureau of Labor Statistics, the median annual salary for archaeologists and anthropologists in the United States was $70,770 in May 2025. Entry-level positions (field technicians) typically start lower, while senior researchers, project managers, and professors can earn significantly more.
+{{< drg/safety-first >}}
+Active archaeological sites present real hazards: open pits with unstable walls, heavy equipment, sharp tools, extreme heat or cold, and uneven terrain. Follow these rules:
 
-The Bureau expects these jobs to grow 6% from 2025 to 2035. The average for all jobs is 3%. It is a small field, with only about 800 openings each year. Work comes from:
-- Federal and state laws requiring archaeological surveys before construction
-- Growing public interest in heritage preservation
-- Advances in technology creating new specialties (GIS mapping, remote sensing, digital archaeology)
+- **Always listen to the site director.** They are responsible for everyone's safety.
+- **Wear closed-toe shoes, a hat, sunscreen, and work gloves.**
+- **Never enter an excavation unit without permission.**
+- **Stay out of deep holes.** Do not dig or stand in any pit or trench 4 feet deep or more. The walls can cave in without warning and bury you.
+- **Stay hydrated** — bring more water than you think you need.
+- **Report any injury immediately**, no matter how small.
+{{< /drg/safety-first >}}
 
-{{< drg/did-you-know >}}
-CRM archaeology accounts for roughly 90% of all archaeological work done in the United States. So while Indiana Jones might be the most famous archaeologist in popular culture, most real-world archaeologists spend their time conducting surveys and writing reports for construction projects — not dodging boulders in ancient temples.
-{{< /drg/did-you-know >}}
+Tasks you might be assigned include:
 
-### What to Research
+- **Surface-level excavation** — With a professional right beside you, carefully removing soil with trowels and brushes, one layer at a time.
+- **Screening** — Sifting removed soil through mesh screens to catch small artifacts.
+- **Recording** — Taking photos, making drawings, filling out forms, and logging artifact locations.
+- **Surveying** — Walking across a landscape looking for surface artifacts or features.
+- **Lab work** — Washing, sorting, labeling, and cataloging artifacts.
 
-For this requirement, pick **one career** from the list above (or another archaeology-related career you discover) and find out:
+#### What to Document
 
-{{< drg/checklist title="Career Research Guide" subtitle="Cover these topics in your research" >}}
-- What education and training is needed? How many years of school?
-- What does the work look like day-to-day? What are the main duties?
-- What is the salary range? (Entry-level to experienced)
-- What are the job prospects? Is the field growing or shrinking?
-- What does career advancement look like? How do people move up?
-- What skills are most important? (Writing, technology, physical fitness, teamwork?)
-- What do you find interesting or appealing about this career?
+Keep a field journal during your experience. After your eight hours, be ready to discuss:
+
+{{< drg/checklist title="Fieldwork Reflection" subtitle="Prepare to discuss these with your counselor" >}}
+- What was the project about? What questions were the archaeologists trying to answer?
+- What specific tasks did you do? Describe your hands-on involvement.
+- Which steps of archaeological inquiry did you observe? (Site location, survey, excavation, analysis, interpretation, preservation, information sharing)
+- What surprised you about the work?
+- What did you learn that you could not have learned from a book or classroom?
 {{< /drg/checklist >}}
 
-### How to Research
+### Option B: Simulated Archaeological Project
 
-The requirement suggests several methods — use at least one:
+If a live dig is not available, a simulated site provides the same learning experience in a controlled setting. The project must be designed by a qualified archaeologist and approved by your counselor. It is a mock excavation with planted artifacts and features, and you work through the archaeological process from start to finish.
 
-- **Internet search** — The Bureau of Labor Statistics Occupational Outlook Handbook is an excellent starting point.
-- **Library search** — Books about archaeology careers and biographies of famous archaeologists.
-- **Interview** — If you can arrange a conversation with a professional archaeologist (in person, by phone, or by email), that is the most valuable research you can do. Ask your counselor, local museum, or university archaeology department for contacts.
-- **Site visit** — Museums, university archaeology labs, and government agency offices are all places where archaeologists work.
+#### What the Simulation Should Include
 
-{{< drg/image src="images/archaeologist-at-work.avif" alt="An archaeologist working in the field with modern technology: using a tablet with GIS mapping software near an excavation unit, with survey equipment visible in the background" >}}
+The simulation should mimic a real excavation as closely as possible:
+
+- **A prepared site** with buried artifacts and features (fire pits, wall foundations, trash deposits) placed in realistic patterns.
+- **A grid system** for mapping artifact locations.
+- **Recording materials** — graph paper, measurement tools, cameras, and artifact bags.
+- **Multiple artifact types** — pottery, stone tools, bones, charcoal, trade goods — chosen to tell a story when analyzed together.
+
+#### Key Concepts to Demonstrate
+
+During the simulation, focus on these ideas:
+
+**Spatial relationships** — Where artifacts are found relative to each other matters enormously. A grinding stone found next to a fire pit tells a different story than one found next to a burial. Record the exact position of everything.
+
+**Environmental effects** — Temperature, moisture, soil acidity, and biological activity all affect how artifacts survive (or don't). Metal rusts. Wood rots. Pottery breaks but the pieces survive for millennia. Discuss with your counselor how these factors change what you would expect to find at a real site.
+
+**Time effects** — Later activities can disturb earlier ones. A farmer plowing a field might scatter artifacts from an ancient village across the surface. Tree roots can push objects out of their original positions. Animals burrowing through the soil can mix layers together.
+
+**Sharing results** — Think about how you would present your findings. Would you write a report? Create a museum display? Give a public talk? Post online? Archaeologists have a responsibility to share their work, and the format depends on the audience.
+
+{{< drg/image src="images/simulated-dig.avif" alt="Scouts working at a simulated archaeological dig site in a sandbox-style setup, using trowels and grid systems to carefully uncover planted artifacts, with an instructor guiding them" >}}
+
+{{< drg/be-prepared title="What If You Cannot Find a Live Dig or Simulation?" >}}
+Talk to your counselor early. They can help you connect with local resources you might not know about. If you are in a rural area far from universities or museums, consider these alternatives:
+
+- **Online simulated excavation programs** offered by some universities (ask your counselor first whether one meets the requirement)
+- **Partnering with a science teacher** who can help set up a simulation at school that a qualified archaeologist designs
+- **Contacting your state archaeological society** — many organize public archaeology days specifically for situations like this
+{{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Bureau of Labor Statistics — Anthropologists and Archaeologists"
-    url="https://www.bls.gov/ooh/life-physical-and-social-science/anthropologists-and-archeologists.htm"
-    description="Official U.S. government data on job outlook, pay, education requirements, and working conditions for archaeologists." >}}
+    title="Society for American Archaeology — Public Archaeology"
+    url="https://www.saa.org/about-archaeology/public-outreach"
+    description="Find public archaeology programs, volunteer opportunities, and resources for getting involved in real archaeological work." >}}
 
 {{< drg/external-link
-    title="Society for American Archaeology — Archaeology as a Career"
-    url="https://www.saa.org/Member/SAAMember/About-Archaeology/Archaeology-as-a-Career.aspx"
-    description="Where archaeologists work, whether they travel, and what to study in high school and college." >}}
+    title="Archaeological Institute of America — Fieldwork Opportunities"
+    url="https://www.archaeological.org/programs/professionals/fieldwork/afob/"
+    description="A searchable database of archaeological field schools and volunteer projects around the world." >}}
 
 {{< drg/next-page
-    text="You have explored the career possibilities in archaeology."
-    teaser="Now it is time to get hands-on — prepare for your own fieldwork experience, whether at a real site or a simulated dig."
+    text="You have experienced the hands-on work of archaeology — whether at a real site or a simulation."
+    teaser="Next, choose between creating an exhibit or experimenting with skills from the past."
     url="/merit-badges/archaeology/guide/req10/" >}}

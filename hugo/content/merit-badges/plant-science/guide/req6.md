@@ -7,7 +7,7 @@ req_path: "6"
 prev: "/merit-badges/plant-science/guide/req5/"
 prev_title: "Propagation in Practice"
 next: "/merit-badges/plant-science/guide/req7/"
-next_title: "Careers or Hobbies"
+next_title: "Choose a Plant Science Track"
 ---
 
 {{< drg/requirement number="6" />}}
@@ -99,6 +99,6 @@ The easiest way to fight invasive plants is to prevent their spread in the first
 You have surveyed the plant life around your home. Next, you will explore how plant science connects to careers and hobbies.
 
 {{< drg/next-page
-    text="You can identify native, cultivated, and invasive plants near your home."
-    teaser="Explore careers in plant science — or discover how gardening can become a lifelong hobby."
+    text="You can tell native, cultivated, and invasive plants apart."
+    teaser="Now choose your specialty: Agronomy, Horticulture, or Field Botany."
     url="/merit-badges/plant-science/guide/req7/" >}}

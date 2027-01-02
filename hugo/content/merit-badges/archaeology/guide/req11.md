@@ -1,109 +1,136 @@
 ---
-title: "Sharing Archaeology"
+title: "Careers in Archaeology"
 layout: guide
 group_title: "9. The Working Archaeologist"
 req_number: "11"
 prev: "/merit-badges/archaeology/guide/req10/"
-prev_title: "Fieldwork Experience"
+prev_title: "Sharing Archaeology"
 next: "/merit-badges/archaeology/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
 {{< drg/requirement number="11" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
 {{< drg/requirement number="11a" />}}
+
+Archaeology is not just a fascinating hobby — it is a real career that people build their lives around. And it is not just one job. The field of archaeology includes a wide range of career paths, each with different settings, responsibilities, and opportunities.
+
+### Career Paths in Archaeology
+
+**Academic Archaeologist** — Works at a university, teaching students and conducting research. Academic archaeologists typically lead field projects during summers and publish their findings in scientific journals. This path requires a Ph.D. (Doctor of Philosophy), which means many years of graduate school.
+
+**Cultural Resource Management (CRM) Archaeologist** — This is where most archaeology jobs are. CRM archaeologists work for private consulting firms, government agencies, or construction companies. Before a new road, building, or pipeline can be built, federal law often requires an archaeological survey. CRM archaeologists do that survey work. A master's degree is usually the minimum requirement.
+
+**Museum Curator or Collections Manager** — Manages and interprets archaeological collections for the public. Curators design exhibits, write educational materials, and ensure artifacts are properly stored and preserved. Most curator positions require a master's degree.
+
+**Government Archaeologist** — Works for agencies like the National Park Service, the Bureau of Land Management, the Forest Service, or state historic preservation offices. Government archaeologists manage and protect archaeological sites on public lands, review construction permits, and conduct research.
+
+**Underwater Archaeologist** — Specializes in studying shipwrecks, submerged settlements, and underwater cultural heritage. This career combines archaeological training with advanced dive certification. Opportunities exist with government agencies, universities, and private firms.
+
+**Forensic Archaeologist** — Uses archaeological methods to help law enforcement investigate crimes. They may recover buried evidence, identify human remains, or reconstruct crime scenes. This career combines archaeology with forensic science.
+
+**Archaeological Technician / Field Technician** — An entry-level position that involves hands-on fieldwork: digging, recording, screening soil, and assisting with surveys. A bachelor's degree in archaeology or anthropology is typically required. This is how many archaeologists start their careers.
+
+### Education and Training
+
+| Career Level | Typical Education | Time After High School |
+|---|---|---|
+| Field Technician | Bachelor's degree (B.A. or B.S.) | 4 years |
+| CRM Archaeologist / Project Manager | Master's degree (M.A.) | 6–7 years |
+| Museum Curator | Master's degree (M.A.) or Ph.D. | 6–10 years |
+| University Professor | Ph.D. | 8–12 years |
+
+Most archaeologists study **anthropology**, **archaeology**, or **classical studies** in college. Fieldwork experience is essential at every level — many college programs include field schools where students learn excavation techniques hands-on.
+
+{{< drg/tip >}}
+If you are interested in archaeology as a career, start building experience now. Volunteer at local digs, museums, or historical societies. Many archaeological field schools accept high school students. Your merit badge counselor may know about opportunities in your area.
+{{< /drg/tip >}}
+
+### Job Prospects and Salary
+
+According to the Bureau of Labor Statistics, the median annual salary for archaeologists and anthropologists in the United States was $70,770 in May 2025. Entry-level positions (field technicians) typically start lower, while senior researchers, project managers, and professors can earn significantly more.
+
+The Bureau expects these jobs to grow 6% from 2025 to 2035. The average for all jobs is 3%. It is a small field, with only about 800 openings each year. Work comes from:
+- Federal and state laws requiring archaeological surveys before construction
+- Growing public interest in heritage preservation
+- Advances in technology creating new specialties (GIS mapping, remote sensing, digital archaeology)
+
+{{< drg/did-you-know >}}
+CRM archaeology accounts for roughly 90% of all archaeological work done in the United States. So while Indiana Jones might be the most famous archaeologist in popular culture, most real-world archaeologists spend their time conducting surveys and writing reports for construction projects — not dodging boulders in ancient temples.
+{{< /drg/did-you-know >}}
+
+### Research One Career
+
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
+
+### Places to Look
+
+- **Internet search** — The Bureau of Labor Statistics Occupational Outlook Handbook is an excellent starting point.
+- **Library search** — Books about archaeology careers and biographies of famous archaeologists.
+- **Interview** — If you can arrange a conversation with a professional archaeologist (in person, by phone, or by email), that is the most valuable research you can do. Ask your counselor, local museum, or university archaeology department for contacts.
+- **Site visit** — Museums, university archaeology labs, and government agency offices are all places where archaeologists work.
+
+{{< drg/image src="images/archaeologist-at-work.avif" alt="An archaeologist working in the field with modern technology: using a tablet with GIS mapping software near an excavation unit, with survey equipment visible in the background" >}}
+
+{{< drg/external-link
+    title="Bureau of Labor Statistics — Anthropologists and Archaeologists"
+    url="https://www.bls.gov/ooh/life-physical-and-social-science/anthropologists-and-archeologists.htm"
+    description="Official U.S. government data on job outlook, pay, education requirements, and working conditions for archaeologists." >}}
+
+{{< drg/external-link
+    title="Society for American Archaeology — Archaeology as a Career"
+    url="https://www.saa.org/Member/SAAMember/About-Archaeology/Archaeology-as-a-Career.aspx"
+    description="Where archaeologists work, whether they travel, and what to study in high school and college." >}}
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
 {{< drg/requirement number="11b" />}}
 
-Archaeology does not end when artifacts are pulled from the ground. The final step — and one of the most important — is sharing what was learned. This requirement gives you two ways to do that: creating an exhibit for the public or using experimental archaeology to understand the past by doing.
+Think about how your skills could be part of your life after this badge.
 
-### Option A: Prepare an Archaeological Exhibit
+- **Hobby:** make stone-age cord or clay pots, study old bottles, or collect books about a place and time you love.
+- **Volunteer activity:** help a state archaeology society, a museum, or a site stewardship program that watches over old places.
+- **Healthy lifestyle:** hike to historic and archaeological sites that are open to the public.
 
-Museum exhibits are how most people encounter archaeology. A well-designed exhibit does not just display objects — it tells a story, teaches a concept, and sparks curiosity. Helping prepare one gives you insight into how archaeologists communicate with the public.
-
-Whichever option you choose, you must work under the supervision of a qualified archaeologist or instructor.
-
-#### What an Exhibit Needs
-
-{{< drg/checklist title="Exhibit Planning Checklist" subtitle="Key elements of a good archaeological exhibit" >}}
-- A clear theme or story. What is the exhibit about? What should visitors learn?
-- Selected artifacts or replicas that support the story.
-- Labels and panels that explain each object — what it is, where it was found, what it tells us.
-- Visual context — maps, photographs, reconstructions, or diagrams that help visitors understand the site.
-- A logical flow that guides visitors through the exhibit in a meaningful order.
-- Accessibility — text should be readable, displays should be at a reasonable height, and information should be understandable by a general audience.
-{{< /drg/checklist >}}
-
-Your exhibit does not have to be in a major museum. It could be a display case at your school, a table at a Scout event that is open to the public, a poster presentation at a library, or a small exhibit at a local visitor center. What matters is the thought and planning behind it.
-
-{{< drg/tip >}}
-When writing exhibit labels, think about the "10-second rule." Most museum visitors spend about 10 seconds reading a label. Keep text short, use plain language, and lead with the most interesting fact. If you can capture someone's attention in 10 seconds, they will keep reading.
-{{< /drg/tip >}}
-
-#### Where to Find Opportunities
-
-- **Local museums** — Many small museums welcome volunteer help with exhibit design, artifact labeling, and display setup.
-- **Your school** — Create a display for a hallway case or classroom.
-- **Scout events** — Set up an exhibit at a camporee or merit badge fair that the public can visit. The requirement asks for a public area, so a troop meeting on its own may not count. Ask your counselor first.
-- **Libraries and community centers** — These often have display spaces available for educational exhibits.
-
-### Option B: Experimental Archaeology
-
-Experimental archaeology is one of the most exciting branches of the field. Instead of just studying artifacts, you actually try to *make* them — or practice the skills that ancient people used — to understand how they were produced and what they reveal about past technology and knowledge.
-
-#### What Is Experimental Archaeology?
-
-The basic idea is simple: if you want to understand how ancient people made a stone tool, try making one yourself. If you want to know how long it took to build a structure, build a small-scale version. The hands-on experience often reveals things that studying finished artifacts alone cannot.
-
-#### Project Ideas
-
-Here are examples of experimental archaeology projects appropriate for Scouts (always work under the supervision of a qualified instructor):
-
-**Pottery making** — Use traditional methods (coil building or pinch pots with natural clay) to create a vessel without a potter's wheel. Compare your results to ancient pottery.
-
-**Cordage and weaving** — Twist plant fibers (like dogbane, milkweed, or yucca) into cord or rope using techniques that predate written history. This skill was essential for everything from fishing nets to baskets.
-
-**Fire starting** — Use a bow drill, hand drill, or flint-and-steel to create fire the way people did for thousands of years. (This connects to your Scouting skills too.)
-
-**Flintknapping** — Under careful supervision, learn to shape stone into tools by striking flakes off a core, just as people did for millions of years. The flakes are razor sharp and the dust can scar your lungs. Work outdoors with an expert. Wear safety glasses, gloves, long pants, closed-toe shoes, and a dust mask, put a thick leather pad on your leg, and clean up every flake.
-
-**Natural dyes** — Use only plants and minerals your instructor says are safe, and never use dye pots or spoons for food again. Experiment with plants, minerals, and other natural materials to dye fabric or cordage, recreating ancient coloring techniques.
-
-**Cooking with ancient methods** — Prepare food using techniques from the past — pit roasting, stone boiling (heating rocks and dropping them into water in a container, with your instructor picking the rocks), or grinding grain with a mano and metate.
+You only need one.
 
 {{< drg/safety-first >}}
-Some experimental archaeology projects involve sharp tools, fire, or heated materials. Never heat rocks from a river, stream, or wet ground. Water trapped inside turns to steam, and the rock can explode. Move hot rocks with metal tongs or a shovel, never by hand. Always work under qualified supervision. Wear appropriate protective equipment — safety glasses for flintknapping, gloves when handling hot stones, and closed-toe shoes for all hands-on work.
+Leave artifacts where you find them. Digging or collecting on public land without a permit is against the law, and metal detecting is banned in many parks.
 {{< /drg/safety-first >}}
 
-#### Writing Your Report
+### What to Find Out
 
-After your experiment, write a brief report covering:
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
 
-{{< drg/checklist title="Experiment Report Outline" subtitle="Include these sections in your writeup" >}}
-- What skill or item did you attempt to re-create?
-- What historical or archaeological evidence guided your experiment?
-- What materials and methods did you use?
-- What happened? Describe the process and your results.
-- What worked well? What was harder than you expected?
-- What did you learn about the past from this hands-on experience?
-- How does this experiment change your understanding of the people who used this technology?
-{{< /drg/checklist >}}
+### Set Your Goals
 
-{{< drg/did-you-know >}}
-A team in Dover, England, built a half-size copy of a 3,500-year-old Bronze Age boat with copies of Bronze Age tools. On the first try in 2012, it began to sink. The team fixed it, tried again, and it floated. That is experimental archaeology: even a failure teaches you something about how skilled the first builders were.
-{{< /drg/did-you-know >}}
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
 
-{{< drg/image src="images/experimental-archaeology.avif" alt="A Scout under instructor supervision carefully shaping a clay pot using the coil method, with finished examples of ancient-style pottery visible on a worktable nearby" >}}
+- **Short-term:** "Join my state's archaeology society and go to one meeting."
+- **Long-term:** "Help on a real dig every summer."
 
-{{< drg/external-link
-    title="EXARC — Experimental Archaeology"
-    url="https://exarc.net/"
-    description="An international organization dedicated to archaeological open-air museums and experimental archaeology, with project ideas and resources." >}}
-
-{{< drg/external-link
-    title="Primitive Technology YouTube Channel"
-    url="https://www.youtube.com/channel/UCAL3JXZSzSm8AlZyD3nQdBA"
-    description="A popular channel demonstrating primitive building and tool-making techniques that connect directly to experimental archaeology." >}}
+{{< drg/external-link title="Passport in Time" url="https://www.fs.usda.gov/managing-land/heritage-programs" description="The U.S. Forest Service's heritage programs, including chances to volunteer." >}}
 
 {{< drg/next-page
     text="You have completed all the requirements for the Archaeology merit badge — congratulations!"

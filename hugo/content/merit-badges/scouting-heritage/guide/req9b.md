@@ -1,5 +1,5 @@
 ---
-title: "Serve as a Scouting Volunteer"
+title: "A Hobby, Volunteering, or a Healthy Lifestyle"
 layout: "guide"
 group_title: "9. Careers in Scouting"
 req_number: "9b"
@@ -11,6 +11,14 @@ next_title: "Extended Learning"
 ---
 
 {{< drg/requirement number="9b" />}}
+
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one.
+
+- **Hobby:** collect Scouting patches, books, or uniforms, or research your troop's history.
+- **Volunteer activity:** serve Scouting, or help at a museum or historical society.
+- **Healthy lifestyle:** hike historic trails, or keep up the outdoor habits Scouting taught you.
+
+Whichever you choose, research the training, the expenses, and an organization that promotes or supports it. The rest of this page uses Scouting volunteers as the example.
 
 ## Scouting Runs on Volunteers
 
@@ -59,7 +67,7 @@ Most volunteer roles involve minimal personal cost:
 
 ## Setting Goals
 
-The requirement asks you to think about short-term and long-term goals. Here is a framework:
+The requirement asks for short-term and long-term goals. Here is a framework for a Scouting volunteer:
 
 **Short-term (next 1-5 years):**
 - Serve as a den chief, JASM (Junior Assistant Scoutmaster), or OA lodge officer while still a youth member

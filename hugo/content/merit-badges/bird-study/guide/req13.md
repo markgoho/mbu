@@ -14,17 +14,17 @@ next_title: "Extended Learning"
 For this requirement, choose **one** of two paths:
 
 - **Option A:** Explore careers that use bird study skills
-- **Option B:** Explore birding as a personal hobby
+- **Option B:** Explore birding as a hobby, a volunteer activity, or part of a healthy lifestyle
 
 ---
 
 ## Option A — Career Exploration
 
-Identify three career opportunities that use skills and knowledge from bird study. Pick one and research it in depth — training, education, experience, expenses, employment prospects, starting salary, advancement, and career goals.
+{{< drg/requirement number="13a" />}}
 
 ### Careers Connected to Bird Study
 
-Here are several careers worth investigating. Pick three to identify for your counselor, then deep-dive into one:
+Here are several careers worth investigating:
 
 **Ornithologist** — A scientist who studies birds. Ornithologists work at universities, museums, government agencies, and conservation organizations. They research bird behavior, ecology, evolution, and conservation. Most positions require a master's degree or PhD in biology, ecology, or a related field.
 
@@ -38,20 +38,20 @@ Here are several careers worth investigating. Pick three to identify for your co
 
 **Conservation Biologist** — Works to protect endangered species and their habitats. Many conservation biologists specialize in birds. They may work for nonprofits (like the Audubon Society or American Bird Conservancy), universities, or government agencies.
 
-### Research Framework
+### Research One Career
 
-When researching your chosen career, answer these questions:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career Research" subtitle="Key questions for your chosen career" >}}
-- What education or degree is required? (high school, bachelor's, master's, PhD)
-- Are certifications or licenses needed?
-- What kind of experience is expected for entry-level positions?
-- What are the expected expenses for education and training?
-- What are the employment prospects? (growing field, stable, competitive)
-- What is the starting salary range?
-- What advancement opportunities exist?
-- What are typical long-term career goals in this field?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="Ornithologist Career Profile — Bureau of Labor Statistics"
@@ -60,9 +60,11 @@ When researching your chosen career, answer these questions:
 
 ---
 
-## Option B — Personal Hobby Exploration
+## Option B — A Hobby, Volunteer Activity, or Healthy Lifestyle
 
-Identify how you might use bird study skills as a personal hobby. Research additional training, expenses, and organizations that would help you maximize the enjoyment and benefit.
+{{< drg/requirement number="13b" />}}
+
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one. Leading a bird walk or building nest boxes is a volunteer activity. A daily walk to look for birds is a healthy habit.
 
 ### Birding as a Lifelong Hobby
 

@@ -18,7 +18,7 @@ This requirement gives you the vocabulary and models that make the rest of the b
 
 {{< drg/requirement number="2a" />}}
 
-A strong explanation connects the terms instead of listing them like flash cards.
+Explain **five terms** in your own words: **atom**, **X-ray**, **radioactivity**, **radioisotope**, and **stability**. A strong explanation connects them instead of listing them like flash cards. The other words on this page help you do that, and you will need some of them for requirement 2b.
 
 An **atom** is the basic unit of an element. At its center is the **nucleus**, made of **protons** and **neutrons**. **Electrons** move around the nucleus in the surrounding electron cloud. Protons and neutrons are built from smaller particles called **quarks**.
 
@@ -26,7 +26,7 @@ An **isotope** is a version of the same element that has the same number of prot
 
 When an unstable nucleus changes and gives off energy or particles, that is **radioactivity**. A radioactive isotope is a **radioisotope**.
 
-The main emissions you need to know are:
+X-rays are one kind of radiation. Here is how they compare with the kinds that come from a nucleus:
 
 | Term | What it is | What to remember |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ The main emissions you need to know are:
 **Ionization** happens when enough energy knocks electrons off atoms. **Stability** describes whether a nucleus tends to stay the same or decay.
 
 {{< drg/tip >}}
-If you are explaining these terms to your counselor, build from the inside out: nucleus first, then electrons, then isotopes, then radiation types, then what makes an atom stable or unstable.
+If you are explaining these terms to your counselor, build from the inside out: the atom first, then what makes it stable or unstable, then radioactivity and radioisotopes. Finish with where X-rays come from.
 {{< /drg/tip >}}
 
 {{< drg/external-link

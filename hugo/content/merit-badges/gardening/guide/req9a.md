@@ -11,15 +11,15 @@ next_title: "Gardening as a Hobby & Healthy Lifestyle"
 
 {{< drg/requirement number="9a" />}}
 
-Gardening is not only a hobby. It can lead to real work in science, design, food production, education, public spaces, and environmental care. This requirement asks you to think past the backyard and into professions where plant knowledge matters every day.
+Gardening is not only a hobby. It can lead to real work in science, design, food production, education, public spaces, and environmental care. Look past the backyard at the professions where plant knowledge matters every day.
 
 {{< drg/video
     title="Gardener - Career Spotlight"
     url="https://youtu.be/RVIvWuZ-TUk?si=Iyu26yzBvJHanASD" >}}
 
-## Three Strong Career Categories to Explore
+## Career Categories to Explore
 
-You can choose almost any career that depends on plant-growing skill, but here are three strong examples to get you started.
+You can choose almost any career that depends on plant-growing skill, but here are some examples to get you started.
 
 ### Horticulturist or Professional Gardener
 
@@ -35,28 +35,20 @@ Some plant careers focus on teaching and advising. Extension professionals, agri
 
 You might also research greenhouse production, urban farming, arboriculture, botanic-garden work, turf management, or plant science.
 
-## What to Research for Your Chosen Career
+### Research One Career
 
-The requirement gives you a very clear list. For your chosen career, look into:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- Training and education
-- Certification or licensing, if any
-- Experience needed to get started
-- Typical costs of entering the field
-- Employment outlook
-- Starting salary
-- Advancement opportunities
-- Long-term career goals or paths
-
-This is not just a list of boxes. Each category helps you understand how realistic and attractive the field is.
-
-{{< drg/checklist title="Questions to Ask About a Career" subtitle="Use these to organize your research" >}}
-- Do people usually start with a degree, certificate, apprenticeship, or entry-level work?
-- Are there seasonal jobs that help people build experience?
-- What tools or certifications cost money at the beginning?
-- Is the work mostly outdoors, indoors, or mixed?
-- What kind of advancement is possible after a few years?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Thinking About Fit
 
@@ -71,18 +63,6 @@ Use strong sources, not random opinion posts. Good sources include university ho
 {{< drg/tip >}}
 If possible, talk to a real person in the field. A short conversation with a nursery manager, public garden staff member, extension agent, or landscaper can teach you more than an hour of generic internet reading.
 {{< /drg/tip >}}
-
-## How to Present What You Learned
-
-A strong discussion with your counselor might sound like this:
-
-- Here are three gardening-related careers I identified.
-- Here is the one I researched deeply.
-- Here is how people train for it and what it costs to get started.
-- Here is the job outlook and advancement path.
-- Here is whether I could see myself doing it and why.
-
-That structure keeps your research focused and personal.
 
 This option also connects well to [Req 5](/merit-badges/gardening/guide/req5/), because a visit to a nursery, university, or botanical garden may introduce you to people already doing this work.
 

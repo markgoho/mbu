@@ -23,6 +23,8 @@ This is your chance to go beyond learning about astronomy and actually do astron
 
 A planetarium projects a realistic night sky onto a domed ceiling, letting you learn constellations and celestial events in a comfortable setting. An observatory houses real telescopes used for observation and research. Many observatories have public viewing nights.
 
+Afterward, prepare a written report, a scrapbook, or a video. Then go over it with your counselor.
+
 {{< drg/checklist title="Report Checklist" subtitle="What to include in your report, scrapbook, or video" >}}
 - The name and location of the facility you visited.
 - What activities were going on (public viewing, show, lecture, research).

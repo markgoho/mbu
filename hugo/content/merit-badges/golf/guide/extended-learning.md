@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/golf/guide/req2b7/"
-prev_title: "Req 2b7 — Careers in Disc Golf"
+prev: "/merit-badges/golf/guide/req3/"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations

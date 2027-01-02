@@ -54,6 +54,19 @@ Astronomy opens doors to many career paths — not just "astronomer." The skills
 
 {{< drg/image src="images/astronomy-careers-collage.avif" alt="A collage showing different astronomy careers: a researcher at a computer analyzing data, an engineer working on a satellite, a planetarium presenter speaking to an audience" >}}
 
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
+
 {{< drg/tip >}}
 When researching a career for your counselor discussion, use the Bureau of Labor Statistics Occupational Outlook Handbook (bls.gov/ooh/) for reliable data on education requirements, salary ranges, and job outlook. It is the most authoritative source for career information in the United States.
 {{< /drg/tip >}}
@@ -63,6 +76,8 @@ When researching a career for your counselor discussion, use the Bureau of Labor
 ### Option B: Astronomy as a Hobby
 
 {{< drg/requirement number="9b" />}}
+
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one.
 
 Astronomy is one of the most accessible and rewarding hobbies in the world. You can start with nothing more than your eyes and a curiosity about the sky, and over time build a sophisticated personal observatory in your own backyard. Here are some hobby paths to explore:
 

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/chemistry/guide/req8/"
-prev_title: "Career Exploration"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

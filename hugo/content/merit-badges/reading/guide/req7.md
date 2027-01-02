@@ -12,9 +12,9 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-Nearly every career uses reading, but some careers depend on it every single day. Reading is how professionals gather information, understand details, notice mistakes, explain ideas, and make decisions. This requirement asks you to notice that reading is not just a school skill. It is a work skill.
+Nearly every career uses reading, but some careers depend on it every single day. Reading is how professionals gather information, understand details, notice mistakes, explain ideas, and make decisions. Reading is not just a school skill. It is a work skill.
 
-## Three careers that strongly use reading
+### Careers that strongly use reading
 
 ### Librarian or library media specialist
 
@@ -30,13 +30,20 @@ These jobs often involve reading dense material, turning it into clearer explana
 
 You could also research careers such as teacher, lawyer, journalist, grant writer, historian, archivist, policy analyst, or intelligence analyst. The key is to show how reading matters in the actual work.
 
-{{< drg/checklist title="Career research questions" subtitle="Bring these answers to your counselor discussion" >}}
-- **Training and education**: What classes, degree, or certifications are expected?
-- **Experience**: What beginner steps help people enter the field?
-- **Expenses**: What does training or college usually cost?
-- **Prospects**: Is the field growing, stable, or competitive?
-- **Pay and advancement**: What might an entry-level worker earn, and what comes next?
+### Research One Career
+
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/tip >}}
 The strongest counselor discussion usually compares the job to your own interests. Do not just report facts. Explain whether the daily reading work sounds interesting to you and why.
@@ -56,8 +63,6 @@ The strongest counselor discussion usually compares the job to your own interest
     title="Library of Congress"
     url="https://www.loc.gov/"
     description="Explore an institution where reading, research, preservation, and public access all come together." >}}
-
-Reading can take you into stories, service, and careers — and this badge only scratches the surface. The Extended Learning page points to a few strong next steps if you want to keep going.
 
 {{< drg/next-page
     text="You have connected reading to real jobs and future paths"

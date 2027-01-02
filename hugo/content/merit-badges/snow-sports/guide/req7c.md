@@ -25,10 +25,9 @@ Snowboarding has a different feel from skiing — your feet are both fixed to a 
 - **[Req 7c5 — Riding a Lift](/merit-badges/snow-sports/guide/req7c5/)**: Demonstrate one lift type and explain two others on a snowboard.
 - **[Req 7c6 — Waxing a Snowboard](/merit-badges/snow-sports/guide/req7c6/)**: Demonstrate the basic principles of waxing a snowboard base.
 - **[Req 7c7 — Beginning & Intermediate Maneuvers](/merit-badges/snow-sports/guide/req7c7/)**: On gentle terrain, demonstrate sideslipping and basic speed/direction control. On slightly steeper terrain, show traversing.
-- **[Req 7c8 — Ollie, Nose-End Grab & Wheelie](/merit-badges/snow-sports/guide/req7c8/)**: Demonstrate three freestyle techniques on a moderate slope.
-- **[Req 7c9 — Controlled Run](/merit-badges/snow-sports/guide/req7c9/)**: Make a full controlled run down an intermediate slope.
-- **[Req 7c10 — Varied Conditions](/merit-badges/snow-sports/guide/req7c-10/)**: Ride in varied terrain and snow — changes in pitch, snow type, and moguls.
-- **[Req 7c11 — Major Snowboarding Organizations](/merit-badges/snow-sports/guide/req7c-11/)**: Name the major U.S. snowboarding organizations and explain their functions.
+- **[Req 7c8 — Controlled Run](/merit-badges/snow-sports/guide/req7c8/)**: Make a full controlled run down an intermediate slope.
+- **[Req 7c9 — Varied Conditions](/merit-badges/snow-sports/guide/req7c9/)**: Ride in varied terrain and snow — changes in pitch, snow type, and moguls.
+- **[Req 7c10 — Major Snowboarding Organizations](/merit-badges/snow-sports/guide/req7c-10/)**: Name the major U.S. snowboarding organizations and explain their functions.
 
 {{< drg/safety-first >}}
 Always wear a properly fitting helmet when snowboarding. Wrist guards are also recommended — a reflex to catch yourself in a forward fall is very natural and broken wrists are among the most common snowboarding injuries.

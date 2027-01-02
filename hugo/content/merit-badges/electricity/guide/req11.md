@@ -13,7 +13,7 @@ next_title: "Extended Learning"
 
 Every time you flipped a switch, traced a circuit, or talked about safety in this badge, you were touching skills that people use for their jobs every day. Electricity careers include hands-on trade work, utility system work, electronics, renewable energy, and engineering. Some paths start with apprenticeships. Others start with college, technical school, or military training.
 
-## Three Strong Career Examples
+### Career Examples
 
 ### Electrician
 
@@ -29,19 +29,20 @@ Line workers build and repair the systems that move electricity from substations
 
 Electrical engineers and electronics technicians design, test, improve, or maintain devices and systems. Depending on the role, that might mean circuit boards, motors, solar systems, communications equipment, robotics, or industrial controls.
 
-## A Good Research Framework
+### Research One Career
 
-Pick one career and organize your research around these questions:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career research topics" subtitle="Use these points to structure your counselor discussion" >}}
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
 
-- **Training path:** apprenticeship, trade school, college, military, or employer training?
-- **Education needed:** high school diploma, certificate, associate degree, or bachelor's degree?
-- **Certification or licensing:** state license, OSHA training, or specialty credentials?
-- **Experience and expenses:** tools, tuition, books, fees, transportation, or unpaid training time?
-- **Job outlook and advancement:** chances of finding a job, starting salary, and ways to move up?
-- **Career goals:** what could you work toward in this career, and does it interest you?
-  {{< /drg/checklist >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Questions Worth Asking Yourself
 

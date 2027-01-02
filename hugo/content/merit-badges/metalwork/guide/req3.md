@@ -7,7 +7,7 @@ req_path: "3"
 prev: "/merit-badges/metalwork/guide/req2/"
 prev_title: "The Language of Metal"
 next: "/merit-badges/metalwork/guide/req4/"
-next_title: "Where Metal Takes You"
+next_title: "Choose Your Craft"
 ---
 
 {{< drg/requirement number="3" />}}
@@ -83,5 +83,5 @@ Metalwork is full of choices about hardness, toughness, and formability. This re
 
 {{< drg/next-page
     text="You have now felt how hammering and heat change metal."
-    teaser="Step back and look ahead: explore careers and hobbies that use these skills in the real world."
+    teaser="Next, choose your craft and make something real."
     url="/merit-badges/metalwork/guide/req4/" >}}

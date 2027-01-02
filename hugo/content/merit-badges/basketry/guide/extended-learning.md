@@ -2,8 +2,8 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/basketry/guide/req3c/"
-prev_title: "Req 3c — Campstool Seat"
+prev: "/merit-badges/basketry/guide/req5/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

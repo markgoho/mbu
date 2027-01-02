@@ -7,7 +7,7 @@ req_path: "7.c.7"
 prev: "/merit-badges/snow-sports/guide/req7c6/"
 prev_title: "Waxing a Snowboard"
 next: "/merit-badges/snow-sports/guide/req7c8/"
-next_title: "Ollie, Nose-End Grab & Wheelie"
+next_title: "Controlled Run"
 ---
 
 {{< drg/requirement number="7c7" />}}

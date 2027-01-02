@@ -1,51 +1,60 @@
 ---
-title: "Controlled Run"
+title: "Varied Conditions"
 layout: "guide"
 group_title: "7. Option C — Snowboarding"
 req_number: "7c9"
 req_path: "7.c.9"
 prev: "/merit-badges/snow-sports/guide/req7c8/"
-prev_title: "Ollie, Nose-End Grab & Wheelie"
+prev_title: "Controlled Run"
 next: "/merit-badges/snow-sports/guide/req7c-10/"
-next_title: "Varied Conditions"
+next_title: "Major Snowboarding Organizations"
 ---
 
 {{< drg/requirement number="7c9" />}}
 
-A controlled run demonstrates that you can ride an intermediate (blue square) slope from top to bottom with consistent speed management, safe line selection, and confident technique. This is the same idea as the Alpine skiing controlled run — but on a snowboard.
+Real mountain terrain is rarely uniform. This requirement asks you to show that your riding technique holds up when conditions change — steeper pitches, different snow types, and bumpy mogul terrain.
 
-## What "Controlled" Looks Like on a Snowboard
+## Adapting to Different Conditions
 
-**Linked turns** — You use heel-side and toe-side turns connected together to manage speed, not just straight-lining and hoping you stop at the bottom.
+### Changes in Pitch
 
-**Speed management** — Your speed is governed by how aggressively you carve each turn and how long you hold the turn across the slope. Aggressive carving (sharper edge, longer across-the-slope arc) scrubs more speed. Wide-open turns straight down the fall line builds speed.
+As the slope steepens, speed builds faster. You need to:
+- Shorten your turns to scrub speed more frequently
+- Shift weight slightly forward to maintain pressure on the front edge (avoid leaning back)
+- Make confident, committed turns rather than hesitating — hesitation on a steep section leads to speed building up between turns
 
-**Body position** — Weight centered over the board. Arms out slightly for balance. Eyes up and ahead, scanning the slope.
+As the slope flattens, keep the board moving — on very flat sections, keep your weight slightly forward so you do not slow to a stop unexpectedly.
 
-**Safe stopping** — When you need to stop, you carve a turn across the slope and bring the board perpendicular to the fall line with your edge engaged. You do not crash into a fence as your stopping technique.
+### Changes in Snow Conditions
 
-**Awareness** — Following the Your Responsibility Code: check uphill before starting, yield to riders below you, do not stop in blind spots.
+**Hard pack / ice:** Edges must work. Press your edge firmly and carve cleanly — sliding an edge on hard snow provides much less control. If your edges are dull, the board will wash out.
 
-## Preparing for Your Controlled Run
+**Powder:** Stay balanced evenly on both feet (not favoring the heel edge). Ride slightly faster than normal — speed helps you float. Turns are longer and more sweeping in powder. Stay away from the deep, loose snow around tree trunks, called a **tree well**. A rider who falls in headfirst can be trapped and suffocate. Always ride deep snow with a partner you can see.
 
-- Warm up on easier terrain first.
-- Set your pace in the first two turns and maintain it.
-- If you feel speed building uncomfortably, make a big, carving turn across the slope to bleed off speed before continuing.
-- Keep your rear foot properly strapped in — you need full binding control for an intermediate slope.
+**Variable / crud:** Loose legs are critical. Let your ankles and knees absorb the irregular texture. Do not fight it with stiff legs — the board needs to bounce and flex independently.
+
+**Wet, heavy snow:** Slower, stickier. Be aware that stops can happen suddenly. Maintain slightly more speed than you think you need for turns to complete.
+
+### Moguls
+
+Moguls are large snow bumps formed by repeated turns in the same spots. On a snowboard they require:
+- **Short, quick turns** between the moguls rather than long sweeping arcs
+- **Active absorption** — bend your knees deeply as you ride up and over each bump, then extend slightly in the trough
+- **Looking ahead** — pick your line through the mogul field two to three bumps ahead, not just at the bump immediately in front of you
 
 {{< drg/tip >}}
-Snowboarders' biggest mistake on intermediate terrain is reverting to sideslipping as the default control technique. Sliding sideways on your heel edge works on gentle terrain but is inefficient and hard to control on steeper blue runs. Trust your linked turns.
+Relaxed legs and a stable upper body are the key to riding in varied conditions. Tense, locked-out legs transfer every bump and edge change directly to your balance. Soft knees act as shock absorbers and keep your upper body calm.
 {{< /drg/tip >}}
 
 ## Official Resources
 
 {{< drg/video
-    title="Making a Controlled Run (video)"
-    url="https://youtu.be/77rXSf7-CWY" >}}
+    title="Types of Snow Conditions (video)"
+    url="https://youtu.be/96SaQtglKHE" >}}
 
 ---
 
 {{< drg/next-page
-    text="You can make a controlled run down an intermediate slope with linked turns and consistent speed management."
-    teaser="Prove your adaptability by riding in varied conditions — different pitch, snow types, and moguls."
+    text="You can ride in varied conditions — different pitch, snow types, and moguls — while maintaining balance and turning ability."
+    teaser="Wrap up Option C by learning about the major snowboarding organizations in the United States."
     url="/merit-badges/snow-sports/guide/req7c-10/" >}}

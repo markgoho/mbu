@@ -6,8 +6,8 @@ req_number: "5"
 req_path: "5"
 prev: "/merit-badges/motorboating/guide/req4/"
 prev_title: "Rules, Weather & Required Gear"
-next: "/merit-badges/motorboating/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/motorboating/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="5" />}}
@@ -176,6 +176,6 @@ Boating knots are small skills with big consequences. A knot that slips at the w
 You have reached the part of the badge where safe habits, seamanship, and boat handling all meet. Extended Learning will show you where these skills can lead next — from advanced training to marine careers and real boating communities.
 
 {{< drg/next-page
-    text="You have worked through the hands-on skills that make a motorboater dependable on the water."
-    teaser="Go beyond the badge with advanced seamanship ideas, real-world boating experiences, and organizations worth knowing."
-    url="/merit-badges/motorboating/guide/extended-learning/" >}}
+    text="You can handle a motorboat safely."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/motorboating/guide/req6/" >}}

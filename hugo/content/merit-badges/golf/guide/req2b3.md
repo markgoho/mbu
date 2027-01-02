@@ -4,7 +4,7 @@ layout: guide
 group_title: "2. Disc Golf Path"
 req_number: "2b3"
 prev: "/merit-badges/golf/guide/req2b2/"
-prev_title: "Disc Golf History & Inclusion"
+prev_title: "The Disc Golfer's Code"
 next: "/merit-badges/golf/guide/req2b4/"
 next_title: "Fitness for Disc Golf"
 ---
@@ -28,9 +28,9 @@ This page covers:
 
 {{< drg/requirement number="2b3a" />}}
 
-By now you have already seen that disc golf grew from informal throwing games into an organized sport with rules, courses, and tournaments. A good answer here should mention that the sport spread because it was fun, relatively affordable, and easy to introduce in parks and schools. Many players could join without the cost and formality of some other sports.
+Disc golf grew from informal throwing games into an organized sport with rules, courses, and tournaments. A good answer here should mention that the sport spread because it was fun, relatively affordable, and easy to introduce in parks and schools. Many players could join without the cost and formality of some other sports.
 
-The word **inclusive** matters here again. Disc golf can welcome a wide range of ages, skill levels, and backgrounds because the game can scale up or down. A beginner can throw short, safe shots and still enjoy the round. An expert can play the same hole and see more strategy, risk, and shot-shaping choices.
+The word **inclusive** means that almost anyone can join in. Many courses are free and in public parks, one or two discs are enough to start, and all ages can play together. Disc golf can welcome a wide range of ages, skill levels, and backgrounds because the game can scale up or down. A beginner can throw short, safe shots and still enjoy the round. An expert can play the same hole and see more strategy, risk, and shot-shaping choices.
 
 When you explain the history, try to connect the growth of the sport to the growth of access. Courses in public spaces, simpler equipment needs, and a culture that values shared play all helped the game expand.
 

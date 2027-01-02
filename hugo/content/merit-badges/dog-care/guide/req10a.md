@@ -13,9 +13,9 @@ next_title: "Hobbies and Healthy Lifestyles"
 
 If you have ever watched a veterinarian, trainer, groomer, shelter worker, or handler and thought, "That would be a cool job," this requirement shows you how to look deeper. Dog-related work can be rewarding, but it also demands patience, training, responsibility, and a realistic understanding of what daily life in that job is really like.
 
-### Start With Three Career Ideas
+### Start With Some Career Ideas
 
-Begin by identifying three careers that use dog-care knowledge. Try to pick three that are genuinely different rather than three versions of the same job. For example, a veterinarian works in medicine, a trainer works in behavior and communication, and a groomer focuses on coat care, hygiene, and handling. Other possibilities include veterinary technician, animal shelter manager, kennel operator, animal control officer, service-dog trainer, dog walker, breeder, canine physical rehabilitation specialist, or search-and-rescue handler.
+Begin by looking at a few careers that use dog-care knowledge. Try to pick ones that are genuinely different rather than versions of the same job. For example, a veterinarian works in medicine, a trainer works in behavior and communication, and a groomer focuses on coat care, hygiene, and handling. Other possibilities include veterinary technician, animal shelter manager, kennel operator, animal control officer, service-dog trainer, dog walker, breeder, canine physical rehabilitation specialist, or search-and-rescue handler.
 
 A strong list gives you something to compare. Ask yourself:
 
@@ -24,22 +24,20 @@ A strong list gives you something to compare. Ask yourself:
 - Do they spend more time with dogs, with people, or both?
 - Does the job require science knowledge, handling skill, business skill, or some mix of all three?
 
-### Then Research One Career Deeply
+### Research One Career
 
-After identifying three careers, choose one for deeper research. Your goal is not just to say, "This job sounds fun." Your goal is to understand the pathway into it.
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-## What to Research About the Career
-
-{{< drg/checklist title="Career Research Checklist" subtitle="These are the points your counselor will expect you to understand" >}}
-- **Training and education:** Does the job require high school courses, college, trade school, apprenticeships, or on-the-job training?
-- **Certification or licensing:** Are there state rules, professional exams, or voluntary certifications that help someone get hired?
-- **Experience:** What beginner experience helps most, such as volunteering at a shelter, shadowing a clinic, or helping in obedience classes?
-- **Expenses:** What costs come with training, tuition, equipment, transportation, licensing, or continuing education?
-- **Employment outlook:** Is the field growing, competitive, seasonal, local, or specialized?
-- **Starting salary and advancement:** What might a beginner earn, and how could the career grow over time?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-When you research, pay attention to the difference between a dream and a plan. Plenty of people enjoy dogs. Fewer people know what it costs, what education is required, or what a first job in that field usually looks like.
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Compare the Careers Honestly
 
@@ -49,9 +47,9 @@ A career with dogs is not automatically easy. Some jobs involve early mornings, 
 A good research choice is a career that interests you but that you do not already understand well. That gives you more to discover and makes your discussion with your counselor more thoughtful.
 {{< /drg/tip >}}
 
-### Three Common Examples
+### Common Examples
 
-Here are three strong examples of dog-related careers you might compare.
+Here are some dog-related careers you might compare.
 
 #### Veterinarian
 
@@ -93,10 +91,10 @@ This path may involve grooming school, apprenticeships, tool costs, and a workda
 Your counselor will care less about whether you picked the "best" career and more about whether you did serious thinking. A strong discussion includes both facts and reflection.
 
 {{< drg/be-prepared title="How to Organize Your Career Discussion" >}}
-- **Step one:** Name the three careers you identified and say why each one belongs on your list.
+- **Step one:** Name the careers you looked at.
 - **Step two:** Explain which single career you researched in depth and why you chose it.
-- **Step three:** Walk through training, certification, costs, experience, salary, and advancement in a clear order.
-- **Step four:** End with your honest opinion about whether the career still interests you after real research.
+- **Step three:** Walk through training and education, costs, job prospects, salary, job duties, and advancement in a clear order.
+- **Step four:** End with what might make it an interesting career.
 {{< /drg/be-prepared >}}
 
 You might find that a career sounds exciting but not like the right fit for you. That is still useful. Real career research helps you understand both opportunities and trade-offs.

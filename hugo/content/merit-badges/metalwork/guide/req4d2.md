@@ -1,0 +1,47 @@
+---
+title: "Sketching Your Forged Objects"
+layout: "guide"
+group_title: "4. Blacksmith"
+req_number: "4d2"
+req_path: "4.d.2"
+prev: "/merit-badges/metalwork/guide/req4d1/"
+prev_title: "Blacksmith Tools"
+next: "/merit-badges/metalwork/guide/req4d3/"
+next_title: "Hot-Forging Exercises"
+---
+
+{{< drg/requirement number="4d2" />}}
+
+A blacksmith sketch should help you think through proportion, stock size, and the order of operations. Unlike a sheet-metal pattern, a forged object sketch often represents what the project will become after the metal has been stretched, bent, or twisted.
+
+### Strong Beginner Forge Projects
+
+Reasonable projects often include:
+
+- a wall hook
+- a roasting fork
+- a decorative S-hook
+- a simple bracket
+- a fire poker or small utility tool
+
+These let you practice tapers, bends, twists, and joints without creating more complexity than a beginner can control.
+
+### Questions to Ask While Sketching
+
+- Where will the bends happen?
+- Does one piece need a decorative twist?
+- Could one object include the hammer-riveted joint requirement?
+- Is the starting stock heavy enough for the shape you want?
+
+{{< drg/tip >}}
+A forge project that looks easy on paper may involve several heats and several stages. Sketch the final object clearly, but also imagine the sequence of operations needed to get there.
+{{< /drg/tip >}}
+
+{{< drg/image src="images/wall-hook-sketch.avif" alt="A wall hook drawn from the side and from the front. It is 5 inches high and reaches out 2 inches. The top is flattened to half an inch wide with two screw holes, below it is a 1-inch twist, and the rest is quarter-inch square bar with a tapered tip" >}}
+
+Your counselor's approval matters because a good forge project needs to fit both your skill level and the available tools.
+
+{{< drg/next-page
+    text="Your forge projects are planned."
+    teaser="Before making the finished work, practice the core forging moves that shape hot steel reliably."
+    url="/merit-badges/metalwork/guide/req4d3/" >}}

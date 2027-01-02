@@ -1,0 +1,22 @@
+---
+title: "Choosing Two Nested Plot Sites"
+layout: "guide"
+group_title: "7. Option C — Field Botany"
+req_number: "7c6c1"
+req_path: "7.c.6.c.1"
+prev: "/merit-badges/plant-science/guide/req7c6c/"
+prev_title: "Nested Plot Study"
+next: "/merit-badges/plant-science/guide/req7c6c2/"
+next_title: "Marking Off Nested Plots"
+---
+
+{{< drg/requirement number="7c6c1" />}}
+
+Choose two sites where the plant communities are different enough to compare. You might compare a wetter site to a drier one, a shaded site to a sunny one, or a disturbed site to a more natural one.
+
+Because this method uses large and small plots together, make sure both sites are big enough and safe enough to mark clearly.
+
+{{< drg/next-page
+    text="Once the sites are chosen, you can build the nested plots."
+    teaser="The next step is laying out the large, medium, and small study areas that make this method work."
+    url="/merit-badges/plant-science/guide/req7c6c2/" >}}

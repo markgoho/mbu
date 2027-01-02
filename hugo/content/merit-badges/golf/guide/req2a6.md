@@ -5,8 +5,8 @@ group_title: "2. Traditional Golf Path"
 req_number: "2a6"
 prev: "/merit-badges/golf/guide/req2a5/"
 prev_title: "Traditional Golf Skills"
-next: "/merit-badges/golf/guide/req2a7/"
-next_title: "Careers in Traditional Golf"
+next: "/merit-badges/golf/guide/req3/"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="2a6" />}}
@@ -63,9 +63,9 @@ A shot drifts toward another fairway and rolls near people you do not know.
 If nerves make you rush, slow down with a simple routine: choose the shot, take one practice motion, breathe, then swing. A steady routine helps both performance and sportsmanship.
 {{< /drg/tip >}}
 
-This round should bring together things you learned earlier in [Req 2a1](/merit-badges/golf/guide/req2a1/) and [Req 2a5](/merit-badges/golf/guide/req2a5/). The last traditional golf page looks beyond playing and asks where golf can lead as a career.
+This round should bring together things you learned earlier in [Req 2a1](/merit-badges/golf/guide/req2a1/) and [Req 2a5](/merit-badges/golf/guide/req2a5/). That finishes the traditional golf path. One requirement is left.
 
 {{< drg/next-page
     text="You have seen how traditional golf works in actual play."
-    teaser="Finish the traditional golf path by exploring careers connected to the game."
-    url="/merit-badges/golf/guide/req2a7/" >}}
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/golf/guide/req3/" >}}

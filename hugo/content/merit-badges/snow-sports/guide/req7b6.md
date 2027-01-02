@@ -12,6 +12,8 @@ next_title: "Map & Compass"
 
 {{< drg/requirement number="7b6" />}}
 
+Bring your list and be ready to discuss **why** each item is on it.
+
 A one-day ski tour takes you away from groomed trails and lodge facilities into terrain where you are self-sufficient. Planning what you carry matters — the right gear can mean the difference between a great day and a dangerous situation.
 
 ## Your Gear List for a One-Day Ski Tour

@@ -6,7 +6,7 @@ req_number: "8"
 prev: "/merit-badges/archaeology/guide/req7/"
 prev_title: "Artifacts Tell Stories"
 next: "/merit-badges/archaeology/guide/req9/"
-next_title: "Careers in Archaeology"
+next_title: "Fieldwork Experience"
 ---
 
 {{< drg/requirement number="8" />}}
@@ -89,5 +89,5 @@ The final part of this requirement asks you to connect past to present. Think ab
 
 {{< drg/next-page
     text="You have discovered the history of your own community through an archaeological lens."
-    teaser="Now explore the career paths that could turn your interest in archaeology into a profession."
+    teaser="Next, get hands-on with real or simulated fieldwork."
     url="/merit-badges/archaeology/guide/req9/" >}}

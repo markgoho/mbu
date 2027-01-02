@@ -1,5 +1,5 @@
 ---
-title: "Ollie, Nose-End Grab & Wheelie"
+title: "Controlled Run"
 layout: "guide"
 group_title: "7. Option C — Snowboarding"
 req_number: "7c8"
@@ -7,71 +7,45 @@ req_path: "7.c.8"
 prev: "/merit-badges/snow-sports/guide/req7c7/"
 prev_title: "Beginning & Intermediate Maneuvers"
 next: "/merit-badges/snow-sports/guide/req7c9/"
-next_title: "Controlled Run"
+next_title: "Varied Conditions"
 ---
 
 {{< drg/requirement number="7c8" />}}
 
-These three maneuvers introduce basic freestyle technique on a moderate (blue square) slope. They are foundational moves — once you understand how the board flexes and responds to weight shifts, more advanced tricks build on the same principles.
+A controlled run demonstrates that you can ride an intermediate (blue square) slope from top to bottom with consistent speed management, safe line selection, and confident technique. This is the same idea as the Alpine skiing controlled run — but on a snowboard.
 
-## Ollie
+## What "Controlled" Looks Like on a Snowboard
 
-An ollie is the most basic snowboard jump — getting air off flat ground using only your own body movement, with no kicker or jump feature needed.
+**Linked turns** — You use heel-side and toe-side turns connected together to manage speed, not just straight-lining and hoping you stop at the bottom.
 
-**How to ollie:**
-1. Build a small amount of speed on the moderate slope.
-2. **Press your weight onto the tail** — load it like a spring by bending your rear knee.
-3. **Spring off the tail** — push down hard and snap upward, straightening your rear leg.
-4. Simultaneously pull your front foot up toward your chest, bringing the nose up.
-5. Level out the board at the peak.
-6. Land with both feet at the same time, knees bent to absorb the impact.
+**Speed management** — Your speed is governed by how aggressively you carve each turn and how long you hold the turn across the slope. Aggressive carving (sharper edge, longer across-the-slope arc) scrubs more speed. Wide-open turns straight down the fall line builds speed.
 
-The ollie is named after its skateboarding equivalent (invented by Alan "Ollie" Gelfand in 1978). It is the foundational skill for all aerial maneuvers.
+**Body position** — Weight centered over the board. Arms out slightly for balance. Eyes up and ahead, scanning the slope.
 
-## Nose-End Grab
+**Safe stopping** — When you need to stop, you carve a turn across the slope and bring the board perpendicular to the fall line with your edge engaged. You do not crash into a fence as your stopping technique.
 
-A grab means reaching down and touching the board with your hand while airborne. A nose-end grab (sometimes called a "nose grab") means grabbing the nose (front tip) of the board.
+**Awareness** — Following the Your Responsibility Code: check uphill before starting, yield to riders below you, do not stop in blind spots.
 
-**How to do a nose-end grab:**
-1. Perform an ollie to get airborne.
-2. At the peak of the jump, bring your front knee up toward your chest.
-3. Reach your front hand toward the nose of the board and grab it.
-4. Hold briefly, then release and extend before landing.
-5. Land with knees bent.
+## Preparing for Your Controlled Run
 
-## Wheelie (Manual / Nose Press)
-
-A wheelie (also called a "manual" or "nose wheelie") means riding on only one end of the board — balanced on either the nose or tail — while the other end is lifted off the snow.
-
-**How to do a tail wheelie:**
-1. While moving on a moderate slope, shift your weight back over the tail of the board.
-2. Press down on the tail and lift the nose slightly off the snow.
-3. Hold the balance while the board rides on just the tail.
-4. Shift weight forward to bring the nose back down smoothly.
-
-**Nose wheelie:** The reverse — press the nose down and lift the tail. Requires shifting weight forward.
+- Warm up on easier terrain first.
+- Set your pace in the first two turns and maintain it.
+- If you feel speed building uncomfortably, make a big, carving turn across the slope to bleed off speed before continuing.
+- Keep your rear foot properly strapped in — you need full binding control for an intermediate slope.
 
 {{< drg/tip >}}
-Practice ollies and wheelies on flat or very gentle terrain first before attempting on a moderate slope. Getting the feel of the board's flex in a safe environment makes the demonstration much smoother.
+Snowboarders' biggest mistake on intermediate terrain is reverting to sideslipping as the default control technique. Sliding sideways on your heel edge works on gentle terrain but is inefficient and hard to control on steeper blue runs. Trust your linked turns.
 {{< /drg/tip >}}
 
 ## Official Resources
 
 {{< drg/video
-    title="How to Do an Ollie (video)"
-    url="https://youtu.be/N4hCpTt30GE" >}}
-
-{{< drg/video
-    title="How to Do a Nose-End Grab (video)"
-    url="https://youtu.be/gZFWW4Vus-Q" >}}
-
-{{< drg/video
-    title="How to Do a Wheelie (video)"
-    url="https://youtu.be/ZDUHDwxqNuE" >}}
+    title="Making a Controlled Run (video)"
+    url="https://youtu.be/77rXSf7-CWY" >}}
 
 ---
 
 {{< drg/next-page
-    text="You can demonstrate an ollie, nose-end grab, and wheelie on a moderate slope."
-    teaser="Combine all your skills into a full controlled run down an intermediate slope."
+    text="You can make a controlled run down an intermediate slope with linked turns and consistent speed management."
+    teaser="Prove your adaptability by riding in varied conditions — different pitch, snow types, and moguls."
     url="/merit-badges/snow-sports/guide/req7c9/" >}}

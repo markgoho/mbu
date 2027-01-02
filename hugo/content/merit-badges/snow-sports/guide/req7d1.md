@@ -12,6 +12,8 @@ next_title: "Choosing the Right Size"
 
 {{< drg/requirement number="7d1" />}}
 
+For each part, be ready to explain what it does.
+
 Modern snowshoes are built from aluminum frames or molded plastic decks with a binding system in the center. Knowing the names of the parts helps you understand how snowshoes work and how to discuss maintenance and selection intelligently.
 
 ## The Main Parts of a Snowshoe

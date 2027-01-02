@@ -11,13 +11,13 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" />}}
-
-{{< drg/requirement number="7b" />}}
-
 Athletics does not end when the final whistle blows. The skills, habits, and passion you build through sports can shape your career, your hobbies, and your health for the rest of your life. For this requirement, choose **one** of the two options below.
 
-### Option 7a: Careers in Athletics
+---
+
+## Option A: Careers in Athletics
+
+{{< drg/requirement number="7a" />}}
 
 The world of athletics supports a huge range of careers beyond being a professional athlete. Here are several categories to explore:
 
@@ -47,33 +47,45 @@ The world of athletics supports a huge range of careers beyond being a professio
 When researching a career, try to interview someone who actually works in the field. Ask them: What does a typical day look like? What do you wish you had known before starting this career? What advice would you give a Scout who is interested in this field?
 {{< /drg/tip >}}
 
-#### Research Framework for Option 7a
+### Research One Career
 
-When you research your chosen career, cover these six areas:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-| Area | Questions to Answer |
-|------|-------------------|
-| **Training/Education** | What degree, certification, or experience is required? |
-| **Expenses** | What does the education cost? Are there scholarships or financial aid options? |
-| **Job Outlook** | Is demand for this career growing, stable, or declining? |
-| **Salary** | What is the typical starting salary? What can an experienced professional earn? |
-| **Advancement** | What does the career ladder look like? Where can this job lead? |
-| **Day-to-Day** | What does a typical workday involve? |
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/image src="images/careers-in-athletics.avif" alt="A collage showing four athletics careers: an athletic trainer taping an athlete's ankle, a coach with a clipboard on a field, a sports journalist with a microphone, and a strength coach demonstrating an exercise" >}}
 
-### Option 7b: Athletics as a Hobby and Lifestyle
+---
 
-Not everyone who loves athletics will make it a career — and that is perfectly fine. Option 7b asks you to explore how a specific athletic activity could become a lifelong hobby that keeps you healthy, happy, and connected to your community.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one. Coaching a younger team, officiating, or helping at a race is a volunteer activity.
+
+Not everyone who loves athletics will make it a career — and that is perfectly fine. Explore how one activity could keep you healthy, happy, and connected to your community for years.
 
 **Research areas:**
-- **Education:** What do you need to learn to participate at a recreational level? Are there classes, clubs, or community programs?
+- **Training:** What do you need to learn to participate at a recreational level? Are there classes, clubs, or community programs?
 - **Costs:** What equipment do you need? What are membership or registration fees? How can you participate affordably?
 - **Organizations:** What local, regional, or national organizations support this activity? (Running clubs, swim teams, community leagues, etc.)
 - **Health benefits:** How does this activity contribute to long-term physical and mental health?
 - **Community:** How does this activity connect you with other people? Are there social leagues, volunteer opportunities, or events?
 
-#### Examples of Lifelong Athletic Activities
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example, "Run a 5K with my family this spring" and "Still be playing in a league when I'm 40."
+
+### Examples of Lifelong Athletic Activities
 
 - **Running** — Low cost, can be done anywhere, massive community of recreational runners and road races.
 - **Swimming** — Easy on joints, excellent for lifelong fitness, available through community pools and masters swim programs.

@@ -21,7 +21,6 @@ This path takes you from understanding the game's rules and history to actually 
 - **[Req 2a4 — Fitness for Golf](/merit-badges/golf/guide/req2a4/)**: Connect golf to physical and mental health, and learn how basic exercise supports better play.
 - **[Req 2a5 — Traditional Golf Skills](/merit-badges/golf/guide/req2a5/)**: Study the key shots and body positions you need on the course.
 - **[Req 2a6 — Playing a Real Round](/merit-badges/golf/guide/req2a6/)**: Apply the rules and etiquette during actual play with the right supervision.
-- **[Req 2a7 — Careers in Traditional Golf](/merit-badges/golf/guide/req2a7/)**: Look past the badge and see how golf connects to real jobs.
 
 ## How This Path Builds
 

@@ -1,46 +1,57 @@
 ---
-title: "Choose a Plant Science Track"
+title: "Outdoor Ethics in Plant Science"
 layout: "guide"
-group_title: "8. Choose Your Specialty"
+group_title: "8. Leave No Trace"
 req_number: "8"
 req_path: "8"
-prev: "/merit-badges/plant-science/guide/req7b/"
-prev_title: "Plant Science as a Hobby"
-next: "/merit-badges/plant-science/guide/req8a/"
-next_title: "Agronomy Roadmap"
+prev: "/merit-badges/plant-science/guide/req7c6e/"
+prev_title: "Visiting a Plant Conservation Organization"
+next: "/merit-badges/plant-science/guide/req9/"
+next_title: "Careers or Hobbies"
 ---
 
 {{< drg/requirement number="8" />}}
 
-This is the capstone of the badge. You will pick one branch and follow it all the way through. Each branch gives you a different kind of plant-science experience, so choose the one that best fits your interests, your location, and the time you have available.
+Plant science puts you in places where a careless step can crush seedlings, spread invasive seeds, or damage habitat that took years to grow. Outdoor ethics matter here because the plants you study are often rooted in one place. They cannot move away from your impact.
 
-## Your Options
+## Leave No Trace and Plant Science
 
-- **[Req 8a — Agronomy Roadmap](/merit-badges/plant-science/guide/req8a/)**: Study field crops such as corn, cotton, forage crops, small grains, and soybeans. You will learn about seedbeds, germination, pests, crop regions, and one crop-specific project.
-- **[Req 8b — Horticulture Roadmap](/merit-badges/plant-science/guide/req8b/)**: Focus on plants grown for food, beauty, and landscaping. You will visit growing spaces, learn horticulture terms, practice hands-on plant care, and complete a seasonal project.
-- **[Req 8c — Option C: Field Botany](/merit-badges/plant-science/guide/req8c/)**: Work outdoors in natural areas. You will study plant communities, use identification keys, press specimens, research rare plants, and complete a structured field study.
+The requirement covers all seven Leave No Trace principles. Here is how each one fits this badge:
 
-## How to Choose
+- **Plan ahead and prepare** so you know where collecting is allowed and where sensitive areas should be avoided.
+- **Travel and camp on durable surfaces** so you do not trample rare plants or compact fragile soil.
+- **Dispose of waste properly** by packing out all trash, string, and plastic bags.
+- **Leave what you find** except where you have permission to collect common specimens for the badge.
+- **Minimize campfire impacts** because fires scorch soil, roots, and seeds.
+- **Respect wildlife** because plants and animals are connected through food webs, pollination, and habitat.
+- **Be considerate of others** so everyone can enjoy and study natural places.
 
-| Track | Best for Scouts who like... | You will spend most of your time... | Good fit if you have... |
-|---|---|---|---|
-| Agronomy | farming, food systems, maps, crop production | studying how major crops are planted, grown, protected, and harvested | access to a garden plot, farm, or crop field |
-| Horticulture | gardening, landscaping, nurseries, plant care | growing and maintaining plants in designed spaces | a yard, containers, or a public garden or nursery nearby |
-| Field Botany | hiking, ecology, native plants, nature study | observing wild plants in natural habitats and documenting what you find | parks, preserves, Scout camps, or natural areas nearby |
+The Outdoor Code adds the Scout attitude behind those actions: be clean in your outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded.
 
-{{< drg/checklist title="Questions to Ask Before You Decide" subtitle="Pick the branch you can actually complete well" >}}
-- **Season:** Which branch matches the time of year? Crop and garden work depend on planting season.
-- **Location:** Do you have access to a field, a garden, a greenhouse, or natural areas?
-- **Equipment:** Will you need plant tags, notebooks, maps, seed trays, or a plant press?
-- **Time:** Some options stretch across weeks or a full growing season.
-- **What you'll gain:** Agronomy teaches crop systems, Horticulture builds practical growing skills, and Field Botany strengthens observation and identification skills.
-{{< /drg/checklist >}}
+## What This Looks Like in Real Life
+
+During field observation, good ethics can mean staying on trail when a site is fragile, brushing seeds off your boots before leaving, or taking photos instead of specimens when a plant is uncommon.
+
+During specimen collection, it means getting permission first, collecting only common plants, taking only what you need, and leaving the population healthy.
+
+During identification, it means handling living plants gently and not breaking branches or digging plants up just to get a better look.
 
 {{< drg/tip >}}
-Talk with your counselor before you commit. A branch that sounds exciting but is hard to finish in your climate or schedule is not the best choice.
+When you talk with your counselor, use real examples from your own work on this badge. Specific choices you made are more convincing than general statements about being careful.
 {{< /drg/tip >}}
 
+## Official Resources
+
+{{< drg/external-link
+    title="Leave No Trace Basics (video)"
+    url="https://vimeo.com/1115216743/63b20c0b33?share=copy"
+    description="Short overview of the core Leave No Trace ideas that help you protect habitats while observing and studying plants outdoors." >}}
+
+{{< drg/video
+    title="Leave No Trace Outdoor Ethics (video)"
+    url="https://www.youtube.com/watch?v=jXO1uY0MvmQ" >}}
+
 {{< drg/next-page
-    text="If crop production sounds like the best fit, start with Agronomy."
-    teaser="Learn how agronomists think about seedbeds, germination, crop pests, and the major crops that feed the country."
-    url="/merit-badges/plant-science/guide/req8a/" >}}
+    text="You can use Leave No Trace and the Outdoor Code when you work with plants outdoors."
+    teaser="One requirement is left: explore where plant science could take you."
+    url="/merit-badges/plant-science/guide/req9/" >}}

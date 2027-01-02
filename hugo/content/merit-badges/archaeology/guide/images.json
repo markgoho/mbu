@@ -80,7 +80,7 @@
     },
     {
       "id": "archaeologist-at-work",
-      "file": "req9.md",
+      "file": "req11.md",
       "description": "A professional archaeologist working in the field with modern technology. They use a rugged tablet displaying GIS mapping software while standing near an open excavation unit. A total station survey instrument is set up on a tripod nearby. The setting is a grassy field with a partially excavated site. The archaeologist wears field clothing — hiking boots, a hat, and a vest with pockets.",
       "width": 800,
       "height": 447,
@@ -88,7 +88,7 @@
     },
     {
       "id": "simulated-dig",
-      "file": "req10.md",
+      "file": "req9.md",
       "description": "Three Scouts working at a simulated archaeological dig site set up in a large sandbox-style area outdoors. They use trowels, brushes, and measuring tapes within a string grid system to carefully uncover planted artifacts. An adult instructor in an archaeology vest observes and guides them. Clipboards, artifact bags, and graph paper are visible. The Scouts wear clean Scout uniforms.",
       "width": 800,
       "height": 447,
@@ -96,7 +96,7 @@
     },
     {
       "id": "experimental-archaeology",
-      "file": "req11.md",
+      "file": "req10.md",
       "description": "A Scout under the guidance of an instructor carefully shaping a clay pot using the coil-building method at an outdoor worktable. Several finished examples of ancient-style pottery in various sizes sit on the table for reference. The Scout's hands are covered in clay. The setting is outdoors with a natural background. The Scout wears a work apron over a clean Scout uniform shirt.",
       "width": 800,
       "height": 447,

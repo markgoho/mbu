@@ -11,6 +11,8 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="10b" />}}
 
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one.
+
 Not every Scout who loves working with dogs wants a dog-related career. Sometimes the better fit is a hobby, sport, art form, volunteer role, or active routine that keeps dogs part of your life in a healthy and enjoyable way. This requirement is about seeing dog care as something you can keep doing long after the badge is finished.
 
 ### Think Beyond Pet Ownership

@@ -3,14 +3,13 @@ title: "Four Flag Gateway Tower"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option6"
 prev: "/merit-badges/pioneering/guide/req9-option5/"
 prev_title: "4x4 Square Climbing Tower"
 next: "/merit-badges/pioneering/guide/req9-option7/"
 next_title: "Double Tripod Chippewa Kitchen"
 ---
 
-{{< drg/requirement number="9" option="Four Flag Gateway Tower" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 A gateway tower is part structure and part camp statement. It has to look good, but it also has to stand straight, hold four flags, and survive wind and repeated camp traffic around the site.
 

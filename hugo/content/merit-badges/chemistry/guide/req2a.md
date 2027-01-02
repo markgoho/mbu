@@ -45,31 +45,23 @@ Don't put rubbing alcohol or hydrogen peroxide on a cut or scrape. The merit bad
 {{< /drg/safety-first >}}
 
 
-### Forming a Hypothesis
+### Where Each One Belongs in First Aid
 
-This requirement asks you to think about *why* soap and alcohol are used and then discuss how you might *test* your ideas. In science, a testable idea is called a **hypothesis**. Here is how to think about it:
+| | Soap and water | Rubbing alcohol |
+|---|---|---|
+| **How it works** | Lifts off oil, dirt, and germs so water can carry them away | Kills germs by breaking down their outer layer and proteins |
+| **Use it on** | Your own hands, before and after you help someone; skin around a wound | Unbroken skin, tweezers, and hard surfaces |
+| **Don't use it on** | The inside of a wound | Any cut, scrape, or burn |
 
-1. **Observe** — People have long used both soap and alcohol on cuts and scrapes, but they work differently.
-2. **Ask a question** — "Does soap remove more germs than alcohol kills?"
-3. **Form a hypothesis** — "I think soap removes more bacteria because it physically lifts them away, while alcohol only kills bacteria it directly contacts."
-4. **Design a test** — You could plan to clean one part of a countertop with soap and another part with alcohol, then compare how many germs are left on each. You only need to discuss the test. Don't grow germs at home, and never test on a real wound.
+### Get Ready to Discuss
 
-{{< drg/tip >}}
-When discussing hypotheses with your counselor, don't worry about being "right." The point of science is to make a prediction and then test it. A disproven hypothesis is still good science — it tells you something new. Come to your meeting with at least two hypotheses and ideas for how you would test each one.
-{{< /drg/tip >}}
+Be ready to tell your counselor:
 
-### The Scientific Method in Action
+- What makes soap good at **cleansing**? (Talk about its two ends.)
+- What makes alcohol good at **disinfecting**?
+- If you were about to bandage a friend's knee, where would you use each one?
 
-This requirement is really about using the **scientific method**, which is the foundation of all chemistry:
-
-1. **Observation** — Notice something interesting
-2. **Question** — Ask why or how
-3. **Hypothesis** — Propose an explanation
-4. **Experiment** — Test your hypothesis
-5. **Analysis** — Look at the results
-6. **Conclusion** — Did the data support your hypothesis?
-
-You will get to actually run experiments in the next two requirements, but forming the hypothesis first is where real science begins.
+You will see both ideas in action in the next two requirements.
 
 {{< drg/image src="images/soap-molecule-diagram.avif" alt="A diagram showing a soap molecule with its hydrophilic head and hydrophobic tail, surrounding a dirt particle in water" >}}
 

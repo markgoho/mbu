@@ -7,7 +7,7 @@ req_path: "7.a.6"
 prev: "/merit-badges/snow-sports/guide/req7a5/"
 prev_title: "Beginning Maneuvers"
 next: "/merit-badges/snow-sports/guide/req7a7/"
-next_title: "Christies"
+next_title: "Wedge Christies"
 ---
 
 {{< drg/requirement number="7a6" />}}

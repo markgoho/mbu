@@ -6,7 +6,7 @@ req_number: "2b1"
 prev: "/merit-badges/golf/guide/req2b/"
 prev_title: "Disc Golf Roadmap"
 next: "/merit-badges/golf/guide/req2b2/"
-next_title: "Disc Golf History & Inclusion"
+next_title: "The Disc Golfer's Code"
 ---
 
 {{< drg/requirement number="2b1" />}}
@@ -127,6 +127,6 @@ Arguments about rules can distract players from what is happening around them. I
 You do not need to become a tournament rules official for this badge. You do need to show that you know how disc golf stays fair: players follow the published rules, protect each other, and keep scores honestly. That same rule knowledge will matter even more when you play a full round in [Req 2b6](/merit-badges/golf/guide/req2b6/).
 
 {{< drg/next-page
-    text="With the rules in mind, step back and look at where disc golf came from and why so many people can play it."
-    teaser="See how the sport developed and why its low barriers to entry make it attractive to many different players."
+    text="You know how the rules keep disc golf fair."
+    teaser="Next, learn the PDGA's short code for playing safely and well."
     url="/merit-badges/golf/guide/req2b2/" >}}

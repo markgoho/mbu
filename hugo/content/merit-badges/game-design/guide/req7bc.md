@@ -6,7 +6,7 @@ req_number: "7b"
 prev: "/merit-badges/game-design/guide/req7a/"
 prev_title: "Write Clear Instructions"
 next: "/merit-badges/game-design/guide/req8/"
-next_title: "Choose a Professional Path"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="7" />}}
@@ -63,9 +63,9 @@ A useful reflection sentence is: “The players reacted most strongly to ____, w
 {{< /drg/tip >}}
 
 
-You have now completed the full design cycle. The last requirement lets you explore real people who teach or work in the field.
+You have now completed the full design cycle. The last requirement lets you explore where game design could take you.
 
 {{< drg/next-page
     text="You have blind tested your game, gathered fresh feedback, and reflected on what the design process taught you."
-    teaser="Next, choose a professional path and learn how game development connects to real careers and classrooms."
+    teaser="One requirement is left: explore a game career, or plan how to keep making games."
     url="/merit-badges/game-design/guide/req8/" >}}

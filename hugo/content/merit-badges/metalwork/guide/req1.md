@@ -59,9 +59,9 @@ Never cool metal by guessing. Use the shop method your counselor teaches. Some p
 
 Not every danger is easy to see. Heating metal, solder, flux, or surface coatings can release fumes. Grinding and polishing can create fine dust. Good ventilation matters, and so does using the right material. For example, some coatings and plated metals should not be heated in the same way as clean base metal. Ask before heating anything with an unknown coating. Never put galvanized (zinc-coated) steel in a forge. The hot zinc gives off fumes that can make you sick. Use only lead-free solder and lead-free pewter, because lead is poisonous.
 
-### Process-Specific Rules for Requirement 5
+### Process-Specific Rules for Requirement 4
 
-Requirement 5 asks you to choose one option, and each option adds its own safety concerns:
+Requirement 4 asks you to choose one option, and each option adds its own safety concerns:
 
 - **Sheet Metal / Tinsmith**: Remove the burrs before you do more work on a piece. Put scraps in a scrap box right away. Wear gloves and goggles with acid flux, and have good ventilation when you solder.
 - **Silversmith**: You may use pickle, an acid bath that cleans metal. Wear eye protection, an apron, and rubber gloves, and use wood or copper tongs. Work where there is good ventilation and don't breathe the fumes. **Always add acid to water, never water to acid.** Keep the tank labeled and its lid tight.

@@ -44,6 +44,24 @@ Useful additions may include:
 - A small flashlight
 - Medications only if veterinarian-approved for that dog
 
+### How Each Item Is Used
+
+Your counselor will ask what each thing in the kit is for. Practice with the real kit in front of you.
+
+| Item | How it is used |
+|---|---|
+| Gauze pads | Press on a bleeding wound, then cover it |
+| Roll gauze and self-adhering wrap | Hold a pad in place, snug but not tight |
+| Adhesive tape | Keeps the end of a bandage from coming loose. Don't stick it to fur |
+| Blunt-tip scissors | Cut gauze and tape without poking the dog |
+| Tweezers or tick tool | Pull out a splinter or a tick |
+| Gloves | Protect you and keep the wound cleaner |
+| Saline | Rinses dirt out of a wound or an eye |
+| Thermometer | Checks the dog's temperature, for the vet |
+| Muzzle | Keeps a dog in pain from biting. Never use one on a dog that is vomiting or struggling to breathe |
+| Blanket or towel | Warms the dog, or carries it |
+| Phone numbers | Get you to the vet or an emergency clinic fast |
+
 ### Keep the Kit Ready, Not Just Complete
 
 A first-aid kit is only helpful if the items are in good condition and easy to find. Replace used items, check expiration dates, and store the kit where adults can reach it quickly. If your family hikes, camps, or travels with the dog, a portable version is a smart idea too.

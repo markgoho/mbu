@@ -3,14 +3,13 @@ title: "Double A-Frame Monkey Bridge"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option1"
 prev: "/merit-badges/pioneering/guide/req9/"
 prev_title: "Choose Your Big Build"
 next: "/merit-badges/pioneering/guide/req9-option2/"
 next_title: "Single A-Frame Bridge"
 ---
 
-{{< drg/requirement number="9" option="Double A-Frame Monkey Bridge" />}}
+This is one of the structures you can choose for [requirement 9](/merit-badges/pioneering/guide/req9/).
 
 A monkey bridge is one of the classic pioneering projects because it looks exciting and teaches a lot at once. It combines elevated supports, strong anchoring, hand lines, foot lines, and real moving loads as people cross.
 

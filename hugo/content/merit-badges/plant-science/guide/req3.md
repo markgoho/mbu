@@ -14,7 +14,9 @@ next_title: "What Plants Need to Thrive"
 
 Pollination is the transfer of pollen from the male part of a flower (anther) to the female part (stigma). Without pollination, most flowering plants cannot produce seeds or fruit. While some plants rely on wind or water, the vast majority depend on animals — especially insects — to move pollen from flower to flower.
 
-## Why Honeybees Matter
+## How an Insect Helps a Plant
+
+Any pollinating insect can be part of your explanation. Honeybees are the best-known example.
 
 Honeybees are the world's most important managed pollinator. A single honeybee colony can visit millions of flowers per day, and beekeepers transport hives to farms specifically to pollinate crops. In the United States, honeybees pollinate an estimated **$15 billion** worth of crops annually, including almonds, apples, blueberries, cherries, and melons.
 
@@ -30,7 +32,7 @@ Honeybees are the world's most important managed pollinator. A single honeybee c
 Honeybees communicate the location of good flower patches to their hive mates through a "waggle dance." The angle and duration of the dance tell other bees the direction and distance to the food source — a behavior so remarkable it earned scientist Karl von Frisch a Nobel Prize in 1973.
 {{< /drg/did-you-know >}}
 
-## Other Pollinating Insects
+## More Pollinating Insects
 
 Honeybees get the most attention, but many other insects are critical pollinators:
 

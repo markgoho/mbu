@@ -1,12 +1,12 @@
 ---
-title: "Fieldwork Experience"
+title: "Sharing Archaeology"
 layout: guide
 group_title: "9. The Working Archaeologist"
 req_number: "10"
 prev: "/merit-badges/archaeology/guide/req9/"
-prev_title: "Careers in Archaeology"
+prev_title: "Fieldwork Experience"
 next: "/merit-badges/archaeology/guide/req11/"
-next_title: "Sharing Archaeology"
+next_title: "Careers in Archaeology"
 ---
 
 {{< drg/requirement number="10" />}}
@@ -15,105 +15,97 @@ next_title: "Sharing Archaeology"
 
 {{< drg/requirement number="10b" />}}
 
-This is the hands-on heart of the Archaeology merit badge. You have learned the theory — now you put it into practice by participating in real or simulated archaeological work.
+Archaeology does not end when artifacts are pulled from the ground. The final step — and one of the most important — is sharing what was learned. This requirement gives you two ways to do that: creating an exhibit for the public or using experimental archaeology to understand the past by doing.
 
-### Option A: Assist a Qualified Archaeologist
+### Option A: Prepare an Archaeological Exhibit
 
-This option gets you into the field alongside a working professional. You need at least **eight hours** of participation, which might be spread across several days or completed in one or two long sessions.
+Museum exhibits are how most people encounter archaeology. A well-designed exhibit does not just display objects — it tells a story, teaches a concept, and sparks curiosity. Helping prepare one gives you insight into how archaeologists communicate with the public.
 
-#### Finding an Opportunity
+Whichever option you choose, you must work under the supervision of a qualified archaeologist or instructor.
 
-Start looking early — archaeological projects have limited volunteer spots and often fill up months in advance. Here are places to look:
+#### What an Exhibit Needs
 
-- **Your merit badge counselor** — They may already have connections to local archaeologists.
-- **State archaeological societies** — Most states have societies that organize volunteer dig days and public archaeology events.
-- **Universities** — College archaeology departments sometimes run summer field schools or community projects that welcome volunteers.
-- **National and state parks** — Many parks have ongoing archaeological programs that accept volunteers.
-- **Museums** — Natural history and anthropology museums often need help with laboratory work, collections management, or public programs.
-
-{{< drg/tip >}}
-Laboratory analysis and public outreach count toward your eight hours just as much as digging in the dirt. If a live excavation is not available near you, ask about sorting artifacts in a lab, cataloging collections, or helping with an educational program. All of these are real archaeological work.
-{{< /drg/tip >}}
-
-#### What to Expect on Site
-
-{{< drg/safety-first >}}
-Active archaeological sites present real hazards: open pits with unstable walls, heavy equipment, sharp tools, extreme heat or cold, and uneven terrain. Follow these rules:
-
-- **Always listen to the site director.** They are responsible for everyone's safety.
-- **Wear closed-toe shoes, a hat, sunscreen, and work gloves.**
-- **Never enter an excavation unit without permission.**
-- **Stay out of deep holes.** Do not dig or stand in any pit or trench 4 feet deep or more. The walls can cave in without warning and bury you.
-- **Stay hydrated** — bring more water than you think you need.
-- **Report any injury immediately**, no matter how small.
-{{< /drg/safety-first >}}
-
-Tasks you might be assigned include:
-
-- **Excavation** — Carefully removing soil with trowels and brushes, one layer at a time.
-- **Screening** — Sifting removed soil through mesh screens to catch small artifacts.
-- **Recording** — Taking photos, making drawings, filling out forms, and logging artifact locations.
-- **Surveying** — Walking across a landscape looking for surface artifacts or features.
-- **Lab work** — Washing, sorting, labeling, and cataloging artifacts.
-
-#### What to Document
-
-Keep a field journal during your experience. After your eight hours, be ready to discuss:
-
-{{< drg/checklist title="Fieldwork Reflection" subtitle="Prepare to discuss these with your counselor" >}}
-- What was the project about? What questions were the archaeologists trying to answer?
-- What specific tasks did you do? Describe your hands-on involvement.
-- Which steps of archaeological inquiry did you observe? (Site location, survey, excavation, analysis, interpretation, preservation, information sharing)
-- What surprised you about the work?
-- What did you learn that you could not have learned from a book or classroom?
+{{< drg/checklist title="Exhibit Planning Checklist" subtitle="Key elements of a good archaeological exhibit" >}}
+- A clear theme or story. What is the exhibit about? What should visitors learn?
+- Selected artifacts or replicas that support the story.
+- Labels and panels that explain each object — what it is, where it was found, what it tells us.
+- Visual context — maps, photographs, reconstructions, or diagrams that help visitors understand the site.
+- A logical flow that guides visitors through the exhibit in a meaningful order.
+- Accessibility — text should be readable, displays should be at a reasonable height, and information should be understandable by a general audience.
 {{< /drg/checklist >}}
 
-### Option B: Simulated Archaeological Project
+Your exhibit does not have to be in a major museum. It could be a display case at your school, a table at a Scout event that is open to the public, a poster presentation at a library, or a small exhibit at a local visitor center. What matters is the thought and planning behind it.
 
-If a live dig is not available, a simulated site provides the same learning experience in a controlled setting. The project must be designed by a qualified archaeologist and approved by your counselor. It is a mock excavation with planted artifacts and features, and you work through the archaeological process from start to finish.
+{{< drg/tip >}}
+When writing exhibit labels, think about the "10-second rule." Most museum visitors spend about 10 seconds reading a label. Keep text short, use plain language, and lead with the most interesting fact. If you can capture someone's attention in 10 seconds, they will keep reading.
+{{< /drg/tip >}}
 
-#### What the Simulation Should Include
+#### Where to Find Opportunities
 
-The simulation should mimic a real excavation as closely as possible:
+- **Local museums** — Many small museums welcome volunteer help with exhibit design, artifact labeling, and display setup.
+- **Your school** — Create a display for a hallway case or classroom.
+- **Scout events** — Set up an exhibit at a camporee or merit badge fair that the public can visit. The requirement asks for a public area, so a troop meeting on its own may not count. Ask your counselor first.
+- **Libraries and community centers** — These often have display spaces available for educational exhibits.
 
-- **A prepared site** with buried artifacts and features (fire pits, wall foundations, trash deposits) placed in realistic patterns.
-- **A grid system** for mapping artifact locations.
-- **Recording materials** — graph paper, measurement tools, cameras, and artifact bags.
-- **Multiple artifact types** — pottery, stone tools, bones, charcoal, trade goods — chosen to tell a story when analyzed together.
+### Option B: Experimental Archaeology
 
-#### Key Concepts to Demonstrate
+Experimental archaeology is one of the most exciting branches of the field. Instead of just studying artifacts, you actually try to *make* them — or practice the skills that ancient people used — to understand how they were produced and what they reveal about past technology and knowledge.
 
-During the simulation, focus on these ideas:
+#### What Is Experimental Archaeology?
 
-**Spatial relationships** — Where artifacts are found relative to each other matters enormously. A grinding stone found next to a fire pit tells a different story than one found next to a burial. Record the exact position of everything.
+The basic idea is simple: if you want to understand how ancient people made a stone tool, try making one yourself. If you want to know how long it took to build a structure, build a small-scale version. The hands-on experience often reveals things that studying finished artifacts alone cannot.
 
-**Environmental effects** — Temperature, moisture, soil acidity, and biological activity all affect how artifacts survive (or don't). Metal rusts. Wood rots. Pottery breaks but the pieces survive for millennia. Discuss with your counselor how these factors change what you would expect to find at a real site.
+#### Project Ideas
 
-**Time effects** — Later activities can disturb earlier ones. A farmer plowing a field might scatter artifacts from an ancient village across the surface. Tree roots can push objects out of their original positions. Animals burrowing through the soil can mix layers together.
+Here are examples of experimental archaeology projects appropriate for Scouts (always work under the supervision of a qualified instructor):
 
-**Sharing results** — Think about how you would present your findings. Would you write a report? Create a museum display? Give a public talk? Post online? Archaeologists have a responsibility to share their work, and the format depends on the audience.
+**Pottery making** — Use traditional methods (coil building or pinch pots with natural clay) to create a vessel without a potter's wheel. Compare your results to ancient pottery.
 
-{{< drg/image src="images/simulated-dig.avif" alt="Scouts working at a simulated archaeological dig site in a sandbox-style setup, using trowels and grid systems to carefully uncover planted artifacts, with an instructor guiding them" >}}
+**Cordage and weaving** — Twist plant fibers (like dogbane, milkweed, or yucca) into cord or rope using techniques that predate written history. This skill was essential for everything from fishing nets to baskets.
 
-{{< drg/be-prepared title="What If You Cannot Find a Live Dig or Simulation?" >}}
-Talk to your counselor early. They can help you connect with local resources you might not know about. If you are in a rural area far from universities or museums, consider these alternatives:
+**Fire starting** — Use a bow drill, hand drill, or flint-and-steel to create fire the way people did for thousands of years. (This connects to your Scouting skills too.)
 
-- **Online simulated excavation programs** offered by some universities (ask your counselor first whether one meets the requirement)
-- **Partnering with a science teacher** who can help set up a simulation at school that a qualified archaeologist designs
-- **Contacting your state archaeological society** — many organize public archaeology days specifically for situations like this
-{{< /drg/be-prepared >}}
+**Flintknapping** — Under careful supervision, learn to shape stone into tools by striking flakes off a core, just as people did for millions of years. The flakes are razor sharp and the dust can scar your lungs. Work outdoors with an expert. Wear safety glasses, gloves, long pants, closed-toe shoes, and a dust mask, put a thick leather pad on your leg, and clean up every flake.
+
+**Natural dyes** — Use only plants and minerals your instructor says are safe, and never use dye pots or spoons for food again. Experiment with plants, minerals, and other natural materials to dye fabric or cordage, recreating ancient coloring techniques.
+
+**Cooking with ancient methods** — Prepare food using techniques from the past — pit roasting, stone boiling (heating rocks and dropping them into water in a container, with your instructor picking the rocks), or grinding grain with a mano and metate.
+
+{{< drg/safety-first >}}
+Some experimental archaeology projects involve sharp tools, fire, or heated materials. Never heat rocks from a river, stream, or wet ground. Water trapped inside turns to steam, and the rock can explode. Move hot rocks with metal tongs or a shovel, never by hand. Always work under qualified supervision. Wear appropriate protective equipment — safety glasses for flintknapping, gloves when handling hot stones, and closed-toe shoes for all hands-on work.
+{{< /drg/safety-first >}}
+
+#### Writing Your Report
+
+After your experiment, write a brief report. Then share it with your counselor and talk it over. Cover:
+
+{{< drg/checklist title="Experiment Report Outline" subtitle="Include these sections in your writeup" >}}
+- What skill or item did you attempt to re-create?
+- What historical or archaeological evidence guided your experiment?
+- What materials and methods did you use?
+- What happened? Describe the process and your results.
+- What worked well? What was harder than you expected?
+- What did you learn about the past from this hands-on experience?
+- How does this experiment change your understanding of the people who used this technology?
+{{< /drg/checklist >}}
+
+{{< drg/did-you-know >}}
+A team in Dover, England, built a half-size copy of a 3,500-year-old Bronze Age boat with copies of Bronze Age tools. On the first try in 2012, it began to sink. The team fixed it, tried again, and it floated. That is experimental archaeology: even a failure teaches you something about how skilled the first builders were.
+{{< /drg/did-you-know >}}
+
+{{< drg/image src="images/experimental-archaeology.avif" alt="A Scout under instructor supervision carefully shaping a clay pot using the coil method, with finished examples of ancient-style pottery visible on a worktable nearby" >}}
 
 {{< drg/external-link
-    title="Society for American Archaeology — Public Archaeology"
-    url="https://www.saa.org/about-archaeology/public-outreach"
-    description="Find public archaeology programs, volunteer opportunities, and resources for getting involved in real archaeological work." >}}
+    title="EXARC — Experimental Archaeology"
+    url="https://exarc.net/"
+    description="An international organization dedicated to archaeological open-air museums and experimental archaeology, with project ideas and resources." >}}
 
 {{< drg/external-link
-    title="Archaeological Institute of America — Fieldwork Opportunities"
-    url="https://www.archaeological.org/programs/professionals/fieldwork/afob/"
-    description="A searchable database of archaeological field schools and volunteer projects around the world." >}}
+    title="Primitive Technology YouTube Channel"
+    url="https://www.youtube.com/channel/UCAL3JXZSzSm8AlZyD3nQdBA"
+    description="A popular channel demonstrating primitive building and tool-making techniques that connect directly to experimental archaeology." >}}
 
 {{< drg/next-page
-    text="You have experienced the hands-on work of archaeology — whether at a real site or a simulation."
-    teaser="For your final requirement, choose between creating an exhibit or experimenting with skills from the past."
+    text="You have shared archaeology with others."
+    teaser="One requirement is left: explore where these skills could take you."
     url="/merit-badges/archaeology/guide/req11/" >}}

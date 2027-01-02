@@ -1,47 +1,53 @@
 ---
-title: "Where Metal Takes You"
+title: "Choose Your Craft"
 layout: "guide"
-group_title: "4. Future Pathways"
+group_title: "4. Choose Your Craft"
 req_number: "4"
 req_path: "4"
 prev: "/merit-badges/metalwork/guide/req3/"
 prev_title: "Hardening, Softening & Tempering"
 next: "/merit-badges/metalwork/guide/req4a/"
-next_title: "Metalworking Careers"
+next_title: "Sheet Metal Mechanic/Tinsmith"
 ---
 
 {{< drg/requirement number="4" />}}
 
-You must choose exactly one option from this requirement. Both paths ask you to think beyond a single project and imagine what metalworking could become in your life. One option focuses on careers. The other focuses on hobbies, clubs, and long-term personal goals.
+The first three requirements gave you the foundation — safety, metallurgy vocabulary, and hands-on work-hardening and annealing experiments. Now you get to choose a craft and put those skills to real use.
+
+You must complete exactly **one** of the four options below. Each option leads you through naming the tools of the trade, sketching your projects, and making two finished objects.
 
 ## Your Options
 
-- **[Req 4a — Metalworking Careers](/merit-badges/metalwork/guide/req4a/)**: Research three jobs that use metalworking skills, then go deeper on one. This path helps you understand training, certifications, cost, pay, and advancement.
-- **[Req 4b — Metalworking as a Hobby](/merit-badges/metalwork/guide/req4b/)**: Explore how metalworking could become a personal interest you keep doing for fun, art, repair, or making. This path helps you plan equipment, learning, community, and goals.
+- **[Req 4a — Sheet Metal Mechanic/Tinsmith](/merit-badges/metalwork/guide/req4a/)**: Work with thin sheet metal using snips, stakes, and forming tools to cut, bend, edge, solder or braze two objects — one of which must include a riveted component. You will gain practical fabrication skills used in HVAC, automotive, and architectural metalwork.
+- **[Req 4b — Silversmith](/merit-badges/metalwork/guide/req4b/)**: Work with copper sheet (or silver if you have prior experience) to saw, sink, solder, and polish two objects. You will gain the careful hand-tool skills and finishing eye that define jewelry and decorative metalwork.
+- **[Req 4c — Founder](/merit-badges/metalwork/guide/req4c/)**: Make two molds, then cast two objects in lead-free pewter: one in a mold your counselor provides and one in a mold you made. You will gain experience with pattern-making, mold assembly, and pouring molten metal — the oldest metalworking tradition.
+- **[Req 4d — Blacksmith](/merit-badges/metalwork/guide/req4d/)**: Use an anvil and forge to hot-forge two objects from low-carbon steel, using draws, bends, twists, and a hammer-riveted joint. You will gain a feel for how heat changes steel and how forged shapes develop under the hammer.
 
 ## How to Choose
 
-| Factor | Req 4a — Careers | Req 4b — Hobby |
-|---|---|---|
-| **Main question** | Could I see myself doing this for work? | Could I see myself doing this for enjoyment? |
-| **Research focus** | Training, certification, salary, job outlook | Tools, shop access, clubs, cost, practice plan |
-| **Best for Scouts who...** | Want to compare real professions | Want to keep making things on their own time |
-| **What you gain** | A clearer picture of real-world opportunities | A realistic plan for growing a lasting hobby |
+{{< drg/checklist title="Choosing Your Option" subtitle="Match the option to your interests and available resources" >}}
+- **If you like precise layout, folded seams, and practical shop-made objects:** Option 4a (Sheet Metal) is a natural fit — its tools and processes connect directly to HVAC, auto body, and fabrication trades.
+- **If you enjoy fine detail work, jewelry, and patient hand-tool craft:** Option 4b (Silversmith) rewards steady hands and careful filing and finishing.
+- **If molten metal and mold-building fascinate you:** Option 4c (Founder) is a direct look at casting — one of the oldest manufacturing methods in human history.
+- **If you like physical, heat-dependent work and seeing a bar of steel transformed under the hammer:** Option 4d (Blacksmith) gives the most visceral metalworking experience.
+- **Consider access:** Sheet metal and silversmithing tools are more likely to be available at a troop shop or community maker space. Founding and blacksmithing require a forge or foundry setup — talk to your counselor early about what facilities are available.
+{{< /drg/checklist >}}
 
-{{< drg/checklist title="Choosing Your Path" subtitle="Use these questions to decide" >}}
-- **Do I want to learn about a profession?**: Choose 4a if you are curious about jobs, schools, and career ladders.
-- **Do I want to imagine my own shop time?**: Choose 4b if you are excited by projects, clubs, and personal practice.
-- **What conversation will be stronger with my counselor?**: Pick the path that gives you real details to discuss.
-- **What fits my age right now?**: A hobby plan may feel more immediate, while career research may help you think further ahead.
-  {{< /drg/checklist >}}
+| Option | Craft | Core Processes |
+|---|---|---|
+| 4a | Sheet Metal Mechanic/Tinsmith | Cutting, bending, edging, riveting, soldering/brazing |
+| 4b | Silversmith | Sawing, sinking, soldering, cleaning, polishing |
+| 4c | Founder | Mold-making, pattern layout, pouring, casting |
+| 4d | Blacksmith | Hot-forging draws, bends, twists, hammer riveting |
+
 
 {{< drg/tip >}}
-If you are undecided, ask yourself one simple question: "Do I want my next step to be visiting a workplace or building a practice plan?" Your answer usually points to the better option.
+If you are unsure which option to pick, sketch a simple object you would like to make and ask your counselor which option best fits that object. The object you imagine often points directly to the craft that will suit you best.
 {{< /drg/tip >}}
 
-Metalworking can fit many lives. Some people use it to earn a living. Others use it to make gifts, repair equipment, build art, or relax after work. Either path is worth exploring because both teach you how metalworking connects to the real world.
+No matter which option you choose, the pattern is the same: learn the tools first, plan your objects on paper, then make them. Take your time with the sketching step — a clear sketch with dimensions will save you rework at the bench.
 
 {{< drg/next-page
-    text="Start with the career path if you want to see where shop skills can lead professionally."
-    teaser="Research jobs, training, certifications, and advancement in the world of metalworking."
+    text="You have compared all four craft options and can choose the one that fits your interests and available resources."
+    teaser="Start with Option 4a to learn the tools of the sheet metal trade."
     url="/merit-badges/metalwork/guide/req4a/" >}}

@@ -1,82 +1,34 @@
 ---
-title: "Plant Science as a Hobby"
+title: "Horticulture Roadmap"
 layout: "guide"
-group_title: "7. Careers & Hobbies"
+group_title: "7. Option B — Horticulture"
 req_number: "7b"
 req_path: "7.b"
-prev: "/merit-badges/plant-science/guide/req7a/"
-prev_title: "Exploring Plant Science Careers"
-next: "/merit-badges/plant-science/guide/req8/"
-next_title: "Choose a Plant Science Track"
+prev: "/merit-badges/plant-science/guide/req7a5e/"
+prev_title: "Soybeans and Oil Crops"
+next: "/merit-badges/plant-science/guide/req7b1/"
+next_title: "Learning by Visiting Growing Spaces"
 ---
 
-{{< drg/requirement number="7b" />}}
+{{< drg/requirement number="7" req_path="7.b" option="Horticulture" />}}
 
-Plant science is not just a career path — for millions of people it is a deeply satisfying way to spend free time, grow food, create beauty, and connect with the natural world. This option asks you to pick a plant-based hobby that genuinely interests you and research it well enough to talk about it with your counselor.
+Horticulture is the science and art of growing plants for food, beauty, and the environment. This branch takes you from a real-world field visit through vocabulary, a hands-on skill, landscape thinking, and a multi-week project—all five requirements must be completed.
 
-## Hobby Ideas to Consider
+Work through each child requirement in order. Use this page as your roadmap before opening the first detailed page.
 
-You are not limited to this list, but these are common starting points for plant-science hobbyists:
+## What You'll Complete
 
-**Home vegetable gardening** — Growing your own food is one of the most practical applications of everything in this badge: soil prep, propagation, pest management, and plant selection all apply. A 4×8-foot raised bed costs roughly $50–150 to build and fill.
+- **[Req 7b1 — Learning by Visiting Growing Spaces](/merit-badges/plant-science/guide/req7b1/)**: Visit a public garden, nursery, greenhouse, arboretum, or conservatory and report what you learned about horticulture there.
+- **[Req 7b2 — Speaking the Language of Horticulture](/merit-badges/plant-science/guide/req7b2/)**: Define 14 key horticultural terms, find your USDA hardiness zone, and list 10 climate-appropriate landscape plants with common and scientific names.
+- **[Req 7b3 — Choose a Hands-On Skill](/merit-badges/plant-science/guide/req7b3/)**: Pick ONE of four practical skills—propagation, transplanting, pruning, or planting a tree or shrub.
+- **[Req 7b4 — Smart Landscape Choices](/merit-badges/plant-science/guide/req7b4/)**: Explain why good design and right-plant-right-place principles matter, including mature size and growth rate.
+- **[Req 7b5 — Choose a Horticulture Project](/merit-badges/plant-science/guide/req7b5/)**: Complete ALL sub-requirements within ONE of four multi-step project tracks—bedding plants, fruit/berry/nut crops, woody ornamentals, or home gardening.
 
-**Native plant gardening** — Designing a landscape with native wildflowers, grasses, and shrubs supports local pollinators and requires less water and maintenance than traditional lawns. Organizations like the Native Plant Society of your state provide free plant lists, workshops, and seed swaps.
+## Timing Note
 
-**Bonsai** — The art of growing miniature trees in containers. Bonsai blends horticulture, artistic design, and patient observation. Starter trees and basic tools run $30–80; advanced trees and pots can cost hundreds of dollars. The National Bonsai and Penjing Museum in Washington, D.C. and local bonsai clubs are excellent resources.
-
-**Beekeeping** — Beekeepers work directly with one of the most important pollinators on earth. Expect to spend several hundred dollars or more on a starter hive, bees, protective equipment, and first-year supplies. You need an experienced beekeeper beside you, and you should skip this hobby if you have a severe sting allergy. Most states require registration with the state department of agriculture. The American Beekeeping Federation and local beekeeping associations offer beginner courses and mentorship.
-
-**Fairy gardening / miniature gardens** — Creating small-scale planted landscapes in containers or garden beds. Low startup cost ($20–50), highly creative, and a good introduction to container horticulture and plant selection.
-
-**Foraging** — Learning to identify and harvest wild edible and medicinal plants. Requires strong plant identification skills (directly from this badge) and knowledge of local regulations. Local foraging guides and nature centers often offer guided walks. **This hobby can kill you if you guess wrong.** Some deadly plants and mushrooms look almost the same as safe ones. Never eat any wild plant or mushroom unless an expert who is there with you has identified it and a parent agrees. A phone app or a photo is not enough.
-
-## What to Research
-
-The requirement is specific. Your counselor discussion should cover:
-
-{{< drg/checklist title="Research Checklist" subtitle="Cover these points before your counselor discussion" >}}
-- What is the hobby and why does it appeal to you?
-- What skills or knowledge would you need to get started? Is any formal training available?
-- What would it cost to begin? What are ongoing annual expenses?
-- What organizations, clubs, or online communities support this hobby?
-- What is your short-term goal — something you could accomplish in the next 3–6 months?
-- What is a realistic long-term goal — something you would like to achieve over several years?
-- How does the hobby connect to what you learned in this merit badge?
-{{< /drg/checklist >}}
-
-{{< drg/tip >}}
-The strongest discussions come from hobbies you actually want to pursue. If you already keep a garden or have been curious about beekeeping, build your research around that real interest. Your counselor will notice the difference between genuine curiosity and a quick internet search.
-{{< /drg/tip >}}
-
-## Short-Term vs. Long-Term Goals
-
-Your counselor will ask about both. Here are some examples to get you thinking:
-
-| Hobby | Short-Term Goal (3–6 months) | Long-Term Goal (2–5 years) |
-|---|---|---|
-| Vegetable garden | Grow tomatoes, peppers, and basil from seed | Produce at least 25% of family's summer vegetables |
-| Native plant garden | Plant a 4×4-foot pollinator patch with 3 species | Replace the front lawn with a certified wildlife habitat |
-| Bonsai | Style one juniper into a basic upright form | Develop a 10-year-old tree with established nebari |
-| Beekeeping | Complete a beginner course and join a local club | Manage two thriving hives and harvest honey |
-| Foraging | Confidently identify 10 local edible plants | Take a multi-day course with an expert forager |
-
-{{< drg/video
-    title="Fairy Gardens"
-    url="https://youtu.be/ZuQ6SvmYjtw?si=WVlIAlraQrSiwYHj" >}}
-
-{{< drg/video
-    title="Bonsai Tree Hobby"
-    url="https://youtu.be/ztx0fMF2rAA?si=08-Ef4YnEJsPHhvF" >}}
-
-{{< drg/video
-    title="Common Reasons for Keeping Honey Bees"
-    url="https://youtu.be/DUM3o2b7NUA?si=1aXCsEnClarmfKpK" >}}
-
----
-
-With Requirement 7 complete, you are ready for the major hands-on portion of this badge.
+Requirements 7b1 and 7b2 can be done at any time. Req 7b3 (skill) and Req 7b5 (project) both involve living plants and may span several weeks or a full growing season—start them early so you have time to observe and record results before your counselor conference.
 
 {{< drg/next-page
-    text="You have explored a plant-based hobby and can discuss your goals with your counselor."
-    teaser="Now choose your specialty — Agronomy, Horticulture, or Field Botany — for Requirement 8."
-    url="/merit-badges/plant-science/guide/req8/" >}}
+    text="Start with the field visit—it will give you real examples to draw on throughout the rest of Option B."
+    teaser="Visit a growing space and discover how professional horticulturists work."
+    url="/merit-badges/plant-science/guide/req7b1/" >}}

@@ -16,8 +16,8 @@ You must choose exactly one option from this requirement.
 
 ## Your options
 
-- **[Req 7a — Explore Robotics Careers](/merit-badges/robotics/guide/req7a/)**: Research three jobs that use robotics skills, then dig deeply into one career path.
-- **[Req 7b — Build a Robotics Hobby](/merit-badges/robotics/guide/req7b/)**: Explore how robotics skills could support a personal hobby and what it would take to grow that interest.
+- **[Req 7a — Explore Robotics Careers](/merit-badges/robotics/guide/req7a/)**: Look at jobs that use robotics skills, then research one in depth.
+- **[Req 7b — Build a Robotics Hobby](/merit-badges/robotics/guide/req7b/)**: Explore how robotics skills could support a hobby, a volunteer activity, or a healthy lifestyle, and what it would take to grow that interest.
 
 ## How to choose
 

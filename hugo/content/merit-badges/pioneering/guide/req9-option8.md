@@ -3,14 +3,13 @@ title: "Counselor-Approved Custom Structure"
 layout: guide
 group_title: "9. Full-Size Projects"
 req_number: "9"
-req_path: "9.option8"
 prev: "/merit-badges/pioneering/guide/req9-option7/"
 prev_title: "Double Tripod Chippewa Kitchen"
-next: "/merit-badges/pioneering/guide/extended-learning/"
-next_title: "Extended Learning"
+next: "/merit-badges/pioneering/guide/req10/"
+next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="9" option="Another type of structure approved in advance by your counselor" />}}
+For [requirement 9](/merit-badges/pioneering/guide/req9/), you can also build another structure, if your counselor approves it **before** you start.
 
 This option gives you the most freedom, but it also removes the safety of a pre-selected design. That means your planning has to be even better. You and your counselor need to agree on the purpose, materials, expected loads, anchor plan, and supervision before the first spar moves.
 
@@ -34,6 +33,6 @@ The best custom structures are not random. They borrow proven ideas from gadgets
 However your project turns out, the real win is learning to build safely, work as a team, and leave camp better than you found it.
 
 {{< drg/next-page
-    text="You have reached the end of the requirement pages"
-    teaser="Go beyond the badge with ideas for bigger projects, events, and organizations connected to pioneering."
-    url="/merit-badges/pioneering/guide/extended-learning/" >}}
+    text="You have planned and built a full-size structure."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/pioneering/guide/req10/" >}}

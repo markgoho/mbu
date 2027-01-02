@@ -1,45 +1,46 @@
 ---
-title: "Keep Participating"
+title: "Study a Triathlete"
 layout: "guide"
 group_title: "8. Staying Involved"
 req_number: "8a"
 req_path: "8.a"
 prev: "/merit-badges/multisport/guide/req8/"
-prev_title: "Pick Your Next Two Steps"
+prev_title: "Pick Your Next Step"
 next: "/merit-badges/multisport/guide/req8b/"
-next_title: "Study a Triathlete"
+next_title: "Enter a Sanctioned Event"
 ---
 
 {{< drg/requirement number="8a" />}}
 
-The point of this requirement is not just to name two ideas. It is to find two paths you could actually follow after the badge.
+A good athlete profile is more than a list of medals. Look at how the person entered the sport, what obstacles they faced, what strengths defined them, and what lessons a Scout could learn from their story.
 
-Good examples might include:
+You might compare athletes by asking:
 
-- joining a youth triathlon club or local training group
-- entering beginner-friendly events during the season
-- continuing with swim, bike, or run practices that support your chosen format
-- volunteering first and then racing later to learn how events work
+- How did they get started?
+- What setbacks did they overcome?
+- What skills or habits made them successful?
+- What part of their character stands out most?
 
 {{< drg/video
-    title="Participating in Multisport (video)"
-    url="https://www.youtube.com/watch?v=qt2a3m-yoy4%20" >}}
-
-{{< drg/checklist title="Pick two realistic next steps" subtitle="Questions that help you choose" >}}
-- **Can I get to the practices or events?**
-- **Do I have the gear I need already?**
-- **Would I rather join a group or keep training on my own?**
-- **Which option would keep me excited for the longest time?**
-{{< /drg/checklist >}}
+    title="Paralympic Triathlon (video)"
+    url="https://www.youtube.com/watch?v=DtVyOewaX3Y%20" >}}
 
 {{< drg/external-link
-    title="USA Triathlon"
-    url="https://www.usatriathlon.org/"
-    description="Explore the official national governing body for triathlon in the United States for youth opportunities, clubs, and event information." >}}
+    title="Olympic Triathlon (video)"
+    url="https://www.youtube.com/watch?v=r_8jcSU6kNc"
+    description="Highlights of the men's triathlon at the Paris 2024 Olympics. Opens on YouTube." >}}
 
-Next, you can learn from the story of a real athlete and think about what makes them inspiring.
+{{< drg/tip >}}
+When your counselor asks what inspires you, pick something specific. “They kept competing after injury” is stronger than “they worked hard.”
+{{< /drg/tip >}}
+
+{{< drg/external-link
+    title="World Triathlon"
+    url="https://www.triathlon.org/"
+    description="Use the official world governing body site to find athlete profiles, event results, and background information on elite and para-triathlon competition." >}}
+
 
 {{< drg/next-page
-    text="You have explored ways to stay active in multisport."
-    teaser="Next, research a triathlete and decide what their story teaches you about commitment and resilience."
+    text="You know how to research an athlete in a meaningful way."
+    teaser="Next, see what it takes to enter a real event."
     url="/merit-badges/multisport/guide/req8b/" >}}

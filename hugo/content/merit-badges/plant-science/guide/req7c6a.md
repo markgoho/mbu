@@ -1,0 +1,50 @@
+---
+title: "Tree Inventory"
+layout: "guide"
+group_title: "7. Option C — Field Botany"
+req_number: "7c6a"
+req_path: "7.c.6.a"
+prev: "/merit-badges/plant-science/guide/req7c6/"
+prev_title: "Choose a Field Botany Project"
+next: "/merit-badges/plant-science/guide/req7c6b/"
+next_title: "Transect Study"
+---
+
+{{< drg/requirement number="7c6a" />}}
+
+A tree inventory is part field survey, part identification exercise, and part record keeping. You will build a list of the trees in one defined area and document enough detail that someone else could understand what grows there.
+
+## Requirement 7c6a1
+
+{{< drg/requirement number="7c6a1" />}}
+
+Choose one area and stay consistent. Walk it carefully and make provisional identifications as you go. Look at leaves, bark, buds, branching pattern, fruit, and overall shape. In winter, twigs and buds matter more than leaves.
+
+## Official Resources
+
+{{< drg/video
+    title="How to Use Twigs to Identify Trees (video)"
+    url="https://youtu.be/X2TDSiaqfbQ?si=h0rb2-D_5zUSTcgN" >}}
+
+## Requirement 7c6a2
+
+{{< drg/inherited-requirement number="7c6a2" req_path="7.c.6.a.2" />}}
+
+Collect only what you are allowed to take, and only enough to document the tree. A labeled sample helps support your inventory later when you explain how you made your identifications.
+
+## Requirement 7c6a3
+
+{{< drg/requirement number="7c6a3" />}}
+
+Diameter at 4½ feet above ground is called **diameter at breast height**, or **DBH**. This standard measurement lets foresters and botanists compare trees consistently. Record the number of individuals for each species and note the largest example you found.
+
+## Requirement 7c6a4
+
+{{< drg/requirement number="7c6a4" />}}
+
+Teaching is part of this project. When you show other people how to use a key, slow down and explain each choice. The goal is not just to get an answer but to show how the process works.
+
+{{< drg/next-page
+    text="Tree Inventory is one way to complete Req 7c6."
+    teaser="The next option uses a long study line to compare two plant communities."
+    url="/merit-badges/plant-science/guide/req7c6b/" >}}

@@ -7,7 +7,7 @@ req_path: "6"
 prev: "/merit-badges/welding/guide/req5/"
 prev_title: "Process Selection and Setup"
 next: "/merit-badges/welding/guide/req7/"
-next_title: "Careers and the American Welding Society"
+next_title: "Careers & Hobbies"
 ---
 
 {{< drg/requirement number="6" />}}

@@ -12,7 +12,7 @@ next_title: "Double A-Frame Monkey Bridge"
 
 {{< drg/requirement number="9" />}}
 
-You must choose exactly one option for this final requirement. This is the capstone build of the badge, so your job is not just to pick the most impressive-looking structure. Pick the one your team can plan, anchor, and build safely with the time, space, materials, and skill level you actually have.
+You choose **one** structure. This is the big build of the badge, so your job is not just to pick the most impressive-looking structure. Pick the one your team can plan, anchor, and build safely with the time, space, materials, and skill level you actually have.
 
 ## Your Options
 
@@ -20,7 +20,7 @@ You must choose exactly one option for this final requirement. This is the capst
 - **[Req 9 — Single A-Frame Bridge](/merit-badges/pioneering/guide/req9-option2/)**: Build a simpler bridge design that still teaches support geometry and careful load management. You will gain bridge-building experience with less complexity than the monkey bridge.
 - **[Req 9 — Single Trestle Bridge](/merit-badges/pioneering/guide/req9-option3/)**: Focus on a strong support frame and a practical crossing. You will gain a clear understanding of how trestles, braces, and decking work together.
 - **[Req 9 — Single Lock Bridge](/merit-badges/pioneering/guide/req9-option4/)**: Build a bridge held up by two trestles that lock together in the middle. You will gain practice in precision and in keeping a narrow design stable.
-- **[Req 9 — 4x4 Square Climbing Tower](/merit-badges/pioneering/guide/req9-option5/)**: Build vertically and think hard about bracing, anchoring, and height limits. You will gain the strongest lessons in tower stability and inspection discipline.
+- **[Req 9 — 4-by-4 Square Climbing Tower](/merit-badges/pioneering/guide/req9-option5/)**: Build vertically and think hard about bracing, anchoring, and height limits. You will gain the strongest lessons in tower stability and inspection discipline.
 - **[Req 9 — Four Flag Gateway Tower](/merit-badges/pioneering/guide/req9-option6/)**: Build a camp entrance structure that combines height, appearance, and teamwork. You will gain experience creating a useful landmark while keeping the frame square and safe.
 - **[Req 9 — Double Tripod Chippewa Kitchen](/merit-badges/pioneering/guide/req9-option7/)**: Build a service structure that improves camp cooking and organization. You will gain practical experience with a project people will actually use during camp.
 - **[Req 9 — Counselor-Approved Custom Structure](/merit-badges/pioneering/guide/req9-option8/)**: Design or select another structure with your counselor's approval. You will gain the most freedom, but also the most responsibility for planning, materials, and safety review.
@@ -28,6 +28,17 @@ You must choose exactly one option for this final requirement. This is the capst
 {{< drg/safety-first >}}
 Know the height rule before you choose. If anyone will be more than 6 feet above the ground, the council's risk management committee must review the project first, and anyone whose feet are over 6 feet up must be on a top-rope belay. Go over the full list in [Req 1](/merit-badges/pioneering/guide/req1/) with your team before you build.
 {{< /drg/safety-first >}}
+
+## Plan Before You Build
+
+The requirement puts the planning first. **Before** the first spar goes up:
+
+1. Choose your design, and get approval in advance if it isn't one of the seven on the list.
+2. Gather, count, and organize all the materials.
+3. Go over the Safe Pioneering guidelines with everyone who will build.
+4. Check your plan against the height restrictions in the Guide to Safe Scouting.
+
+Then build the full-size structure.
 
 ## How to Choose
 

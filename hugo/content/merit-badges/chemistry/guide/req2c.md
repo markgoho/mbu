@@ -11,7 +11,7 @@ next_title: "The Maillard Reaction"
 
 {{< drg/requirement number="2c" />}}
 
-In Requirement 2a, you formed a hypothesis about how alcohol kills germs. Now it is time to put that hypothesis to the test with a real experiment. You will use **baker's yeast** as a stand-in for harmful microbes because yeast is safe to handle, easy to grow, and responds to alcohol in a visible way.
+In Requirement 2a, you learned how alcohol kills germs. Now it is time to see it for yourself with a real experiment. Before you start, write down what you think will happen. That prediction is your **hypothesis**. You will use **baker's yeast** as a stand-in for harmful microbes because yeast is safe to handle, easy to grow, and responds to alcohol in a visible way.
 
 ### Why Baker's Yeast?
 
@@ -83,6 +83,7 @@ When you meet with your counselor, be prepared to explain:
 - Why concentration of alcohol affected the results
 - Why alcohol that kills yeast can also harm the healthy cells in a cut or scrape
 - Whether your hypothesis was confirmed or disproven
+- How this relates to using alcohol as a **disinfectant** on skin and surfaces
 
 {{< drg/external-link
     title="American Society for Microbiology — What Food Does Yeast Like Best?"

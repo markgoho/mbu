@@ -12,6 +12,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="6a" />}}
+
 This requirement helps you connect hobby skills to real jobs. The same habits you used in this badge — planning, scale drawing, digital modeling, prototyping, testing, and explaining your choices — are valuable in many careers. Some of those careers focus on buildings, some on products, some on machines, and some on entertainment design.
 
 ## Careers You Might Explore
@@ -25,33 +33,20 @@ Here are several strong choices connected to this badge:
 - **Industrial designer** — shapes products and vehicles so they are useful, attractive, and manufacturable.
 - **Model maker or prototype technician** — builds physical versions of designs for testing, presentation, or entertainment.
 
-## What to Research
+### Research One Career
 
-Your counselor wants more than a job title. Build a short research profile that covers these categories clearly.
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-### Training and education
-
-Does the career usually require a high school diploma, technical program, associate degree, bachelor's degree, or professional license? Some design jobs require a college degree. Others can begin through technical training and strong portfolio work.
-
-### Costs
-
-Think about tuition, software training, certifications, tools, and internships. A career path is easier to understand when you know not just what training is needed, but what it may cost.
-
-### Job prospects and salary
-
-Look for whether the field is growing, stable, or competitive. Salary should be one part of the picture, not the whole picture. A job that pays well but does not fit your interests may not be satisfying.
-
-### Job duties and advancement
-
-What does the person actually do during a normal week? Do they sketch, model, revise plans, talk with clients, test prototypes, or coordinate with builders? What kinds of roles can they move into later?
-
-{{< drg/checklist title="Career Research Questions" subtitle="Bring answers to these topics for your counselor discussion" >}}
-- **What education does this career usually require?**
-- **What skills from this badge would help in that job?**
-- **What does a beginner in the field actually do?**
-- **What can someone grow into after gaining experience?**
-- **What about this career sounds exciting to you personally?**
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/video
     title="Architect - Career Spotlight — USAGov"
@@ -94,6 +89,33 @@ If you liked [Req 4a](/merit-badges/model-design-and-building/guide/req4a/), arc
     description="A clear explanation of the path to becoming a licensed architect in the United States." >}}
 
 You have reached the end of the badge requirements. Next, go beyond the badge with deeper ideas, real-world experiences, and organizations that can keep you learning.
+
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="6b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** build a model railroad, paint miniatures, or fly model aircraft with a club.
+- **Volunteer activity:** build props and sets for a school play, or models for a museum or library display.
+- **Healthy lifestyle:** fly gliders or sail model boats outdoors, or use model building as a calm break from screens.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Finish one new kit by the end of next month."
+- **Long-term:** "Design and build my own working model railroad."
 
 {{< drg/next-page
     text="You have connected modelmaking skills to real careers"

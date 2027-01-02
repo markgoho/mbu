@@ -1,5 +1,5 @@
 ---
-title: "Christies"
+title: "Wedge Christies"
 layout: "guide"
 group_title: "7. Option A — Alpine Skiing"
 req_number: "7a7"
@@ -30,7 +30,7 @@ As your skill develops, the wedge at the start gets smaller and smaller until it
 
 ## What Your Counselor Is Looking For
 
-- Five to 10 christies
+- Five to 10 **wedge** christies
 - Both skis finishing each turn in a parallel position
 - Control of speed and direction throughout
 - Smooth transitions between turns on a blue-square (moderate) slope
@@ -48,6 +48,6 @@ The key to a cleaner christie is committing your weight to the outside ski early
 ---
 
 {{< drg/next-page
-    text="You can demonstrate five to ten christies on a moderate slope."
+    text="You can demonstrate five to ten wedge christies on a moderate slope."
     teaser="Combine everything you have learned into a full controlled run from top to bottom of an intermediate slope."
     url="/merit-badges/snow-sports/guide/req7a8/" >}}
