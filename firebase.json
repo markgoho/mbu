@@ -76,6 +76,221 @@
           "type": 301
         },
         {
+          "source": "/merit-badges/energy/guide/req7a{,/}",
+          "destination": "/merit-badges/energy/guide/req5/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7b{,/}",
+          "destination": "/merit-badges/energy/guide/req5/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7c{,/}",
+          "destination": "/merit-badges/energy/guide/req5b/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7d{,/}",
+          "destination": "/merit-badges/energy/guide/req5/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7e{,/}",
+          "destination": "/merit-badges/energy/guide/req5c/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7f{,/}",
+          "destination": "/merit-badges/energy/guide/req5f/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7g{,/}",
+          "destination": "/merit-badges/energy/guide/req5h/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7h{,/}",
+          "destination": "/merit-badges/energy/guide/req5/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/energy/guide/req7i{,/}",
+          "destination": "/merit-badges/energy/guide/req5i/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/fire-safety/guide/req10a{,/}",
+          "destination": "/merit-badges/fire-safety/guide/req10/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/fire-safety/guide/req10b{,/}",
+          "destination": "/merit-badges/fire-safety/guide/req11/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/genealogy/guide/req4ab{,/}",
+          "destination": "/merit-badges/genealogy/guide/req4a/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/genealogy/guide/req4cd{,/}",
+          "destination": "/merit-badges/genealogy/guide/req4b/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/genealogy/guide/req4e{,/}",
+          "destination": "/merit-badges/genealogy/guide/req4a/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/genealogy/guide/req8abc{,/}",
+          "destination": "/merit-badges/genealogy/guide/req7/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/golf/guide/req2a7{,/}",
+          "destination": "/merit-badges/golf/guide/req3/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/golf/guide/req2b7{,/}",
+          "destination": "/merit-badges/golf/guide/req3/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/mining-in-society/guide/req5f{,/}",
+          "destination": "/merit-badges/mining-in-society/guide/req5e/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/multisport/guide/req8d{,/}",
+          "destination": "/merit-badges/multisport/guide/req8b/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/multisport/guide/req8e{,/}",
+          "destination": "/merit-badges/multisport/guide/req8c/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/oceanography/guide/req7f{,/}",
+          "destination": "/merit-badges/oceanography/guide/req8/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/radio/guide/req2a{,/}",
+          "destination": "/merit-badges/radio/guide/req3/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/radio/guide/req2b{,/}",
+          "destination": "/merit-badges/radio/guide/req2/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/snow-sports/guide/req7c-11{,/}",
+          "destination": "/merit-badges/snow-sports/guide/req7c-10/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3a{,/}",
+          "destination": "/merit-badges/theater/guide/req5e/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3b{,/}",
+          "destination": "/merit-badges/theater/guide/req5e/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3c{,/}",
+          "destination": "/merit-badges/theater/guide/req1/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3d{,/}",
+          "destination": "/merit-badges/theater/guide/req1/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3e{,/}",
+          "destination": "/merit-badges/theater/guide/req5c/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3f{,/}",
+          "destination": "/merit-badges/theater/guide/req1/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3g{,/}",
+          "destination": "/merit-badges/theater/guide/req5a/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3h{,/}",
+          "destination": "/merit-badges/theater/guide/req5a/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3i{,/}",
+          "destination": "/merit-badges/theater/guide/req5b/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/theater/guide/req3j{,/}",
+          "destination": "/merit-badges/theater/guide/req5d/",
+          "type": 301
+        },
+        {
+          "source": "/merit-badges/wilderness-survival/guide/req5e{,/}",
+          "destination": "/merit-badges/wilderness-survival/guide/req5d/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/metalwork/guide/req5([ab][1-3]|[cd][1-4]?)/?$",
+          "destination": "/merit-badges/metalwork/guide/req4:1/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/mining-in-society/guide/req7([a-d])/?$",
+          "destination": "/merit-badges/mining-in-society/guide/req8:1/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/oceanography/guide/req8(?:a|b[12]?|c)/?$",
+          "destination": "/merit-badges/oceanography/guide/req9/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/plant-science/guide/req8([abc][0-9a-e]*)/?$",
+          "destination": "/merit-badges/plant-science/guide/req7:1/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/radio/guide/req8([a-e][1-6]?)/?$",
+          "destination": "/merit-badges/radio/guide/req9:1/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/safety/guide/req9([ab])/?$",
+          "destination": "/merit-badges/safety/guide/req11:1/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/search-and-rescue/guide/req6([a-e])/?$",
+          "destination": "/merit-badges/search-and-rescue/guide/req8:1/",
+          "type": 301
+        },
+        {
+          "regex": "^/merit-badges/veterinary-medicine/guide/req7[a-e]/?$",
+          "destination": "/merit-badges/veterinary-medicine/guide/req7/",
+          "type": 301
+        },
+        {
           "source": "/contact-us{,/**}",
           "destination": "/",
           "type": 301
