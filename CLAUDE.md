@@ -112,7 +112,7 @@ Guides for Eagle-required badges, and Cybersecurity, are free and live here. Eve
 
 ### Editions of the requirements
 
-The site keeps earlier editions of a badge's requirements beside the current one. Before you bring in a new year's requirements or change those pages, read `docs/agents/requirement-editions.md`. Many guides still cover the 2026 edition (`hugo/data/guide-requirements/`). Before you update such a guide, read `docs/agents/guide-requirements.md`.
+The site keeps earlier editions of a badge's requirements beside the current one. Before you bring in a new year's requirements or change those pages, read `docs/agents/requirement-editions.md`. A guide that still covers an earlier edition has a file in `hugo/data/guide-requirements/` (none since January 2027). Before you update such a guide, read `docs/agents/guide-requirements.md`.
 
 ### Counselor personas
 
