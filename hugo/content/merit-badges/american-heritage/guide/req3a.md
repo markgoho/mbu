@@ -6,7 +6,7 @@ req_number: "3a"
 prev: "/merit-badges/american-heritage/guide/req2/"
 prev_title: "American Leaders & Change-Makers"
 next: "/merit-badges/american-heritage/guide/req3b/"
-next_title: "National Symbols"
+next_title: "Comparing Two Sources"
 ---
 
 {{< drg/requirement number="3a" />}}
@@ -88,9 +88,9 @@ When you discuss your topic, be prepared to:
 
 ---
 
-Next up: the symbols that represent America — and the stories behind them.
+Next up: how to tell whether a source is giving you the whole story.
 
 {{< drg/next-page
     text="You have explored how today's events connect to America's past."
-    teaser="Learn the stories behind the flag, the anthem, the Great Seal, and other national symbols."
+    teaser="Put two sources side by side, check the facts, and spot the bias."
     url="/merit-badges/american-heritage/guide/req3b/" >}}

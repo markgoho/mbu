@@ -11,7 +11,7 @@ next_title: "Heritage Careers"
 
 {{< drg/requirement number="5" />}}
 
-**Choose ONE of the three options below.** Each one uses a different type of media — film, books, or music — as a lens for understanding American heritage. Pick the one that fits your interests.
+**Choose ONE of the four options below.** Three of them use film, books, or music as a lens for understanding American heritage. In the fourth, you make something yourself. Pick the one that fits your interests.
 
 ---
 
@@ -136,9 +136,45 @@ For each of your five songs, be ready to tell your counselor:
 
 ---
 
+## Option D: Create Your Own Project
+
+{{< drg/requirement number="5d" />}}
+
+This option has three parts: make the project, share it with your patrol or troop **and** your counselor, and explain how it connects to American traditions or values.
+
+### Choosing a Story
+
+Your project reflects a local, family, or national story. Start with one you already care about:
+
+- **Local:** how your town got its name, or the day the mill closed
+- **Family:** a recipe, a uniform, or a tool that has been passed down
+- **National:** a person or an event you learned about in this badge
+
+### Choosing a Form
+
+| Form | Keep it doable |
+|---|---|
+| **Poster** | One big picture, a title, and a few short captions |
+| **Photo essay** | Six to ten photographs in an order that tells the story |
+| **Short video** | Two or three minutes, planned before you film |
+| **Podcast** | One interview, with an introduction and an ending |
+| **Artwork** | A drawing, carving, quilt square, or song, with a card that explains it |
+
+Other forms can work too. The requirement says "such as."
+
+{{< drg/safety-first >}}
+Ask permission before you photograph or record someone, and again before you share it. Talk with your parent or guardian before you post anything online. Use your own pictures and music, or ones you are allowed to use.
+{{< /drg/safety-first >}}
+
+### Explaining the Connection
+
+Finish this sentence before you present: "This story shows ___, which Americans have cared about since ___." It might be fairness, hard work, freedom of religion, helping neighbors, or a tradition such as a parade or a holiday meal.
+
+---
+
 You have explored American heritage through media. One more requirement to go — your future in heritage.
 
 {{< drg/next-page
-    text="You have experienced American heritage through film, books, or music."
-    teaser="Discover career opportunities in heritage preservation and related fields."
+    text="You have experienced American heritage through film, books, music, or a project of your own."
+    teaser="Explore a heritage career, or plan a way to keep history in your life."
     url="/merit-badges/american-heritage/guide/req6/" >}}
