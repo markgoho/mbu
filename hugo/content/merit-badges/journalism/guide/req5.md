@@ -11,9 +11,17 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="5" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="5a" />}}
+
 Journalism skills reach far beyond one job title. People who gather facts, verify claims, interview sources, tell stories clearly, and communicate to the public work in many different settings.
 
-## Three Career Paths to Consider
+## Career Paths to Consider
 
 ### Reporter or Correspondent
 
@@ -29,29 +37,20 @@ Editors and producers shape coverage behind the scenes. They assign stories, imp
 
 Other related roles include fact-checker, audience engagement editor, data journalist, documentary producer, public media host, and communications specialist.
 
-## How to Research One Career Well
+### Research One Career
 
-Pick one career and build a clear profile of it. Try to answer each part of the requirement with evidence from reliable sources:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- **Training and education:** Is a college degree common? What subjects help most? Are internships important?
-- **Certification requirements:** Many journalism jobs do not require a license, but technical or specialized fields may value certain training.
-- **Experience:** What entry-level work helps you get started?
-- **Expenses:** Think about college, equipment, software, transportation, or unpaid internship time.
-- **Employment outlook:** Is the field growing, shrinking, or changing shape?
-- **Starting salary and advancement:** What does a beginner earn, and what higher roles can come later?
-
-{{< drg/checklist title="Questions for Your Career Research" subtitle="Use these to organize your notes before meeting your counselor" >}}
-
-- **What does a typical day look like?**
-- **Which skills matter most?**
-- **What is challenging about the job?**
-- **What is exciting or meaningful about it?**
-- **Would I enjoy the pace, pressure, and type of work?**
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-Do not choose only by salary. A career may sound impressive on paper but still be a poor fit if you dislike the daily work, deadlines, travel, or public exposure that come with it.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/external-link
     title="U.S. Bureau of Labor Statistics — Media and Communication Occupations"
@@ -67,7 +66,36 @@ Do not choose only by salary. A career may sound impressive on paper but still b
     title="Career Pathways Week Three—Journalism — Cawley Career Education Center"
     url="https://www.youtube.com/watch?v=SM3q_4bVERI" >}}
 
-By the end of this requirement, you should be able to tell your counselor not only what a journalism-related job involves, but also whether it matches your own interests and strengths.
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="5b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** write for a school paper, start a podcast, or keep a photo blog.
+- **Volunteer activity:** write the newsletter for your unit or a local charity, or record the stories of older neighbors.
+- **Healthy lifestyle:** keep a journal. Many people find that writing helps them think clearly and handle stress.
+
+You only need one.
+
+{{< drg/safety-first >}}
+Get a parent or guardian's permission before you post anything online. Leave out your full name, address, school, and daily schedule, and ask before you publish someone's picture or story.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Publish one story in my school paper this semester."
+- **Long-term:** "Start a podcast about my town and make 20 episodes."
 
 {{< drg/next-page
     text="You have explored journalism career paths and know how to research one in depth."

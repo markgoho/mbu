@@ -11,11 +11,19 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="5" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="5a" />}}
+
 Landscape architecture is not just one job. It is a family of careers built around design, plants, land, public space, construction, and environmental problem-solving. If you liked visiting sites, studying circulation, choosing plants, and redesigning outdoor areas in this badge, you have already tried some of the core skills these careers use.
 
-## Three Career Paths to Start With
+## Career Paths to Start With
 
-You need to identify three opportunities, so begin with a spread of careers that use similar thinking in different ways.
+Begin with a few careers that use similar thinking in different ways.
 
 ### 1. Landscape Architect
 
@@ -33,14 +41,20 @@ Some careers focus less on drawing plans and more on bringing landscapes to life
     title="Career Connections: Landscape Architect (video)"
     url="https://youtu.be/vVRUsQ8WrW8?si=miQ1-ySUPKVHHO8s" >}}
 
-{{< drg/checklist title="Compare Three Career Options" subtitle="Use these categories to organize your research" >}}
-- **Main work**: What does the person actually do during a normal week?
-- **Training**: What education, apprenticeships, or certifications are needed?
-- **Work setting**: Office, field, nursery, design firm, government agency, or mixed?
-- **Costs to enter**: Tuition, training, equipment, testing, or licensing fees
-- **Advancement**: Can this role lead to leadership, specialization, or owning a business?
-- **What appeals to you**: Which parts of the work sound energizing or satisfying?
+### Research One Career
+
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/image src="images/career-pathway-overview.avif" alt="Visual comparison of three landscape-related career paths with distinct work settings and task types" >}}
 
@@ -68,10 +82,6 @@ The cost of entering the field may include college tuition, software, field tool
 
 A landscape architect might start by helping with drafting, planting plans, and site analysis. Later, they may lead projects, specialize in parks or ecological restoration, manage teams, or start a firm.
 
-{{< drg/tip >}}
-The requirement asks for the **starting** salary, not only the average. The U.S. Bureau of Labor Statistics says half of landscape architects earned more than $79,870 in May 2025, and beginners usually earn less. When researching salary and job outlook, use current sources and pay attention to location. A public-sector job, a private design firm, and a specialized restoration practice may all have different pay ranges and advancement paths.
-{{< /drg/tip >}}
-
 ## Questions That Make Your Research Better
 
 Do not stop at basic facts. Try to learn what the career actually feels like.
@@ -94,19 +104,6 @@ Ask yourself which parts of this badge you enjoyed most:
 You do not have to decide your future now. You only need to notice what kinds of problems you like solving.
 {{< /drg/be-prepared >}}
 
-## How to Share What You Learned
-
-A good discussion with your counselor will cover more than one job title. Be ready to explain:
-
-- the three opportunities you identified
-- which one you researched most deeply
-- what training or education it requires
-- how much time and money it may take to enter
-- what the career outlook looks like
-- whether you can imagine yourself doing that kind of work
-
-This is also a good place to reflect on the badge as a whole. In [Req 1](/merit-badges/landscape-architecture/guide/req1/), you studied a completed project. In [Req 4](/merit-badges/landscape-architecture/guide/req4/), you created your own redesign. Those are exactly the kinds of observation and problem-solving skills professionals use.
-
 {{< drg/did-you-know >}}
 Landscape architects often work in teams with civil engineers, architects, ecologists, planners, artists, and construction professionals. The job sits at the meeting point of many different fields.
 {{< /drg/did-you-know >}}
@@ -116,7 +113,32 @@ Landscape architects often work in teams with civil engineers, architects, ecolo
     url="https://www.asla.org/become-a-la"
     description="Information on education, licensing, and career paths in landscape architecture. A strong starting point for career research." >}}
 
-You have finished the requirements of the badge, but there is still more to explore. The next page looks beyond the badge at advanced ideas, experiences, and organizations in the field.
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="5b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** design and plant a garden at home, or draw park designs for fun.
+- **Volunteer activity:** help plan or plant a school yard, rain garden, or pocket park.
+- **Healthy lifestyle:** walk in a different park each week, and notice what makes people stay.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Plan and plant one bed in our yard this spring."
+- **Long-term:** "Help my town turn an empty lot into a small park."
 
 {{< drg/next-page
     text="You have explored careers that turn outdoor problem-solving into real work."

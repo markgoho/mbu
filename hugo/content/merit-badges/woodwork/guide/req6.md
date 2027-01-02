@@ -153,16 +153,16 @@ When chiseling hinge mortises, always chisel toward the center of the mortise, n
 
 {{< drg/requirement number="6e" />}}
 
-This option combines your woodworking skills with service to others. You can help make wooden toys for children, or you can help with a woodworking project for a charitable organization. Get your counselor's approval for the project before you start.
+This option combines your woodworking skills with service to others. You help carry out a woodworking service project, such as toys for a children's charity or benches for a park. Get your counselor's approval for the project before you start.
 
-### Toy-Building Tips
+### If Your Project Is Toys
 
 - Choose simple, safe designs with no small parts (choking hazard for young children).
 - Sand all surfaces and edges until they are completely smooth — no splinters or sharp corners.
 - Use non-toxic finishes only (food-safe mineral oil, beeswax, or non-toxic paint).
 - Classic toy designs include: cars and trucks, pull toys, building blocks, puzzles, and animal figures.
 
-### Other Service Project Ideas
+### More Service Project Ideas
 
 - Build shelving or storage for a food bank or clothing closet
 - Construct raised garden beds for a community garden

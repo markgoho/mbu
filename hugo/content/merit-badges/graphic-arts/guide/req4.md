@@ -23,8 +23,8 @@ You must choose exactly one option. The best choice is not the fanciest machine.
 ## Your Options
 
 - **[Req 4a — Offset Lithography Run](/merit-badges/graphic-arts/guide/req4a/)**: Learn how a plate-based press handles paper jobs with precision and consistency. This option helps you understand commercial print workflow and why setup matters so much.
-- **[Req 4b — Screen Printing Run](/merit-badges/graphic-arts/guide/req4b/)**: Create a stencil, prepare a screen, and print a smaller run with bold ink transfer. This option is great if your design works well on shirts, posters, or other specialty surfaces.
-- **[Req 4c — Digital Printing Run](/merit-badges/graphic-arts/guide/req4c/)**: Send a digital layout straight to a press or printer and produce 50 copies. This option is usually the most accessible and teaches modern short-run workflow.
+- **[Req 4b — Screen Printing Run](/merit-badges/graphic-arts/guide/req4b/)**: Create a stencil, prepare a screen, and print with bold ink transfer. This option is great if your design works well on shirts, posters, or other specialty surfaces.
+- **[Req 4c — Digital Printing Run](/merit-badges/graphic-arts/guide/req4c/)**: Send a digital layout straight to a press or printer and print two copies. This option is usually the most accessible and teaches modern short-run workflow.
 - **[Req 4d — Relief Printing Run](/merit-badges/graphic-arts/guide/req4d/)**: Print from a raised image surface such as type or a carved plate. This option teaches the physical roots of printing and shows how pressure and surface create the final image.
 
 ## How to Choose

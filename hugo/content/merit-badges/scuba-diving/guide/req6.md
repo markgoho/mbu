@@ -12,9 +12,17 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6" />}}
 
-This requirement asks you to look past the fun part of diving and see the work behind it. Scuba careers are broader than many Scouts expect. Some professionals teach new divers. Some protect reefs. Some use diving as one tool inside a much bigger science, safety, or industrial job.
+You choose **one** of these two options. Each one ends with a talk with your counselor.
 
-## Three strong career paths to compare
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="6a" />}}
+
+Look past the fun part of diving and see the work behind it. Scuba careers are broader than many Scouts expect. Some professionals teach new divers. Some protect reefs. Some use diving as one tool inside a much bigger science, safety, or industrial job.
+
+## Career paths to compare
 
 ### Dive instructor
 
@@ -53,22 +61,20 @@ Typical preparation includes:
     title="5 SCUBA Jobs that can take you anywhere in the world 🌎 // SCUBA diving careers — Ocean Scholar"
     url="https://www.youtube.com/watch?v=DmKPYSH0gOA" >}}
 
-{{< drg/checklist title="What to bring to your counselor discussion" subtitle="Research details that make your answer stronger" >}}
-- **Three different careers** with a clear sentence about what each person actually does.
-- **Education needed** such as certifications, college programs, or specialized schools.
-- **Training and experience** beyond the minimum starting point.
-- **Your personal reaction** to one path: what attracts you, what sounds hard, and why it might fit you.
+### Research One Career
+
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-## How to choose one career for deeper research
-
-Pick a career that lets you say something real. “It sounds cool” is a weak reason. A stronger reason sounds like this: maybe you like teaching and helping nervous beginners succeed, or maybe you enjoy biology and want work that combines science with field time. Maybe you prefer the precision and teamwork of inspection or rescue operations.
-
-Your counselor will usually be more interested in a thoughtful answer than in the most dramatic career.
-
-{{< drg/tip >}}
-If possible, talk to a real diver or instructor, even briefly. Ask what a normal day looks like, what training took the longest, and what beginners misunderstand about the job.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/be-prepared title="You are interested in a scuba career but not sure where to start" >}}
 - **Start with the kind of work you enjoy.** Teaching, science, mechanics, rescue, travel, or photography each point in different directions.
@@ -82,19 +88,36 @@ If possible, talk to a real diver or instructor, even briefly. Ask what a normal
     url="https://www.redcross.org/volunteer/volunteer-opportunities.html"
     description="A reminder that many safety and service careers start with volunteering, training, and helping in organized programs." >}}
 
-## Explaining why a profession interests you
+---
 
-This final part is about self-knowledge. If a profession interests you, explain what part connects with you:
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
 
-- teaching people and building confidence
-- working outside instead of at a desk
-- protecting wildlife and habitats
-- solving technical problems with equipment and procedures
-- serving people in emergencies
+{{< drg/requirement number="6b" />}}
 
-You do not need to commit to a career right now. You only need to show that you can connect the profession's training and responsibilities to your own interests.
+Think about how your skills could be part of your life after this badge.
 
-You have now covered safety, water readiness, diver responsibility, certification, ecosystems, and careers. The extended learning page will show you where scuba can take you next.
+- **Hobby:** dive or snorkel with a club, or take up underwater photography.
+- **Volunteer activity:** join a beach or underwater cleanup, or count fish for a science project.
+- **Healthy lifestyle:** swim regularly to stay fit for diving.
+
+You only need one.
+
+{{< drg/safety-first >}}
+Dive only within your certification, with a buddy, and with your parent or guardian's permission. If you take a break from diving, take a refresher before you go again.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Log five more dives with my buddy this year."
+- **Long-term:** "Earn an advanced certification and dive on a coral reef."
 
 {{< drg/next-page
     text="You have connected scuba skills to real jobs and real training paths."

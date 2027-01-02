@@ -17,7 +17,7 @@ Digital printing is probably the option most people use without even realizing i
 
 Unlike offset printing, digital printing does not require a traditional metal plate. The file goes directly from the computer to the machine. That means setup is faster, short runs are easier, and last-minute edits are much less painful.
 
-This option is a great fit for designs that need 50 copies, quick turnaround, and clean paper output. It also connects directly to the digital image concepts you studied in [Req 2 — Images, Halftones, and Digital Files](/merit-badges/graphic-arts/guide/req2/).
+This option is a great fit for designs that need a small run, quick turnaround, and clean paper output. It also connects directly to the digital image concepts you studied in [Req 2 — Images, Halftones, and Digital Files](/merit-badges/graphic-arts/guide/req2/).
 
 ## Your Workflow
 
@@ -27,7 +27,7 @@ This option is a great fit for designs that need 50 copies, quick turnaround, an
 - **Check the file**: Confirm page size, margins, image quality, and readability.
 - **Send it to the machine**: Download or transfer the file to the printer or press.
 - **Print a proof**: Review one or two copies before the full run.
-- **Produce 50 copies**: Run the job once the proof looks correct.
+- **Print two copies**: Run the job once the proof looks correct.
   {{< /drg/checklist >}}
 
 If your counselor does not have a direct electronic interface, the requirement still lets you print a paper copy of the layout and scan it into the system. That is a useful reminder that production workflows can vary from one shop to another.
@@ -70,7 +70,7 @@ Your flyer looked bright and balanced on the monitor, but the printed proof feel
 
 - **Step one**: Compare the proof to the original file and identify the biggest readability issue.
 - **Step two**: Adjust contrast, size, or spacing instead of hoping the next run fixes itself.
-- **Step three**: Print one more proof before running all 50 copies.
+- **Step three**: Print one more proof before you print your final copies.
 - **Step four**: Keep the final file and a printed sample for your counselor discussion.
   {{< /drg/be-prepared >}}
 

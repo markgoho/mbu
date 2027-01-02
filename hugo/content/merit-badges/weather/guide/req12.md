@@ -12,6 +12,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="12" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="12a" />}}
+
 Meteorology is much bigger than standing in front of a green screen and pointing at a map. The Weather merit badge pamphlet describes careers in research, teaching, forecasting, television, government service, and military operations. This requirement is your chance to see which part of the field sounds most interesting to you.
 
 ## Career paths you might research
@@ -54,27 +62,20 @@ The pamphlet says that meteorologists need a strong foundation in science and ma
 
 Broadcast work may add another need: strong communication skills. Research careers may require graduate school. Shift-based forecasting jobs may require nights, weekends, and extra hours during emergencies.
 
-## What to research for one career
+### Research One Career
 
-Your counselor will want more than a job title. Pick one career and gather details in these categories:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- training and education needed
-- cost of that education
-- job outlook or job prospects
-- salary range
-- typical job duties
-- chances for career advancement
-
-{{< drg/checklist title="Career research checklist" subtitle="Use these categories to organize your notes" >}}
-
-- **What does this person do day to day?**
-- **What degree or training is required?**
-- **How long does that path usually take?**
-- **What might it cost?**
-- **What are entry-level opportunities like?**
-- **How can someone advance in the field?**
-- **What part of the job sounds interesting to you?**
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ## Good research methods
 
@@ -106,7 +107,34 @@ Maybe you like:
 
 The more specific your answer is, the more real your discussion will feel.
 
-You have now completed the numbered requirements. The Extended Learning page will show you where weather curiosity can lead next—through experiences, organizations, and deeper topics.
+---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="12b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** run a home weather station, or photograph clouds and storms from a safe place.
+- **Volunteer activity:** report rain, hail, and snow for the CoCoRaHS network, or become a trained storm spotter when you are old enough.
+- **Healthy lifestyle:** plan regular outdoor exercise around heat, cold, air quality, and sun.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Record the rain at my house every day for three months."
+- **Long-term:** "Take the National Weather Service storm spotter class with my family."
+
+{{< drg/external-link title="CoCoRaHS" url="https://www.cocorahs.org/" description="A volunteer network of people who measure rain, hail, and snow where they live." >}}
 
 {{< drg/next-page
     text="Finish the guide with ideas for going beyond the badge."

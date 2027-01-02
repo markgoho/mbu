@@ -37,7 +37,7 @@ The requirement asks you to create your layout in electronic form and send it to
 - **Set type or make the plate**: Build the raised image surface your counselor approves.
 - **Lock up the form**: Secure the type or plate so nothing shifts while printing.
 - **Ink and test**: Print trial sheets and adjust pressure or alignment.
-- **Complete 50 copies**: Once the result is clear and repeatable, run the full job.
+- **Print two copies**: Once the result is clear and repeatable, print your final copies.
   {{< /drg/checklist >}}
 
 ## Why Lock-Up Matters
@@ -69,7 +69,7 @@ A strong relief print usually has:
 Some relief prints, especially artistic ones, may include slight variation. That does not always mean the print is bad. It may be part of the character of the process. Your counselor can help you tell the difference between acceptable handmade variation and poor setup.
 
 {{< drg/tip >}}
-If your design uses text, remember that relief printing can make you think backward or in reverse depending on the plate-making method. Double-check orientation before running the full set of copies.
+If your design uses text, remember that relief printing can make you think backward or in reverse depending on the plate-making method. Double-check orientation before you print your final copies.
 {{< /drg/tip >}}
 
 ## Why This Option Matters

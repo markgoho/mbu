@@ -11,21 +11,15 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-Woodworking is not just a hobby — it is a career path with real demand, good pay, and deep personal satisfaction. Talking with a professional gives you a window into what working with wood every day actually looks like.
+You choose **one** of these two options. Each one ends with a talk with your counselor.
 
-## Finding Someone to Talk To
+---
 
-You need to find a cabinetmaker or finish carpenter willing to spend some time with you. Here are some ways to find one:
+## Option A: Explore Careers
 
-- **Ask your merit badge counselor** — they may know someone personally.
-- **Search online** for local custom cabinet shops, furniture makers, or millwork companies.
-- **Visit a local lumberyard or hardwood dealer** and ask who they sell to.
-- **Check with your school** — shop teachers often have industry contacts.
-- **Look for woodworking guilds or clubs** in your area — members are usually happy to talk with a young person interested in the craft.
+{{< drg/requirement number="7a" />}}
 
-{{< drg/tip >}}
-When you reach out, introduce yourself as a Scout working on the Woodwork merit badge. Explain that you need to interview a professional woodworker about their career. Most craftspeople are proud of their work and happy to share their experience. Ask if you can visit their shop. Have a parent or guardian help you set it up, and bring an adult with you.
-{{< /drg/tip >}}
+Woodworking is not just a hobby — it is a career path with real demand, good pay, and deep personal satisfaction. You can research one of those careers, or plan how to keep woodworking in your life.
 
 ## Career Paths in Woodworking
 
@@ -59,9 +53,24 @@ Teaching woodworking — at schools, community colleges, maker spaces, or privat
 
 {{< drg/image src="images/cabinetmaker-workshop.avif" alt="A professional cabinetmaker in a well-equipped workshop examining a custom cabinet door, with large stationary power tools, organized lumber racks, and finished cabinet components visible in the background" >}}
 
-## Questions to Ask
+## Research One Career
 
-When you meet with a cabinetmaker or finish carpenter, use these questions as a starting point:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
+
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
+{{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
+
+## If You Interview Someone
+
+Your counselor, a shop teacher, a lumberyard, or a woodworking club may know a professional who would talk with you. Go with your parent or guardian, or have them on the call. These questions are a starting point:
 
 {{< drg/checklist title="Interview Questions" subtitle="Topics to cover in your conversation" >}}
 - How did you get started in woodworking? What was your training path?
@@ -107,6 +116,35 @@ The United Brotherhood of Carpenters, founded in 1881, is one of the oldest trad
     description="Official career outlook data including pay, job growth projections, and education requirements for woodworking careers." >}}
 
 ---
+
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="7b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** build furniture, turn bowls, carve, or make toys and gifts.
+- **Volunteer activity:** build beds, benches, or birdhouses for a charity, school, or park.
+- **Healthy lifestyle:** spend regular time in the shop, working with your hands and away from screens.
+
+You only need one.
+
+{{< drg/safety-first >}}
+Keep the habits from this badge: eye protection, sharp tools used safely, and an adult nearby when you use them.
+{{< /drg/safety-first >}}
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Build a small bookshelf this month."
+- **Long-term:** "Set up my own hand-tool workbench and build a table."
 
 {{< drg/next-page
     text="You have explored woodworking as a career"

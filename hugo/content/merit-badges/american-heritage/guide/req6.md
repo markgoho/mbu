@@ -11,6 +11,14 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6" />}}
 
+You choose **one** of these two options. Each one ends with a talk with your counselor.
+
+---
+
+## Option A: Explore Careers
+
+{{< drg/requirement number="6a" />}}
+
 ## Careers in American Heritage
 
 If you have enjoyed working on this merit badge, you might be surprised to learn how many careers involve preserving, interpreting, and sharing American heritage. These jobs exist in government, museums, universities, nonprofits, and the private sector — and they combine a love of history with real-world skills.
@@ -84,26 +92,47 @@ Teachers, professors, and researchers keep the study of American heritage alive 
 
 **Education:** Teaching requires a bachelor's degree and teaching certification. University positions typically require a Ph.D.
 
-## Preparing for a Heritage Career
+### Research One Career
 
-No matter which career interests you, here are steps you can take right now:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Getting Started" subtitle="Steps you can take now to explore heritage careers" >}}
-- Volunteer at a local museum, historical society, or library.
-- Visit National Park Service sites and talk to rangers about their work.
-- Take history, art history, and social studies courses in school.
-- Participate in your community's historic preservation efforts.
-- Start a personal history project — document your family, neighborhood, or school.
-- Look into summer programs, internships, and camps focused on history or archaeology.
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
 
-{{< drg/tip >}}
-Many National Park Service sites offer volunteer and internship programs for young people. The NPS Youth Programs page is a great place to start.
-{{< /drg/tip >}}
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ---
 
-Congratulations — you have worked through all six requirements. Let's wrap up with some ways to go even further.
+## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
+
+{{< drg/requirement number="6b" />}}
+
+Think about how your skills could be part of your life after this badge.
+
+- **Hobby:** trace your family history, collect old postcards or coins, or visit historic sites.
+- **Volunteer activity:** help at a local museum, historical society, or cemetery cleanup.
+- **Healthy lifestyle:** walk or bike historic trails and battlefields.
+
+You only need one.
+
+### What to Find Out
+
+- **Training:** What would you need to learn? Is there a class or a club?
+- **Expenses:** What would it cost to start, and each year?
+- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
+
+### Set Your Goals
+
+Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
+
+- **Short-term:** "Visit three historic sites near me this summer."
+- **Long-term:** "Become a junior guide or docent at our local museum."
 
 {{< drg/next-page
     text="You have explored careers in American heritage."

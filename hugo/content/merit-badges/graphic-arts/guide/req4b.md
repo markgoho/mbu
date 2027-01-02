@@ -28,7 +28,7 @@ This process works best with strong shapes, limited colors, and designs that do 
 - **Prepare the screen**: Get the screen ready yourself, with your counselor's help. That may mean cleaning and coating a screen you bought, or stretching your own mesh on a frame.
 - **Attach the stencil and mask the screen**: Block any areas where stray ink could leak.
 - **Register the material**: Keep each shirt, page, or surface in the same position.
-- **Print the run**: Apply ink consistently and produce at least 20 copies.
+- **Print the run**: Apply ink consistently and produce at least two good copies. You may print more.
   {{< /drg/checklist >}}
 
 ## Why Masking and Registration Matter
@@ -70,7 +70,7 @@ The first few copies look sharp, but then edges begin to blur and small ink spot
 
 ## What You Should Be Ready to Explain
 
-Your counselor will want more than proof that you made 20 copies. Be prepared to explain why your design fit screen printing, how the stencil controlled the image, and what steps mattered most for consistency.
+Your counselor will want more than proof that you made the copies. Be prepared to explain why your design fit screen printing, how the stencil controlled the image, and what steps mattered most for consistency.
 
 Screen printing is a great choice when you want bold graphics, strong color, and a physical connection to the printing process. If you want a more computer-driven workflow, the next option shows how digital printing handles short-run production.
 
