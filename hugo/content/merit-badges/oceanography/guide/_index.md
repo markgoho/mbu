@@ -61,5 +61,5 @@ You will meet each of these branches in its own requirement. First comes the par
 
 {{< drg/next-page
     text="You have the big-picture view of what oceanography includes."
-    teaser="Start by naming the four branches of oceanography and explaining why the oceans matter so much to people."
+    teaser="Start with safety, because every good ocean trip begins there."
     url="/merit-badges/oceanography/guide/req1/" >}}
