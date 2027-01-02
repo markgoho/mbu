@@ -1,123 +1,57 @@
 ---
-title: "Mime & Pantomime"
-layout: guide
-group_title: "4. The Art of Silence"
+title: "Watch a Musical"
+layout: "guide"
+group_title: "Be the Audience"
 req_number: "4"
-prev: "/merit-badges/theater/guide/req3j/"
-prev_title: "Musical Direction"
+req_path: "4"
+prev: "/merit-badges/theater/guide/req3/"
+prev_title: "Watch a Play"
 next: "/merit-badges/theater/guide/req5/"
-next_title: "Theater Terminology"
+next_title: "Choose Your Role"
 ---
 
 {{< drg/requirement number="4" />}}
 
-Mime and pantomime are the art of telling a story using only your body — no words, no props, no set. Everything the audience "sees" is created by your movements, gestures, facial expressions, and physical illusions. It is one of the purest forms of acting because you cannot rely on dialogue to communicate. Your body has to do all the work.
+In a musical, people talk until talking is not enough. Then they sing. When singing is not enough, they dance. Watch one **live**, or watch a **filmed or streaming performance of a live production**, just as in Requirement 3. Take notes as you watch.
 
-Your counselor will choose one of the following six scenarios for you to perform. If you do not know which one they will pick, practice all six.
+A movie musical, filmed on sets and streets, is not a live production. Several Broadway shows have been filmed on their own stages, so you have good choices. Check with your parent or guardian about the words and the story first.
 
-### The Six Scenarios
+## What to Put in Your Notes
 
-**a. You have come into a large room. It is full of pictures, furniture, and other things of interest.**
+| Listen and look for | Ask yourself |
+|---|---|
+| **Writing** | What is the story? Who wants what? Which words in a song told you something new? |
+| **Choreography** | When did people dance? What did the movement say about them? |
+| **Musical direction** | Could you understand the words? Did the singers and the band stay together? When was it loud, soft, fast, or slow? |
+| **Specific design elements** | Pick one or two: a costume, a light change, a set that moved, a sound effect. |
 
-This scenario is about discovery and reaction. The audience should "see" the room through your eyes. Key physical skills:
+{{< drg/image src="images/pit-orchestra-rehearsal.avif" alt="A small pit orchestra of teenagers with various instruments rehearsing in front of a stage, a conductor standing with a baton, sheet music on stands" >}}
 
-- Open the door (use the "mime wall" technique — press your hand flat against an imaginary surface)
-- React to the size of the room (step back slightly, widen your eyes, look up and around)
-- Examine objects at different heights and distances
-- Show different emotions for different objects (curiosity, surprise, delight, confusion)
+Then choose **three things that stood out**, as you did for the play. Say what it was, whose job it was, and why it stayed with you.
 
-**b. As you are getting on a bus, your books fall into a puddle. By the time you pick them up, the bus has driven off.**
+## Musical or Straight Play?
 
-This scenario tells a small story with a clear beginning, middle, and end. Key moments:
+You also need to discuss **what makes a musical different**. Here are some ideas to think about:
 
-- Show the weight and size of the books you are carrying
-- Establish the bus arriving (look down the street, check time, step toward the curb)
-- The drop — react with shock and dismay
-- Picking up wet books — show the weight of waterlogged pages, the unpleasant texture
-- The bus leaving — look up, reach out, slump in defeat
+- **Songs do part of the work.** In a play, a character tells a friend what they want. In a musical, they sing it, often near the beginning.
+- **Time changes.** A song can stop the clock for one big feeling, or fly through a whole year.
+- **Dance tells the story too.**
+- **There are more jobs:** a composer, a lyricist, a musical director, a choreographer, and musicians.
+- **There are fewer spoken lines,** because songs take up time.
 
-**c. You have failed a school test. You are talking with your teacher, who does not buy your story.**
-
-This is a two-character scene performed solo. You need to shift between your character and the implied teacher. Key techniques:
-
-- Show nervousness before the conversation begins
-- Use different body positions for talking vs. listening
-- React to the teacher's unseen responses (deflating as your excuses fail)
-- Show the emotional arc: hope → effort → defeat
-
-**d. You are at camp with a new Scout. You try to help them pass a cooking test. The Scout learns very slowly.**
-
-This scenario is about patience and frustration. Physical comedy works well here:
-
-- Demonstrate a cooking action clearly, then react as the new Scout gets it wrong
-- Show increasing frustration through body language while maintaining a helpful attitude
-- Use specific, recognizable cooking actions (stirring, flipping, tasting)
-- End with either success or humorous resignation
-
-**e. You are at a banquet. The meat is good. You don't like the vegetable. The dessert is ice cream.**
-
-This scenario is all about contrasting reactions to food. Key skills:
-
-- Establish the formal setting (sit down, unfold a napkin, look around the table)
-- Show genuine enjoyment of the meat (savor it, take another bite)
-- Show disgust at the vegetable (try to hide your reaction, push it around the plate)
-- Show pure delight at the ice cream (eyes light up, eat eagerly)
-
-**f. You are a circus performer such as a juggler, high-wire artist, or lion tamer doing a routine.**
-
-This is the most physically demanding option and lets you be creative:
-
-- **Juggler:** Show the weight and trajectory of invisible objects, building from two to three or more
-- **High-wire artist:** Establish the height (look down nervously), show the balance and tension in your body, include a near-fall and recovery
-- **Lion tamer:** Show the power and danger of the invisible animal, use a chair and whip (mimed), demonstrate bravery mixed with fear
-
-{{< drg/image src="images/mime-performance.avif" alt="A teenager performing mime on a simple black stage, creating the illusion of pulling a rope, with focused expression and exaggerated body position" >}}
-
-### Fundamental Mime Techniques
-
-No matter which scenario your counselor picks, these core techniques will help you perform convincingly:
-
-**The Fixed Point**
-
-This is the most important mime technique. When you touch an imaginary object (a wall, a table, a door handle), your hand must stay in that exact spot in space. If your hand drifts, the illusion breaks. Practice by placing your palm on a real wall, then removing the wall — keep your hand exactly where it was.
-
-**Weight and Resistance**
-
-Real objects have weight and texture. A mimed suitcase should make your arm strain. A mimed glass of water should tilt carefully. A mimed rope should pull against you. Show the effort that interacting with real objects would require.
-
-**Isolation**
-
-Isolation means moving one part of your body while keeping everything else still. This creates the illusion that external forces are acting on you. For example, when "pushing" against a wall, your hands stay fixed while your body leans forward — it looks like the wall is resisting you.
-
-**Facial Expression**
-
-Your face is your most powerful tool. Every emotion — surprise, disgust, joy, frustration, fear — must be readable from the back row. Practice exaggerating your expressions in a mirror until they feel slightly "too big." On stage, that will be just right.
+Some plays have a song or two. Is that a musical? Ask: *If you took the songs out, would the story still make sense?* If it would, it is probably a play with music.
 
 {{< drg/tip >}}
-Practice your scenario in front of a mirror first, then perform it for a friend and ask them to describe what they "saw." If they can tell you the story without you explaining it, you are ready. If they are confused, find the moments where your physical storytelling is unclear and make them bigger and more specific.
+Find the first song in the show where the main character says what they want. Theater people call it the **"I want" song.** Once you know about it, you will hear one in nearly every musical.
 {{< /drg/tip >}}
 
-### Preparing for the Unknown
-
-Since your counselor chooses the scenario, you should practice all six. But more importantly, practice the fundamental techniques — fixed point, weight, isolation, and facial expression. If you have those skills down, you can adapt to any scenario your counselor selects.
-
-{{< drg/checklist title="Mime Performance Prep" subtitle="Get ready for your counselor meeting" >}}
-- Practice each of the six scenarios at least twice.
-- Rehearse in front of a mirror to check your facial expressions and hand positions.
-- Perform for a friend or family member and get feedback.
-- Time each scenario — aim for 1–3 minutes of clear, unhurried storytelling.
-- Wear simple, dark clothing that does not distract from your movements.
-- Warm up your body before performing — stretch, loosen your shoulders, shake out your hands.
-{{< /drg/checklist >}}
-
 {{< drg/did-you-know >}}
-Marcel Marceau, the most famous mime artist of the 20th century, performed his signature character "Bip the Clown" for over 60 years. He also served in the French Resistance during World War II, using his mime skills to silently guide groups of Jewish children to safety across the Swiss border.
+*Show Boat*, in 1927, is often called the first modern American musical. Earlier shows tended to string songs along a thin plot. *Show Boat* used its songs to tell a serious story.
 {{< /drg/did-you-know >}}
 
-### Explore More Resources
+{{< drg/external-link title="Music Theatre International (MTI)" url="https://www.mtishows.com/" description="One of the largest licensors of musicals for schools and community theaters, with educational resources and show guides." >}}
 
-{{< drg/external-link title="Improvisational Drama Without Words — Yale-New Haven Teachers Institute" url="https://teachersinstitute.yale.edu/curriculum/units/1990/2/90.02.02.x.html" description="A teacher-written unit on mime and acting without speaking." >}}
-
-{{< drg/image src="images/mime-techniques-practice.avif" alt="A Scout practicing mime techniques in front of a mirror in a rehearsal room, showing the fixed point technique with hands pressed against an invisible wall" >}}
-
-{{< drg/next-page text="You have explored the art of physical storytelling" teaser="Now learn the specialized vocabulary every theater person needs to know." url="/merit-badges/theater/guide/req5/" >}}
+{{< drg/next-page
+    text="You have seen both kinds of show."
+    teaser="Now it is your turn. Choose a job and do it, or learn beside someone who does."
+    url="/merit-badges/theater/guide/req5/" >}}

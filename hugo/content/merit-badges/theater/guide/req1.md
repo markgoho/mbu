@@ -1,109 +1,108 @@
 ---
-title: "Watching & Reviewing Plays"
-layout: guide
-group_title: "1. The Audience Experience"
+title: "Jobs in the Theater"
+layout: "guide"
+group_title: "Learn the Ropes"
 req_number: "1"
+req_path: "1"
 prev: "/merit-badges/theater/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/theater/guide/req2/"
-next_title: "Writing a One-Act Play"
+next_title: "Staying Safe Onstage & Backstage"
 ---
 
 {{< drg/requirement number="1" />}}
 
-Before you can create theater, you need to experience it. This requirement asks you to see or read three full-length plays — and then think critically about what you experienced. You are not just watching for fun (although it should be fun). You are learning to be an informed audience member who can recognize good storytelling, strong acting, and effective staging.
+An actor walks into the light and says one line. A writer wrote it. A director chose where to say it. Somebody built the door, somebody hemmed the coat, and somebody in the dark said "go." This requirement is about all of them, and it comes **before** the others. You need to know the jobs so that you can spot their work when you watch a show.
 
-### Finding Plays to See or Read
+## The Eight Parts of Your Answer
 
-**Seeing live theater** is the best option. Here are places to look:
+Describe every job in **1a through 1h**. Some parts name more than one.
 
-- **School productions** — Your school or a nearby school likely puts on at least one play a year
-- **Community theaters** — Nearly every town has one, and tickets are usually affordable
-- **Regional and professional theaters** — Larger cities have professional companies with seasons of shows
-- **Outdoor festivals** — Shakespeare in the Park and similar events are often free
+### Actor (1a)
 
-Watching a play on television, on video, or as a movie does not count for this requirement. If live performances are not available near you, you can **read plays** instead. Your local library will have collections of plays. Here are some great choices for Scouts:
+Plays a character. Actors audition for a part, learn the lines and the movements, and rehearse until it looks like it is happening for the first time. In a musical, they often sing and dance too.
 
-- *Our Town* by Thornton Wilder — A classic about small-town life
-- *The Phantom Tollbooth* adapted by Susan Nanus — A fantasy adventure based on the beloved novel
-- *Twelve Angry Jurors* adapted by Sherman L. Sergel — A gripping courtroom drama about justice
-- *You Can't Take It with You* by Kaufman and Hart — A hilarious comedy about an eccentric family
+### Choreographer (1b)
+
+Makes up the dances and teaches them. In some shows, the choreographer plans other movement as well, such as a big crowd scene.
+
+### Designers (1c)
+
+Each designer reads the script, talks with the director, and plans one part of what you see or hear:
+
+- **Sound:** music, effects such as thunder or a phone, and the microphones.
+- **Lights:** how bright, what color, and where you look.
+- **Costumes:** what each character wears, and what it tells you about them.
+- **Special effects:** fog, a flash, snow, or something that seems to vanish.
+
+You should be able to say what each of these four does.
+
+### Director and Musical Director (1d)
+
+- The **director** is in charge of the whole story. They choose the actors, lead the rehearsals, and decide how everything fits together.
+- The **musical director** is in charge of the music. They teach the songs and often lead the band or orchestra.
+
+### Props Coordinator (1e)
+
+A **prop** is anything an actor picks up or uses, such as a letter, a lantern, or a sandwich. This person finds, buys, or makes each one, and makes sure it is in the right place every night.
+
+### Scenic Carpenter, Stage Technician, or Wardrobe Manager (1f)
+
+- A **scenic carpenter** builds the walls, stairs, and platforms.
+- A **stage technician** sets up and runs equipment, moves scenery, and fixes what breaks.
+- A **wardrobe manager** keeps the costumes clean, mended, and ready, and helps with quick changes.
+
+### Stage Manager or Technical Director (1g)
+
+- The **stage manager** runs the rehearsals on time, writes everything down, and calls every cue during the show.
+- The **technical director** is in charge of how things are built and run safely: scenery, equipment, tools, and the crew's schedule.
+
+### Writer (1h)
+
+Creates the story, the characters, and the words. In a play, this is the **playwright**. A musical may have three kinds of writers: one for the spoken scenes (called the *book*), one for the music, and one for the words of the songs (the *lyrics*).
 
 {{< drg/tip >}}
-Keep a small notebook with you when you see a live play. During intermission, jot down your first impressions — what stood out, what surprised you, what confused you. These notes will make writing your review much easier later.
+Parts 1f and 1g say "or." Learn all of them if you can. They may all be at work in the next show you see, and you could end up doing one of them in Requirement 5.
 {{< /drg/tip >}}
 
-### How to Watch a Play Like a Critic
+{{< drg/image src="images/musical-director-piano.avif" alt="A teenager sitting at an upright piano on a stage, leading a small group of cast members in a vocal rehearsal, sheet music spread across the piano top" >}}
 
-Being a good audience member is more than sitting quietly. When you watch a play with a critical eye, you are paying attention to several layers at the same time.
+## How the Jobs Fit Together
 
-**The Story (Plot)**
+Pick one moment, such as a storm. The writer puts it in the script. The director decides how scary it should be. The sound designer makes the thunder, and the lighting designer makes the flash. The stage manager says "go," and the actor jumps. Try telling your counselor about a moment like that.
 
-Every play has a plot — the sequence of events that makes up the story. As you watch or read, ask yourself:
-
-- What is the main conflict? Who wants what, and what stands in their way?
-- How does the tension build? When do you feel the most suspense or excitement?
-- How does it end? Was the resolution satisfying? Surprising?
-- What is the theme — the bigger idea the playwright is exploring?
-
-**The Acting**
-
-If you are watching a live performance, the actors bring the story to life. Consider:
-
-- Did you believe the characters were real people with real emotions?
-- Could you hear and understand the actors clearly?
-- How did the actors use their bodies, faces, and voices to show what their characters were feeling?
-- Was there chemistry between the actors — did their relationships feel genuine?
-
-**The Staging**
-
-Staging includes everything you see and hear beyond the actors themselves:
-
-- **Set design** — Did the set help you understand where and when the story takes place?
-- **Lighting** — Did the lights create mood? Draw your attention to important moments?
-- **Costumes** — Did the costumes tell you something about the characters?
-- **Sound** — Was there music or sound effects? Did they add to the experience?
-
-### Writing a Play Review
-
-A good review is not just "I liked it" or "It was boring." It is a thoughtful response that shows you understood what the play was trying to do and how well it did it.
-
-{{< drg/checklist title="Play Review Outline" subtitle="Include these elements in each of your three reviews" >}}
-- Title and playwright: Name the play and who wrote it.
-- Brief plot summary: Describe the story in 3–4 sentences without giving away the ending.
-- Main characters: Who are the most important characters? What do they want?
-- Your reaction to the story: What themes did you notice? Did the plot hold your attention?
-- Acting observations: If you saw it live, how did the performances affect you?
-- Staging observations: If you saw it live, what did you notice about the set, lights, costumes, and sound?
-- Your honest opinion: What worked well? What could have been better? Would you recommend it?
+{{< drg/checklist title="Ways to learn the jobs" subtitle="Pick two or three" >}}
+- **Read a program.** The credits list every job. Which ones had you never thought about?
+- **Ask someone who does it.** A drama teacher or a community theater can help. Have a parent or guardian with you or copied on the message.
+- **Take a backstage tour.**
+- **Make eight cards.** Write a job on one side and what it does on the other.
 {{< /drg/checklist >}}
 
-{{< drg/did-you-know >}}
-Professional theater critics often see over 200 shows a year. The most respected critics do not just say whether a show is "good" or "bad" — they explain *why*, which is exactly what your counselor will want to discuss with you.
-{{< /drg/did-you-know >}}
+## Words You Will Hear
 
-### Preparing for Your Counselor Discussion
+Nobody will test you on these, but every job uses them.
 
-Your counselor will want to hear you talk about the **plot** of each play. If you watched the plays live, they will also ask about the **acting** and **staging**. Here are some strong discussion starters:
+- **Stage right** and **stage left** are the *actor's* right and left, facing the audience.
+- **Downstage** is toward the audience. **Upstage** is away from it.
+- A **cue** is the signal for something to happen.
+- The **house** is where the audience sits. The **wings** are the hidden spaces at the sides.
 
-- "The main conflict was between ___ and ___, and it made me feel ___."
-- "The actor playing ___ was especially convincing because ___."
-- "The set design helped me understand ___ about the story."
-- "I noticed the lighting changed when ___, which created a mood of ___."
+{{< drg/image src="images/theater-side-view.avif" alt="Cutaway side view of a theater with the audience, orchestra pit, apron, proscenium arch, curtain, stage, fly loft and cyc labeled" caption="Scenery hangs out of sight in the fly loft above the stage." >}}
 
-{{< drg/be-prepared title="Reading a Play vs. Watching One" >}}
-Reading a play is a different skill than watching one. When you read, you have to imagine everything — the set, the costumes, the actors' expressions. Here is how to get the most out of reading a play:
+{{< drg/image src="images/three-stage-types.avif" alt="Three stages seen from above: proscenium with the audience on one side, thrust with the audience on three sides, and arena with the audience all around" caption="Look at where the audience sits." >}}
 
-- **Read the stage directions carefully.** They tell you what the playwright envisioned.
-- **Read dialogue out loud.** It was written to be spoken, and you will catch rhythms and emotions you would miss reading silently.
-- **Pause between acts.** Give yourself time to process what happened, just like an intermission.
-- **Visualize the stage.** Picture where the characters are standing, what the room looks like, and how the lights might change.
-{{< /drg/be-prepared >}}
+{{< drg/video
+    title="Learn About Job Roles in the Theatre! (video)"
+    url="https://youtu.be/frgpWqnsSpk" >}}
 
-### Explore More Resources
+{{< drg/external-link
+    title="Theatre Job Descriptions (website)"
+    url="https://theatre29.org/job-descriptions"
+    description="A community theater explains what each of its volunteers does." >}}
 
-{{< drg/external-link title="TDF — Theatre Development Fund" url="https://www.tdf.org/" description="A nonprofit that makes theater accessible and affordable, with discount ticket programs and educational resources." >}}
+{{< drg/external-link title="Theatrecrafts — Glossary of Technical Theatre Terms" url="https://theatrecrafts.com/pages/home/glossary-of-technical-theatre-terms/" description="A searchable glossary with more than 2,900 technical theater terms." >}}
 
-{{< drg/external-link title="Playscripts, Inc." url="https://www.playscripts.com/" description="Browse thousands of plays for reading or production, with synopses and samples to help you choose." >}}
-
-{{< drg/next-page text="Now that you have experienced plays as an audience member" teaser="It is time to step into the playwright's shoes and write your own one-act play." url="/merit-badges/theater/guide/req2/" >}}
+{{< drg/next-page
+    text="You know who does what."
+    teaser="Next, learn how all of those people stay safe in a dark, busy place."
+    url="/merit-badges/theater/guide/req2/" >}}

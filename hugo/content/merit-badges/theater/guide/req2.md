@@ -1,136 +1,122 @@
 ---
-title: "Writing a One-Act Play"
-layout: guide
-group_title: "2. The Playwright's Craft"
+title: "Staying Safe Onstage & Backstage"
+layout: "guide"
+group_title: "Learn the Ropes"
 req_number: "2"
+req_path: "2"
 prev: "/merit-badges/theater/guide/req1/"
-prev_title: "Watching & Reviewing Plays"
+prev_title: "Jobs in the Theater"
 next: "/merit-badges/theater/guide/req3/"
-next_title: "Theater Safety"
+next_title: "Watch a Play"
 ---
 
 {{< drg/requirement number="2" />}}
 
-Now it is your turn to create. Writing a play is different from writing a story or an essay — everything has to come through what people say and do on stage. There is no narrator telling the audience what a character is thinking. You have to show it through dialogue, action, and the choices your characters make.
+A theater is part workshop, part dark hallway, and part playground. Heavy things hang overhead, floors open up, and people hurry in the dark. Good shows look dangerous and are not.
 
-Do not worry if you have never written a play before. This guide will walk you through the three essential ingredients the requirement asks for: a main character, a conflict, and a climax.
+The requirement has two parts. **Research** what keeps people safe, and then **discuss** it with your counselor. Cover both places:
 
-### The Three Essential Ingredients
+- **Onstage,** where the performers work in bright light, in costume, near an edge.
+- **Backstage,** where the crew works in the dark with tools, ropes, and heavy scenery.
 
-**1. A Main Character (Protagonist)**
+{{< drg/safety-first >}}
+Everyone is responsible for safety. Know where the exits are, where the first aid kit is, and who is in charge. If something looks wrong, say "Hold!" and the show can wait.
+{{< /drg/safety-first >}}
 
-Your main character is the person the audience follows through the story. They should want something — this desire is what drives your entire play. The want does not have to be dramatic. It could be as simple as wanting to win a cooking contest, impress a new friend, or find a lost dog.
+## Common Hazards
 
-Make your main character someone the audience can root for. Give them a personality, a way of speaking, and at least one trait that makes them feel real. You do not need a huge cast — many great one-act plays have just two or three characters.
+### Falls and Trips
 
-**2. A Conflict**
+Backstage areas are often dark, cluttered with props, and crisscrossed with cables. Stages may have trapdoors, elevated platforms, or stairs without railings. Falling is the most common theater injury.
 
-Conflict is what stands between your character and what they want. Without conflict, there is no drama — just people having a nice time. Conflict can come from several places:
+- Always use a work light when moving backstage
+- Never run on stage or backstage
+- Keep walkways and emergency exits clear of props and equipment
+- Stay back from the edge of the stage, an open trapdoor, and the orchestra pit
+- Use glow tape on step edges and obstacles in dark areas
 
-- **Person vs. Person** — Another character actively opposes your protagonist (a rival, an authority figure, a friend who disagrees)
-- **Person vs. Self** — Your character struggles with their own fears, doubts, or choices
-- **Person vs. Situation** — Circumstances create obstacles (a storm, a deadline, a rule)
+### Electrical Hazards
 
-The best plays often combine more than one type. A Scout trying to earn a cooking award (person vs. situation) might also have to deal with a competitive teammate (person vs. person) and their own self-doubt (person vs. self).
+Theaters use a huge amount of electrical equipment — lighting instruments, sound systems, power tools, and fog machines all draw significant power.
 
-**3. A Climax**
+- Never handle electrical connections with wet hands
+- Report frayed cables, sparking connections, or burning smells immediately
+- Only qualified people should work on electrical panels and circuits
+- Keep water and liquids away from all electrical equipment
 
-The climax is the turning point — the moment of highest tension when the conflict comes to a head and something has to change. Everything in your play should build toward this moment. After the climax, the story wraps up quickly.
+### Falling Objects
 
-Think of the climax as the moment when the audience leans forward in their seats. Does the character succeed or fail? Do they make a choice that changes everything?
+Scenery pieces, lighting instruments, and tools are often suspended above the stage. The fly system (used to raise and lower scenery) involves heavy counterweights.
 
-{{< drg/did-you-know >}}
-Around 335 BCE, the ancient Greek philosopher Aristotle wrote in his *Poetics* that a good plot has a beginning, a middle, and an end. The rising line up to a climax and back down came much later: German writer Gustav Freytag drew it as a pyramid in 1863.
-{{< /drg/did-you-know >}}
+- Leave the fly system, its ropes, and its counterweights to trained adults
+- Never stand directly under scenery being raised or lowered
+- Always call out "heads!" before lowering anything from above
+- Secure all tools and hardware when working at height
+- Wear a hard hat when working below active rigging
 
-{{< drg/image src="images/playwright-notebook.avif" alt="A notebook open on a desk showing a hand-drawn story arc diagram with labels for setup, rising action, climax, and resolution, with a pencil and coffee mug nearby" >}}
+### Tool and Construction Safety
 
-### Formatting Your Script
+Building scenery involves power saws, drills, paint, and other shop tools.
 
-A play script looks different from a regular story. Here is the standard format:
+- Wear safety glasses when cutting, drilling, or painting overhead
+- Use hearing protection around loud power tools
+- Keep your workspace clean and organized
+- Never use a tool you have not been trained on — ask for instruction first
+- Leave power saws to adults
 
-**Character names** are written in capital letters, followed by a colon or period, then their dialogue:
+### Fire, Weapons, and Fog
 
-> **MAYA.** I told you we should have left earlier. Now we are going to miss the whole thing.
->
-> **JORDAN.** Relax. The show does not start for twenty minutes.
->
-> **MAYA.** *(checking her watch)* It started ten minutes ago.
+- Keep scenery, curtains, and costumes away from hot lights and open flames
+- Never use a real weapon as a prop, and never point a prop weapon at anyone unless the adult in charge has set and rehearsed the move
+- Tell the director if fog, dust, or paint fumes bother your breathing
 
-**Stage directions** go in italics or parentheses. They tell the actors what to do physically:
+### Dressing Rooms
 
-> *(JORDAN drops the map and stares at MAYA.)*
->
-> **JORDAN.** You are kidding me.
+- Youth and adults change in separate spaces, and nobody takes phones or cameras in
 
-{{< drg/tip >}}
-Read your dialogue out loud as you write it. If a line sounds awkward when you say it, it will sound awkward on stage too. Real people use contractions, interrupt each other, and sometimes do not finish their sentences.
-{{< /drg/tip >}}
-
-### Building Your Play Step by Step
-
-Here is a practical process to get from a blank page to a finished script:
-
-**Step 1: Start with "What If?"**
-
-Every good play starts with a question. What if a Scout got locked in a museum overnight? What if two best friends both wanted the same role in the school play? What if someone found a mysterious letter hidden in an old book?
-
-**Step 2: Sketch Your Characters**
-
-Write a short description of each character — their name, age, personality, and what they want. Two or three characters are plenty for a one-act play.
-
-**Step 3: Map the Arc**
-
-Draw a simple diagram:
-- **Beginning** — Introduce your character and their world
-- **Inciting incident** — Something happens that sets the conflict in motion
-- **Rising action** — Tension builds as the character tries to solve the problem
-- **Climax** — The moment of greatest tension and decision
-- **Resolution** — The aftermath (keep it short)
-
-**Step 4: Write the First Draft**
-
-Do not aim for perfection. Get the story down. You can fix awkward lines later.
-
-**Step 5: Read It Aloud**
-
-Grab some friends and read through the script together. Time it — remember, it needs to be at least 10 minutes. A good rule of thumb: one page of script equals roughly one minute of stage time.
-
-**Step 6: Revise**
-
-Cut lines that do not move the story forward. Add moments where the audience can laugh, gasp, or feel something. Make sure every character sounds like a distinct person, not just the same voice with different names.
-
-{{< drg/be-prepared title="Writer's Block?" >}}
-Every writer hits a wall sometimes. Here are ways to push through:
-
-- **Change the setting.** If your scene takes place in a living room, what happens if you move it to a bus stop?
-- **Add a deadline.** Characters under time pressure make more interesting choices.
-- **Have a character say the worst possible thing.** It creates instant drama.
-- **Skip ahead.** Write the climax first, then figure out how to get there.
-{{< /drg/be-prepared >}}
-
-### How Long Is 10 Minutes?
-
-Ten minutes of stage time is roughly 8–12 pages of script, depending on how much action versus dialogue your play contains. Here is a rough breakdown:
-
-- **Pages 1–2:** Setup — introduce your character and their world
-- **Pages 3–4:** Inciting incident — the conflict kicks in
-- **Pages 5–8:** Rising action — obstacles pile up, tension builds
-- **Pages 9–10:** Climax and resolution — the big moment and its aftermath
-
-{{< drg/checklist title="One-Act Play Checklist" subtitle="Make sure your script has all of these before sharing it with your counselor" >}}
-- A clear main character with a specific want or goal.
-- A conflict that creates obstacles for the main character.
-- A climax where the tension peaks and something changes.
-- Dialogue that sounds natural when read aloud.
-- Stage directions that help actors know what to do.
-- A running time of at least 10 minutes (read it aloud and time it).
+{{< drg/checklist title="Theater Safety Basics" subtitle="Know these before you start any theater work" >}}
+- Location of all emergency exits and fire extinguishers.
+- Location of the first-aid kit.
+- Who is the designated safety supervisor for this production.
+- How to call for help in an emergency.
+- Where the main electrical shutoff is located.
+- The meaning of common backstage calls ("Heads!", "Clear!", "Hold!").
 {{< /drg/checklist >}}
 
-### Explore More Resources
+{{< drg/image src="images/backstage-safety.avif" alt="Two Scouts backstage checking the bright green tape that marks the edges of dark steps. Spare cables hang coiled on the wall by the exit door, but a few cables still lie loose across the floor" caption="Good: taped step edges, a clear exit and coiled spares. Still to fix: the loose cables on the floor are a trip hazard until someone moves them or tapes them down." >}}
 
-{{< drg/external-link title="Young Playwrights Inc." url="https://youngplaywrights.org/" description="A national organization that supports young writers in creating original plays, with contests and workshops." >}}
+{{< drg/image src="images/counterweight-fly-system.avif" alt="Side view of a counterweight fly system: lines run from a hanging pipe up over pulleys and down to a weighted arbor, with a hand line through a rope lock" caption="When the arbor goes down, the batten goes up. Only trained crew run the fly system." >}}
 
-{{< drg/external-link title="Playwriting 101 — The Basics" url="https://www.playwriting101.com/" description="Free online tutorials covering script format, character development, and story structure for beginning playwrights." >}}
+## First Aid Backstage
 
-{{< drg/next-page text="You have learned how to write a play from scratch" teaser="Before you step onto the stage, let's talk about keeping everyone safe in a theater environment." url="/merit-badges/theater/guide/req3/" >}}
+A first aid kit should be easy to find and full. In a theater, it gets the most use for:
+
+- **cuts and splinters** from building: wash, press, and cover
+- **twisted ankles** from a step in the dark: stop, rest it, and put a wrapped cold pack on it
+- **burns** from hot lights, glue guns, or irons: cool running water for at least 10 minutes
+- **heat and thirst** under lights in a heavy costume: water and a cool place
+
+Before the first rehearsal, the adult in charge should know who has asthma or allergies. Call 911 for anything serious. Nobody has to finish the show first.
+
+## During the Show
+
+Things get riskier when an audience is there, because everyone is excited and the lights are low.
+
+- **Before:** sweep and check the floor. Test the steps and the railings. Set the props. Run any tricky move slowly.
+- **During:** walk, whisper, and wait for your eyes to get used to the dark. Stay out of the way of moving scenery. Only the people who are needed stand in the wings.
+- **If there is an emergency:** the stage manager stops the show. Everyone leaves by the nearest exit and meets at the planned place.
+
+## Do Your Research
+
+Watch the video below, then look at a real stage with an adult. Ask the person who runs it, "What is your most important rule? Why?" A good answer to your counselor says what could go wrong **and** what prevents it.
+
+{{< drg/video
+    title="Health & Safety at the Theatre (video)"
+    url="https://youtu.be/aimbdaczHCQ" >}}
+
+{{< drg/external-link title="OSHA — Theater Safety Alliance" url="https://www.osha.gov/alliances/usitt-iatse/usitt-iatse" description="OSHA's safety partnership with two theater organizations, with links to their safety resources." >}}
+
+{{< drg/next-page
+    text="You can keep a cast and crew safe."
+    teaser="Now sit in the audience. Watch a play and see the work behind it."
+    url="/merit-badges/theater/guide/req3/" >}}

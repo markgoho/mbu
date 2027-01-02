@@ -1,19 +1,22 @@
 ---
-title: "Acting"
-layout: guide
-group_title: "3. Behind the Curtain"
-req_number: "3a"
-prev: "/merit-badges/theater/guide/req3/"
-prev_title: "Theater Safety"
-next: "/merit-badges/theater/guide/req3b/"
-next_title: "Directing"
+title: "Acting or Directing"
+layout: "guide"
+group_title: "Do the Job"
+req_number: "5e"
+req_path: "5.e"
+prev: "/merit-badges/theater/guide/req5d/"
+prev_title: "Production Manager, Technical Director, or Musical Director"
+next: "/merit-badges/theater/guide/req6/"
+next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="3a" />}}
+{{< drg/requirement number="5e" />}}
 
-Standing on stage in front of a live audience is one of the most thrilling things you can do. Acting is not about pretending — it is about truthfully living as another person in imagined circumstances. Whether you are playing a king, a detective, or a talking animal, your job is to make the audience believe.
+Here you are at the center of the show. A **significant role** is one the play needs. If you took it out, the story would fall apart. It does not have to be the lead. Directing counts too, because the requirement says so.
 
-This requirement gives you two paths: a major role in one full-length play, or parts in three shorter one-act plays. Either way, you will go through the full process of preparing, rehearsing, and performing.
+If your show is at a community theater, or your school is at home, tell your counselor before you start, and agree that it fits. Ask them, too, if you are not sure that your part is big enough.
+
+## If You Act
 
 ### Getting the Part: Auditions
 
@@ -52,12 +55,6 @@ Rehearsals are where you transform from someone reading lines into a living char
 6. **Tech rehearsals** — Lights, sound, and set changes are added
 7. **Dress rehearsal** — A full performance with costumes, makeup, and everything — the final practice before opening night
 
-{{< drg/did-you-know >}}
-Professional actors spend an average of four to six weeks in rehearsal for a single play. Many also spend weeks before rehearsals even begin studying their character, researching the time period, and memorizing their lines.
-{{< /drg/did-you-know >}}
-
-{{< drg/image src="images/actor-rehearsal-stage.avif" alt="A teenage actor at the front of the stage during a rehearsal, script in one hand, gesturing with the other while a director takes notes in the front row" >}}
-
 ### Memorizing Your Lines
 
 Learning your lines is not optional — it is essential. Here are proven techniques:
@@ -68,18 +65,7 @@ Learning your lines is not optional — it is essential. Here are proven techniq
 - **Learn them in small chunks.** Master one page at a time rather than trying to swallow the whole script at once.
 - **Connect the lines to the action.** If you understand *why* your character says something, the words stick better.
 
-### Performance Tips
-
-When opening night arrives, remember these essentials:
-
-{{< drg/checklist title="Performance Night Checklist" subtitle="Set yourself up for a great show" >}}
-- Arrive early and complete your pre-show routine (warm-ups, costume, makeup).
-- Stay in character from the moment you step on stage until you exit.
-- Project your voice to the back row — do not shout, but support your voice with your breath.
-- Listen to your scene partners. Reacting honestly is as important as delivering your own lines.
-- If something goes wrong (a missed line, a prop that breaks), stay in character and adapt.
-- Save your celebration for after the curtain call.
-{{< /drg/checklist >}}
+### If You Forget a Line
 
 {{< drg/be-prepared title="Forgot Your Line on Stage?" >}}
 It happens to every actor eventually. Here is what to do:
@@ -91,10 +77,52 @@ It happens to every actor eventually. Here is what to do:
 - **Trust the stage manager.** If you are truly stuck, they may prompt you from the wings.
 {{< /drg/be-prepared >}}
 
-### Explore More Resources
+{{< drg/image src="images/actor-rehearsal-stage.avif" alt="A teenage actor at the front of the stage during a rehearsal, script in one hand, gesturing with the other while a director takes notes in the front row" >}}
 
-{{< drg/external-link title="Educational Theatre Association" url="https://www.schooltheatre.org/" description="The leading organization for theater education, with resources for student actors, teachers, and school programs." >}}
+## If You Direct
+
+You decide how the story is told. You choose the actors, plan the rehearsals, and help everyone do their best work. A short play is a good place to start. If the script was published, your school or theater usually needs permission from the publisher to perform it.
+
+### Blocking: Putting Actors in Motion
+
+Blocking is the director's plan for where actors stand, sit, move, and exit throughout the play. Good blocking:
+
+- Makes the story visually clear to the audience
+- Creates interesting stage pictures (not everyone in a straight line)
+- Uses movement to show relationships and emotions
+- Keeps important moments visible to every seat in the house
+
+Use simple shorthand in your script to record blocking: "X DSR" means "cross to downstage right."
+
+### Working with Actors
+
+The most important skill a director has is communication. You need to help actors understand what their characters want, how they relate to each other, and what each scene is about — without doing the acting for them.
+
+**Effective directing techniques:**
+
+- **Ask questions instead of giving orders.** "What do you think your character is afraid of in this moment?" is more helpful than "Look scared."
+- **Give specific, actionable notes.** "Try picking up the pace in the middle of that speech" is better than "That was not very good."
+- **Praise what works.** When an actor does something great, tell them so they can do it again.
+- **Be patient.** Not every actor learns at the same speed. Good directors adjust their approach.
+
+{{< drg/image src="images/stage-areas-and-a-cross.avif" alt="Stage seen from above, split into nine areas from upstage right to downstage left, with an arrow showing an actor crossing downstage right" caption="Left and right are the actor’s, facing the audience. In a script, this cross is written X DSR." >}}
+
+{{< drg/image src="images/director-giving-notes.avif" alt="A teenage director sitting in the front row of an auditorium with a notebook, giving notes to three actors who stand in front of the stage with their scripts" >}}
+
+## Describe Your Experience
+
+Tell your counselor about the whole trip, from the first reading to the last bow:
+
+- What did you want the audience to feel?
+- What changed between the first rehearsal and the show?
+- What was the hardest moment, and who helped?
+- What did you learn about the other jobs?
 
 {{< drg/image src="images/curtain-call-bowing.avif" alt="A group of teenage actors taking a curtain call on stage, smiling and bowing to the audience, with stage lights shining brightly" >}}
 
-{{< drg/next-page text="Acting is just one way to lead a production" teaser="Discover what it takes to direct a play — guiding actors, shaping the vision, and bringing it all together." url="/merit-badges/theater/guide/req3b/" >}}
+{{< drg/external-link title="Educational Theatre Association" url="https://www.schooltheatre.org/" description="The leading organization for theater education, with resources for student actors, teachers, and school programs." >}}
+
+{{< drg/next-page
+    text="You have done a real job on a real show."
+    teaser="One requirement is left: explore where these skills could take you."
+    url="/merit-badges/theater/guide/req6/" >}}

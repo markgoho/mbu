@@ -1,21 +1,22 @@
 ---
-title: "Stage Management"
-layout: guide
-group_title: "3. Behind the Curtain"
-req_number: "3i"
-prev: "/merit-badges/theater/guide/req3h/"
-prev_title: "Sound Design"
-next: "/merit-badges/theater/guide/req3j/"
-next_title: "Musical Direction"
+title: "Stage Manager"
+layout: "guide"
+group_title: "Do the Job"
+req_number: "5b"
+req_path: "5.b"
+prev: "/merit-badges/theater/guide/req5a/"
+prev_title: "Wardrobe, Lights, Props, or Sound"
+next: "/merit-badges/theater/guide/req5c/"
+next_title: "Hair & Makeup Crew"
 ---
 
-{{< drg/requirement number="3i" />}}
+{{< drg/requirement number="5b" />}}
 
-If the director is the architect of a production, the stage manager is the general contractor who makes everything actually happen. The stage manager is the most organized person in the building — they track every detail, manage every rehearsal, coordinate every department, and during performances, they call every single cue. Without a good stage manager, even the most talented cast and crew would be lost.
+The stage manager knows everything that is going on. They run the rehearsals on time, write down every move, and call every cue during the show. Actors, crews, and the director all depend on them.
 
-This is one of the most challenging and rewarding roles in theater. If you are detail-oriented, organized, and good under pressure, stage management might be your calling.
+You can **be** the stage manager for a show, **assist** one, or **shadow** one. An assistant stage manager is a wonderful first job. You might set up the furniture, follow the script, and get actors to the right side of the stage.
 
-### What a Stage Manager Does
+## What a Stage Manager Does
 
 **Before Rehearsals Begin:**
 - Create a contact sheet with everyone's information
@@ -46,7 +47,7 @@ This is one of the most challenging and rewarding roles in theater. If you are d
 On Broadway, the stage manager has the authority to cancel a performance if conditions are unsafe. They are also responsible for maintaining the director's artistic vision after the show opens — if an actor starts changing their performance, it is the stage manager who brings them back in line.
 {{< /drg/did-you-know >}}
 
-### The Calling Script
+## The Calling Script
 
 The calling script (also called the prompt book) is the stage manager's most important tool. It is a copy of the script with every technical cue written in the margins. Here is how to build one:
 
@@ -58,7 +59,7 @@ The calling script (also called the prompt book) is the stage manager's most imp
 
 **Recording Stage Setups:**
 
-The requirement asks for stage setups as well as cues. For each scene, use a facing page to sketch where the scenery, furniture, and props go, and list who moves each one.
+For each scene, use a facing page to sketch where the scenery, furniture, and props go, and list who moves each one.
 
 **Recording Cues:**
 
@@ -81,7 +82,7 @@ A typical cue sequence in your script margin might look like:
 
 {{< drg/image src="images/stage-manager-calling.avif" alt="A stage manager wearing a headset, sitting at a desk backstage with a calling script open, a small desk lamp illuminating the pages, monitors showing the stage visible nearby" >}}
 
-### Calling Cues: The Language
+## Calling Cues: The Language
 
 Stage managers use a precise verbal protocol when calling cues. This ensures that operators know exactly what is coming and when:
 
@@ -93,7 +94,7 @@ Stage managers use a precise verbal protocol when calling cues. This ensures tha
 Always say the cue number *before* the word "go," never after. If you say "Go, lights cue 15," the operator might fire the wrong cue because they heard "go" before knowing which cue you meant. This is one of the most important rules in stage management.
 {{< /drg/tip >}}
 
-### Staying Organized
+## Staying Organized
 
 {{< drg/checklist title="Stage Manager's Toolkit" subtitle="Items to keep in your kit at all times" >}}
 - Prompt book with calling script.
@@ -106,7 +107,7 @@ Always say the cue number *before* the word "go," never after. If you say "Go, l
 - Contact list for all cast and crew.
 {{< /drg/checklist >}}
 
-### The Stage Manager's Mindset
+## The Stage Manager's Mindset
 
 Great stage managers share certain qualities:
 
@@ -125,8 +126,13 @@ If an actor does not appear when they should:
 - **After the show**, talk to the actor privately and positively to prevent it from happening again.
 {{< /drg/be-prepared >}}
 
-### Explore More Resources
-
 {{< drg/external-link title="Stage Managers Association" url="https://www.stagemanagers.org/" description="A professional network for stage managers with resources, mentorship programs, and career guidance." >}}
 
-{{< drg/next-page text="Stage management keeps the whole production running" teaser="Discover the unique role of the musical director — the person who brings the music of a musical to life." url="/merit-badges/theater/guide/req3j/" >}}
+## Describe Your Experience
+
+Bring a page of the script with cues marked, if you are allowed to. Walk your counselor through it: "Here I said standby. Here I said go. Then this happened."
+
+{{< drg/next-page
+    text="You know how a show is called."
+    teaser="Next, sit down at the mirror with the hair and makeup crew."
+    url="/merit-badges/theater/guide/req5c/" >}}

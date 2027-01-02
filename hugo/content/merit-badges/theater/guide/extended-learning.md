@@ -2,13 +2,13 @@
 title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
-prev: "/merit-badges/theater/guide/req5/"
-prev_title: "Req 5 — Theater Terminology"
+prev: "/merit-badges/theater/guide/req6/"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction
 
-Congratulations — you have explored the full world of theater, from writing and performing to building, designing, and managing a production. But the curtain does not have to come down here. Theater is a lifelong pursuit with endless opportunities to learn, create, and connect with others. Whether you want to pursue theater as a career or simply keep it as a rewarding hobby, the skills you have built — creativity, teamwork, communication, and problem-solving — will serve you in every area of your life.
+Congratulations — you have explored the world of theater, from the writer's page and the actor's entrance to the crew in the dark. But the curtain does not have to come down here. Theater is a lifelong pursuit with endless opportunities to learn, create, and connect with others. Whether you want to pursue theater as a career or simply keep it as a rewarding hobby, the skills you have built — creativity, teamwork, communication, and problem-solving — will serve you in every area of your life.
 
 ### B. Deep Dive: The Art of Improvisation
 
