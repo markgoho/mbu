@@ -11,14 +11,6 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="11" />}}
 
-You choose **one** of these two options. Each one ends with a talk with your counselor.
-
----
-
-## Option A: Explore Careers
-
-{{< drg/requirement number="11a" />}}
-
 Every time you flipped a switch, traced a circuit, or talked about safety in this badge, you were touching skills that people use for their jobs every day. Electricity careers include hands-on trade work, utility system work, electronics, renewable energy, and engineering. Some paths start with apprenticeships. Others start with college, technical school, or military training.
 
 ### Career Examples
@@ -76,37 +68,6 @@ This requirement is a great place to look back over the whole badge. If you love
     title="U.S. Bureau of Labor Statistics — Electricians"
     url="https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
     description="Career information for electricians, including training paths, wages, and outlook." >}}
-
----
-
-## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
-
-{{< drg/requirement number="11b" />}}
-
-Think about how your skills could be part of your life after this badge.
-
-- **Hobby:** build kits, learn amateur radio, or wire a model railroad.
-- **Volunteer activity:** help at a repair café, or teach younger Scouts to build a simple circuit.
-- **Healthy lifestyle:** build and maintain bike lights, then ride more.
-
-You only need one.
-
-{{< drg/safety-first >}}
-Use batteries and low-voltage kits. Leave household wiring and anything that plugs into the wall to an adult who is qualified to do it.
-{{< /drg/safety-first >}}
-
-### What to Find Out
-
-- **Training:** What would you need to learn? Is there a class or a club?
-- **Expenses:** What would it cost to start, and each year?
-- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
-
-### Set Your Goals
-
-Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
-
-- **Short-term:** "Build one electronics kit this month."
-- **Long-term:** "Earn an amateur radio license."
 
 {{< drg/next-page
     text="You have connected this badge to real careers and started thinking about where electrical skills could take you in the future."

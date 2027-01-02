@@ -36,7 +36,7 @@ Plant science offers a wide range of career paths. Your job is to pick one, rese
 - What does a person in this career do day to day?
 - What education or training is required? How long does it take?
 - What does the education cost, and are scholarships available?
-- What is the typical starting salary? What about experienced professionals?
+- What do people earn when they start? What about later?
 - Are jobs in this field growing, shrinking, or stable?
 - What career advancement opportunities exist?
 - What about this career appeals to you personally?

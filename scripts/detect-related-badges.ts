@@ -119,6 +119,25 @@ function isInsideMarkdownLink(text: string, matchIndex: number): boolean {
   return false;
 }
 
+// "Safety merit badge" is also the end of "Fire Safety merit badge". Check
+// whether the match is only the tail of a longer badge title.
+function isTailOfLongerTitle(
+  text: string,
+  matchIndex: number,
+  badge: MeritBadge,
+): boolean {
+  const title = badge.title.toLowerCase();
+  const before = text.slice(0, matchIndex).toLowerCase();
+
+  return MERIT_BADGES.some(other => {
+    const longer = other.title.toLowerCase();
+    return (
+      longer.endsWith(` ${title}`) &&
+      before.endsWith(longer.slice(0, -title.length))
+    );
+  });
+}
+
 // Inject links into text
 function injectLinks(
   text: string,
@@ -151,6 +170,8 @@ function injectLinks(
       if (isInsideMarkdownLink(text, matchIndex)) {
         continue;
       }
+
+      if (isTailOfLongerTitle(text, matchIndex, badge)) continue;
 
       processedMatches.push({
         start: matchIndex,

@@ -12,14 +12,6 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8" />}}
 
-You choose **one** of these two options. Each one ends with a talk with your counselor.
-
----
-
-## Option A: Explore Careers
-
-{{< drg/requirement number="8a" />}}
-
 This requirement helps you zoom out and ask a practical question: who uses surveying skills in real life, and what does it take to join them? Even if you do not become a surveyor, researching these careers shows how field measurement, mapping, and spatial thinking connect to construction, engineering, land management, and technology.
 
 ### Careers to look at
@@ -83,34 +75,7 @@ Many people discover surveying careers by accident. They start in construction, 
 That is normal. Pay can change a lot by state, employer, experience level, and whether the job is public-sector or private-sector. Instead of chasing one perfect number, look for a reasonable range and note what affects it.
 {{< /drg/be-prepared >}}
 
-You have completed the requirement-by-requirement path of the badge. The next page goes beyond the official requirements and shows how surveying connects to bigger projects, places, and ideas.
-
----
-
-## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
-
-{{< drg/requirement number="8b" />}}
-
-Think about how your skills could be part of your life after this badge.
-
-- **Hobby:** try geocaching, orienteering, or mapping with a drone.
-- **Volunteer activity:** map trails or trees for a park, or add missing paths to an open online map.
-- **Healthy lifestyle:** hike with a map and compass, and measure how far you walk.
-
-You only need one.
-
-### What to Find Out
-
-- **Training:** What would you need to learn? Is there a class or a club?
-- **Expenses:** What would it cost to start, and each year?
-- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
-
-### Set Your Goals
-
-Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
-
-- **Short-term:** "Map every trail in my local park this summer."
-- **Long-term:** "Help map trails for a land trust."
+You have now covered every requirement. The next page shows how surveying connects to bigger projects, places, and ideas.
 
 {{< drg/next-page
     text="Finish the badge requirements and keep exploring where surveying can take you."

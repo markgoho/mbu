@@ -12,14 +12,6 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-You choose **one** of these two options. Each one ends with a talk with your counselor.
-
----
-
-## Option A: Explore Careers
-
-{{< drg/requirement number="7a" />}}
-
 Nearly every career uses reading, but some careers depend on it every single day. Reading is how professionals gather information, understand details, notice mistakes, explain ideas, and make decisions. Reading is not just a school skill. It is a work skill.
 
 ### Careers that strongly use reading
@@ -71,33 +63,6 @@ The strongest counselor discussion usually compares the job to your own interest
     title="Library of Congress"
     url="https://www.loc.gov/"
     description="Explore an institution where reading, research, preservation, and public access all come together." >}}
-
----
-
-## Option B: A Hobby, Volunteer Activity, or Healthy Lifestyle
-
-{{< drg/requirement number="7b" />}}
-
-Think about how your skills could be part of your life after this badge.
-
-- **Hobby:** join or start a book club, collect books by one author, or write reviews.
-- **Volunteer activity:** read to younger children, help at the library, or run a book drive.
-- **Healthy lifestyle:** read for 20 minutes before bed instead of looking at a screen.
-
-You only need one.
-
-### What to Find Out
-
-- **Training:** What would you need to learn? Is there a class or a club?
-- **Expenses:** What would it cost to start, and each year?
-- **Organizations:** Who promotes or supports it? Look for a local group and a national one.
-
-### Set Your Goals
-
-Bring a **short-term** goal and a **long-term** goal to your counselor. For example:
-
-- **Short-term:** "Read one book a month and talk about it with a friend."
-- **Long-term:** "Start a book club at my school and keep it going."
 
 {{< drg/next-page
     text="You have connected reading to real jobs and future paths"
