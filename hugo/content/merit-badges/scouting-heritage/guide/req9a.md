@@ -7,14 +7,14 @@ req_path: "9.a"
 prev: "/merit-badges/scouting-heritage/guide/req9/"
 prev_title: "Choose Careers or Volunteer Service"
 next: "/merit-badges/scouting-heritage/guide/req9b/"
-next_title: "Serve as a Scouting Volunteer"
+next_title: "A Hobby, Volunteering, or a Healthy Lifestyle"
 ---
 
 {{< drg/requirement number="9a" />}}
 
 ## Careers Related to Scouting
 
-"Careers related to Scouting" is broader than you might think. Here are several paths to consider:
+Careers related to this badge include jobs in Scouting and jobs in history. Here are several paths to consider:
 
 ### Professional Scouter
 This is the most direct career path. Scouting America employs professional staff at the district, council, regional, and national levels.
@@ -27,6 +27,12 @@ This is the most direct career path. Scouting America employs professional staff
 - **Camp Director:** Manages a Scout camp or outdoor education center. Responsible for staff, facilities, programs, and safety.
 - **Program Director / Activities Director:** Leads specific program areas at a camp — aquatics, shooting sports, nature, climbing, etc.
 - **Outdoor Education Instructor:** Works for a school, camp, or nonprofit teaching outdoor skills, environmental science, and adventure activities.
+
+### History and Museums
+
+- **Museum Curator or Archivist:** Cares for objects and records, and decides how to show them.
+- **Historian or History Teacher:** Studies the past and explains it to others.
+- **Park Naturalist or Interpreter:** Tells a place's story to visitors.
 
 ### Related Fields
 - **Youth Development Professional:** Works for organizations like the YMCA, Boys & Girls Clubs, 4-H, or other youth-serving nonprofits.
@@ -76,5 +82,5 @@ Be prepared to share:
 
 {{< drg/next-page
     text="You have explored careers related to Scouting."
-    teaser="Or explore Option B — how you could serve Scouting as a lifelong volunteer."
+    teaser="Or explore Option B — a hobby, volunteer activity, or healthy lifestyle."
     url="/merit-badges/scouting-heritage/guide/req9b/" >}}

@@ -11,6 +11,8 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9b" />}}
 
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one. Helping at a community garden, a school garden, or a food bank's garden is a volunteer activity.
+
 A lot of merit badges teach skills you may use once in a while. Gardening is different. It can become part of everyday life. It can shape what you eat, how you spend time outdoors, how you handle stress, and how you contribute to your home or community.
 
 {{< drg/video
@@ -39,7 +41,7 @@ Plants do not care whether you are busy. They still need water and attention. Th
 
 ## What You Might Need to Enjoy It More
 
-The requirement asks you to research extra training, expenses, and organizations that could help you enjoy gardening more and get more benefit from it.
+Research any training you would need, the expenses, and the organizations that promote or support it.
 
 ### Training
 

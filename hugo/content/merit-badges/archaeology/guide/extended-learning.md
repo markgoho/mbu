@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/archaeology/guide/req11/"
-prev_title: "Sharing Archaeology"
+prev_title: "Careers in Archaeology"
 ---
 
 ### A. Introduction

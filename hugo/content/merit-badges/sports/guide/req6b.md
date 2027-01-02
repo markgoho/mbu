@@ -12,9 +12,11 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="6b" />}}
 
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one. Coaching a younger team or helping at a race is a volunteer activity.
+
 Not every valuable sports path becomes a career. Many become something just as important: a hobby you love, a fitness habit that keeps you healthy, or a community activity that gives you purpose for years.
 
-Maybe your future includes road races, lap swimming, recreational tennis, adult league softball, martial arts, pickleball, hiking with trail-running goals, or coaching younger players while staying active yourself. This requirement asks you to imagine what a sports-based life could look like beyond one badge season.
+Maybe your future includes road races, lap swimming, recreational tennis, adult league softball, martial arts, pickleball, hiking with trail-running goals, or coaching younger players while staying active yourself. Imagine what a sports-based life could look like beyond one badge season.
 
 ### Think about fit, not fantasy
 

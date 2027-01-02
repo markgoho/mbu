@@ -15,9 +15,9 @@ For this final requirement, you choose **exactly one** path. One option looks ou
 
 ## Your Two Options
 
-**[Req 9a — Gardening Careers](/merit-badges/gardening/guide/req9a/)**: Research three career opportunities, then go deep on one. This option is best if you want to see how gardening skills connect to jobs, training, and long-term career growth.
+**[Req 9a — Gardening Careers](/merit-badges/gardening/guide/req9a/)**: Look at gardening careers, then research one in depth. This option is best if you want to see how gardening skills connect to jobs, training, and long-term career growth.
 
-**[Req 9b — Gardening as a Hobby & Healthy Lifestyle](/merit-badges/gardening/guide/req9b/)**: Explore how gardening could become part of your personal life. This option is best if you are more interested in long-term habits, wellness, community, and enjoyment than in a job path.
+**[Req 9b — Gardening as a Hobby & Healthy Lifestyle](/merit-badges/gardening/guide/req9b/)**: Explore how gardening could become a hobby, a volunteer activity, or part of a healthy lifestyle. This option is best if you are more interested in long-term habits, wellness, community, and enjoyment than in a job path.
 
 ## How to Choose
 

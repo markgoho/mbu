@@ -12,6 +12,8 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7b" />}}
 
+You can plan a **hobby**, a **volunteer activity**, or a **healthy lifestyle**. You only need one. Mentoring a younger robotics team or running a demo at a library is a volunteer activity.
+
 Robotics does not have to become your job to become part of your life. The same skills you used in this badge — designing, wiring, coding, testing, and improving — fit naturally into many hobbies. That makes robotics one of the most flexible skills a Scout can learn.
 
 ## Hobbies that connect well with robotics

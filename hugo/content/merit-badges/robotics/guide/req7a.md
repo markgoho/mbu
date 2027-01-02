@@ -12,9 +12,9 @@ next_title: "Build a Robotics Hobby"
 
 {{< drg/requirement number="7a" />}}
 
-Robotics is not one job. It is a cluster of careers that mix mechanical design, software, electrical systems, testing, manufacturing, research, and field support. That means this requirement is really about finding where your interests fit inside a larger world.
+Robotics is not one job. It is a cluster of careers that mix mechanical design, software, electrical systems, testing, manufacturing, research, and field support. Start by finding where your interests fit inside a larger world.
 
-## Three careers to consider
+## Careers to consider
 
 ### Robotics technician
 
@@ -36,27 +36,20 @@ This career focuses on systems that use sensors, controllers, and programmed log
     title="Careers in Robotics (video)"
     url="https://youtu.be/5YTYFrrSdV4?list=PLHGEvyG5wuthXQZzTc-mLwFrP5F6_1Lce" >}}
 
-## What to research about one career
+### Research One Career
 
-Once you pick one career, dig into these questions:
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-- What education is typical: certificate, associate degree, bachelor's degree, or more?
-- Are certifications helpful or required?
-- What beginner experience helps someone get started?
-- What does the cost of training look like?
-- What is the demand for this kind of job?
-- What are starting pay and advancement paths like?
-
-You do not need exact numbers memorized forever. You do need a clear picture of what the path looks like.
-
-{{< drg/checklist title="Career research notes" subtitle="Bring these points to your counselor discussion" >}}
-- Three robotics-related careers you identified
-- Which one you researched most deeply
-- Education or training needed
-- Likely costs and time investment
-- Job outlook and possible advancement
-- Whether the career sounds interesting to you and why
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 {{< drg/tip >}}
 Be honest if part of the path sounds unappealing. Real career research is useful because it helps you learn both what you want and what you do not want.

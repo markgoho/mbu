@@ -14,9 +14,9 @@ next_title: "Build a Sports-Based Lifestyle"
 
 This requirement helps you look past the field, court, pool, or track and ask a bigger question: who keeps sports running? The answer includes far more than athletes. Coaches, trainers, physical therapists, officials, sports journalists, equipment designers, recreation directors, and many others all use sports knowledge in different ways.
 
-### Start with three possible careers
+### Start with some possible careers
 
-Choose three careers that honestly interest you. Good options might include:
+Look at a few careers that honestly interest you. Good options might include:
 
 - coach or instructor
 - athletic trainer
@@ -28,20 +28,20 @@ Choose three careers that honestly interest you. Good options might include:
 - strength and conditioning coach
 - sports photographer or videographer
 
-Then pick one for deeper research.
+### Research One Career
 
-### What to research about your chosen career
+Then choose **one** career to research. You can search the internet or a library, interview someone in the field, or visit a place where people do this work. Get your parent or guardian's permission first, and have them with you for an interview or a visit.
 
-{{< drg/checklist title="Career research checklist" subtitle="These are the details your counselor will want to hear" >}}
-
-- **Training and education:** What degrees, courses, licenses, or certifications are needed?
-- **Experience:** What beginner experience helps someone enter the field?
-- **Expenses:** What does training or certification cost?
-- **Employment outlook:** Is demand growing, steady, or limited?
-- **Starting salary:** What might someone earn at the beginning?
-- **Advancement:** What higher roles become possible later?
-- **Career goals:** What does success look like in this field?
+{{< drg/checklist title="Career Research" subtitle="Cover every item" >}}
+- **Training and education:** What do you need to learn, and how?
+- **Costs:** What does that training cost?
+- **Job prospects:** Are there many openings? Is the field growing?
+- **Salary:** What do people earn when they start, and later?
+- **Job duties:** What does a normal day look like?
+- **Advancement:** What could the job lead to?
 {{< /drg/checklist >}}
+
+Then discuss two things with your counselor: what you found, and what might make this an **interesting** career. You don't have to want the job.
 
 ### Compare carefully, not casually
 
@@ -60,7 +60,7 @@ That is useful information, not bad news.
 
 - **Break the path into stages** such as school, certification, early experience, and later advancement.
 - **Ask what part still interests you most.**
-- **Compare it with your other two careers.**
+- **Compare it with the other careers you looked at.**
 - **Remember that ruling something out thoughtfully is still a good outcome.**
 {{< /drg/be-prepared >}}
 

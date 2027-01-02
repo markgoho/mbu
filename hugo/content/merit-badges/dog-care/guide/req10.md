@@ -11,11 +11,11 @@ next_title: "Careers Working With Dogs"
 
 {{< drg/requirement number="10" />}}
 
-This final requirement asks you to choose exactly one path. You can either explore dog-related careers or think about how dog-care skills could become part of a hobby or healthy lifestyle.
+This final requirement asks you to choose exactly one path. You can either explore dog-related careers or think about how dog-care skills could become a hobby, a volunteer activity, or part of a healthy lifestyle.
 
 ## Your Options
 
-- **[Req 10a — Dog-Related Careers](/merit-badges/dog-care/guide/req10a/)**: Research three careers that use dog-care knowledge, then take a deeper look at one. You will learn what training, costs, entry steps, and job opportunities look like in the real world.
+- **[Req 10a — Dog-Related Careers](/merit-badges/dog-care/guide/req10a/)**: Look at careers that use dog-care knowledge, then research one in depth. You will learn what training, costs, entry steps, and job opportunities look like in the real world.
 - **[Req 10b — Hobbies and Healthy Lifestyles](/merit-badges/dog-care/guide/req10b/)**: Explore ways dog-care skills can shape how you spend your time, stay active, and build long-term goals. You will think about enjoyment, commitment, costs, and what organizations can help you grow.
 
 ### How to Choose

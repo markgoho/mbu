@@ -17,7 +17,7 @@ You must choose exactly one option from this requirement. Both options ask you t
 ## Your Options
 
 - **[Req 6a — Explore a Sports Career](/merit-badges/sports/guide/req6a/)**: Research careers that use sports knowledge, then take one seriously enough to study training, education, costs, pay, and long-term goals. This option helps you see how sports skills can become professional work.
-- **[Req 6b — Build a Sports-Based Lifestyle](/merit-badges/sports/guide/req6b/)**: Explore how sports can shape a hobby or long-term healthy lifestyle. This option helps you think about enjoyment, growth, and sustainable habits beyond organized competition.
+- **[Req 6b — Build a Sports-Based Lifestyle](/merit-badges/sports/guide/req6b/)**: Explore how sports can shape a hobby, a volunteer activity, or a healthy lifestyle. This option helps you think about enjoyment, growth, and sustainable habits beyond organized competition.
 
 ## How to Choose
 
